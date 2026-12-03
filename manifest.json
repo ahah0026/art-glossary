@@ -1,0 +1,23 @@
+{
+  "name": "ART GLOSSARY - 미술 전문용어 사전",
+  "short_name": "ART GLOSSARY",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#f7f5f0",
+  "lang": "ko",
+  "description": "미술 전문용어 통합 사전",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

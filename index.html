@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f7f5f0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="ART GLOSSARY">
+<meta name="description" content="미술 전문용어 통합 사전">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>ART GLOSSARY</title>
+</head>
+<body>
+<header class="top">
+ <div class="brandmark">AG</div>
+ <div><div class="brand">ART GLOSSARY<span>.</span></div><div class="subtitle">미술 전문용어 통합 사전</div></div>
+ <button id="installHelp" class="small-btn" aria-label="앱 설치 안내">설치 안내</button>
+</header>
+<main>
+<section class="hero">
+ <p class="eyebrow">ART & MATERIALS DICTIONARY</p>
+ <h1>미술의 언어를<br>정확하게 찾다.</h1>
+ <p class="hero-copy">작품 재료부터 미술사 용어까지,<br>필요한 전문용어를 검색하세요.</p>
+ <div class="search-wrap"><span>⌕</span><input id="search" type="search" placeholder="한글 또는 영문으로 검색" autocomplete="off"><button id="clearSearch" aria-label="검색어 지우기">×</button></div>
+ <div class="quick" id="quick"></div>
+</section>
+<nav class="tabs" aria-label="사전 메뉴">
+ <button class="tab active" data-view="all">전체 용어</button><button class="tab" data-view="favorites">★ 즐겨찾기</button><button class="tab" data-view="mine">내가 추가한 용어</button>
+</nav>
+<section class="filters" id="filters">
+ <button class="filter active" data-cat="전체">전체</button><button class="filter" data-cat="재료">재료</button><button class="filter" data-cat="기법">기법</button><button class="filter" data-cat="조형">조형</button><button class="filter" data-cat="미술사">미술사</button><button class="filter" data-cat="에디션">에디션</button>
+</section>
+<div class="list-head"><h2 id="listTitle">전체 용어</h2><span id="count"></span></div>
+<section id="list" class="term-list"></section>
+<section id="detail" class="detail hidden"></section>
+<section id="empty" class="empty hidden">검색 결과가 없습니다.<br>다른 단어를 입력해 주세요.</section>
+<section class="tools">
+ <div><p class="eyebrow">PERSONAL LIBRARY</p><h2>나만의 용어를 추가하세요.</h2><p>업무 중 새롭게 접한 용어를 직접 저장하고 관리할 수 있습니다.</p></div>
+ <button id="addOpen" class="primary">＋ 용어 추가하기</button>
+</section>
+<section class="ai-box"><div class="ai-icon">✦</div><div><h3>AI 용어 도우미</h3><p>용어의 차이, 문맥별 표기, 작품 설명문 활용을 돕는 온라인 기능입니다.</p></div><button id="aiInfo" class="text-btn">준비 중</button></section>
+</main>
+<footer>ART GLOSSARY <span>·</span> PERSONAL EDITION <small>기본 사전은 오프라인에서도 사용할 수 있습니다.</small></footer>
+<dialog id="addDialog">
+ <form id="addForm" method="dialog">
+  <div class="dialog-head"><h2>새 용어 등록</h2><button type="button" class="close" id="addClose">×</button></div>
+  <label>영문 용어<input name="en" required placeholder="예: Monotype"></label>
+  <label>한글 표기<input name="ko" required placeholder="예: 모노타이프"></label>
+  <label>분야<select name="cat"><option>재료</option><option>기법</option><option>조형</option><option>미술사</option><option>에디션</option></select></label>
+  <label>뜻풀이<textarea name="def" required rows="3" placeholder="용어의 의미를 입력하세요."></textarea></label>
+  <label>예문 (줄바꿈으로 구분)<textarea name="examples" rows="3" placeholder="예문 1&#10;예문 2&#10;예문 3"></textarea></label>
+  <label>표기 참고<textarea name="note" rows="2" placeholder="혼동하기 쉬운 표현이나 사용 시 주의점"></textarea></label>
+  <button class="primary submit" type="submit">용어 저장</button>
+ </form>
+</dialog>
+<dialog id="helpDialog"><div class="dialog-head"><h2>홈 화면에 앱 추가하기</h2><button class="close" id="helpClose">×</button></div><p>Safari에서 이 웹앱을 연 뒤 다음 순서로 진행하세요.</p><ol><li>화면 아래쪽의 공유 아이콘을 누릅니다.</li><li>메뉴에서 '홈 화면에 추가'를 선택합니다.</li><li>이름을 ART GLOSSARY로 확인하고 '추가'를 누릅니다.</li></ol><p class="hint">앱을 처음 설치할 때는 인터넷 연결이 필요합니다. 한 번 실행한 뒤 기본 사전은 오프라인에서도 사용할 수 있습니다.</p></dialog>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>
