@@ -10,7 +10,8 @@ window.ART_TERMS = [
       "Gypsum",
       "Stucco"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 2,
@@ -22,7 +23,8 @@ window.ART_TERMS = [
     "related": [
       "Plaster of Paris"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 3,
@@ -35,7 +37,8 @@ window.ART_TERMS = [
       "Gypsum",
       "Plaster"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 4,
@@ -47,7 +50,8 @@ window.ART_TERMS = [
     "related": [
       "Plaster"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 5,
@@ -60,7 +64,8 @@ window.ART_TERMS = [
       "Ground",
       "Primer"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 6,
@@ -72,7 +77,8 @@ window.ART_TERMS = [
     "related": [
       "Polyester Resin"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 7,
@@ -84,7 +90,8 @@ window.ART_TERMS = [
     "related": [
       "Resin"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 8,
@@ -97,7 +104,8 @@ window.ART_TERMS = [
       "Resin",
       "Fiberglass"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 9,
@@ -109,19 +117,28 @@ window.ART_TERMS = [
     "related": [
       "Acrylic Paint"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 10,
     "term": "Acrylic Paint",
-    "ko": "아크릴 물감",
+    "ko": "아크릴릭·아크릴 물감",
     "category": "재료",
     "definition": "아크릴 수지를 결합재로 사용하는 수성 물감입니다. 건조 후 물에 잘 녹지 않는 막을 형성하며 회화와 다양한 혼합 매체 작업에 사용됩니다.",
     "example": "Acrylic paint was applied in several layers.",
     "related": [
-      "Acrylic"
+      "Acrylic",
+      "Acrylic sheet"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "아크릴 물감",
+      "아크릴릭 물감",
+      "아크릴물감"
+    ],
+    "practice": "국현: 아크릴릭 물감 / 시립: 아크릴릭. 판재인 아크릴과 구별한다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 11,
@@ -133,7 +150,8 @@ window.ART_TERMS = [
     "related": [
       "Dye"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 12,
@@ -145,7 +163,8 @@ window.ART_TERMS = [
     "related": [
       "Pigment"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 13,
@@ -157,7 +176,8 @@ window.ART_TERMS = [
     "related": [
       "Medium"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 14,
@@ -170,7 +190,8 @@ window.ART_TERMS = [
       "Binder",
       "Support"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 15,
@@ -180,7 +201,8 @@ window.ART_TERMS = [
     "definition": "다른 물질을 용해하거나 희석하는 액체입니다. 미술 재료에서는 세척, 희석, 바인더 조절 등에 사용되며 용제의 종류에 따라 안전성과 재료 반응이 달라집니다.",
     "example": "The artist used a solvent to thin the varnish.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 16,
@@ -190,7 +212,8 @@ window.ART_TERMS = [
     "definition": "작품 표면에 얇은 보호막이나 광택층을 형성하는 투명 코팅 재료입니다. 광택 조절과 표면 보호에 쓰이며, 회화 보존에서는 제거 가능성과 노화 특성도 중요합니다.",
     "example": "A removable varnish was applied to the painting.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 17,
@@ -202,19 +225,28 @@ window.ART_TERMS = [
     "related": [
       "Support"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 18,
     "term": "Wood Panel",
-    "ko": "목판",
+    "ko": "나무 패널·목재판",
     "category": "재료",
     "definition": "나무판을 회화나 부조 등의 바탕재로 사용한 것을 뜻합니다. 단일 목재판인지 집성판인지, 표면에 바탕칠이 있는지에 따라 보존 특성이 달라질 수 있습니다.",
     "example": "The painting is executed on a wood panel.",
     "related": [
-      "Support"
+      "Support",
+      "Panel",
+      "Plywood"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "목판",
+      "나무판",
+      "나무 패널"
+    ],
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 19,
@@ -226,7 +258,8 @@ window.ART_TERMS = [
     "related": [
       "Support"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 20,
@@ -236,7 +269,8 @@ window.ART_TERMS = [
     "definition": "가느다란 유리 섬유를 직물이나 매트 형태로 만든 강화재입니다. 수지와 결합해 가볍고 강도가 높은 복합재를 만들며 조형물 제작에 활용됩니다.",
     "example": "The sculpture is made of fiberglass-reinforced resin.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 21,
@@ -248,7 +282,8 @@ window.ART_TERMS = [
     "related": [
       "Molding"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 22,
@@ -260,7 +295,8 @@ window.ART_TERMS = [
     "related": [
       "Casting"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 23,
@@ -272,7 +308,8 @@ window.ART_TERMS = [
     "related": [
       "Sculpture"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 24,
@@ -282,7 +319,8 @@ window.ART_TERMS = [
     "definition": "점토·왁스 등 가소성 재료를 덧붙이거나 눌러 형태를 만드는 기법입니다. 조각에서 재료를 제거하는 carving과 대비되는 방식으로 설명할 수 있습니다.",
     "example": "The artist modeled the figure in clay.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 25,
@@ -292,7 +330,8 @@ window.ART_TERMS = [
     "definition": "금속 부재를 열이나 압력 등을 이용해 접합하는 기술입니다. 조각에서는 구조를 만들거나 금속 요소를 연결하는 제작 방식으로 사용됩니다.",
     "example": "Steel components were joined by welding.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 26,
@@ -304,7 +343,8 @@ window.ART_TERMS = [
     "related": [
       "Intaglio"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 27,
@@ -316,7 +356,8 @@ window.ART_TERMS = [
     "related": [
       "Intaglio"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 28,
@@ -328,17 +369,36 @@ window.ART_TERMS = [
     "related": [
       "Planographic Printing"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 29,
     "term": "Screen Printing",
-    "ko": "실크스크린·스크린 인쇄",
+    "ko": "스크린프린트·실크스크린",
     "category": "기법",
     "definition": "망사 스크린의 일부를 막고 열린 부분을 통해 잉크를 밀어내어 인쇄하는 공판화 기법입니다. 실크가 아닌 합성섬유 망사를 사용하는 경우도 많습니다.",
     "example": "The image was made by screen printing.",
-    "related": [],
-    "antonyms": []
+    "related": [
+      "Lithography",
+      "Relief Printing",
+      "Stencil Printing",
+      "Textile printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Screenprint",
+      "실크스크린",
+      "스크린프린트",
+      "Screen printing",
+      "실크스크린·스크린 인쇄",
+      "Serigraphy",
+      "세리그래피",
+      "세리그래프",
+      "스크린 인쇄"
+    ],
+    "practice": "국현은 스크린프린트로 통일하고 시립은 스크린프린트 또는 실크스크린을 권장한다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 30,
@@ -351,7 +411,8 @@ window.ART_TERMS = [
       "Assemblage",
       "Mixed Media"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 31,
@@ -364,7 +425,8 @@ window.ART_TERMS = [
       "Collage",
       "Mixed Media"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 32,
@@ -377,7 +439,14 @@ window.ART_TERMS = [
       "Collage",
       "Assemblage"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "혼합재료",
+      "혼합매체",
+      "믹스드 미디어"
+    ],
+    "practice": "국현: 혼합재료 / 시립: 혼합매체. 공개 캡션을 간결하게 하더라도 확인된 상세 재료는 별도 보존·관리 기록으로 남긴다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 33,
@@ -389,7 +458,8 @@ window.ART_TERMS = [
     "related": [
       "Site-specific Art"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 34,
@@ -401,7 +471,8 @@ window.ART_TERMS = [
     "related": [
       "Installation"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 35,
@@ -411,7 +482,8 @@ window.ART_TERMS = [
     "definition": "입체적 형태를 구성하는 미술 분야 또는 그 작품을 뜻합니다. 재료를 깎거나 덧붙이거나 조립·주조하는 등 다양한 제작 방식을 포함합니다.",
     "example": "The sculpture is made of cast bronze.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 36,
@@ -423,7 +495,8 @@ window.ART_TERMS = [
     "related": [
       "High Relief"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 37,
@@ -435,7 +508,8 @@ window.ART_TERMS = [
     "related": [
       "Relief"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 38,
@@ -447,7 +521,8 @@ window.ART_TERMS = [
     "related": [
       "Relief"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 39,
@@ -457,7 +532,8 @@ window.ART_TERMS = [
     "definition": "실제 움직임이나 움직임의 효과를 작품의 핵심 요소로 활용하는 미술입니다. 모터·바람·관람자의 작용 등 다양한 방식으로 운동을 구현할 수 있습니다.",
     "example": "The kinetic sculpture moves in response to air currents.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 40,
@@ -467,7 +543,8 @@ window.ART_TERMS = [
     "definition": "1960년대 미국을 중심으로 전개된 미술 경향으로, 단순한 기하학적 형태와 산업 재료, 반복 구조 등을 통해 작가의 주관적 표현을 최소화하려 했습니다.",
     "example": "The work reflects the formal vocabulary of Minimalism.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 41,
@@ -477,7 +554,8 @@ window.ART_TERMS = [
     "definition": "작품의 물질적 대상보다 아이디어·언어·지시·과정 등 개념적 측면을 중시하는 미술 경향입니다. 작품이 문서나 사진 등으로 제시되기도 합니다.",
     "example": "The instruction is an integral part of the conceptual artwork.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 42,
@@ -489,7 +567,8 @@ window.ART_TERMS = [
     "related": [
       "Found Object"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 43,
@@ -502,7 +581,8 @@ window.ART_TERMS = [
       "Readymade",
       "Assemblage"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 44,
@@ -512,9 +592,18 @@ window.ART_TERMS = [
     "definition": "동일한 작품을 복수 제작한 경우 그 제작 수량과 개별 작품의 순번을 나타내는 개념입니다. 판화·사진·복수 제작 조각 등에서 사용되며, 작품별 제작·인증 방식은 매체와 작가 관행에 따라 다릅니다.",
     "example": "Ed. 3/10 indicates the third impression in an edition of ten.",
     "related": [
-      "Artist’s Proof / Artist's Proof"
+      "Artist’s Proof / Artist's Proof",
+      "Edition size",
+      "Edition number",
+      "Edition unknown"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "ed.",
+      "판수"
+    ],
+    "practice": "에디션 순번과 총수, AP 수를 각각 확인한다. 시립은 괄호 안에 총 구성 수량을 표기할 수 있고 국현은 AP 수를 별도 정보로 기록한다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 46,
@@ -526,7 +615,12 @@ window.ART_TERMS = [
     "related": [
       "Edition"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "HC",
+      "H.C.",
+      "hors-commerce"
+    ]
   },
   {
     "id": 47,
@@ -538,19 +632,32 @@ window.ART_TERMS = [
     "related": [
       "Proof"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 48,
     "term": "Unique",
-    "ko": "유니크·단일 작품",
+    "ko": "유일본·유일작",
     "category": "에디션",
     "definition": "동일한 에디션으로 복수 제작된 것이 아니라 하나의 독립된 작품으로 제작되었음을 강조할 때 쓰입니다. 다만 작품의 유일성은 제작 방식과 작가의 인증 자료를 함께 확인해야 합니다.",
     "example": "The work is described as a unique piece.",
     "related": [
-      "Unique Work"
+      "Edition",
+      "Edition unknown"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "Unique Work",
+      "유일작",
+      "유니크 워크",
+      "유니크·단일 작품",
+      "유니크",
+      "유일본",
+      "단일 작품"
+    ],
+    "practice": "에디션이 없는 작품이라는 확인과 에디션 정보가 없는 상태는 다르다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 49,
@@ -562,7 +669,8 @@ window.ART_TERMS = [
     "related": [
       "Polyptych"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 50,
@@ -574,7 +682,8 @@ window.ART_TERMS = [
     "related": [
       "Polyptych"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 51,
@@ -587,7 +696,8 @@ window.ART_TERMS = [
       "Diptych",
       "Triptych"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 52,
@@ -599,7 +709,8 @@ window.ART_TERMS = [
     "related": [
       "Oxidation"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 53,
@@ -612,7 +723,8 @@ window.ART_TERMS = [
       "Patina",
       "Corrosion"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 54,
@@ -624,7 +736,8 @@ window.ART_TERMS = [
     "related": [
       "Oxidation"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 55,
@@ -634,7 +747,8 @@ window.ART_TERMS = [
     "definition": "물감을 두껍게 올려 붓질이나 나이프 자국 등 표면의 요철과 질감을 드러내는 회화 기법입니다.",
     "example": "The artist used impasto to create a textured surface.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 56,
@@ -644,7 +758,8 @@ window.ART_TERMS = [
     "definition": "건조된 바탕 위에 투명하거나 반투명한 물감층을 얇게 겹쳐 색의 깊이와 광택을 조절하는 회화 기법입니다.",
     "example": "Several transparent glazes were layered over the underpainting.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 57,
@@ -654,7 +769,8 @@ window.ART_TERMS = [
     "definition": "최종 색채층을 올리기 전에 화면의 명암·구도·색조 등을 잡기 위해 먼저 그리는 밑층입니다.",
     "example": "The underpainting established the tonal structure.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 58,
@@ -664,7 +780,8 @@ window.ART_TERMS = [
     "definition": "요철이 있는 표면 위에 종이를 대고 문질러 그 무늬를 옮기는 기법입니다. 우연적 질감과 전사된 흔적을 활용합니다.",
     "example": "The artist used frottage to capture the texture of wood.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 59,
@@ -674,7 +791,8 @@ window.ART_TERMS = [
     "definition": "안료나 물감을 바른 두 표면을 맞붙였다 떼어내거나 전사해 우연한 무늬를 얻는 기법입니다. 초현실주의 미술 등에서 활용되었습니다.",
     "example": "Decalcomania produced an irregular, branching pattern.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 60,
@@ -684,7 +802,8 @@ window.ART_TERMS = [
     "definition": "판에 그린 이미지나 잉크를 종이에 한 번 전사해 대체로 한 점의 독특한 인쇄물을 만드는 판화 기법입니다. 반복 인쇄가 가능한 일반 판화와 차이가 있습니다.",
     "example": "The monotype retains the qualities of a unique impression.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 61,
@@ -697,7 +816,8 @@ window.ART_TERMS = [
       "Etching",
       "Intaglio"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 62,
@@ -709,7 +829,8 @@ window.ART_TERMS = [
     "related": [
       "Intaglio"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 63,
@@ -722,7 +843,13 @@ window.ART_TERMS = [
       "Etching",
       "Engraving"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "오목판",
+      "인탈리오",
+      "인타글리오",
+      "intaglio print"
+    ]
   },
   {
     "id": 64,
@@ -735,7 +862,13 @@ window.ART_TERMS = [
       "Woodcut",
       "Linocut"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "볼록판",
+      "블록판",
+      "relief print",
+      "block print"
+    ]
   },
   {
     "id": 65,
@@ -747,7 +880,11 @@ window.ART_TERMS = [
     "related": [
       "Relief Printing"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "목판",
+      "woodblock print"
+    ]
   },
   {
     "id": 66,
@@ -759,7 +896,12 @@ window.ART_TERMS = [
     "related": [
       "Relief Printing"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "리놀륨판",
+      "linoleum cut",
+      "리노컷"
+    ]
   },
   {
     "id": 67,
@@ -769,21 +911,34 @@ window.ART_TERMS = [
     "definition": "디지털 파일을 잉크젯·레이저 등 디지털 출력 장치로 인쇄한 작품을 포괄하는 표현입니다. 정확한 장비·잉크·출력 방식이 확인되면 구체적으로 표기하는 것이 좋습니다.",
     "example": "The work is a pigment-based digital print.",
     "related": [
-      "Inkjet Print"
+      "Digital inkjet print",
+      "Computer print"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 68,
-    "term": "Inkjet Print",
-    "ko": "잉크젯 프린트",
+    "term": "Digital inkjet print",
+    "ko": "디지털 잉크젯 프린트",
     "category": "매체",
     "definition": "미세한 잉크 방울을 분사해 종이나 다른 바탕재에 이미지를 출력하는 방식입니다. 안료 잉크인지 염료 잉크인지에 따라 재료 특성과 보존성이 달라질 수 있습니다.",
     "example": "The photograph was produced as an inkjet print.",
     "related": [
-      "Digital Print"
+      "Digital Print",
+      "Digital inkjet pigment print",
+      "Dye inkjet print"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "Inkjet Print",
+      "잉크젯 프린트",
+      "디지털잉크젯프린트",
+      "잉크젯",
+      "디지털 잉크젯"
+    ],
+    "practice": "국현은 잉크젯 계열을 디지털잉크젯프린트로 통일한다. 시립은 안료 잉크 사용이 확인되면 피그먼트까지 표시할 수 있다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 69,
@@ -794,9 +949,18 @@ window.ART_TERMS = [
     "example": "The video installation uses multiple synchronized screens.",
     "related": [
       "Installation",
-      "Video Art"
+      "Video Art",
+      "Light installation",
+      "Playback device"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "영상 설치",
+      "영상설치",
+      "비디오설치"
+    ],
+    "practice": "작품 유형을 먼저 쓰고 채널 수·컬러 여부·음향 및 구성물을 구분하여 기록한다. 장비의 교체 가능 여부는 별도 관리한다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 70,
@@ -806,7 +970,8 @@ window.ART_TERMS = [
     "definition": "내부에서 빛을 내는 상자형 구조물 또는 이를 이용해 이미지·텍스트 등을 제시하는 작품 형식입니다. 사진이나 투명 이미지의 후면 조명에 활용됩니다.",
     "example": "The photographic image is presented in a lightbox.",
     "related": [],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": []
   },
   {
     "id": 72,
@@ -816,9 +981,19 @@ window.ART_TERMS = [
     "definition": "안료 잉크를 사용해 출력한 디지털 프린트에 대해 쓰이는 표현입니다. ‘아카이벌’이라는 표기만으로 영구 보존성이 보장되는 것은 아니며 종이·잉크·출력 조건을 함께 확인해야 합니다.",
     "example": "The photograph is an archival pigment print on cotton paper.",
     "related": [
-      "Inkjet Print"
+      "Digital inkjet print",
+      "Digital inkjet pigment print",
+      "Archival"
     ],
-    "antonyms": []
+    "antonyms": [],
+    "aliases": [
+      "아카이벌 잉크젯 프린트",
+      "archival inkjet print",
+      "archival pigment",
+      "장기보존용 안료 프린트"
+    ],
+    "practice": "아카이벌은 공정명이 아니다. 국현 2022는 디지털잉크젯프린트로 통일하고 시립 2026은 잉크 종류가 확인되면 디지털 잉크젯 피그먼트 프린트로 구체화할 수 있다.",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
   },
   {
     "id": 73,
@@ -943,14 +1118,20 @@ window.ART_TERMS = [
   {
     "id": 83,
     "term": "Gouache",
-    "ko": "과슈",
+    "ko": "구아슈·과슈",
     "category": "재료",
-    "definition": "불투명한 수성 물감으로 안료와 결합제 등을 포함한다.",
-    "example": "종이에 과슈",
-    "related": [],
+    "definition": "안료와 수용성 결합재를 포함한 불투명 수성 물감. 수채에 비해 바탕을 가리는 효과를 활용하며 혼합 성분은 제품마다 다르다.",
+    "example": "종이에 구아슈, 색연필.",
+    "related": [
+      "Watercolor"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "과슈",
+      "구아슈 물감"
+    ],
+    "practice": "두 지침의 권장 표기는 구아슈이다."
   },
   {
     "id": 84,
@@ -967,14 +1148,23 @@ window.ART_TERMS = [
   {
     "id": 85,
     "term": "Oil paint",
-    "ko": "유채",
+    "ko": "유채·유화 물감",
     "category": "재료",
     "definition": "건성유를 결합제로 사용하는 회화 물감이다.",
     "example": "캔버스에 유채",
-    "related": [],
+    "related": [
+      "Canvas",
+      "Oil stick"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "유채",
+      "유화",
+      "유화물감",
+      "oil painting"
+    ],
+    "practice": "국현 2022는 유화 물감, 시립 2026은 유채를 사용한다."
   },
   {
     "id": 86,
@@ -1134,15 +1324,24 @@ window.ART_TERMS = [
   },
   {
     "id": 99,
-    "term": "Chine collé",
+    "term": "Chine-collé",
     "ko": "신 콜레",
     "category": "기법",
-    "definition": "얇은 종이를 지지 종이에 결합하면서 인쇄하는 판화 기법이다.",
+    "definition": "얇은 종이를 인쇄 과정에서 두꺼운 지지 종이에 결합해 이미지와 종이의 질감을 함께 표현하는 판화 기법.",
     "example": "종이에 에칭, 신 콜레",
-    "related": [],
+    "related": [
+      "Collage",
+      "Etching"
+    ],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "Chine-collé",
+      "신 콜레",
+      "Chine collé",
+      "신콜레",
+      "chine colle"
+    ]
   },
   {
     "id": 100,
@@ -1307,10 +1506,15 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "도안의 열린 부분을 통해 안료를 적용하는 기법이다.",
     "example": "종이에 스텐실",
-    "related": [],
+    "related": [
+      "Stencil Printing"
+    ],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "스텐실",
+      "stencil technique"
+    ]
   },
   {
     "id": 114,
@@ -1461,36 +1665,67 @@ window.ART_TERMS = [
     "term": "Gelatin silver print",
     "ko": "젤라틴 실버 프린트",
     "category": "기법",
-    "definition": "젤라틴에 분산된 감광성 은염을 이용한 사진 인화 방식이다.",
-    "example": "젤라틴 실버 프린트",
-    "related": [],
+    "definition": "젤라틴에 분산된 감광성 은염을 노광·현상해 주로 흑백의 금속 은 이미지를 만드는 사진 인화 방식.",
+    "example": "젤라틴 실버 프린트.",
+    "related": [
+      "Digital gelatin silver print",
+      "Photographic emulsion"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "젤라틴실버프린트",
+      "은염 인화",
+      "silver gelatin print"
+    ]
   },
   {
     "id": 127,
     "term": "Chromogenic print",
     "ko": "크로모제닉 프린트",
     "category": "기법",
-    "definition": "색 발현 현상으로 염료 이미지를 형성하는 컬러 사진 인화 방식이다.",
-    "example": "크로모제닉 프린트",
-    "related": [],
+    "definition": "노광된 은염층의 발색 현상 과정에서 염료 이미지가 생성되는 컬러 인화 공정. C-프린트의 C는 컬러의 약어가 아니다.",
+    "example": "종이에 크로모제닉 프린트.",
+    "related": [
+      "Digital C-print",
+      "Silver dye bleach print"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "C-print",
+      "C 프린트",
+      "C-프린트",
+      "씨프린트",
+      "씨 프린트",
+      "크로모제닉프린트"
+    ],
+    "practice": "국현: 통상 종이에 크로모제닉프린트 / 시립: 일반 인화지는 지지체 생략 가능."
   },
   {
     "id": 128,
     "term": "Digital C-print",
-    "ko": "디지털 C-print",
+    "ko": "디지털 C-프린트·디지털 크로모제닉 프린트",
     "category": "기법",
-    "definition": "디지털 이미지 데이터를 감광성 컬러 인화지에 노광하여 제작하는 크로모제닉 프린트이다.",
-    "example": "디지털 C-print",
-    "related": [],
+    "definition": "디지털 파일을 감광성 컬러 인화지에 노광하고 화학 현상하여 염료 이미지를 형성하는 방식. 같은 디지털 입력이라도 잉크젯과는 최종 공정이 다르다.",
+    "example": "디지털 C-프린트.",
+    "related": [
+      "Chromogenic print",
+      "Lambda print",
+      "LightJet print",
+      "Digital inkjet print"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "디지털 C-print",
+      "Digital chromogenic print",
+      "디지털 크로모제닉프린트",
+      "디지털크로모제닉프린트",
+      "디지털 씨프린트",
+      "디지털 C print"
+    ],
+    "practice": "두 지침 모두 람다·라이트젯의 장비명을 공정 중심 명칭으로 정리한다. 시립은 필요 시 상표를 보조 정보로 병기할 수 있다."
   },
   {
     "id": 130,
@@ -1514,7 +1749,10 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "시아노타입",
+      "cyanotype print"
+    ]
   },
   {
     "id": 132,
@@ -1574,19 +1812,10 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
-  },
-  {
-    "id": 137,
-    "term": "Ferrotype",
-    "ko": "페로타이프",
-    "category": "기법",
-    "definition": "틴타이프의 다른 명칭으로 철제 지지체를 사용하는 사진기법이다.",
-    "example": "페로타이프",
-    "related": [],
-    "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "Ferrotype",
+      "페로타이프"
+    ]
   },
   {
     "id": 138,
@@ -1667,10 +1896,14 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "출력물의 이미지 면을 투명한 지지체에 접착하는 마감 방식이다.",
     "example": "아크릴에 페이스 마운팅",
-    "related": [],
+    "related": [
+      "Diasec",
+      "Acrylic sheet"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [],
+    "practice": "디아섹 등은 최종 인화 공정과 구별되는 마운팅 기법이다."
   },
   {
     "id": 145,
@@ -1682,7 +1915,12 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "디보드",
+      "디본드판",
+      "D-board"
+    ],
+    "practice": "디보드라는 표기만으로 디본드 상표 혹은 특정 제품인지 단정하지 말고 알루미늄 복합판 여부를 확인한다."
   },
   {
     "id": 146,
@@ -1751,10 +1989,14 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "고품질 잉크젯 출력에 쓰이는 명칭으로 독립적인 기술 규격은 아니다.",
     "example": "종이에 잉크젯 프린트",
-    "related": [],
+    "related": [
+      "Digital inkjet print",
+      "Digital inkjet pigment print"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [],
+    "practice": "지클레만으로 잉크 종류나 장기 보존성을 확정할 수 없다. 실제 잉크젯 공정을 확인한다."
   },
   {
     "id": 152,
@@ -1763,10 +2005,13 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "레이저를 이용한 디지털 크로모제닉 인화 방식에 쓰이는 장비 관련 명칭이다.",
     "example": "람다 크로모제닉 프린트",
-    "related": [],
+    "related": [
+      "Digital C-print"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [],
+    "practice": "제품·장비명보다는 최종 확인된 디지털 크로모제닉 프린트 공정을 기술한다."
   },
   {
     "id": 153,
@@ -1775,10 +2020,13 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "디지털 이미지로 감광성 인화지를 노광하는 장비 관련 명칭이다.",
     "example": "라이트젯 크로모제닉 프린트",
-    "related": [],
+    "related": [
+      "Digital C-print"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [],
+    "practice": "제품·장비명보다는 최종 확인된 디지털 크로모제닉 프린트 공정을 기술한다."
   },
   {
     "id": 154,
@@ -1951,14 +2199,21 @@ window.ART_TERMS = [
   {
     "id": 168,
     "term": "Earthenware",
-    "ko": "토기",
+    "ko": "도기·저온 소성 도자",
     "category": "재료",
-    "definition": "비교적 낮은 온도에서 소성하는 다공성 도자 재료이다.",
+    "definition": "비교적 낮은 온도에서 소성되며 대체로 흡수성이 있는 도자 범주. 토기와 도기의 분류는 기관 및 연구 관행에 따라 구별된다.",
     "example": "토기",
-    "related": [],
+    "related": [
+      "Clayware",
+      "Stoneware",
+      "Porcelain"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "earthenware ceramic"
+    ],
+    "practice": "국현 2022는 토기(Clayware), 도기(Earthenware), 석기, 자기로 구분한다."
   },
   {
     "id": 169,
@@ -2251,14 +2506,23 @@ window.ART_TERMS = [
   {
     "id": 193,
     "term": "Single-channel video",
-    "ko": "싱글채널 비디오",
+    "ko": "단채널 비디오·단채널 영상",
     "category": "매체",
     "definition": "하나의 영상 채널로 구성되는 영상 작품이다.",
     "example": "싱글채널 비디오, 컬러, 사운드",
-    "related": [],
+    "related": [
+      "Multi-channel / Multichannel Video",
+      "Stereo sound"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "싱글채널 비디오",
+      "싱글 채널",
+      "단채널",
+      "단채널영상"
+    ],
+    "practice": "영상 채널 수는 화면 장비 수나 스테레오 음향의 채널 수와 동일한 개념이 아니다."
   },
   {
     "id": 195,
@@ -2339,10 +2603,17 @@ window.ART_TERMS = [
     "category": "매체",
     "definition": "소리와 공간의 관계를 주요 요소로 구성하는 설치 작품이다.",
     "example": "사운드 설치",
-    "related": [],
+    "related": [
+      "Multichannel sound",
+      "Audio channel"
+    ],
     "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "aliases": [
+      "음향 설치",
+      "사운드설치",
+      "음향설치"
+    ]
   },
   {
     "id": 202,
@@ -2351,10 +2622,17 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "영상이 끝난 뒤 다시 시작하도록 구성한 재생 방식이다.",
     "example": "단채널 비디오, 루프",
-    "related": [],
+    "related": [
+      "Duration"
+    ],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "루프",
+      "루프 재생",
+      "loop",
+      "반복 재생"
+    ]
   },
   {
     "id": 203,
@@ -2997,12 +3275,14 @@ window.ART_TERMS = [
   {
     "id": 253,
     "term": "Dye Transfer / Dye Transfer Print",
-    "ko": "염료 전사 인화",
+    "ko": "다이 트랜스퍼 프린트·염료 전사 인화",
     "category": "기법",
     "definition": "색상별로 분리된 이미지를 염료를 이용해 수용체에 차례로 전사하는 컬러 사진 인화 방식입니다. 크로모제닉 인화와는 이미지 형성 과정이 다릅니다.",
     "example": "작가는 염료 전사 인화 방식으로 컬러 사진을 제작했다.",
     "related": [
-      "Chromogenic print"
+      "Chromogenic print",
+      "Diffusion transfer print",
+      "Silver dye bleach print"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3235,7 +3515,9 @@ window.ART_TERMS = [
     "example": "작가는 지역 주민과 협업해 사회참여미술 프로젝트를 진행했다.",
     "related": [
       "Community Art",
-      "Participatory Art"
+      "Participatory Art",
+      "Relational aesthetics",
+      "Public Art"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3289,17 +3571,24 @@ window.ART_TERMS = [
     "definition": "두 개 이상의 영상 채널을 함께 구성하여 하나의 작품으로 제시하는 방식입니다. 화면의 배열, 동기화 및 재생 장치가 작품 경험에 영향을 미칩니다.",
     "example": "작품은 세 개의 화면에 서로 다른 영상을 재생하는 다채널 비디오로 구성된다.",
     "related": [
-      "Single-channel video"
+      "Single-channel video",
+      "Video Installation",
+      "Moving Image",
+      "Video synchronization",
+      "Duration"
     ],
     "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "다채널 비디오",
       "Multi-channel Video",
       "Multi channel video",
       "Multichannel video",
-      "다채널 영상"
-    ]
+      "다채널 영상",
+      "다채널비디오",
+      "Multichannel Video"
+    ],
+    "practice": "채널별 재생시간이 다르면 국현은 쉼표, 시립은 세미콜론을 이용하는 예시를 제시한다."
   },
   {
     "id": 270,
@@ -3530,26 +3819,6 @@ window.ART_TERMS = [
     ]
   },
   {
-    "id": 283,
-    "term": "Screenprint",
-    "ko": "실크스크린",
-    "category": "기법",
-    "definition": "망사 스크린의 열린 부분을 통해 잉크를 밀어 종이·천 등 지지체에 전사하는 판화 기법입니다. 색상별 판을 제작해 여러 차례 인쇄할 수 있습니다.",
-    "example": "실크스크린, 종이에 다색 인쇄.",
-    "related": [
-      "Lithography",
-      "Relief Printing"
-    ],
-    "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
-    "aliases": [
-      "실크스크린",
-      "스크린프린트",
-      "Screenprint",
-      "Screen printing"
-    ]
-  },
-  {
     "id": 284,
     "term": "Planographic Printing",
     "ko": "평판화",
@@ -3564,7 +3833,10 @@ window.ART_TERMS = [
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
       "평판화",
-      "Planographic Printing"
+      "Planographic Printing",
+      "평판",
+      "planography",
+      "planograph"
     ]
   },
   {
@@ -3993,39 +4265,32 @@ window.ART_TERMS = [
     "term": "Artist’s Proof / Artist's Proof",
     "ko": "작가 교정쇄·작가 보관본",
     "category": "에디션",
-    "definition": "에디션 작품 제작 과정에서 작가가 확인하거나 보관하기 위해 별도로 지정한 인쇄본 또는 작품입니다. 일반 판매용 번호와 구분되며 A.P.로 표기하기도 합니다.",
+    "definition": "정규 번호 에디션과 별도로 작가용으로 지정된 복수 제작본. 반드시 시험쇄인 것은 아니며 일반 에디션과의 수량 관계를 확인한다.",
     "example": "이 판화는 일반 에디션과 구분되는 작가 보관본이다.",
     "related": [
-      "Edition"
+      "Edition",
+      "Hors Commerce",
+      "Edition size"
     ],
     "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "Artist proof",
       "작가 보관용",
       "AP",
       "Artist’s Proof",
       "A.P.",
-      "Artist's Proof"
-    ]
-  },
-  {
-    "id": 310,
-    "term": "Unique Work",
-    "ko": "유일작",
-    "category": "에디션",
-    "definition": "동일한 작품의 에디션으로 복수 제작되지 않은 단일 작품을 가리키는 표현입니다. 작품의 유일성은 작가의 제작·발행 조건과 자료를 통해 확인해야 합니다.",
-    "example": "작품은 에디션이 없는 유일작으로 제작되었다.",
-    "related": [
-      "Edition"
+      "Artist's Proof",
+      "Artist Proof",
+      "작가 인쇄본",
+      "EA",
+      "E.A.",
+      "Épreuve d’artiste",
+      "작가 보관본",
+      "작가 보관용 판",
+      "작가 증정쇄"
     ],
-    "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
-    "aliases": [
-      "유니크 워크",
-      "유일작",
-      "Unique Work"
-    ]
+    "practice": "시립은 프랑스어 E.A.도 A.P.로 정규화한다. 원작에 남은 기재와 실제 수량은 별도로 보존한다."
   },
   {
     "id": 311,
@@ -4388,14 +4653,19 @@ window.ART_TERMS = [
     "definition": "안료나 이미지, 조형 요소를 지탱하는 바탕 재료 또는 구조를 뜻합니다. 회화의 캔버스·종이·패널뿐 아니라 사진 인화지와 설치작품의 구조체도 문맥에 따라 지지체가 될 수 있습니다.",
     "example": "작품의 지지체는 목재 패널이며 그 위에 안료층이 형성되어 있다.",
     "related": [
-      "Ground"
+      "Ground",
+      "Materials and techniques"
     ],
     "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "서포트",
       "지지체",
-      "Support"
+      "Support",
+      "바탕재",
+      "바탕 재료",
+      "지지 재료",
+      "substrate"
     ]
   },
   {
@@ -5454,15 +5724,24 @@ window.ART_TERMS = [
     "definition": "작품의 가로·세로·높이·깊이·직경 등 물리적 크기를 수치로 나타낸 정보입니다. 작품의 형태와 설치 조건에 따라 측정 기준과 단위를 명확히 해야 합니다.",
     "example": "작품 규격은 가로 120, 세로 80cm로 기록되었다.",
     "related": [
-      "Scale"
+      "Scale",
+      "Image dimensions",
+      "Component dimensions",
+      "Overall dimensions",
+      "Diameter"
     ],
     "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "디멘션",
       "규격",
-      "Dimension"
-    ]
+      "Dimension",
+      "치수",
+      "dimensions",
+      "규격사항",
+      "크기"
+    ],
+    "practice": "두 지침은 평면 세로×가로, 입체 높이×폭×깊이 순을 기본으로 삼는다. 액자와 좌대는 작품 구성의 필수 여부를 따져 구분한다."
   },
   {
     "id": 393,
@@ -5472,15 +5751,21 @@ window.ART_TERMS = [
     "definition": "설치 공간이나 배치 방식에 따라 작품의 전체 크기가 달라질 수 있음을 나타내는 규격 표기입니다. 개별 구성 요소의 크기와 설치 조건을 함께 기록하는 것이 바람직합니다.",
     "example": "설치작품의 규격은 가변 크기로 표기하고 설치 도면을 첨부했다.",
     "related": [
-      "Installation art"
+      "Installation art",
+      "Variable installation",
+      "Component dimensions"
     ],
     "antonyms": [],
-    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "가변규격",
       "가변 크기",
-      "Variable Dimensions"
-    ]
+      "Variable Dimensions",
+      "가변크기",
+      "dimensions variable",
+      "가변 규격"
+    ],
+    "practice": "국현은 가변크기, 시립은 가변설치 표기를 예시로 든다. 고정 피스의 개별 규격 및 설치 조건을 별도로 기록한다."
   },
   {
     "id": 394,
@@ -5515,20 +5800,6 @@ window.ART_TERMS = [
     "aliases": []
   },
   {
-    "id": 396,
-    "term": "Social Practice",
-    "ko": "사회참여미술",
-    "category": "미술사",
-    "definition": "사회적 관계와 공동의 활동, 참여 과정을 작품의 주요 매체로 삼는 미술 실천입니다. 결과물보다 협업과 사회적 과정이 강조되기도 합니다.",
-    "example": "작가는 지역 주민과 장기간 협업하는 사회참여미술 프로젝트를 진행했다.",
-    "related": [
-      "Relational aesthetics",
-      "Public Art"
-    ],
-    "antonyms": [],
-    "aliases": []
-  },
-  {
     "id": 397,
     "term": "Video Art",
     "ko": "비디오 아트",
@@ -5538,20 +5809,6 @@ window.ART_TERMS = [
     "related": [
       "Moving Image",
       "Video Installation"
-    ],
-    "antonyms": [],
-    "aliases": []
-  },
-  {
-    "id": 398,
-    "term": "Multi-channel Video",
-    "ko": "다채널 비디오",
-    "category": "매체",
-    "definition": "두 개 이상의 영상 채널을 동시에 또는 상호 연관된 방식으로 제시하는 형식입니다. 화면 간의 관계와 동시성이 작품의 구조를 이룹니다.",
-    "example": "다채널 비디오 작품은 서로 다른 장면을 세 개의 스크린에 투사한다.",
-    "related": [
-      "Video Installation",
-      "Moving Image"
     ],
     "antonyms": [],
     "aliases": []
@@ -5633,36 +5890,6293 @@ window.ART_TERMS = [
     "definition": "구멍이나 열린 부분을 통해 잉크를 통과시켜 인쇄하는 방식입니다. 실크스크린과 스텐실 기법이 포함됩니다.",
     "example": "작가는 종이 스텐실을 이용해 반복적인 이미지를 찍었다.",
     "related": [
-      "Screenprint"
+      "Screen Printing"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "공판",
+      "stencil print"
+    ]
   },
   {
-    "id": 405,
-    "term": "Artist Proof",
-    "ko": "작가 인쇄본",
-    "category": "에디션",
-    "definition": "판화 에디션 가운데 작가가 보관하거나 별도로 지정하는 인쇄본입니다. 일반적으로 AP로 표기하며, 통상 에디션 수량과 구분해 관리합니다.",
-    "example": "작품 하단에는 3/20 대신 AP가 기재되어 있다.",
+    "id": 407,
+    "term": "Hanji",
+    "ko": "한지",
+    "category": "재료",
+    "definition": "닥나무 등 식물 섬유를 원료로 전통적인 뜨기 방식으로 만든 한국의 종이. 섬유와 제조법에 따라 표면, 흡수성, 강도가 다르다.",
+    "example": "한지에 수묵담채.",
+    "related": [
+      "Paper",
+      "Ink wash"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Korean traditional paper",
+      "닥종이",
+      "한지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료",
+    "practice": "시립 2026은 회화 I의 한지·화선지·장지·순지 등을 영문 캡션에서 Korean traditional paper로 통일해 기술한다. 국문 상세 재료명은 확인된 정보에 따라 구분한다."
+  },
+  {
+    "id": 408,
+    "term": "Hwaseonji",
+    "ko": "화선지",
+    "category": "재료",
+    "definition": "서화에 쓰이는 흡수성 종이로 먹의 번짐과 농담 표현에 적합하다. 산지와 원료는 제품마다 다르다.",
+    "example": "화선지에 먹; 족자.",
+    "related": [
+      "Hanji",
+      "Sumi ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "화선지",
+      "calligraphy paper"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 409,
+    "term": "Jangji",
+    "ko": "장지",
+    "category": "재료",
+    "definition": "두껍게 뜨거나 여러 겹을 합쳐 만든 전통 종이 계열로, 채색층과 반복적인 먹 작업을 지탱하는 바탕재로 쓰인다.",
+    "example": "장지에 수묵채색.",
+    "related": [
+      "Hanji",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "장지",
+      "thick Korean paper"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 410,
+    "term": "Sunji",
+    "ko": "순지",
+    "category": "재료",
+    "definition": "일반적으로 닥섬유를 주원료로 만든 전통 한지. 실제 순도와 첨가물은 제작 자료로 확인한다.",
+    "example": "순지에 먹, 채색.",
+    "related": [
+      "Hanji",
+      "Dak fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "순지",
+      "pure mulberry paper"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 411,
+    "term": "Dak fiber",
+    "ko": "닥섬유",
+    "category": "재료",
+    "definition": "닥나무 껍질의 인피섬유로 한지의 주요 원료이며 종이 조형이나 섬유 작업에도 사용된다.",
+    "example": "닥섬유를 성형해 만든 부조.",
+    "related": [
+      "Hanji",
+      "Pulp painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "닥나무 섬유",
+      "paper mulberry fiber",
+      "닥섬유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 412,
+    "term": "Silk",
+    "ko": "비단",
+    "category": "재료",
+    "definition": "누에고치에서 얻은 견섬유로 짠 직물. 전통 회화와 서예의 바탕재 또는 섬유공예 재료가 된다.",
+    "example": "비단에 채색.",
+    "related": [
+      "Textile",
+      "Embroidery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "견",
+      "명주",
+      "실크",
+      "비단"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 413,
+    "term": "Cotton",
+    "ko": "면",
+    "category": "재료",
+    "definition": "목화의 씨에서 얻는 섬유 및 이를 짠 직물. 캔버스나 드로잉의 바탕재로 쓰인다.",
+    "example": "면에 유채, 목탄.",
+    "related": [
+      "Canvas",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "면포",
+      "면천",
+      "cotton cloth",
+      "면"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 414,
+    "term": "Unbleached cotton cloth",
+    "ko": "광목",
+    "category": "재료",
+    "definition": "표백하지 않은 면직물로 회화, 설치, 섬유공예에 사용된다. 표백 여부는 실제 제작 기록으로 확인한다.",
+    "example": "광목에 자수.",
+    "related": [
+      "Cotton",
+      "Embroidery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "광목천",
+      "unbleached cotton",
+      "광목"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 415,
+    "term": "Linen",
+    "ko": "리넨",
+    "category": "재료",
+    "definition": "아마 줄기 섬유로 짜는 직물. 회화 지지체로 사용하며 면 캔버스와 소재가 다르다.",
+    "example": "리넨에 유채.",
+    "related": [
+      "Canvas",
+      "Cotton"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "린넨",
+      "아마포",
+      "리넨"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 416,
+    "term": "Hemp cloth",
+    "ko": "마·삼베",
+    "category": "재료",
+    "definition": "삼 등 인피섬유를 짠 직물. 마라는 명칭은 여러 식물성 섬유를 포괄할 수 있어 구체적 종을 확인하는 것이 좋다.",
+    "example": "마에 아크릴릭.",
+    "related": [
+      "Textile",
+      "Linen"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마천",
+      "hemp fabric",
+      "삼베",
+      "마·삼베"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 417,
+    "term": "Burlap",
+    "ko": "마대",
+    "category": "재료",
+    "definition": "황마 등 거친 섬유로 만든 성긴 직물. 조직감이 회화의 물질적 표현에 활용된다.",
+    "example": "마대에 혼합매체.",
+    "related": [
+      "Textile",
+      "Mixed Media"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "황마포",
+      "hessian",
+      "마대"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 418,
+    "term": "Cardboard",
+    "ko": "카드보드",
+    "category": "재료",
+    "definition": "종이 섬유를 두껍게 성형한 판상 재료로 드로잉이나 모형에 사용된다. 골판지와 반드시 동일하지 않다.",
+    "example": "카드보드에 먹, 연필.",
+    "related": [
+      "Paper",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "판지",
+      "paperboard",
+      "보드지",
+      "카드보드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 419,
+    "term": "Hardboard",
+    "ko": "하드보드",
+    "category": "재료",
+    "definition": "목질 섬유나 종이계 섬유의 압축 성형판을 뜻할 수 있다. 실제 제품을 확인하여 목질판과 판지를 구별한다.",
+    "example": "하드보드에 수묵.",
+    "related": [
+      "Cardboard",
+      "Wood Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "하드보드지",
+      "목질 섬유판",
+      "하드보드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 420,
+    "term": "Graph paper",
+    "ko": "모눈종이",
+    "category": "재료",
+    "definition": "일정 간격의 격자가 인쇄된 종이로 도면과 비례 연구, 개념적 드로잉의 바탕에 쓰인다.",
+    "example": "모눈종이에 연필.",
+    "related": [
+      "Paper",
+      "Technical drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "격자 종이",
+      "grid paper",
+      "모눈종이"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 421,
+    "term": "Pencil",
+    "ko": "연필",
+    "category": "재료",
+    "definition": "흑연과 점토 등의 혼합 심을 이용하는 드로잉 도구. 흑연 분말을 직접 쓰는 경우와 구분한다.",
+    "example": "종이에 연필.",
+    "related": [
+      "Graphite",
+      "Drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑연 연필",
+      "graphite pencil",
+      "연필"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 422,
+    "term": "Colored pencil",
+    "ko": "색연필",
+    "category": "재료",
+    "definition": "안료와 왁스 또는 유성 결합재 등을 포함한 심으로 색을 표현하는 도구.",
+    "example": "종이에 색연필, 수채.",
+    "related": [
+      "Pencil",
+      "Pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색연필",
+      "colour pencil"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 423,
+    "term": "Conté crayon",
+    "ko": "콩테",
+    "category": "재료",
+    "definition": "흑연 또는 안료와 점토 등을 압축한 드로잉 재료. 목탄과는 조성 및 발색이 다를 수 있다.",
+    "example": "종이에 콩테, 목탄.",
+    "related": [
+      "Charcoal",
+      "Sanguine"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "콘테",
+      "Conte",
+      "Conté",
+      "콩테"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 424,
+    "term": "Marker",
+    "ko": "마커",
+    "category": "재료",
+    "definition": "잉크가 심을 통해 공급되는 필기도구. 수성, 알코올성 등 잉크 조성에 따라 특징이 다르다.",
+    "example": "종이에 마커, 연필.",
+    "related": [
+      "Drawing ink",
+      "Drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마커펜",
+      "marker pen",
+      "마커"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 425,
+    "term": "Pen",
+    "ko": "펜",
+    "category": "재료",
+    "definition": "잉크를 공급하는 촉이나 심을 이용해 선을 그리는 도구. 도구명만으로 잉크 종류가 확정되지 않는다.",
+    "example": "종이에 펜.",
+    "related": [
+      "Drawing ink",
+      "Marker"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "펜촉",
+      "drawing pen",
+      "펜"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 426,
+    "term": "Drawing ink",
+    "ko": "드로잉 잉크",
+    "category": "재료",
+    "definition": "선묘에 사용되는 액상 색재로, 염료형 또는 안료형일 수 있다. 전통 먹과 구분해 기록할 수 있다.",
+    "example": "인화지에 드로잉 잉크.",
+    "related": [
+      "Dye",
+      "Pigment",
+      "Pen"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제도용 잉크",
+      "잉크",
+      "드로잉 잉크"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 427,
+    "term": "Oil stick",
+    "ko": "오일 스틱",
+    "category": "재료",
+    "definition": "유성 물감에 왁스 등 성형 성분을 넣은 막대형 회화 재료. 오일 파스텔과 제조 조성이 다를 수 있다.",
+    "example": "패널에 유채, 오일 스틱.",
+    "related": [
+      "Oil paint",
+      "Oil pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "oil bar",
+      "유화 스틱",
+      "오일 스틱"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 428,
+    "term": "Poster paint",
+    "ko": "포스터 물감",
+    "category": "재료",
+    "definition": "불투명한 발색을 목적으로 만든 수성 물감 계열. 제품별 결합재와 내광성이 다를 수 있다.",
+    "example": "종이에 포스터 물감.",
+    "related": [
+      "Gouache",
+      "Watercolor"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "poster colour",
+      "포스터 컬러",
+      "포스터 물감"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 429,
+    "term": "Mineral pigments",
+    "ko": "석채",
+    "category": "재료",
+    "definition": "광물계 안료를 사용한 채색 재료. 입도에 따라 발색과 표면 질감이 달라지며 천연·합성 여부는 별도 확인한다.",
+    "example": "장지에 석채.",
+    "related": [
+      "Pigment",
+      "Opaque color"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "석채",
+      "stone pigment",
+      "광물성 안료"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 430,
+    "term": "Powdered pigments",
+    "ko": "분채",
+    "category": "재료",
+    "definition": "가루 형태의 채색 안료를 가리키는 실무 용어. 석채와의 경계는 제품과 전통 재료 관행에 따라 달라진다.",
+    "example": "장지에 분채.",
+    "related": [
+      "Pigment",
+      "Mineral pigments"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분말 안료",
+      "powder color",
+      "분채"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 431,
+    "term": "Gofun",
+    "ko": "호분",
+    "category": "재료",
+    "definition": "조개껍질 등을 가공한 탄산칼슘계 백색 안료. 바탕칠이나 밝은 채색에 쓰이며 실제 원료는 확인한다.",
+    "example": "한지에 호분, 석채.",
+    "related": [
+      "Mineral pigments",
+      "Ground"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "패각분",
+      "shell white",
+      "호분"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 432,
+    "term": "Opaque color",
+    "ko": "암채",
+    "category": "재료",
+    "definition": "동아시아 채색화에서 불투명하거나 짙은 색층을 활용하는 표현을 가리키는 용어. 작가별 용례와 안료 구성을 확인한다.",
+    "example": "장지에 암채.",
+    "related": [
+      "Mineral pigments",
+      "Color painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "암채",
+      "농채"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 433,
+    "term": "Animal glue",
+    "ko": "아교",
+    "category": "재료",
+    "definition": "동물성 콜라겐을 가공한 결합재·접착재로 전통 회화 안료를 고정하거나 바탕층을 만든다.",
+    "example": "비단에 아교와 안료를 사용한 채색.",
+    "related": [
+      "Binder",
+      "Gesso"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동물성 교",
+      "hide glue",
+      "gelatin glue",
+      "아교"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 434,
+    "term": "Gold leaf",
+    "ko": "금박",
+    "category": "재료",
+    "definition": "얇게 두드려 편 금박을 표면에 붙여 사용하는 재료. 금분, 금색 도료와 구별한다.",
+    "example": "비단에 채색, 금박.",
+    "related": [
+      "Gilding",
+      "Silver leaf"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gold foil",
+      "금잎",
+      "금박"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 435,
+    "term": "Silver leaf",
+    "ko": "은박",
+    "category": "재료",
+    "definition": "얇게 편 은을 표면에 붙여 사용하는 재료. 실제 은인지 은색 금속박인지 확인해야 한다.",
+    "example": "한지에 은박, 먹.",
+    "related": [
+      "Gold leaf",
+      "Gilding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "silver foil",
+      "은박"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 436,
+    "term": "Gold powder",
+    "ko": "금분",
+    "category": "재료",
+    "definition": "분말 형태의 금 또는 금색 안료 제품. 금박과 달리 입자 상태로 도포되므로 성분 확인이 필요하다.",
+    "example": "패널에 옻칠, 금분.",
+    "related": [
+      "Gold leaf",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "powdered gold",
+      "금분"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·서예 재료"
+  },
+  {
+    "id": 437,
+    "term": "Ink wash",
+    "ko": "수묵",
+    "category": "기법",
+    "definition": "먹의 농도와 붓질, 번짐으로 명암과 형태를 만드는 표현 방식. 시립 지침은 단순 먹 사용과 농담 표현을 구분한다.",
+    "example": "한지에 수묵.",
+    "related": [
+      "Sumi ink",
+      "Ink and light color"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수묵화",
+      "ink wash painting",
+      "수묵"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식",
+    "practice": "시립 2026의 재료 표기에서는 먹의 농담 중심인 수묵과 비농담의 먹 사용을 구분한다. 국현 2022는 먹·색의 비중을 고려한 표기를 권장한다."
+  },
+  {
+    "id": 438,
+    "term": "Ink and light color",
+    "ko": "수묵담채",
+    "category": "기법",
+    "definition": "먹 중심의 표현에 비교적 가벼운 채색을 더하는 방식. 색과 먹의 비중을 작품에서 확인한다.",
+    "example": "종이에 수묵담채.",
+    "related": [
+      "Ink wash",
+      "Ink and color"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "담채",
+      "ink and pale color",
+      "수묵담채"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 439,
+    "term": "Ink and color",
+    "ko": "수묵채색",
+    "category": "기법",
+    "definition": "먹과 채색을 함께 사용하며 담채에 비해 색채의 역할이 두드러지는 표현.",
+    "example": "장지에 수묵채색.",
+    "related": [
+      "Ink and light color",
+      "Color painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수묵채색화",
+      "ink and colour",
+      "수묵채색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 440,
+    "term": "Color painting",
+    "ko": "채색",
+    "category": "기법",
+    "definition": "색재를 중심으로 형상을 만드는 표현. 단일 물감 종류의 명칭이 아니므로 안료 확인 시 구체적으로 기술한다.",
+    "example": "비단에 채색.",
+    "related": [
+      "Ink and color",
+      "Mineral pigments"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "채색화",
+      "color on paper",
+      "채색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 441,
+    "term": "Drawing",
+    "ko": "드로잉",
+    "category": "기법",
+    "definition": "선이나 명암을 중심으로 형상을 드러내는 작품 형식으로 습작과 독립 작품을 모두 포함한다.",
+    "example": "종이에 목탄 드로잉.",
+    "related": [
+      "Sketch",
+      "Pencil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소묘",
+      "drawing art",
+      "드로잉"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 442,
+    "term": "Sketch",
+    "ko": "스케치",
+    "category": "기법",
+    "definition": "구상이나 관찰 내용을 비교적 신속하게 기록한 드로잉. 완성작 연구 자료이거나 독립 작품일 수 있다.",
+    "example": "건축 구상을 위한 종이 스케치.",
+    "related": [
+      "Drawing",
+      "Esquisse"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "밑그림",
+      "study sketch",
+      "스케치"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 443,
+    "term": "Esquisse",
+    "ko": "에스키스",
+    "category": "기법",
+    "definition": "완성작의 배치와 구도를 계획하는 예비 스케치. 입체 구상용 작은 모형인 마케트와 구분한다.",
+    "example": "벽화의 구도를 검토한 에스키스.",
+    "related": [
+      "Sketch",
+      "Maquette"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "에스키스",
+      "compositional sketch"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 444,
+    "term": "Croquis",
+    "ko": "크로키",
+    "category": "기법",
+    "definition": "짧은 시간에 대상의 자세와 움직임을 포착하는 드로잉 방식.",
+    "example": "인물의 동작을 빠르게 기록한 크로키.",
+    "related": [
+      "Sketch",
+      "Drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "quick sketch",
+      "gesture drawing",
+      "크로키"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 445,
+    "term": "Pyrography",
+    "ko": "인두 드로잉",
+    "category": "기법",
+    "definition": "열을 가한 도구로 목재나 가죽 등의 표면에 자국을 내는 표현. 재료와 탄화 정도가 중요하다.",
+    "example": "소가죽에 인두 드로잉.",
+    "related": [
+      "Carving",
+      "Leather"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인두화",
+      "burning drawing",
+      "인두 드로잉"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 446,
+    "term": "Paper casting",
+    "ko": "종이 캐스팅",
+    "category": "기법",
+    "definition": "물에 풀어낸 종이 섬유를 주형 위에서 성형하고 건조하는 제작법. 종이에 이미지를 그리는 것과 구별된다.",
+    "example": "종이 캐스팅 부조.",
+    "related": [
+      "Pulp painting",
+      "Molding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페이퍼 캐스팅",
+      "pulp casting",
+      "종이 캐스팅"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 447,
+    "term": "Mounting of painting",
+    "ko": "표구",
+    "category": "기법",
+    "definition": "서화의 지지체에 배접·장식을 더해 족자, 병풍 등 감상과 보존을 위한 형식을 만드는 작업. 배접은 그 과정의 하나다.",
+    "example": "종이에 수묵; 족자.",
+    "related": [
+      "Hanging scroll",
+      "Folding screen"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "장황",
+      "scroll mounting",
+      "표구"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식",
+    "practice": "두 기관은 국문에서 재료·기법과 장황 형식을 세미콜론으로 구분한다. 시립 2026은 영문에서 장황 형식을 먼저 적는다."
+  },
+  {
+    "id": 448,
+    "term": "Lining",
+    "ko": "배접",
+    "category": "기법",
+    "definition": "얇은 종이나 천의 뒷면에 별도 지지층을 붙여 보강하는 작업. 사용된 접착제와 종이 종류는 보존 기록에 남긴다.",
+    "example": "한지 작품 뒷면에 배접지를 붙였다.",
+    "related": [
+      "Support",
+      "Mounting of painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "backing",
+      "배접지",
+      "배접"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 449,
+    "term": "Calligraphy",
+    "ko": "서예",
+    "category": "기법",
+    "definition": "문자의 획, 공간과 균형을 조형적으로 표현하는 예술. 먹과 전통 종이 외에 다양한 재료도 사용된다.",
+    "example": "화선지에 먹; 8폭 병풍.",
+    "related": [
+      "Sumi ink",
+      "Seal carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서법",
+      "붓글씨",
+      "서예"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 450,
+    "term": "Seal carving",
+    "ko": "전각",
+    "category": "기법",
+    "definition": "돌이나 목재 등의 인장 재료에 글자 또는 문양을 새겨 찍는 예술. 새긴 방식에 따라 양각·음각의 효과가 달라진다.",
+    "example": "돌에 음각; 석인.",
+    "related": [
+      "Seal",
+      "Incised carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인장 조각",
+      "seal engraving",
+      "전각"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 451,
+    "term": "Incised carving",
+    "ko": "음각",
+    "category": "기법",
+    "definition": "재료 표면보다 낮게 선이나 문양을 파는 조각 방식. 오목판 인쇄와는 목적 및 공정이 다를 수 있다.",
+    "example": "화강암에 음각.",
+    "related": [
+      "Relief",
+      "Intaglio"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "intaglio carving",
+      "인각",
+      "음각"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 452,
+    "term": "Raised carving",
+    "ko": "양각",
+    "category": "기법",
+    "definition": "주변 바탕을 제거하거나 형태를 더해 문양을 돌출시키는 기법.",
+    "example": "석인에 양각.",
+    "related": [
+      "Relief",
+      "Seal carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "relief carving",
+      "양각"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "회화·드로잉·서예 형식"
+  },
+  {
+    "id": 453,
+    "term": "Folding screen",
+    "ko": "병풍",
+    "category": "조형",
+    "definition": "여러 폭의 패널을 이어 접고 펼칠 수 있게 만든 서화 또는 공간용 형식. 폭 수와 이미지·장황 크기를 구분한다.",
+    "example": "종이에 수묵; 6폭 병풍.",
+    "related": [
+      "Mounting of painting",
+      "Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "병풍",
+      "screen",
+      "폭병풍"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 454,
+    "term": "Hanging scroll",
+    "ko": "족자",
+    "category": "조형",
+    "definition": "서화의 상하에 장황을 더해 걸어 감상하고 말아 보관하는 형식.",
+    "example": "한지에 먹; 족자.",
+    "related": [
+      "Mounting of painting",
+      "Handscroll"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "괘축",
+      "hanging scroll",
+      "족자"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 455,
+    "term": "Handscroll",
+    "ko": "두루마리",
+    "category": "조형",
+    "definition": "가로로 긴 서화를 펼쳤다가 말아 보관하는 형식. 관람 시 순차적으로 펼쳐 보는 특징이 있다.",
+    "example": "비단에 채색; 두루마리.",
+    "related": [
+      "Hanging scroll",
+      "Mounting of painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "권축",
+      "hand scroll",
+      "두루마리"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 456,
+    "term": "Album",
+    "ko": "화첩",
+    "category": "조형",
+    "definition": "그림이나 글씨를 여러 장 묶어 책처럼 감상하는 형식. 장별 크기와 전체 크기가 다를 수 있다.",
+    "example": "종이에 채색; 화첩.",
+    "related": [
+      "Artist’s Book / Bookwork",
+      "Mounting of painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "첩",
+      "painting album",
+      "화첩"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 457,
+    "term": "Folding fan",
+    "ko": "접선·부채",
+    "category": "조형",
+    "definition": "접을 수 있는 살에 종이나 천을 붙인 부채 형식. 펼친 상태의 이미지와 구조를 확인한다.",
+    "example": "종이에 수묵; 부채.",
+    "related": [
+      "Mounting of painting",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "부채",
+      "fan",
+      "선면",
+      "접선·부채"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 458,
+    "term": "Screen partition",
+    "ko": "가리개",
+    "category": "조형",
+    "definition": "공간을 가리거나 구획하는 장황 또는 오브제 형식. 접이식 병풍인지 독립 구조물인지 별도 확인한다.",
+    "example": "종이에 먹; 가리개.",
+    "related": [
+      "Folding screen",
+      "Installation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "partition screen",
+      "가리개"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 459,
+    "term": "Seal",
+    "ko": "인장·낙관",
+    "category": "조형",
+    "definition": "작가의 이름이나 소유 사실 등을 표시하는 도장 또는 그 흔적. 낙관은 서명과 인장을 포함하는 행위를 뜻하기도 한다.",
+    "example": "화면 하단에 작가의 낙관이 찍혀 있다.",
+    "related": [
+      "Seal carving",
+      "Signature"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "stamp seal",
+      "낙관인",
+      "석인",
+      "인장·낙관"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 460,
+    "term": "Panel",
+    "ko": "패널",
+    "category": "조형",
+    "definition": "작품 바탕으로 쓰이는 판 또는 화면을 이루는 한 단위. 재료명만으로 목재·금속 여부를 확정할 수 없다.",
+    "example": "나무 패널에 유채.",
+    "related": [
+      "Wood Panel",
+      "Polyptych"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "판넬",
+      "panel board",
+      "화폭",
+      "패널"
+    ],
+    "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "전통 작품 형식"
+  },
+  {
+    "id": 461,
+    "term": "Rubber block print",
+    "ko": "고무판화",
+    "category": "기법",
+    "definition": "고무판을 깎아 잉크가 닿는 돌출부를 인쇄하는 방식. 리놀륨과는 판 재료가 다르므로 확인된 명칭을 사용한다.",
+    "example": "천에 고무판.",
+    "related": [
+      "Relief Printing",
+      "Linocut"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고무판",
+      "rubber cut",
+      "고무판화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 462,
+    "term": "Photo etching",
+    "ko": "포토 에칭",
+    "category": "기법",
+    "definition": "사진 이미지를 감광 공정을 통해 판에 옮기고 부식시켜 인쇄하는 기법. 포토그라비어와 세부 공정이 항상 같지는 않다.",
+    "example": "판화지에 포토 에칭, 애쿼틴트.",
+    "related": [
+      "Etching",
+      "Photogravure"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사진 에칭",
+      "photo-etching",
+      "포토 에칭"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 463,
+    "term": "Rubbing",
+    "ko": "탁본",
+    "category": "기법",
+    "definition": "새겨진 표면에 종이를 밀착해 먹 등으로 문양을 옮기는 방식. 돌·금속의 비문 기록에도 활용한다.",
+    "example": "한지에 탁본.",
+    "related": [
+      "Frottage",
+      "Incised carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "탁",
+      "rubbings",
+      "탁본"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 464,
+    "term": "Computer print",
+    "ko": "컴퓨터 프린트",
+    "category": "기법",
+    "definition": "컴퓨터를 이용한 출력이라는 넓은 명칭으로 잉크젯·전자사진 등 실제 공정을 확정하지는 않는다.",
+    "example": "출력 공정 미확인: 종이에 컴퓨터 프린트.",
+    "related": [
+      "Digital Print",
+      "Xerography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컴퓨터프린트",
+      "컴퓨터 출력",
+      "컴퓨터 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 465,
+    "term": "Matrix",
+    "ko": "판화 원판",
+    "category": "기법",
+    "definition": "이미지를 반복적으로 전사할 수 있도록 제작한 판 또는 매개체. 소장 작품과 원판의 소유·보존 상태는 별도 관리한다.",
+    "example": "동판과 인쇄본을 각각 기록했다.",
+    "related": [
+      "Intaglio",
+      "Edition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인쇄판",
+      "printing matrix",
+      "판목",
+      "판화 원판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 466,
+    "term": "Plate mark",
+    "ko": "판자국",
+    "category": "기법",
+    "definition": "오목판 인쇄 시 압력에 의해 종이에 남는 판의 외곽 흔적. 이미지 크기, 판 크기, 종이 크기는 같지 않을 수 있다.",
+    "example": "에칭의 판자국 크기를 별도 측정했다.",
+    "related": [
+      "Intaglio",
+      "Image dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "판흔",
+      "plate impression",
+      "플레이트 마크",
+      "판자국"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 467,
+    "term": "Registration",
+    "ko": "판 맞춤",
+    "category": "기법",
+    "definition": "여러 판이나 색을 인쇄할 때 이미지 위치를 일치시키는 작업. 작품 등록을 뜻하는 registration과 구별한다.",
+    "example": "다색 목판의 판 맞춤을 조정했다.",
+    "related": [
+      "Woodcut",
+      "Screen Printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색맞춤",
+      "register",
+      "정합",
+      "판 맞춤"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 468,
+    "term": "Impression",
+    "ko": "인쇄본·쇄",
+    "category": "기법",
+    "definition": "한 번의 인쇄로 얻은 판화의 개별 결과물. 판의 상태나 인쇄 순서에 따라 차이가 생길 수 있다.",
+    "example": "총 20쇄 중 7번째로 표시된 인쇄본.",
     "related": [
       "Edition",
-      "Hors Commerce"
+      "Matrix"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "판화 인상",
+      "인쇄본",
+      "impression print",
+      "인쇄본·쇄"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
   },
   {
-    "id": 406,
-    "term": "Chine-collé",
-    "ko": "신 콜레",
+    "id": 469,
+    "term": "Plate tone",
+    "ko": "판색조",
     "category": "기법",
-    "definition": "얇은 종이를 판화 인쇄 과정에서 다른 종이에 함께 붙여 인쇄하는 기법입니다. 얇은 종이의 질감과 색을 인쇄 이미지에 결합할 수 있습니다.",
-    "example": "작가는 얇은 일본 종이를 사용해 신 콜레 판화를 제작했다.",
+    "definition": "오목판 표면에 남긴 얇은 잉크가 인쇄될 때 형성하는 회색 또는 색조 효과.",
+    "example": "에칭의 판색조가 어두운 배경을 만들었다.",
     "related": [
-      "Collage"
+      "Etching",
+      "Intaglio"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "plate tone",
+      "판 톤",
+      "판색조"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 470,
+    "term": "Burnishing",
+    "ko": "버니싱",
+    "category": "기법",
+    "definition": "판화나 금속 작업에서 표면을 눌러 매끄럽게 하는 기법. 메조틴트에서는 밝은 톤을 조절하는 데 쓰인다.",
+    "example": "메조틴트 판을 버니싱하여 밝은 부분을 표현했다.",
+    "related": [
+      "Mezzotint",
+      "Drypoint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "버니셔",
+      "polishing plate",
+      "버니싱"
+    ],
+    "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "판화·인쇄"
+  },
+  {
+    "id": 471,
+    "term": "Digital gelatin silver print",
+    "ko": "디지털 젤라틴 실버 프린트",
+    "category": "기법",
+    "definition": "디지털 파일을 은염 인화지에 광원으로 노광하고 화학적으로 현상한 흑백 사진 인화 방식. 잉크젯 흑백 출력과 다르다.",
+    "example": "디지털 젤라틴 실버 프린트.",
+    "related": [
+      "Gelatin silver print",
+      "Digital C-print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "digital silver gelatin print",
+      "디지털 은염 프린트",
+      "디지털 젤라틴 실버 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 472,
+    "term": "Digital inkjet pigment print",
+    "ko": "디지털 잉크젯 피그먼트 프린트",
+    "category": "기법",
+    "definition": "안료 입자가 분산된 잉크를 분사하여 이미지를 형성하는 출력. 시립 지침은 확인된 경우 이 세부 명칭을 허용한다.",
+    "example": "한지에 디지털 잉크젯 피그먼트 프린트.",
+    "related": [
+      "Digital inkjet print",
+      "Pigment ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "피그먼트 잉크젯",
+      "안료 잉크젯 프린트",
+      "디지털 잉크젯 피그먼트 프린트",
+      "digital pigment print",
+      "디지털 피그먼트 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅",
+    "practice": "국현 2022: 디지털잉크젯프린트라는 공정명으로 통일. 시립 2026: 안료 잉크가 확인되면 피그먼트를 포함하여 기술할 수 있다."
+  },
+  {
+    "id": 473,
+    "term": "Dye inkjet print",
+    "ko": "염료 잉크젯 프린트",
+    "category": "기법",
+    "definition": "용해된 색소가 포함된 잉크를 분사하는 출력 방식. 염료 전사 인화나 크로모제닉 프린트와 다른 공정이다.",
+    "example": "염료 잉크를 사용한 디지털 잉크젯 프린트.",
+    "related": [
+      "Digital inkjet print",
+      "Dye ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "dye-based inkjet",
+      "염료계 잉크젯",
+      "염료 잉크젯 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 474,
+    "term": "Van Dyke brown print",
+    "ko": "반다이크 브라운 프린트",
+    "category": "기법",
+    "definition": "철염과 은염을 이용해 갈색의 은 이미지를 형성하는 대안 사진 인화 공정. 세피아 조색과는 제작 과정이 다르다.",
+    "example": "종이에 반다이크 브라운 프린트.",
+    "related": [
+      "Cyanotype",
+      "Salt print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Vandyke brown",
+      "반 다이크 브라운",
+      "반다이크 브라운 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 475,
+    "term": "Gum bichromate print",
+    "ko": "검 바이크로메이트 프린트",
+    "category": "기법",
+    "definition": "감광된 검 아라비아와 안료의 층을 노광해 경화 차이를 만들고 세척하여 이미지를 얻는 공정. 다층 채색에 활용된다.",
+    "example": "검 바이크로메이트 프린트.",
+    "related": [
+      "Carbon print",
+      "Gum arabic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "검프린트",
+      "gum dichromate",
+      "고무 중크롬산 인화",
+      "검 바이크로메이트 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 476,
+    "term": "Silver dye bleach print",
+    "ko": "실버 다이 블리치 프린트",
+    "category": "기법",
+    "definition": "감광층에 이미 존재하는 색소를 은 이미지에 따라 제거하여 컬러 양화를 만드는 방식. 색소를 현상 중 생성하는 C-프린트와 구별된다.",
+    "example": "실버 다이 블리치 프린트(구 시바크롬).",
+    "related": [
+      "Chromogenic print",
+      "Cibachrome"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "은염 색소 표백 인화",
+      "silver-dye-bleach",
+      "실버 다이 블리치 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅",
+    "practice": "국현 2022는 시바크롬/일포크롬 명칭을 제시한다. 시립 2026은 실버 다이 블리치라는 공정명을 우선하고 필요한 경우 상표를 병기한다."
+  },
+  {
+    "id": 477,
+    "term": "Cibachrome",
+    "ko": "시바크롬",
+    "category": "기법",
+    "definition": "실버 다이 블리치 방식의 상용 인화 재료 명칭. 국현 2022 지침에서는 명칭을 사용하며 시립 2026 지침은 공정명 중심을 권장한다.",
+    "example": "시바크롬으로 기록된 작품의 인화 공정을 확인했다.",
+    "related": [
+      "Silver dye bleach print",
+      "Chromogenic print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Ilfochrome",
+      "일포크롬",
+      "Cibachrome print",
+      "시바크롬"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 478,
+    "term": "Diffusion transfer print",
+    "ko": "디퓨전 트랜스퍼 프린트",
+    "category": "기법",
+    "definition": "현상 과정 중 이미지 형성 물질이 수용층으로 이동해 양화를 형성하는 방식. 일부 즉석사진이 이 원리를 이용한다.",
+    "example": "디퓨전 트랜스퍼 방식의 즉석사진.",
+    "related": [
+      "Instant photography",
+      "Dye Transfer / Dye Transfer Print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "확산 전사 인화",
+      "diffusion transfer",
+      "디퓨전 트랜스퍼 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 479,
+    "term": "Instant photography",
+    "ko": "즉석사진",
+    "category": "기법",
+    "definition": "촬영 후 간단한 내부 현상 과정으로 인화물이 생성되는 사진 형식. 폴라로이드와 인스탁스는 상표이므로 공정을 따로 확인한다.",
+    "example": "즉석사진 인화물의 제품과 연도를 기록했다.",
+    "related": [
+      "Diffusion transfer print",
+      "Film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "instant print",
+      "폴라로이드",
+      "Polaroid",
+      "인스탁스",
+      "Instax",
+      "즉석사진"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 480,
+    "term": "Fresson print",
+    "ko": "프레송 프린트",
+    "category": "기법",
+    "definition": "프레송 계열의 안료 인화법을 가리키는 명칭. 사진의 안료층으로 이미지를 형성하며 세부 공정은 제작처 확인이 필요하다.",
+    "example": "프레송 인화로 알려진 작품의 제작 기법을 조사했다.",
+    "related": [
+      "Carbon print",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Fresson",
+      "프레송 인화",
+      "프레송 프린트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 481,
+    "term": "Chromogenic development",
+    "ko": "발색 현상",
+    "category": "기법",
+    "definition": "은염 현상과 함께 색소 형성 반응을 이용해 컬러 사진 이미지가 생기는 공정.",
+    "example": "디지털 C-프린트의 발색 현상.",
+    "related": [
+      "Chromogenic print",
+      "Silver halide"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "color development",
+      "크로모제닉 현상",
+      "발색 현상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 482,
+    "term": "Photographic emulsion",
+    "ko": "사진 유제",
+    "category": "기법",
+    "definition": "빛에 반응하는 물질을 결합재에 분산한 층. 젤라틴 은염 유제 등이 대표적이다.",
+    "example": "감광 유제가 도포된 인화지.",
+    "related": [
+      "Silver halide",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "감광 유제",
+      "emulsion",
+      "유제층",
+      "사진 유제"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 483,
+    "term": "Photographic paper",
+    "ko": "인화지",
+    "category": "기법",
+    "definition": "사진 인화용 지지체 또는 그 위에 감광층이 있는 재료. 잉크젯용 포토지와 은염 인화지는 구분한다.",
+    "example": "이미지와 인화지의 규격을 따로 기록했다.",
+    "related": [
+      "Photographic emulsion",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사진 인화지",
+      "photo paper",
+      "인화지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅",
+    "practice": "국현 2022는 일반 지지체도 인화 방식과 함께 표기하는 예시를 제공한다. 시립 2026은 일반 인화지는 생략할 수 있고 특수 지지체는 명시한다."
+  },
+  {
+    "id": 484,
+    "term": "Fiber-based paper",
+    "ko": "파이버 베이스 인화지",
+    "category": "기법",
+    "definition": "종이 섬유 지지체를 사용하는 사진 인화지 계열. 바리타층을 가진 전통 은염 인화지가 대표적이다.",
+    "example": "파이버 베이스 인화지에 젤라틴 실버 프린트.",
+    "related": [
+      "Photographic paper",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "FB paper",
+      "섬유지",
+      "파이버 베이스 인화지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 485,
+    "term": "Resin-coated paper",
+    "ko": "RC 인화지",
+    "category": "기법",
+    "definition": "수지층으로 종이 표면을 피복한 인화지. 전통 섬유지와 수분 반응, 보존 특성이 다를 수 있다.",
+    "example": "RC 인화지에 은염 인화.",
+    "related": [
+      "Photographic paper",
+      "Fiber-based paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "resin coated",
+      "수지 코팅 인화지",
+      "RC 인화지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 486,
+    "term": "Digital negative",
+    "ko": "디지털 네거티브",
+    "category": "기법",
+    "definition": "디지털 파일에서 제작한 음화로 밀착 인화 등 전통 공정의 입력으로 활용한다. 최종 결과물의 인화 방식과 구별한다.",
+    "example": "디지털 네거티브로 시아노타이프를 인화했다.",
+    "related": [
+      "Contact print",
+      "Negative"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "digital negative",
+      "디지털 음화",
+      "디지털 네거티브"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 487,
+    "term": "Negative",
+    "ko": "네거티브·음화",
+    "category": "기법",
+    "definition": "명암 또는 색 관계가 반전된 영상 기록으로 양화 인화에 사용한다.",
+    "example": "35mm 네거티브 필름을 스캔했다.",
+    "related": [
+      "Film",
+      "Positive"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사진 음화",
+      "negative film",
+      "네거티브·음화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 488,
+    "term": "Positive",
+    "ko": "포지티브·양화",
+    "category": "기법",
+    "definition": "통상 감상에 필요한 원래 명암·색 관계를 가진 이미지. 투명 슬라이드와 종이 인화물이 포함될 수 있다.",
+    "example": "컬러 포지티브 필름을 디지털화했다.",
+    "related": [
+      "Negative",
+      "Color reversal film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "positive image",
+      "양화",
+      "포지티브·양화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 489,
+    "term": "Film",
+    "ko": "사진 필름",
+    "category": "기법",
+    "definition": "투명 지지체 등에 감광층을 입힌 기록 매체. 필름 규격과 양화·음화 여부는 별도 정보다.",
+    "example": "35mm 필름 촬영.",
+    "related": [
+      "Negative",
+      "Color reversal film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "photographic film",
+      "감광 필름",
+      "사진 필름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 490,
+    "term": "Color reversal film",
+    "ko": "컬러 리버설 필름",
+    "category": "기법",
+    "definition": "반전 현상으로 컬러 양화가 얻어지는 필름. 촬영 매체를 뜻하며 최종 인화 공정은 별도로 기록한다.",
+    "example": "컬러 리버설 필름 촬영, 디지털 잉크젯 프린트.",
+    "related": [
+      "Film",
+      "Positive"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "슬라이드 필름",
+      "컬러 슬라이드",
+      "transparency film",
+      "컬러 리버설 필름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 491,
+    "term": "Film scanning",
+    "ko": "필름 스캔",
+    "category": "기법",
+    "definition": "필름의 광학 이미지를 읽어 디지털 파일로 변환하는 과정. 최종 작품의 출력 공정과 구분한다.",
+    "example": "35mm 필름 스캔 후 디지털 C-프린트.",
+    "related": [
+      "Film",
+      "Digitization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "film digitization",
+      "필름 디지털화",
+      "필름 스캔"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 492,
+    "term": "Digital compositing",
+    "ko": "디지털 합성",
+    "category": "기법",
+    "definition": "여러 디지털 이미지나 요소를 결합하여 새로운 화면을 만드는 과정. 최종 출력 재료를 뜻하지 않는다.",
+    "example": "디지털 합성, 디지털 잉크젯 프린트.",
+    "related": [
+      "Photomontage",
+      "Digital Print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "digital collage",
+      "이미지 합성",
+      "디지털 합성"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 493,
+    "term": "Diasec",
+    "ko": "디아섹",
+    "category": "기법",
+    "definition": "사진의 이미지 면을 투명 아크릴에 밀착시키는 상표화된 마운팅 방식. 인화 공정과 별개로 작품 구성 또는 보존 정보를 기록한다.",
+    "example": "디지털 C-프린트, 디아섹.",
+    "related": [
+      "Face mounting",
+      "Mounting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디아세크",
+      "Diasec mounting",
+      "아크릴 압착",
+      "디아섹"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅",
+    "practice": "시립 2026은 마운팅에 관한 정보는 필요에 따라 인화 공정 뒤에 병기할 수 있다고 본다. 디아섹이라는 명칭만 가지고 C-프린트나 잉크젯을 판정하지 않는다."
+  },
+  {
+    "id": 494,
+    "term": "Mat board",
+    "ko": "매트·매트보드",
+    "category": "기법",
+    "definition": "작품 이미지 주변의 창과 지지를 형성하는 판지. 인화지와 독립된 규격으로 측정할 수 있다.",
+    "example": "인화지와 매트의 크기를 각각 기록했다.",
+    "related": [
+      "Mounting",
+      "Image dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "mat",
+      "mat mount",
+      "매트지",
+      "매트·매트보드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 495,
+    "term": "Backing board",
+    "ko": "배면판",
+    "category": "기법",
+    "definition": "사진·회화의 뒷면에서 지지하거나 보호하는 판. 접착 여부 및 재료에 따라 작품의 구성품일 수 있다.",
+    "example": "프린트를 알루미늄 배면판에 부착했다.",
+    "related": [
+      "Mounting",
+      "Dibond"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "backboard",
+      "뒷판",
+      "배면판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 496,
+    "term": "Photographic toning",
+    "ko": "사진 조색",
+    "category": "기법",
+    "definition": "인화된 이미지의 화학적 상태와 색조를 변경하는 후처리. 갈색 조색만으로 원래 인화 공정을 단정하지 않는다.",
+    "example": "젤라틴 실버 프린트, 셀레늄 조색.",
+    "related": [
+      "Gelatin silver print",
+      "Van Dyke brown print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "toning",
+      "토닝",
+      "사진 조색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·출력·마운팅"
+  },
+  {
+    "id": 497,
+    "term": "Pigment ink",
+    "ko": "안료 잉크",
+    "category": "재료",
+    "definition": "매질 속에 미세한 고체 색소를 분산시킨 잉크. 내광성은 구체적인 잉크와 지지체 조합에 따라 다르다.",
+    "example": "안료 잉크로 면섬유지에 출력했다.",
+    "related": [
+      "Pigment",
+      "Digital inkjet pigment print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "피그먼트 잉크",
+      "pigmented ink",
+      "안료 잉크"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 498,
+    "term": "Dye ink",
+    "ko": "염료 잉크",
+    "category": "재료",
+    "definition": "색소가 매질에 녹아 있는 잉크. 안료 입자가 분산된 잉크와 물성 및 보존 특성이 다르다.",
+    "example": "염료계 잉크를 사용한 출력.",
+    "related": [
+      "Dye",
+      "Dye inkjet print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "dye-based ink",
+      "다이 잉크",
+      "염료 잉크"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 499,
+    "term": "Gum arabic",
+    "ko": "검 아라비아",
+    "category": "재료",
+    "definition": "아카시아 계열 식물에서 얻는 수용성 고무로 수채화와 검 인화의 결합재에 사용한다.",
+    "example": "검 아라비아를 결합재로 사용한 수채.",
+    "related": [
+      "Binder",
+      "Gum bichromate print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아라비아 고무",
+      "아라비아검",
+      "검 아라비아"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 500,
+    "term": "Baryta",
+    "ko": "바리타",
+    "category": "재료",
+    "definition": "사진 인화지의 바탕층에 쓰이는 황산바륨 중심의 층 또는 관련 제품 명칭. 잉크젯 바리타 용지도 있어 은염 공정으로 단정하지 않는다.",
+    "example": "바리타 인화지의 실제 인화 공정을 확인했다.",
+    "related": [
+      "Fiber-based paper",
+      "Photographic paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "황산바륨층",
+      "baryta layer",
+      "바리타"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 501,
+    "term": "Cotton rag paper",
+    "ko": "면섬유지",
+    "category": "재료",
+    "definition": "면섬유를 주원료로 한 종이. 출력 및 판화 지지체로 사용하며 보존성은 제조 성분과 조건에 좌우된다.",
+    "example": "면섬유지에 안료 잉크젯 프린트.",
+    "related": [
+      "Cotton",
+      "Photographic paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cotton rag",
+      "코튼 래그",
+      "코튼지",
+      "면섬유지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 502,
+    "term": "Printmaking paper",
+    "ko": "판화지",
+    "category": "재료",
+    "definition": "인쇄 압력과 잉크 수용에 맞추어 제조한 종이. 섬유 성분과 표면 평활도가 판화 결과에 영향을 준다.",
+    "example": "판화지에 에칭.",
+    "related": [
+      "Paper",
+      "Etching"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "printing paper",
+      "판화용지",
+      "판화지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "사진·새 재료"
+  },
+  {
+    "id": 503,
+    "term": "Wood",
+    "ko": "나무·목재",
+    "category": "재료",
+    "definition": "목본 식물에서 얻은 조형 재료. 수종이 확인되면 상세 명칭을 쓰고, 알 수 없으면 나무로 기술할 수 있다.",
+    "example": "나무, 혼합매체.",
+    "related": [
+      "Wood Panel",
+      "Pine"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "목재",
+      "timber",
+      "나무·목재"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 504,
+    "term": "Pine",
+    "ko": "소나무",
+    "category": "재료",
+    "definition": "소나무류 목재. 조각·가구·목구조에 쓰이며 정확한 수종은 확인 자료를 따른다.",
+    "example": "소나무에 조각.",
+    "related": [
+      "Wood",
+      "Carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "송목",
+      "pine wood",
+      "소나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 505,
+    "term": "Oak",
+    "ko": "참나무",
+    "category": "재료",
+    "definition": "참나무속 계열 목재. 비교적 단단하여 가구와 목공예에 쓰이며 수종별 차이가 있다.",
+    "example": "참나무, 양극 산화 알루미늄.",
+    "related": [
+      "Wood",
+      "Anodizing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "oak wood",
+      "오크",
+      "참나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 506,
+    "term": "Walnut",
+    "ko": "호두나무",
+    "category": "재료",
+    "definition": "호두나무류 목재로 짙은 색과 무늬가 특징인 경우가 많다.",
+    "example": "호두나무로 제작한 벤치.",
+    "related": [
+      "Wood",
+      "Furniture design"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "월넛",
+      "walnut wood",
+      "호두나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 507,
+    "term": "Cherry wood",
+    "ko": "벚나무",
+    "category": "재료",
+    "definition": "벚나무류 목재로 가구와 조각에 사용된다. 색상만으로 수종을 단정하지 않는다.",
+    "example": "벚나무, 옻칠.",
+    "related": [
+      "Wood",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cherry",
+      "체리목",
+      "벚나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 508,
+    "term": "Zelkova",
+    "ko": "느티나무",
+    "category": "재료",
+    "definition": "느티나무 목재. 전통 가구 및 목공예, 조각의 구조와 무늬 표현에 쓰인다.",
+    "example": "느티나무, 흑단.",
+    "related": [
+      "Wood",
+      "Ebony"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "zelkova wood",
+      "느티나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 509,
+    "term": "Ebony",
+    "ko": "흑단",
+    "category": "재료",
+    "definition": "색이 짙고 밀도가 높은 여러 흑단계 목재의 통칭. 실제 수종과 착색 여부를 확인한다.",
+    "example": "흑단, 느티나무로 만든 거울 틀.",
+    "related": [
+      "Wood",
+      "Zelkova"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ebony wood",
+      "흑단"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 510,
+    "term": "Rosewood",
+    "ko": "장미나무·로즈우드",
+    "category": "재료",
+    "definition": "여러 수종의 짙고 무늬가 뚜렷한 목재를 가리키는 상용명. 정확한 종과 자단 여부는 확인 자료가 필요하다.",
+    "example": "로즈우드로 기술된 가구의 수종을 확인했다.",
+    "related": [
+      "Wood",
+      "Ebony"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "자단",
+      "rose wood",
+      "장미나무·로즈우드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 511,
+    "term": "Beech",
+    "ko": "너도밤나무",
+    "category": "재료",
+    "definition": "너도밤나무속 목재. 가구 및 성형 목재 가공에 이용한다.",
+    "example": "너도밤나무로 제작한 의자.",
+    "related": [
+      "Wood",
+      "Furniture design"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비치우드",
+      "beech wood",
+      "너도밤나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 512,
+    "term": "Paulownia",
+    "ko": "오동나무",
+    "category": "재료",
+    "definition": "비교적 가벼운 오동나무류 목재. 전통 목공예와 상자 등에 사용된다.",
+    "example": "오동나무 상자에 옻칠.",
+    "related": [
+      "Wood",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "paulownia wood",
+      "오동나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 513,
+    "term": "Birch",
+    "ko": "자작나무",
+    "category": "재료",
+    "definition": "자작나무류 목재로 단판을 겹친 합판이나 가구에 자주 쓰인다.",
+    "example": "자작나무 합판에 도장.",
+    "related": [
+      "Wood",
+      "Plywood"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "버치",
+      "birch wood",
+      "자작나무"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 514,
+    "term": "Plywood",
+    "ko": "합판",
+    "category": "재료",
+    "definition": "얇은 목재 단판의 섬유 방향을 교차시켜 접착한 판재. 단일 목재판과 구별한다.",
+    "example": "합판에 아크릴릭.",
+    "related": [
+      "Wood Panel",
+      "Birch"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "plywood panel",
+      "베니어 합판",
+      "합판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 515,
+    "term": "MDF",
+    "ko": "중밀도섬유판",
+    "category": "재료",
+    "definition": "목섬유와 결합재를 압축 성형한 판재. 원목이나 합판과 구조 및 수분 반응이 다르다.",
+    "example": "MDF에 도색.",
+    "related": [
+      "Wood Panel",
+      "Hardboard"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "medium density fiberboard",
+      "엠디에프",
+      "중밀도섬유판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 516,
+    "term": "Natural burl wood",
+    "ko": "괴목",
+    "category": "재료",
+    "definition": "목공예에서 비정형의 뿌리나 줄기, 마디 등 자연스러운 형상의 목재를 가리키는 말. 구체적 수종과 형태는 별도 확인한다.",
+    "example": "괴목의 자연 형상을 살린 조각.",
+    "related": [
+      "Wood",
+      "Carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "burl wood",
+      "목근",
+      "나무 뿌리",
+      "괴목"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 517,
+    "term": "Stone",
+    "ko": "돌·석재",
+    "category": "재료",
+    "definition": "광물로 구성된 자연 재료. 석종을 확인하지 못하면 상위 재료명으로 기록할 수 있다.",
+    "example": "돌, 철.",
+    "related": [
+      "Granite",
+      "Marble"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "석재",
+      "rock",
+      "돌·석재"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 518,
+    "term": "Granite",
+    "ko": "화강암·화강석",
+    "category": "재료",
+    "definition": "석영·장석 등을 포함하는 대표적인 심성암. 연마 또는 조각 재료로 사용한다.",
+    "example": "화강암에 음각.",
+    "related": [
+      "Stone",
+      "Incised carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "granite stone",
+      "화강석",
+      "화강암·화강석"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 519,
+    "term": "Basalt",
+    "ko": "현무암",
+    "category": "재료",
+    "definition": "화산에서 분출한 용암이 굳어 만들어진 암석. 기공과 색은 종류에 따라 달라진다.",
+    "example": "현무암 조각.",
+    "related": [
+      "Stone",
+      "Granite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "basalt stone",
+      "현무암"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 520,
+    "term": "Limestone",
+    "ko": "석회암·석회석",
+    "category": "재료",
+    "definition": "탄산칼슘이 주성분인 퇴적암 계열. 산성 물질에 민감할 수 있다.",
+    "example": "석회암에 조각.",
+    "related": [
+      "Stone",
+      "Marble"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "lime stone",
+      "석회암·석회석"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 521,
+    "term": "Andesite",
+    "ko": "안산암",
+    "category": "재료",
+    "definition": "중성 화산암 계열의 석재. 조각 재료의 구체적인 분류를 위해 다른 암석과 구별한다.",
+    "example": "안산암에 연마.",
+    "related": [
+      "Stone",
+      "Basalt"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "andesite stone",
+      "안산암"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 522,
+    "term": "Black stone",
+    "ko": "오석",
+    "category": "재료",
+    "definition": "검은색 석재의 관용적 명칭으로 단일 암석종을 뜻하지 않을 수 있다. 흑요석으로 자동 번역하지 않는다.",
+    "example": "오석, 화강석.",
+    "related": [
+      "Stone",
+      "Obsidian"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "black stone",
+      "흑석",
+      "검은 돌",
+      "오석"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 523,
+    "term": "Obsidian",
+    "ko": "흑요석",
+    "category": "재료",
+    "definition": "용암이 빠르게 식어 형성된 천연 화산유리. 오석이라는 일반적인 검은 석재 표현과 구분한다.",
+    "example": "흑요석 조각의 재료를 확인했다.",
+    "related": [
+      "Stone",
+      "Glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "volcanic glass",
+      "흑요암",
+      "흑요석"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 524,
+    "term": "Macheon stone",
+    "ko": "마천석",
+    "category": "재료",
+    "definition": "국내 석재 유통명으로 쓰이는 명칭. 암석학적 종류는 산지·상품 사양 등으로 확인한다.",
+    "example": "마천석 좌대.",
+    "related": [
+      "Stone",
+      "Granite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마천석",
+      "Macheon granite"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 525,
+    "term": "Iron",
+    "ko": "철",
+    "category": "재료",
+    "definition": "철 원소를 중심으로 한 금속 명칭. 실제 합금과 가공 상태를 확인해 강철 등으로 구체화한다.",
+    "example": "철에 도색.",
+    "related": [
+      "Steel",
+      "Cast iron"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "iron metal",
+      "쇠",
+      "철"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 526,
+    "term": "Steel",
+    "ko": "강철",
+    "category": "재료",
+    "definition": "철을 주성분으로 하는 합금 계열. 국문 캡션의 철과 영문 steel은 문맥에 따라 구분할 필요가 있다.",
+    "example": "강철, 용접.",
+    "related": [
+      "Iron",
+      "Welding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "steel",
+      "철강",
+      "강철"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 527,
+    "term": "Cast iron",
+    "ko": "주철·무쇠",
+    "category": "재료",
+    "definition": "탄소 함량이 비교적 높은 철계 주조 합금. 주조에 적합하며 연철·강철과 성질이 다르다.",
+    "example": "주철을 주조한 조각.",
+    "related": [
+      "Iron",
+      "Casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cast-iron",
+      "무쇠",
+      "주철·무쇠"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 528,
+    "term": "Wrought iron",
+    "ko": "연철",
+    "category": "재료",
+    "definition": "전통적으로 탄소가 적고 가공성이 높은 철 재료를 지칭한다. 상용 연철 표현이 연강을 뜻하는지 확인한다.",
+    "example": "연철을 단조하여 만든 구조물.",
+    "related": [
+      "Iron",
+      "Forging"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "wrought-iron",
+      "단철",
+      "연철"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 529,
+    "term": "Copper",
+    "ko": "구리·동",
+    "category": "재료",
+    "definition": "적갈색 금속 원소로 판재나 선재, 조각 및 공예에 사용한다. 청동이나 황동과 구분한다.",
+    "example": "동에 칠보.",
+    "related": [
+      "Bronze",
+      "Brass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동",
+      "Cu",
+      "copper metal",
+      "구리·동"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 530,
+    "term": "Copper alloy",
+    "ko": "동합금",
+    "category": "재료",
+    "definition": "구리를 중심으로 한 합금의 상위 명칭. 청동·황동 등 종류가 불확실할 때 유용하다.",
+    "example": "동합금, 나무 좌대.",
+    "related": [
+      "Copper",
+      "Bronze",
+      "Brass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구리 합금",
+      "copper-based alloy",
+      "동합금"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 531,
+    "term": "Cupronickel",
+    "ko": "백동",
+    "category": "재료",
+    "definition": "구리와 니켈을 주성분으로 하는 은백색 합금. 니켈 실버와 혼용되기도 하므로 조성을 확인한다.",
+    "example": "백동에 상감.",
+    "related": [
+      "Copper alloy",
+      "Nickel silver"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "copper nickel",
+      "cupronickel",
+      "백동"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 532,
+    "term": "Nickel silver",
+    "ko": "양백·양은",
+    "category": "재료",
+    "definition": "구리·니켈·아연을 주요 성분으로 하는 은백색 합금으로 이름과 달리 일반적으로 은은 포함하지 않는다.",
+    "example": "양백으로 성형한 금속공예품.",
+    "related": [
+      "Cupronickel",
+      "Copper alloy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "German silver",
+      "양은",
+      "nickel brass",
+      "양백·양은"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 533,
+    "term": "Zinc",
+    "ko": "아연",
+    "category": "재료",
+    "definition": "도금 및 합금, 판화 원판 등에 이용하는 금속. 도금된 철과 순수 아연 판재를 구분한다.",
+    "example": "아연판에 에칭.",
+    "related": [
+      "Metal sheet",
+      "Etching"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Zn",
+      "zinc metal",
+      "아연"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 534,
+    "term": "Lead",
+    "ko": "납",
+    "category": "재료",
+    "definition": "높은 밀도와 낮은 경도를 지닌 금속. 미술 작품에서 재료 확인과 안전한 취급 기록이 중요하다.",
+    "example": "납판을 이용한 조각.",
+    "related": [
+      "Metal sheet",
+      "Casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Pb",
+      "lead metal",
+      "납"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 535,
+    "term": "Chromium",
+    "ko": "크롬",
+    "category": "재료",
+    "definition": "금속 원소이며 장식 표면에서 크롬 도금으로 사용되기도 한다. 크롬색 외관만으로 재료를 확정하지 않는다.",
+    "example": "금속에 크롬 도금.",
+    "related": [
+      "Plating",
+      "Steel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Cr",
+      "chrome",
+      "크롬"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 536,
+    "term": "Gold",
+    "ko": "금",
+    "category": "재료",
+    "definition": "황색 귀금속 원소. 금박이나 도금은 재료의 형태와 적용 기법을 별도 확인한다.",
+    "example": "금, 은, 칠보.",
+    "related": [
+      "Gold leaf",
+      "Plating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Au",
+      "gold metal",
+      "금"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 537,
+    "term": "Silver",
+    "ko": "은",
+    "category": "재료",
+    "definition": "은백색 귀금속. 정은 같은 합금 및 은도금과 구별해 기록한다.",
+    "example": "은에 옻칠.",
+    "related": [
+      "Sterling silver",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Ag",
+      "silver metal",
+      "은"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 538,
+    "term": "Sterling silver",
+    "ko": "정은",
+    "category": "재료",
+    "definition": "통상 은 함량 92.5%의 은합금. 재료가 확인되면 일반 은과 구분해 기술할 수 있다.",
+    "example": "정은에 옻칠.",
+    "related": [
+      "Silver",
+      "Copper alloy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스털링 실버",
+      "925 silver",
+      "정은"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 539,
+    "term": "Metal sheet",
+    "ko": "금속판",
+    "category": "재료",
+    "definition": "금속을 얇은 판상으로 가공한 재료. 금속 종류와 도장·도금 여부는 별도 확인한다.",
+    "example": "철판, 용접.",
+    "related": [
+      "Steel",
+      "Welding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "판금",
+      "sheet metal",
+      "철판",
+      "금속판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 540,
+    "term": "Wire",
+    "ko": "철사·금속선",
+    "category": "재료",
+    "definition": "길고 가는 금속 재료. 구리선, 철사, 스테인리스 강선 등 구체적 재료를 확인할 수 있다.",
+    "example": "점토에 철사.",
+    "related": [
+      "Iron",
+      "Metal sheet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "선재",
+      "metal wire",
+      "와이어",
+      "철사·금속선"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 541,
+    "term": "Cement",
+    "ko": "시멘트",
+    "category": "재료",
+    "definition": "물을 섞으면 굳는 무기질 결합재. 모래·자갈을 포함한 콘크리트와 구분한다.",
+    "example": "시멘트, 돌.",
+    "related": [
+      "Concrete",
+      "Plaster"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cement binder",
+      "시멘트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 542,
+    "term": "Concrete",
+    "ko": "콘크리트",
+    "category": "재료",
+    "definition": "시멘트계 결합재에 골재와 물 등을 혼합해 굳힌 재료. 시멘트 자체와 동일하지 않다.",
+    "example": "콘크리트 조각, 철.",
+    "related": [
+      "Cement",
+      "Armature"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "concrete material",
+      "콘크리트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 543,
+    "term": "Synthetic resin",
+    "ko": "합성수지",
+    "category": "재료",
+    "definition": "인공적으로 제조된 수지 계열의 넓은 명칭. 가능하면 에폭시나 폴리에스터 등의 종류를 기록한다.",
+    "example": "합성수지(에폭시 수지), 아크릴 도료.",
+    "related": [
+      "Resin",
+      "Epoxy",
+      "Polyester Resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "synthetic polymer resin",
+      "합성 레진",
+      "합성수지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 544,
+    "term": "FRP",
+    "ko": "섬유강화플라스틱",
+    "category": "재료",
+    "definition": "섬유 보강재와 플라스틱 기지를 결합한 복합재. FRP가 반드시 유리섬유만 사용하는 것은 아니다. 유리섬유가 보강재로 확인되면 GFRP로 구체화할 수 있다.",
+    "example": "FRP, 철.",
+    "related": [
+      "Fiberglass",
+      "Synthetic resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "fiber reinforced plastic",
+      "섬유강화수지",
+      "섬유강화플라스틱"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 545,
+    "term": "Polyurethane",
+    "ko": "폴리우레탄",
+    "category": "재료",
+    "definition": "우레탄 결합을 포함한 고분자 계열로 발포체, 탄성체, 도료 등 형태가 다양하다.",
+    "example": "폴리우레탄 폼에 도색.",
+    "related": [
+      "Synthetic resin",
+      "Coating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "우레탄",
+      "PU",
+      "폴리우레탄"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 546,
+    "term": "Polystyrene",
+    "ko": "폴리스티렌",
+    "category": "재료",
+    "definition": "스티렌을 중합한 수지. 발포 폴리스티렌과 단단한 폴리스티렌 성형품은 구분한다.",
+    "example": "발포 폴리스티렌에 아크릴릭.",
+    "related": [
+      "Synthetic resin",
+      "Foam"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PS",
+      "스티렌 수지",
+      "스티로폼",
+      "폴리스티렌"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 547,
+    "term": "Urea resin",
+    "ko": "우레아 수지",
+    "category": "재료",
+    "definition": "요소와 포름알데히드의 반응으로 얻는 열경화성 수지 계열. 접착제나 성형 재료로 사용된다.",
+    "example": "목질판에 사용된 요소수지 접착재를 조사했다.",
+    "related": [
+      "Synthetic resin",
+      "MDF"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "요소수지",
+      "urea formaldehyde resin",
+      "우레아 수지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 548,
+    "term": "Acrylic sheet",
+    "ko": "아크릴판",
+    "category": "재료",
+    "definition": "투명하거나 착색된 아크릴계 판재로 조각·설치·사진 마운팅에 사용. 회화용 아크릴릭 물감과 다르다.",
+    "example": "아크릴판, 철.",
+    "related": [
+      "Acrylic",
+      "Acrylic Resin",
+      "Diasec"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PMMA",
+      "플렉시글라스",
+      "Plexiglas",
+      "Plexiglass",
+      "아크릴판"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 549,
+    "term": "PVC",
+    "ko": "폴리염화비닐",
+    "category": "재료",
+    "definition": "경질 판재나 연질 필름 등으로 가공하는 합성수지. 가소제 포함 여부 등은 보존에 영향을 준다.",
+    "example": "PVC 접착테이프, 오브제.",
+    "related": [
+      "Synthetic resin",
+      "Plastic film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "염화비닐 수지",
+      "polyvinyl chloride",
+      "폴리염화비닐"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 550,
+    "term": "PLA",
+    "ko": "폴리락트산",
+    "category": "재료",
+    "definition": "3D 프린팅에 널리 쓰이는 열가소성 고분자. 실제 제품의 첨가물은 확인 자료에 따른다.",
+    "example": "PLA 3D 프린트.",
+    "related": [
+      "3D Printing",
+      "Synthetic resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "polylactic acid",
+      "PLA 필라멘트",
+      "폴리락트산"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 551,
+    "term": "Foam",
+    "ko": "발포체",
+    "category": "재료",
+    "definition": "기체 셀을 포함하는 다공성 재료. 폴리우레탄이나 발포 폴리스티렌 등 실제 재료는 별도 특정한다.",
+    "example": "발포체에 도색.",
+    "related": [
+      "Polyurethane",
+      "Polystyrene"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "foam plastic",
+      "폼",
+      "발포수지",
+      "발포체"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 552,
+    "term": "Plastic film",
+    "ko": "플라스틱 필름",
+    "category": "재료",
+    "definition": "얇고 유연한 고분자 재료의 총칭. PET, PVC 등 성분과 두께를 확인하는 것이 필요하다.",
+    "example": "플라스틱 필름, 철사.",
+    "related": [
+      "Mylar",
+      "PVC"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비닐",
+      "plastic sheet",
+      "플라스틱 필름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 553,
+    "term": "Leather",
+    "ko": "가죽",
+    "category": "재료",
+    "definition": "동물의 가죽을 가공한 재료. 합성 가죽이나 가죽처럼 보이는 직물과 구분한다.",
+    "example": "소가죽에 인두 드로잉.",
+    "related": [
+      "Pyrography",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "피혁",
+      "leather material",
+      "가죽"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 554,
+    "term": "Glass",
+    "ko": "유리",
+    "category": "재료",
+    "definition": "비결정질 고체 재료로 광학적 투명성 및 색채를 활용한다. 성분과 가공 방법을 별도 기술할 수 있다.",
+    "example": "유리, 철.",
+    "related": [
+      "Glassblowing",
+      "Fusing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "glass material",
+      "유리"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 555,
+    "term": "Clay",
+    "ko": "점토",
+    "category": "재료",
+    "definition": "가소성이 있는 토질 재료. 도자용 소지인지 공작용 점토인지 구체적인 종류를 확인한다.",
+    "example": "점토에 철사.",
+    "related": [
+      "Terracotta",
+      "Ceramic body"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흙",
+      "clay body",
+      "점토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 556,
+    "term": "Paper clay",
+    "ko": "지점토",
+    "category": "재료",
+    "definition": "종이 섬유를 포함하는 성형 재료. 도예용 점토 혼합물과 공작용 종이점토는 구성 성분이 다를 수 있다.",
+    "example": "지점토로 제작한 오브제.",
+    "related": [
+      "Clay",
+      "Papier-mâché"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "paper clay",
+      "종이점토",
+      "지점토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 557,
+    "term": "Polymer clay",
+    "ko": "폴리머 점토",
+    "category": "재료",
+    "definition": "고분자 기반의 성형 재료. 자연 점토를 소성하는 일반 도자 공정과 구별한다.",
+    "example": "폴리머 점토, PLA 프린트.",
+    "related": [
+      "Synthetic resin",
+      "Clay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수지점토",
+      "polymer modelling clay",
+      "폴리머 점토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 558,
+    "term": "Ceramic body",
+    "ko": "도자 소지",
+    "category": "재료",
+    "definition": "도자기 형태를 이루는 점토계 원료 배합물. 유약층 및 표면 안료와 구분한다.",
+    "example": "조합토에 재유.",
+    "related": [
+      "Clay",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소지",
+      "clay body",
+      "도자기 바탕흙",
+      "도자 소지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 559,
+    "term": "Porcelain clay",
+    "ko": "백자토",
+    "category": "재료",
+    "definition": "백색의 자기 제작에 사용하는 소지 계열. 가공 및 소성 조건에 따라 결과가 달라진다.",
+    "example": "백자토에 색유.",
+    "related": [
+      "Porcelain",
+      "Ceramic body"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "porcelain body",
+      "자기토",
+      "백자토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 560,
+    "term": "Celadon clay",
+    "ko": "청자토",
+    "category": "재료",
+    "definition": "청자 제작에 사용하는 점토 소지 계열. 청자의 발색은 유약과 소성 조건에도 좌우된다.",
+    "example": "청자토, 유약.",
+    "related": [
+      "Celadon",
+      "Ceramic body"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "celadon body",
+      "청자토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 561,
+    "term": "Blended clay",
+    "ko": "조합토",
+    "category": "재료",
+    "definition": "서로 다른 점토와 다른 원료를 혼합해 성형·소성 특성을 조정한 소지.",
+    "example": "조합토에 안료, 유약.",
+    "related": [
+      "Ceramic body",
+      "Clay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "배합토",
+      "mixed clay body",
+      "조합토"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 562,
+    "term": "Chamotte",
+    "ko": "샤모트",
+    "category": "재료",
+    "definition": "이미 소성된 점토계 재료를 분쇄한 입상 원료. 소지의 질감과 수축 특성을 조정한다.",
+    "example": "점토, 샤모트.",
+    "related": [
+      "Ceramic body",
+      "Terracotta"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "chamotte",
+      "grog",
+      "그로그",
+      "샤모트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 563,
+    "term": "Glaze",
+    "ko": "유약",
+    "category": "재료",
+    "definition": "도자 표면에 소성하여 형성하는 유리질 또는 부분 유리질 층. 소지 자체와 구별한다.",
+    "example": "자기에 유약.",
+    "related": [
+      "Ceramic body",
+      "Porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ceramic glaze",
+      "유",
+      "유약"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 564,
+    "term": "Ash glaze",
+    "ko": "재유",
+    "category": "재료",
+    "definition": "식물재 등의 재를 원료 성분으로 이용하는 유약 계열.",
+    "example": "조합토에 재유.",
+    "related": [
+      "Glaze",
+      "Ceramic body"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ash glaze",
+      "회유",
+      "재유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 565,
+    "term": "Colored glaze",
+    "ko": "색유",
+    "category": "재료",
+    "definition": "착색 성분을 포함해 색을 내는 도자 유약. 표면에 단순히 색을 칠한 것과 구분한다.",
+    "example": "백자토에 색유.",
+    "related": [
+      "Glaze",
+      "Porcelain clay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "colored glaze",
+      "컬러 유약",
+      "색유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 566,
+    "term": "Black glaze",
+    "ko": "흑유",
+    "category": "재료",
+    "definition": "어두운 색을 내는 유약. 색만으로 착색 성분이나 소성 환경을 확정하지 않는다.",
+    "example": "석기에 흑유.",
+    "related": [
+      "Glaze",
+      "Stoneware"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "black glaze",
+      "흑유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 567,
+    "term": "Lacquer",
+    "ko": "옻칠",
+    "category": "재료",
+    "definition": "옻나무 수액을 가공해 바르고 경화시키는 전통 기법 및 재료. 합성 래커 도료와 구분한다.",
+    "example": "나무에 옻칠.",
+    "related": [
+      "Dry lacquer",
+      "Coating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "urushi",
+      "옻",
+      "lacquer coating",
+      "옻칠"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 568,
+    "term": "Mother-of-pearl",
+    "ko": "자개",
+    "category": "재료",
+    "definition": "조개껍질의 진주층을 얇게 가공한 재료. 목공예 등의 표면 장식에 활용한다.",
+    "example": "패널에 자개.",
+    "related": [
+      "Inlay",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "나전 재료",
+      "nacre",
+      "mother of pearl",
+      "자개"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 569,
+    "term": "Wool yarn",
+    "ko": "모사",
+    "category": "재료",
+    "definition": "양모로 만든 실. 태피스트리와 직조에서 섬유 재료로 기록한다.",
+    "example": "모사, 직조.",
+    "related": [
+      "Weaving",
+      "Tapestry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "양모사",
+      "wool thread",
+      "울",
+      "모사"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 570,
+    "term": "Synthetic fiber",
+    "ko": "화학섬유",
+    "category": "재료",
+    "definition": "인공적으로 제조한 섬유를 통칭할 때 쓰이는 명칭. 합성섬유·재생섬유 등 구체적 종류를 확인한다.",
+    "example": "모사, 화학사; 태피스트리.",
+    "related": [
+      "Textile",
+      "Wool yarn"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "화학사",
+      "합성섬유",
+      "chemical fiber",
+      "화학섬유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 571,
+    "term": "Thread",
+    "ko": "실",
+    "category": "재료",
+    "definition": "섬유를 가늘고 길게 만든 재료. 자수 및 설치의 독립된 구성 재료가 될 수 있다.",
+    "example": "캔버스, 한지에 아크릴릭, 실.",
+    "related": [
+      "Textile",
+      "Embroidery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "섬유사",
+      "thread yarn",
+      "실"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "조각·공예·디자인 재료"
+  },
+  {
+    "id": 572,
+    "term": "Forging",
+    "ko": "단조",
+    "category": "기법",
+    "definition": "금속을 두드리거나 압력을 가해 소성적으로 변형시키는 가공법. 녹인 금속을 틀에 부어 굳히는 주조와 구분한다.",
+    "example": "강철, 단조.",
+    "related": [
+      "Casting",
+      "Steel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "forging metal",
+      "단금",
+      "단조"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 573,
+    "term": "Inlay",
+    "ko": "상감",
+    "category": "기법",
+    "definition": "바탕 표면에 홈을 내어 다른 재료를 끼워 넣어 무늬를 만드는 방식. 도자, 금속, 목공예에서 사용된다.",
+    "example": "청동에 은 상감.",
+    "related": [
+      "Bronze",
+      "Silver",
+      "Mother-of-pearl"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "inlay work",
+      "입사",
+      "상감"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 574,
+    "term": "Enamel",
+    "ko": "칠보",
+    "category": "기법",
+    "definition": "금속 등에 유리질 분말을 올리고 가열하여 융착시키는 장식 기법 및 층. 도자 유약과 바탕재가 다를 수 있다.",
+    "example": "동에 칠보.",
+    "related": [
+      "Copper",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "enamelling",
+      "법랑",
+      "칠보 유약",
+      "칠보"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 575,
+    "term": "Gilding",
+    "ko": "금박 입히기",
+    "category": "기법",
+    "definition": "표면에 금박 등을 붙여 금색의 층을 형성하는 장식 기법. 전기 도금과 구별한다.",
+    "example": "석고에 금박.",
+    "related": [
+      "Gold leaf",
+      "Plating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gilding",
+      "도금박",
+      "금박 장식",
+      "금박 입히기"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 576,
+    "term": "Plating",
+    "ko": "도금",
+    "category": "기법",
+    "definition": "다른 금속 위에 금속층을 입히는 표면 가공. 전기화학적 방식 등 공정이 여러 가지다.",
+    "example": "알루미늄에 금 도금.",
+    "related": [
+      "Gold",
+      "Chromium"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "electroplating",
+      "금속 도금",
+      "도금"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 577,
+    "term": "Anodizing",
+    "ko": "양극 산화",
+    "category": "기법",
+    "definition": "전기화학적으로 금속 표면에 산화 피막을 형성하는 처리. 알루미늄에서 내식성 및 색채 표현에 쓰인다.",
+    "example": "양극 산화 알루미늄.",
+    "related": [
+      "Aluminum",
+      "Oxidation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아노다이징",
+      "양극산화",
+      "양극 산화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 578,
+    "term": "Powder coating",
+    "ko": "분체도장",
+    "category": "기법",
+    "definition": "분말 상태의 도료를 표면에 부착하고 경화시키는 마감 방식. 일반 액상 페인트와 구별한다.",
+    "example": "금속에 분체도장.",
+    "related": [
+      "Coating",
+      "Steel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분체 도장",
+      "powder painting",
+      "분체도장"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 579,
+    "term": "Coating",
+    "ko": "코팅·도장",
+    "category": "기법",
+    "definition": "표면에 보호·장식층을 만드는 가공. 코팅 재료와 경화 방식이 확인되면 구체화한다.",
+    "example": "나무에 채색, 코팅.",
+    "related": [
+      "Varnish",
+      "Powder coating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "표면 코팅",
+      "도색",
+      "paint coating",
+      "코팅·도장"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 580,
+    "term": "Polishing",
+    "ko": "연마",
+    "category": "기법",
+    "definition": "표면을 마찰 가공하여 평활도나 광택을 조절하는 작업. 사용한 연마재와 표면 상태가 중요하다.",
+    "example": "대리석 표면을 연마한 조각.",
+    "related": [
+      "Stone",
+      "Carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "polishing surface",
+      "광택 연마",
+      "연마"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 581,
+    "term": "Dry lacquer",
+    "ko": "건칠",
+    "category": "기법",
+    "definition": "천이나 섬유에 옻을 입혀 겹쳐 성형하는 등 칠층이 구조를 이루게 하는 제작법. 단순 목재 표면 옻칠과 다르다.",
+    "example": "건칠로 제작한 입체 작품.",
+    "related": [
+      "Lacquer",
+      "Molding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "건칠 기법",
+      "dry lacquer technique",
+      "건칠"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 582,
+    "term": "Najeon",
+    "ko": "나전",
+    "category": "기법",
+    "definition": "자개를 잘라 표면에 붙이거나 상감해 문양을 만드는 전통 장식 기법. 옻칠 바탕과 결합하는 경우가 많다.",
+    "example": "나무에 옻칠, 나전.",
+    "related": [
+      "Mother-of-pearl",
+      "Inlay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "나전칠기",
+      "mother-of-pearl inlay",
+      "나전"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 583,
+    "term": "Batik",
+    "ko": "납방염·납염",
+    "category": "기법",
+    "definition": "밀랍 등 방염 물질로 염료의 침투를 막아 무늬를 만드는 염색 방식. 직접 날염과 구분한다.",
+    "example": "광목에 납방염.",
+    "related": [
+      "Dyeing",
+      "Resist dyeing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "납방염",
+      "납염",
+      "왁스 방염",
+      "wax resist dyeing",
+      "납방염·납염"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 584,
+    "term": "Resist dyeing",
+    "ko": "방염",
+    "category": "기법",
+    "definition": "일부 영역에 염료가 침투하지 못하도록 막거나 묶어 무늬를 만드는 염색. 난연제 처리 의미의 방염과 구분한다.",
+    "example": "천에 방염 염색.",
+    "related": [
+      "Batik",
+      "Dyeing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "방염 염색",
+      "resist",
+      "방염"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 585,
+    "term": "Dyeing",
+    "ko": "염색",
+    "category": "기법",
+    "definition": "섬유 등에 염료를 침투 또는 결합시켜 색을 내는 공정. 표면 인쇄 방식과 다를 수 있다.",
+    "example": "면에 염색.",
+    "related": [
+      "Dye",
+      "Textile printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "textile dyeing",
+      "염색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 586,
+    "term": "Textile printing",
+    "ko": "날염",
+    "category": "기법",
+    "definition": "직물의 특정 위치에 색재를 인쇄하여 문양을 만드는 기법. 스크린이나 디지털 출력 등 방법이 다양하다.",
+    "example": "비단에 날염.",
+    "related": [
+      "Screen Printing",
+      "Dyeing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "textile print",
+      "섬유 인쇄",
+      "날염"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 587,
+    "term": "Patchwork",
+    "ko": "패치워크",
+    "category": "기법",
+    "definition": "여러 조각의 천을 이어 붙여 하나의 면을 만드는 방법. 여러 층을 누벼 결합하는 퀼팅과 구분한다.",
+    "example": "광목, 패치워크.",
+    "related": [
+      "Quilting",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "조각보",
+      "patch work",
+      "패치워크"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 588,
+    "term": "Quilting",
+    "ko": "퀼팅·누비",
+    "category": "기법",
+    "definition": "두 겹 이상의 직물과 충전층 등을 박음질하여 결합하는 방식. 패치워크와 함께 사용될 수 있다.",
+    "example": "면에 염색, 퀼팅.",
+    "related": [
+      "Patchwork",
+      "Embroidery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "퀼트",
+      "누빔",
+      "quilting stitch",
+      "퀼팅·누비"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 589,
+    "term": "Jiseung",
+    "ko": "지승",
+    "category": "기법",
+    "definition": "한지 등을 꼬아 만든 끈을 엮거나 감아 형태를 만드는 전통 종이 공예 기법.",
+    "example": "목형에 지승.",
+    "related": [
+      "Hanji",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "지승공예",
+      "paper cord weaving",
+      "종이끈 공예",
+      "지승"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 590,
+    "term": "Lampworking",
+    "ko": "램프워킹",
+    "category": "기법",
+    "definition": "토치 등의 열원으로 유리 봉이나 관을 가열해 성형하는 유리공예 방식. 유리 불기와 결합할 수도 있다.",
+    "example": "유리, 램프워킹.",
+    "related": [
+      "Glass",
+      "Glassblowing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "램프 작업",
+      "flameworking",
+      "flame working",
+      "램프워킹"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 591,
+    "term": "Glass laminating",
+    "ko": "유리 라미네이팅",
+    "category": "기법",
+    "definition": "유리 층을 중간층 등으로 접합하여 구조를 이루는 방식. 사진의 표면 라미네이팅과 구분한다.",
+    "example": "두 겹의 유리를 라미네이팅한 설치 구성물.",
+    "related": [
+      "Glass",
+      "Lamination"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "접합유리",
+      "laminated glass",
+      "유리 라미네이팅"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 592,
+    "term": "Firing",
+    "ko": "소성",
+    "category": "기법",
+    "definition": "성형한 점토나 유약을 가열해 물리·화학적 변화를 일으키는 공정. 온도 및 가마 조건은 보존 정보로 관리할 수 있다.",
+    "example": "점토에 유약, 소성.",
+    "related": [
+      "Kiln",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "kiln firing",
+      "도자 소성",
+      "소성"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 593,
+    "term": "Biscuit firing",
+    "ko": "초벌 소성",
+    "category": "기법",
+    "definition": "시유 전에 점토 형태를 한 차례 구워 강도와 흡수성을 얻는 공정. 모든 도자 제작이 초벌을 거치는 것은 아니다.",
+    "example": "초벌한 소지에 유약을 입혔다.",
+    "related": [
+      "Firing",
+      "Ceramic body"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "bisque firing",
+      "비스크",
+      "초벌 소성"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 594,
+    "term": "Glazing ceramics",
+    "ko": "시유",
+    "category": "기법",
+    "definition": "도자 소지에 유약을 도포하는 작업. 회화의 투명 덧칠인 글레이징과 구분한다.",
+    "example": "백자토에 색유를 시유했다.",
+    "related": [
+      "Glaze",
+      "Glazing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유약 처리",
+      "ceramic glazing",
+      "시유"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 595,
+    "term": "Underglaze painting",
+    "ko": "하회채색",
+    "category": "기법",
+    "definition": "유약을 입히기 전에 소지 표면에 안료를 사용하는 장식 방식. 청화백자 등이 대표적인 사례다.",
+    "example": "자기에 청화, 유약.",
+    "related": [
+      "Celadon",
+      "Blue-and-white porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유약 아래 채색",
+      "underglaze",
+      "하회채색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 596,
+    "term": "Overglaze painting",
+    "ko": "상회채색",
+    "category": "기법",
+    "definition": "이미 유약층이 형성된 도자 표면 위에 색재를 더하고 필요시 다시 소성하는 장식 방식.",
+    "example": "유약을 입힌 자기 위에 상회채색.",
+    "related": [
+      "Glaze",
+      "Underglaze painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "overglaze enamel",
+      "유약 위 채색",
+      "상회채색"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 597,
+    "term": "Wheel throwing",
+    "ko": "물레 성형",
+    "category": "기법",
+    "definition": "회전하는 물레 위에서 점토를 손으로 조절해 형태를 만드는 방식.",
+    "example": "물레 성형으로 만든 도기.",
+    "related": [
+      "Clay",
+      "Coiling"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "물레질",
+      "potter's wheel",
+      "물레 성형"
+    ],
+    "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "공예·조각 제작"
+  },
+  {
+    "id": 598,
+    "term": "Ceramic",
+    "ko": "도자기",
+    "category": "조형",
+    "definition": "무기질 원료를 성형·소성해 얻은 도자 계열의 총칭. 소지와 유약, 소성 특성에 따라 세분할 수 있다.",
+    "example": "도자기에 유약.",
+    "related": [
+      "Earthenware",
+      "Stoneware",
+      "Porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ceramics",
+      "도자",
+      "도자기"
+    ],
+    "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "도자·공예 형식"
+  },
+  {
+    "id": 599,
+    "term": "Clayware",
+    "ko": "토기",
+    "category": "조형",
+    "definition": "국현 지침에서 도기·석기·자기와 구분하는 토기 분류명. 일반 영어 용례와 한국 도자 분류가 항상 일대일 대응하지는 않는다.",
+    "example": "토기, 무유.",
+    "related": [
+      "Earthenware",
+      "Ceramic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "토기류",
+      "clay ware",
+      "토기"
+    ],
+    "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "도자·공예 형식",
+    "practice": "국현 2022의 4분류(토기·도기·석기·자기)를 참고한 별도 항목이다. 영어 일반 용례에서는 clayware가 보다 넓게 쓰일 수도 있다."
+  },
+  {
+    "id": 600,
+    "term": "Celadon",
+    "ko": "청자",
+    "category": "조형",
+    "definition": "청록 계열 유약을 특징으로 하는 도자 종류. 소지와 유약의 성분 및 소성 환경이 발색에 영향을 준다.",
+    "example": "청자토에 유약.",
+    "related": [
+      "Celadon clay",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "celadon ware",
+      "청자"
+    ],
+    "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "도자·공예 형식"
+  },
+  {
+    "id": 601,
+    "term": "Blue-and-white porcelain",
+    "ko": "청화백자",
+    "category": "조형",
+    "definition": "백색 자기 바탕에 코발트계 청색 안료의 문양을 표현하고 유약을 입힌 도자. 실제 안료 성분은 확인한다.",
+    "example": "자기에 청화, 유약.",
+    "related": [
+      "Porcelain",
+      "Underglaze painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "청화",
+      "blue and white ware",
+      "청화백자"
+    ],
+    "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "도자·공예 형식"
+  },
+  {
+    "id": 602,
+    "term": "Craft",
+    "ko": "공예",
+    "category": "조형",
+    "definition": "재료와 제작 기술, 조형성 또는 기능성을 중심으로 한 예술 영역. 목공예·도자·금속·섬유 등 여러 분야를 포함한다.",
+    "example": "목재와 자개를 결합한 공예 작품.",
+    "related": [
+      "Ceramic",
+      "Textile",
+      "Lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "craft art",
+      "수공예",
+      "공예"
+    ],
+    "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "도자·공예 형식"
+  },
+  {
+    "id": 603,
+    "term": "Light installation",
+    "ko": "라이트 설치",
+    "category": "매체",
+    "definition": "빛과 조명 장치의 배치·변화가 공간 경험을 이루는 설치 유형. 조명 기구가 단순 전시 장비인지 작품 구성물인지 구별한다.",
+    "example": "라이트 설치; LED 조명, 금속 구조물.",
+    "related": [
+      "Light art",
+      "LED"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "빛 설치",
+      "조명 설치",
+      "light installation art",
+      "라이트 설치"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 604,
+    "term": "Extended reality",
+    "ko": "확장현실",
+    "category": "매체",
+    "definition": "VR, AR 및 혼합현실 등 현실과 디지털 환경을 결합하는 기술을 포괄하는 명칭.",
+    "example": "확장현실 기반 인터랙티브 설치.",
+    "related": [
+      "Virtual Reality",
+      "Augmented Reality",
+      "Mixed Reality"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "XR",
+      "확장 현실",
+      "확장현실"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 605,
+    "term": "Performance video",
+    "ko": "퍼포먼스 비디오",
+    "category": "매체",
+    "definition": "퍼포먼스가 영상으로 기록되거나 영상 매체로 확장된 작품 유형. 단순 기록 영상인지 독립된 영상 작품인지 구분한다.",
+    "example": "퍼포먼스 비디오; 단채널 영상, 컬러, 사운드.",
+    "related": [
+      "Performance art",
+      "Documentation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "퍼포먼스-비디오",
+      "performance-video",
+      "퍼포먼스 비디오"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 606,
+    "term": "Mono sound",
+    "ko": "모노 사운드",
+    "category": "매체",
+    "definition": "하나의 음향 신호 채널을 사용하는 재생 방식. 스피커 수와 작품에 포함된 독립 음향 콘텐츠 수는 별도 개념이다.",
+    "example": "8채널 사운드(각 모노).",
+    "related": [
+      "Stereo sound",
+      "Audio channel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모노",
+      "모노 음향",
+      "monophonic audio",
+      "모노 사운드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 607,
+    "term": "Stereo sound",
+    "ko": "스테레오 사운드",
+    "category": "매체",
+    "definition": "두 음향 채널을 이용해 좌우 공간감을 구현하는 방식. 영상의 채널 수와 분리해 기록한다.",
+    "example": "단채널 영상, 컬러, 사운드(스테레오).",
+    "related": [
+      "Mono sound",
+      "Surround sound"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스테레오",
+      "stereo",
+      "2채널 스테레오",
+      "스테레오 사운드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 608,
+    "term": "Surround sound",
+    "ko": "서라운드 사운드",
+    "category": "매체",
+    "definition": "복수의 방향성 음향 채널로 청취자를 둘러싸는 공간감을 구성하는 재생 방식. 물리적 스피커 배치와 채널 구성을 확인한다.",
+    "example": "사운드 설치; 5.1 서라운드 음향.",
+    "related": [
+      "Stereo sound",
+      "Audio channel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서라운드 음향",
+      "surround",
+      "5.1",
+      "7.1",
+      "서라운드 사운드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 609,
+    "term": "Audio channel",
+    "ko": "음향 채널",
+    "category": "매체",
+    "definition": "독립적으로 기록하거나 재생하는 음향 신호의 단위. 여러 스피커가 하나의 채널을 공유할 수도 있다.",
+    "example": "4채널 음향 설치.",
+    "related": [
+      "Mono sound",
+      "Sound installation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사운드 채널",
+      "audio track",
+      "오디오 채널",
+      "음향 채널"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 610,
+    "term": "Single-channel sound",
+    "ko": "단채널 음향",
+    "category": "매체",
+    "definition": "하나의 독립 음향 채널 또는 콘텐츠 흐름을 중심으로 구성된 작품. 실제 오디오 신호의 모노·스테레오 형식은 별도 확인한다.",
+    "example": "음향 설치; 단채널 음향.",
+    "related": [
+      "Audio channel",
+      "Sound installation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "단채널 사운드",
+      "single channel audio",
+      "단채널 음향"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 611,
+    "term": "Multichannel sound",
+    "ko": "다채널 음향",
+    "category": "매체",
+    "definition": "여러 독립 음향 채널이 작품의 공간적·시간적 구조를 형성하는 방식. 단순히 스피커 여러 대를 연결한 것과 다르다.",
+    "example": "다채널 음향 설치; 12채널 음향.",
+    "related": [
+      "Surround sound",
+      "Audio channel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "다채널 사운드",
+      "multi-channel audio",
+      "다채널 오디오",
+      "다채널 음향"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 612,
+    "term": "Silent video",
+    "ko": "무음 영상",
+    "category": "매체",
+    "definition": "재생할 음향이 작품의 의도상 없는 영상. 장비 오류나 누락으로 소리가 없는 상태와 구분한다.",
+    "example": "단채널 영상, 흑백, 무음.",
+    "related": [
+      "Single-channel video",
+      "Audio channel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "silent",
+      "무음",
+      "no sound",
+      "무음 영상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 613,
+    "term": "Color video",
+    "ko": "컬러 영상",
+    "category": "매체",
+    "definition": "컬러 이미지가 포함된 영상 형식. 흑백 영상과 혼용될 경우 두 정보 모두 기록할 수 있다.",
+    "example": "2채널 영상, 컬러·흑백, 사운드.",
+    "related": [
+      "Moving Image",
+      "Black-and-white video"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컬러 비디오",
+      "colour video",
+      "컬러 영상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 614,
+    "term": "Black-and-white video",
+    "ko": "흑백 영상",
+    "category": "매체",
+    "definition": "무채색 명암 관계를 중심으로 한 영상 형식. 실제 신호의 색 공간이나 파일 형식과는 별개 정보다.",
+    "example": "단채널 영상, 흑백, 무음.",
+    "related": [
+      "Color video",
+      "Moving Image"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑백 비디오",
+      "monochrome video",
+      "흑백 영상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 615,
+    "term": "Video synchronization",
+    "ko": "영상 동기화",
+    "category": "매체",
+    "definition": "복수 영상 채널의 재생 시간이나 프레임 관계를 유지하는 구현 조건. 동시 시작과 장시간 프레임 동기화의 요구는 다를 수 있다.",
+    "example": "3채널 영상이 동기화되어 재생된다.",
+    "related": [
+      "Multi-channel / Multichannel Video",
+      "Frame rate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "sync",
+      "synchronisation",
+      "채널 동기화",
+      "영상 동기화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향",
+    "practice": "채널과 화면 장비 수를 혼동하지 않는다. 설치 지침서는 재생 순서와 동기화 허용 오차를 확인하는 자료로 활용할 수 있다."
+  },
+  {
+    "id": 616,
+    "term": "Playback device",
+    "ko": "재생 장치",
+    "category": "매체",
+    "definition": "파일이나 물리 매체의 영상·음향을 재생하는 기기. 작품 고유 구성품과 교체 가능한 장비를 구분한다.",
+    "example": "지정 재생 장치와 대체 가능 장비를 기록했다.",
+    "related": [
+      "Video Installation",
+      "Codec"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "플레이어",
+      "media player",
+      "재생기",
+      "재생 장치"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 617,
+    "term": "Display device",
+    "ko": "디스플레이 장치",
+    "category": "매체",
+    "definition": "영상 신호를 화면으로 표시하는 장비. CRT, LCD, OLED 등 기술적 특성과 작품 요구사항을 확인한다.",
+    "example": "CRT 모니터가 작품의 필수 구성물이다.",
+    "related": [
+      "CRT",
+      "LCD",
+      "Playback device"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모니터",
+      "display monitor",
+      "screen",
+      "디스플레이 장치"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 618,
+    "term": "HMD",
+    "ko": "헤드 마운티드 디스플레이",
+    "category": "매체",
+    "definition": "머리에 착용해 시야 앞에 영상이나 가상 공간을 제공하는 장치. 특정 모델 의존성과 교체 범위를 기록한다.",
+    "example": "VR 설치; HMD, 헤드폰.",
+    "related": [
+      "Virtual Reality",
+      "Display device"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "head mounted display",
+      "헤드셋",
+      "VR 기기",
+      "헤드 마운티드 디스플레이"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 619,
+    "term": "16mm film",
+    "ko": "16mm 필름",
+    "category": "매체",
+    "definition": "폭 16mm의 영화 필름 매체. 촬영 원본인지 상영 프린트인지, 디지털 변환본인지 구분한다.",
+    "example": "16mm 필름을 디지털 영상으로 변환했다.",
+    "related": [
+      "Film",
+      "Moving Image"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "16 mm film",
+      "16밀리 필름",
+      "16mm 필름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 620,
+    "term": "35mm film",
+    "ko": "35mm 필름",
+    "category": "매체",
+    "definition": "폭 35mm의 사진 또는 영화 필름. 촬영 포맷과 최종 인화·상영 매체는 별도 정보다.",
+    "example": "35mm 필름 촬영, 디지털 C-프린트.",
+    "related": [
+      "Film",
+      "Film scanning"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "35 mm film",
+      "35밀리 필름",
+      "35mm 필름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 621,
+    "term": "Drawing animation",
+    "ko": "드로잉 애니메이션",
+    "category": "매체",
+    "definition": "그림이나 손으로 제작한 화면의 연속을 통해 움직임을 만드는 애니메이션 형식.",
+    "example": "드로잉 애니메이션; 단채널 비디오.",
+    "related": [
+      "Drawing",
+      "Moving Image"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "hand drawn animation",
+      "드로잉 영상",
+      "드로잉 애니메이션"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 622,
+    "term": "Flash animation",
+    "ko": "플래시 애니메이션",
+    "category": "매체",
+    "definition": "플래시 기술을 이용한 애니메이션 또는 상호작용 매체. 원본 파일과 재생 환경의 보존이 중요하다.",
+    "example": "SWF 원본과 재생 환경을 별도 보관했다.",
+    "related": [
+      "Emulation",
+      "Digital Preservation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Adobe Flash",
+      "SWF",
+      "플래시 영상",
+      "플래시 애니메이션"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 623,
+    "term": "Neon light",
+    "ko": "네온 조명",
+    "category": "매체",
+    "definition": "기체 방전을 이용하는 발광관 또는 그 조명 장치. 유사한 LED 튜브 제품과 구분한다.",
+    "example": "네온 조명, 스테레오 사운드.",
+    "related": [
+      "Light installation",
+      "LED"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "네온관",
+      "neon sign",
+      "네온 조명"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 624,
+    "term": "Software-based art",
+    "ko": "소프트웨어 기반 미술",
+    "category": "매체",
+    "definition": "프로그램의 실행과 규칙이 작품 구현의 핵심이 되는 미술. 실행 환경과 소스·의존성을 함께 기록한다.",
+    "example": "소프트웨어 기반 설치의 실행 환경을 확인했다.",
+    "related": [
+      "Algorithmic Art",
+      "Born-digital"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "software art",
+      "소프트웨어 아트",
+      "소프트웨어 기반 미술"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 625,
+    "term": "Source code",
+    "ko": "소스 코드",
+    "category": "매체",
+    "definition": "작품을 구현하는 프로그램의 사람이 읽을 수 있는 원본 코드. 실행 파일 및 설정과 별개로 관리한다.",
+    "example": "작가에게 소스 코드와 실행 설명을 제공받았다.",
+    "related": [
+      "Software-based art",
+      "Digital Preservation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "source program",
+      "원시 코드",
+      "소스 코드"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 626,
+    "term": "Media master",
+    "ko": "마스터 파일",
+    "category": "매체",
+    "definition": "작품의 보존과 재생본 제작 기준이 되는 고품질 디지털 파일. 배포용 파일 또는 전시용 파일과 구분한다.",
+    "example": "보존 마스터와 전시용 파일을 각각 인수했다.",
+    "related": [
+      "Digital Preservation",
+      "Playback copy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "master file",
+      "영상 마스터",
+      "보존용 마스터",
+      "마스터 파일"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 627,
+    "term": "Playback copy",
+    "ko": "재생용 사본",
+    "category": "매체",
+    "definition": "전시나 열람을 위해 보존용 원본에서 만든 이용본. 작품 승인 및 변환 조건을 기록한다.",
+    "example": "마스터 파일을 보관하고 재생용 사본으로 전시했다.",
+    "related": [
+      "Media master",
+      "Migration"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전시용 파일",
+      "exhibition copy",
+      "access copy",
+      "재생용 사본"
+    ],
+    "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "뉴미디어·영상 음향"
+  },
+  {
+    "id": 628,
+    "term": "Industrial design",
+    "ko": "산업 디자인",
+    "category": "조형",
+    "definition": "산업 생산과 사용성을 고려해 제품의 형태 및 기능을 설계하는 영역. 소장품은 도안·모형·완성품일 수 있다.",
+    "example": "의자 시제품을 산업 디자인 작품으로 등록했다.",
+    "related": [
+      "Prototype",
+      "Furniture design"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "product design",
+      "제품 디자인",
+      "산업 디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 629,
+    "term": "Graphic design",
+    "ko": "그래픽 디자인",
+    "category": "조형",
+    "definition": "문자, 이미지, 색, 배열을 활용해 정보를 시각적으로 전달하는 디자인.",
+    "example": "종이에 포스터 디자인 원안.",
+    "related": [
+      "Typography",
+      "Poster"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시각 디자인",
+      "visual design",
+      "그래픽 디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 630,
+    "term": "Interior design",
+    "ko": "실내 디자인",
+    "category": "조형",
+    "definition": "실내 공간의 기능, 배치, 재료 및 경험을 계획하는 디자인 영역.",
+    "example": "실내 디자인 도면과 재료 견본.",
+    "related": [
+      "Architectural drawing",
+      "Design drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인테리어 디자인",
+      "interior design",
+      "실내 디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 631,
+    "term": "Fashion design",
+    "ko": "의상 디자인",
+    "category": "조형",
+    "definition": "의복의 형태와 재료, 제작 방식을 설계하는 디자인 영역.",
+    "example": "섬유 샘플과 의상 도안.",
+    "related": [
+      "Textile",
+      "Design drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "복식 디자인",
+      "패션 디자인",
+      "의상 디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 632,
+    "term": "Furniture design",
+    "ko": "가구 디자인",
+    "category": "조형",
+    "definition": "가구의 기능과 구조 및 미적 형태를 계획하는 분야. 시제품과 생산품의 구분이 중요하다.",
+    "example": "자작나무 합판 의자 시제품.",
+    "related": [
+      "Industrial design",
+      "Prototype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "furniture design",
+      "가구 디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 633,
+    "term": "Typography",
+    "ko": "타이포그래피",
+    "category": "조형",
+    "definition": "문자 형태와 크기, 간격, 배치를 조직해 읽기와 시각적 표현을 만드는 영역.",
+    "example": "타이포그래피 중심 포스터.",
+    "related": [
+      "Graphic design",
+      "Poster"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "활자 디자인",
+      "type typography",
+      "타이포그래피"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 634,
+    "term": "Poster",
+    "ko": "포스터",
+    "category": "조형",
+    "definition": "이미지와 문자를 활용해 소식이나 개념을 전달하는 인쇄물 또는 디지털 디자인 형식.",
+    "example": "종이에 오프셋 인쇄; 포스터.",
+    "related": [
+      "Graphic design",
+      "Offset lithography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "poster design",
+      "벽보",
+      "포스터"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 635,
+    "term": "Design drawing",
+    "ko": "디자인 도안",
+    "category": "조형",
+    "definition": "제품이나 이미지의 형태·기능을 계획하는 도식과 스케치. 제작 단계와 최종품의 관계를 기록한다.",
+    "example": "가구 도안, 연필과 마커.",
+    "related": [
+      "Industrial design",
+      "Technical drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디자인 드로잉",
+      "도안",
+      "design sketch",
+      "디자인 도안"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 636,
+    "term": "Technical drawing",
+    "ko": "제도·기술 도면",
+    "category": "조형",
+    "definition": "규격과 구조, 제작 조건을 전달하기 위한 도면. 치수와 축척을 포함하는 경우가 많다.",
+    "example": "모눈종이에 연필; 기술 도면.",
+    "related": [
+      "Design drawing",
+      "Scale"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "테크니컬 드로잉",
+      "engineering drawing",
+      "제도·기술 도면"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 637,
+    "term": "Prototype",
+    "ko": "프로토타입·시제품",
+    "category": "조형",
+    "definition": "제품이나 구조의 설계와 기능을 시험하기 위한 초기 실물 또는 모델. 판매용 에디션과 구분한다.",
+    "example": "목재, 금속; 의자 프로토타입.",
+    "related": [
+      "Industrial design",
+      "Maquette"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "프로토타입",
+      "시작품",
+      "prototype model",
+      "프로토타입·시제품"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 638,
+    "term": "Architectural drawing",
+    "ko": "건축 도면",
+    "category": "조형",
+    "definition": "건축 공간과 구조를 구상하고 전달하기 위한 도면. 스케치, 평면도, 입면도, 단면도 등을 포함한다.",
+    "example": "트레이싱지에 잉크; 건축 도면.",
+    "related": [
+      "Floor plan",
+      "Section drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "architectural plan",
+      "건축 드로잉",
+      "설계 도면",
+      "건축 도면"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 639,
+    "term": "Floor plan",
+    "ko": "평면도",
+    "category": "조형",
+    "definition": "건물을 일정 높이에서 수평으로 잘라 내려다본 형태로 공간 배치를 나타내는 도면.",
+    "example": "종이에 제도용 잉크; 평면도.",
+    "related": [
+      "Architectural drawing",
+      "Elevation drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "plan view",
+      "건축 평면",
+      "평면도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 640,
+    "term": "Elevation drawing",
+    "ko": "입면도",
+    "category": "조형",
+    "definition": "건축물의 수직면을 정투영하여 외관의 형태와 높이 관계를 나타낸 도면.",
+    "example": "건축 모형과 입면도를 함께 등록했다.",
+    "related": [
+      "Architectural drawing",
+      "Section drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "elevation",
+      "입면",
+      "입면도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 641,
+    "term": "Section drawing",
+    "ko": "단면도",
+    "category": "조형",
+    "definition": "건물을 가상 절단하여 내부 구조와 층별 높이 관계를 보여주는 도면.",
+    "example": "트레이싱지에 연필; 단면도.",
+    "related": [
+      "Architectural drawing",
+      "Floor plan"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "architectural section",
+      "section view",
+      "단면도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 642,
+    "term": "Architectural model",
+    "ko": "건축 모형",
+    "category": "조형",
+    "definition": "공간이나 건물 형태를 축소 또는 특정 크기로 재현한 모형. 재료, 제작연도, 축척을 확인한다.",
+    "example": "나무, 콘크리트; 건축 모형.",
+    "related": [
+      "Maquette",
+      "Scale"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "건축 모델",
+      "scale model",
+      "건축 축소모형",
+      "건축 모형"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 643,
+    "term": "Blueprint",
+    "ko": "청사진 도면",
+    "category": "조형",
+    "definition": "설계 도면 복제에 사용된 역사적인 청사진 또는 관용적인 도면 명칭. 실제 감광 공정은 확인한다.",
+    "example": "청사진으로 전해진 건축 도면.",
+    "related": [
+      "Cyanotype",
+      "Architectural drawing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "blueprint drawing",
+      "청사진",
+      "청사진 도면"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 644,
+    "term": "Diazotype",
+    "ko": "디아조타이프",
+    "category": "조형",
+    "definition": "디아조 화합물의 감광성을 이용한 도면 복제 방식. 시아노타이프나 제로그래피와 별개의 공정이다.",
+    "example": "트레이싱 원도의 디아조 복사본.",
+    "related": [
+      "Blueprint",
+      "Xerography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "diazo print",
+      "오잘리드",
+      "청도 복사",
+      "디아조타이프"
+    ],
+    "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "디자인·건축"
+  },
+  {
+    "id": 645,
+    "term": "Artist name",
+    "ko": "작가명",
+    "category": "작품기술",
+    "definition": "작가가 작품 활동에 사용하는 이름. 본명·다른 활동명·원어명과의 관계를 별도로 기록할 수 있다.",
+    "example": "작가가 사용해 온 영문 활동명을 확인했다.",
+    "related": [
+      "Artist pseudonym",
+      "Artist collective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "artist name",
+      "활동명",
+      "작가 이름",
+      "작가명"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "작가가 희망하는 활동명과 영문 표기를 우선 확인한다. 국현·시립의 동명이인 구분 방법은 서로 달라 기관 내부 식별자를 별도로 사용하는 것이 안전하다."
+  },
+  {
+    "id": 646,
+    "term": "Artist pseudonym",
+    "ko": "작가 활동명·필명",
+    "category": "작품기술",
+    "definition": "작가가 본명과 다르게 활동에 사용하는 명칭. 변경 이력을 확인하고 대표 명칭과 별칭을 구분한다.",
+    "example": "본명과 활동명을 각각 기록했다.",
+    "related": [
+      "Artist name",
+      "Alternative name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "pseudonym",
+      "예명",
+      "호",
+      "아호",
+      "작가 활동명·필명"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 647,
+    "term": "Artist collective",
+    "ko": "작가 그룹",
+    "category": "작품기술",
+    "definition": "복수의 구성원으로 이루어진 공동 창작 주체. 그룹의 결성 시기와 구성원 이름·역할을 별도로 관리한다.",
+    "example": "그룹명과 구성원별 정보를 기록했다.",
+    "related": [
+      "Co-authorship",
+      "Artist name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그룹작가",
+      "artist group",
+      "collective",
+      "작가 그룹"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 648,
+    "term": "Co-authorship",
+    "ko": "공동 저작·공동 제작",
+    "category": "작품기술",
+    "definition": "두 명 이상의 창작자가 작품 제작에 관여하는 관계. 역할, 저작권, 제작 참여 정도는 계약과 기록으로 확인한다.",
+    "example": "도자 제작자와 채색 작가를 각각 기록했다.",
+    "related": [
+      "Artist collective",
+      "Artist name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "collaboration",
+      "공동작가",
+      "협업",
+      "공동 저작·공동 제작"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 649,
+    "term": "Unidentified artist",
+    "ko": "작가 미상",
+    "category": "작품기술",
+    "definition": "작가가 누구인지 충분한 근거로 특정하지 못한 경우의 정보 상태. 익명으로 활동하는 작가와 구분된다.",
+    "example": "작가 미상으로 등록하고 추가 조사 기록을 남겼다.",
+    "related": [
+      "Artist name",
+      "Attribution"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작가미상",
+      "Artist Unidentified",
+      "unknown artist",
+      "작가 미상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 650,
+    "term": "Attribution",
+    "ko": "작가 귀속",
+    "category": "작품기술",
+    "definition": "자료와 연구를 통해 작품을 특정 작가 또는 작업장과 연관 짓는 판단. 불확실성과 근거를 함께 표시한다.",
+    "example": "서명과 전시 자료를 대조해 작가 귀속을 검토했다.",
+    "related": [
+      "Signature",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "attributed to",
+      "작가 추정",
+      "귀속",
+      "작가 귀속"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 651,
+    "term": "Life dates",
+    "ko": "생몰연도",
+    "category": "작품기술",
+    "definition": "작가의 출생과 사망연도. 동명이인 식별에 도움이 되며 개인과 그룹의 기록 방식이 다르다.",
+    "example": "생몰연도: 1940–2010.",
+    "related": [
+      "Artist name",
+      "Artist collective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "생몰 연도",
+      "birth and death dates",
+      "생몰연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 652,
+    "term": "Nationality",
+    "ko": "국적",
+    "category": "작품기술",
+    "definition": "작가의 법적 국적 정보. 출생지·활동 지역이나 문화적 배경과 다른 개념이며 불명확할 경우 확인한다.",
+    "example": "국적과 활동 지역을 별도 항목에 기록했다.",
+    "related": [
+      "Birthplace",
+      "Artist name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "artist nationality",
+      "시민권",
+      "국적"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 653,
+    "term": "Birthplace",
+    "ko": "출생지",
+    "category": "작품기술",
+    "definition": "작가가 태어난 지역 또는 국가 정보. 국적과 같다고 단정하지 않는다.",
+    "example": "출생지와 현재 활동지를 별도로 기술했다.",
+    "related": [
+      "Nationality",
+      "Life dates"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "출생국",
+      "place of birth",
+      "출생지"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 654,
+    "term": "Artist biography",
+    "ko": "작가 약력",
+    "category": "작품기술",
+    "definition": "작가의 학력, 활동, 전시, 수상 등 창작 활동을 설명하는 기록. 근거 자료 및 정보 갱신 시점을 관리한다.",
+    "example": "개인전과 단체전 이력을 검토했다.",
+    "related": [
+      "Exhibition History",
+      "Artist name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작가 이력",
+      "biographical information",
+      "작가 약력"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 655,
+    "term": "Solo exhibition",
+    "ko": "개인전",
+    "category": "작품기술",
+    "definition": "한 명의 작가 또는 단일 창작 주체의 작품을 중심으로 구성한 전시.",
+    "example": "개인전 이력을 최신순으로 정리했다.",
+    "related": [
+      "Group exhibition",
+      "Exhibition History"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "one-person exhibition",
+      "solo show",
+      "개인전"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 656,
+    "term": "Group exhibition",
+    "ko": "단체전",
+    "category": "작품기술",
+    "definition": "복수의 작가 또는 창작 주체가 참여하는 전시. 기관별로 기획전 표기 관행과 구별할 수 있다.",
+    "example": "단체전 이력을 별도로 기록했다.",
+    "related": [
+      "Solo exhibition",
+      "Exhibition History"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그룹전",
+      "group show",
+      "단체전"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 657,
+    "term": "Artist residency",
+    "ko": "작가 레지던시",
+    "category": "작품기술",
+    "definition": "작가에게 일정 기간 작업 공간, 연구 또는 창작 기회를 제공하는 프로그램. 수혜·활동 경력으로 기록할 수 있다.",
+    "example": "레지던시 기간과 기관명을 확인했다.",
+    "related": [
+      "Artist biography",
+      "Exhibition History"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "입주작가",
+      "residency",
+      "작가 레지던시"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 658,
+    "term": "Artwork title",
+    "ko": "작품명",
+    "category": "작품기술",
+    "definition": "작가가 정했거나 문헌으로 확인한 작품의 명칭. 번역 제목과 다른 명칭을 구분한다.",
+    "example": "작품명은 작가 서류와 도록으로 교차 확인했다.",
+    "related": [
+      "Untitled",
+      "Alternative name"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제목",
+      "title of work",
+      "work title",
+      "작품명"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 659,
+    "term": "Untitled",
+    "ko": "무제",
+    "category": "작품기술",
+    "definition": "작가가 제목을 부여하지 않았거나 무제를 제목으로 정한 경우 사용되는 표현. 제목 정보를 알 수 없는 경우와 구별한다.",
+    "example": "작가가 작품명을 무제로 명시했다.",
+    "related": [
+      "Title unknown",
+      "Artwork title"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제목 없음",
+      "untitled work",
+      "무제"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 660,
+    "term": "Title unknown",
+    "ko": "제목 미상",
+    "category": "작품기술",
+    "definition": "제목을 확인할 수 없는 정보 상태. 시립 지침은 무제와 제목 미상을 구별하며, 국현 2022 지침은 제목미상에 No Title을 쓴다.",
+    "example": "작품명 확인 자료가 없어 제목 미상으로 기록했다.",
+    "related": [
+      "Untitled",
+      "Artwork title"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제목미상",
+      "No Title",
+      "unknown title",
+      "제목 미상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "시립 2026은 제목 미상(Title Unknown)과 무제(Untitled)를 구분한다. 국현 2022는 제목미상(No Title) 표기를 제시한다."
+  },
+  {
+    "id": 661,
+    "term": "Alternative name",
+    "ko": "다른 명칭",
+    "category": "작품기술",
+    "definition": "같은 작가 또는 작품이 알려진 여러 명칭 중 기준 명칭 외에 보관하는 이름. 원자료 표기와 출처를 함께 기록한다.",
+    "example": "과거 도록의 다른 작품명을 이명으로 남겼다.",
+    "related": [
+      "Artist name",
+      "Artwork title"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "alternative title",
+      "이명",
+      "별칭",
+      "alternate title",
+      "다른 명칭"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 662,
+    "term": "Signature",
+    "ko": "서명",
+    "category": "작품기술",
+    "definition": "작가가 작품에 남긴 이름 또는 식별 표지. 진위 확인의 근거 중 하나이지만 서명만으로 진품이 확정되지는 않는다.",
+    "example": "작품 후면의 서명과 날짜를 촬영했다.",
+    "related": [
+      "Seal",
+      "Certificate of authenticity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "signature",
+      "사인",
+      "작가 서명",
+      "서명"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 663,
+    "term": "Inscription",
+    "ko": "명문·기입문",
+    "category": "작품기술",
+    "definition": "작품 표면이나 후면에 새기거나 적은 글. 제목·연도·서명과 다른 문구도 원문 및 위치를 기록할 수 있다.",
+    "example": "뒷면의 기입문을 별도 조사했다.",
+    "related": [
+      "Signature",
+      "Documentation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "inscription",
+      "작품 기재문",
+      "제발",
+      "명문·기입문"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 664,
+    "term": "Date of creation",
+    "ko": "제작연도",
+    "category": "작품기술",
+    "definition": "작품이 제작된 시점 또는 기간. 원본 제작과 후대 주조·인화·변형의 연도를 구분한다.",
+    "example": "1998–2001년 동안 제작된 작품.",
+    "related": [
+      "Date range",
+      "Print date"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제작 연도",
+      "creation date",
+      "production date",
+      "제작연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 665,
+    "term": "Date range",
+    "ko": "제작 기간·연도 범위",
+    "category": "작품기술",
+    "definition": "시작과 끝 연도로 표현한 제작 시간 범위. 실제 제작 기간과 추정 가능한 연도 범위는 구별한다.",
+    "example": "2001–2004 제작; 또는 2001–2004년경 추정.",
+    "related": [
+      "Date of creation",
+      "Circa"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "date span",
+      "연대 범위",
+      "date interval",
+      "제작 기간·연도 범위"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 666,
+    "term": "Circa",
+    "ko": "년경·추정 연도",
+    "category": "작품기술",
+    "definition": "제작연도를 정확히 확인할 수 없지만 자료에 근거해 근사값을 제시하는 표현. 추정임을 명확히 한다.",
+    "example": "1990년경(c. 1990).",
+    "related": [
+      "Date range",
+      "Date unknown"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ca.",
+      "c.",
+      "circa date",
+      "년경",
+      "년경·추정 연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 667,
+    "term": "Date unknown",
+    "ko": "연도 미상",
+    "category": "작품기술",
+    "definition": "제작 시기를 확인하거나 근거 있게 추정하기 어려운 경우의 정보 상태. 제작 연도가 없다는 뜻이 아니다.",
+    "example": "연도 미상으로 기록하고 조사 내용을 남겼다.",
+    "related": [
+      "Date of creation",
+      "Circa"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "연도미상",
+      "Undated",
+      "unknown date",
+      "연도 미상"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "시립 2026은 연도 미상(Undated), 국현 2022는 연도미상(Date Unknown)을 예시로 제시한다."
+  },
+  {
+    "id": 668,
+    "term": "Capture date",
+    "ko": "촬영연도",
+    "category": "작품기술",
+    "definition": "사진 이미지가 촬영되거나 기록된 시점. 인화연도와 동일하지 않을 수 있다.",
+    "example": "2004(2018 인화).",
+    "related": [
+      "Print date",
+      "Film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "촬영 연도",
+      "date photographed",
+      "date shot",
+      "촬영연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 669,
+    "term": "Print date",
+    "ko": "인화연도",
+    "category": "작품기술",
+    "definition": "사진 인화물이 실제 제작된 연도. 촬영연도와 다른 경우 별도로 병기한다.",
+    "example": "촬영: 2000, 인화: 2020.",
+    "related": [
+      "Capture date",
+      "Reprint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인화 연도",
+      "date printed",
+      "printing date",
+      "인화연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 670,
+    "term": "Cast date",
+    "ko": "주조연도",
+    "category": "작품기술",
+    "definition": "조각의 특정 주조본이 제작된 연도. 최초 모델 제작연도 및 작가 사후 주조 여부와 구분한다.",
+    "example": "1980(2005 주조).",
+    "related": [
+      "Casting",
+      "Posthumous cast"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "주조 연도",
+      "casting date",
+      "date cast",
+      "주조연도"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 671,
+    "term": "Reprint",
+    "ko": "재판·재인쇄",
+    "category": "작품기술",
+    "definition": "기존 이미지나 판을 활용해 다시 인쇄한 경우. 기존 에디션과 추가 제작의 승인 관계를 확인한다.",
+    "example": "1990(1995 재판).",
+    "related": [
+      "Edition",
+      "Print date"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "reprinted",
+      "재쇄",
+      "재인화",
+      "재판·재인쇄"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 672,
+    "term": "Remake",
+    "ko": "재제작",
+    "category": "작품기술",
+    "definition": "원 작품의 파손·소실 등으로 작품을 다시 구현하거나 제작한 경우. 복원과 구분하고 승인 및 제작자를 기록한다.",
+    "example": "2004(2022 재제작).",
+    "related": [
+      "Partial remake",
+      "Restoration"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "remade",
+      "re-creation",
+      "재제작"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 673,
+    "term": "Partial remake",
+    "ko": "부분 재제작",
+    "category": "작품기술",
+    "definition": "작품의 일부 구성물을 다시 제작한 경우. 원래 구성물과 대체된 부분, 승인 내용 및 시기를 남긴다.",
+    "example": "2010(2023 부분 재제작).",
+    "related": [
+      "Remake",
+      "Component"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "partially remade",
+      "partly remade",
+      "부분 재제작"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 674,
+    "term": "Posthumous cast",
+    "ko": "사후 주조",
+    "category": "작품기술",
+    "definition": "작가 사망 이후 제작된 주조본 또는 해당 제작 상태. 작가가 생전 승인한 제작 계획, 발행 주체 및 에디션을 확인해야 한다.",
+    "example": "제작연도 미상(사후 주조), 인증 자료 별도 확인.",
+    "related": [
+      "Cast date",
+      "Edition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사후 제작",
+      "posthumous casting",
+      "posthumous production",
+      "사후 주조"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "작가 사후 제작 여부, 관계 자료와 승인 주체는 반드시 확인한다. 최초 모델의 제작연도와 실제 개별 주조 시점은 구별한다."
+  },
+  {
+    "id": 675,
+    "term": "Version",
+    "ko": "버전",
+    "category": "작품기술",
+    "definition": "동일 작품의 내용이나 형식에 유의미한 변경이 발생한 판본. 단순한 재생 장치 교체와 구분할 필요가 있다.",
+    "example": "2016(2021 버전).",
+    "related": [
+      "Date of creation",
+      "Software-based art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 버전",
+      "work version",
+      "revision",
+      "버전"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 676,
+    "term": "Materials and techniques",
+    "ko": "재료·기법",
+    "category": "작품기술",
+    "definition": "작품을 이루는 물질과 제작 방식을 기술하는 핵심 정보. 평면에서는 바탕재와 표현재료 관계를, 입체에서는 주요 재료 및 가공을 명확히 한다.",
+    "example": "종이에 에칭, 애쿼틴트.",
+    "related": [
+      "Support",
+      "Component"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "재료기법",
+      "medium and technique",
+      "medium description",
+      "매체 표기",
+      "재료·기법"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 677,
+    "term": "Primary material",
+    "ko": "주재료",
+    "category": "작품기술",
+    "definition": "작품의 형상이나 시각적·물질적 성격을 주로 이루는 재료. 확인되면 구체적 종류를 기록한다.",
+    "example": "주재료는 청동, 부재료는 나무다.",
+    "related": [
+      "Secondary material",
+      "Materials and techniques"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "main material",
+      "principal material",
+      "주재료"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 678,
+    "term": "Secondary material",
+    "ko": "부재료",
+    "category": "작품기술",
+    "definition": "주재료와 함께 작품을 형성하거나 보강하는 재료. 공개 캡션의 생략 여부와 내부 보존 기록을 구분한다.",
+    "example": "금속 구조물 내부의 접착재를 별도로 기록했다.",
+    "related": [
+      "Primary material",
+      "Mixed Media"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "auxiliary material",
+      "보조 재료",
+      "부재료"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 679,
+    "term": "Component",
+    "ko": "구성물·피스",
+    "category": "작품기술",
+    "definition": "하나의 작품을 이루는 물리적 또는 디지털 단위. 별도 작품인지 단일 작품의 일부인지 식별하고 수량을 기록한다.",
+    "example": "5개 피스의 개별 규격을 실측했다.",
+    "related": [
+      "Component dimensions",
+      "Installation instructions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구성품",
+      "piece",
+      "part",
+      "component part",
+      "구성물·피스"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 680,
+    "term": "Component list",
+    "ko": "작품 구성 목록",
+    "category": "작품기술",
+    "definition": "작품의 각 구성 요소, 수량, 식별 정보와 교체 가능성 등을 정리한 자료.",
+    "example": "모니터 2대, 파일 2개, 구조물 1점을 구분했다.",
+    "related": [
+      "Component",
+      "Playback device"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "component inventory",
+      "구성품 목록",
+      "피스 목록",
+      "작품 구성 목록"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 681,
+    "term": "Pedestal",
+    "ko": "좌대",
+    "category": "작품기술",
+    "definition": "조각이나 오브제를 지지하는 받침. 교체 가능한 전시용인지 작품 자체의 필수 구성물인지 구분한다.",
+    "example": "작품과 분리되는 좌대의 재료·규격을 기록했다.",
+    "related": [
+      "Component",
+      "Overall dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "base",
+      "plinth",
+      "받침대",
+      "좌대"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "국현 2022는 조각 좌대 재료를 괄호로 병기하고 분리 가능할 때 규격을 따로 측정한다. 시립 2026은 필수 구성품이 아닌 좌대 정보를 재료·기법 캡션에서 생략하고 별도로 관리한다."
+  },
+  {
+    "id": 682,
+    "term": "Frame",
+    "ko": "액자",
+    "category": "작품기술",
+    "definition": "평면 작품을 지지하거나 감상용으로 둘러싸는 구조. 작품 고유 액자와 일반 전시용 액자를 구분한다.",
+    "example": "이미지, 종이, 액자의 크기를 각각 측정했다.",
+    "related": [
+      "Support",
+      "Mat board"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "picture frame",
+      "프레임",
+      "액틀",
+      "액자"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "국현 2022는 액자 규격을 별도 기술한다. 시립 2026은 작품의 필수 구성 요소인 경우가 아니라면 부가 규격은 별도 관리한다."
+  },
+  {
+    "id": 683,
+    "term": "Image dimensions",
+    "ko": "이미지 규격",
+    "category": "작품기술",
+    "definition": "표현된 이미지 영역의 실제 크기. 종이나 인화지 외곽, 판자국, 액자 크기와 다를 수 있다.",
+    "example": "이미지: 20×30cm, 인화지: 25×35cm.",
+    "related": [
+      "Sheet dimensions",
+      "Plate mark"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이미지 크기",
+      "image size",
+      "화면 크기",
+      "이미지 규격"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "국현 2022는 드로잉·판화·사진의 이미지와 바탕재 크기가 다르면 각각 기술한다. 시립 2026은 이미지 중심으로 기록하되 바탕재 규격을 병기할 수 있다."
+  },
+  {
+    "id": 684,
+    "term": "Sheet dimensions",
+    "ko": "바탕재 규격",
+    "category": "작품기술",
+    "definition": "작품 지지체의 외곽 실측값. 이미지 및 액자 규격과 함께 기록하면 실제 수장·전시 판단에 도움이 된다.",
+    "example": "종이: 30×40cm; 이미지: 20×25cm.",
+    "related": [
+      "Support",
+      "Image dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 크기",
+      "인화지 규격",
+      "sheet size",
+      "시트 크기",
+      "바탕재 규격"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 685,
+    "term": "Component dimensions",
+    "ko": "개별 규격",
+    "category": "작품기술",
+    "definition": "한 작품을 이루는 개별 구성 요소의 실측값. 같은 규격이 반복되는 경우 수량을 함께 표기할 수 있다.",
+    "example": "20×30cm(×4).",
+    "related": [
+      "Component",
+      "Overall dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "피스 규격",
+      "개별 크기",
+      "piece dimensions",
+      "개별 규격"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 686,
+    "term": "Overall dimensions",
+    "ko": "전체 규격",
+    "category": "작품기술",
+    "definition": "작품의 모든 구성물이 설치된 상태의 외곽 크기. 배치에 따라 달라지면 개별 규격과 가변성을 구분한다.",
+    "example": "전체: 80×120cm, 각 40×60cm.",
+    "related": [
+      "Component dimensions",
+      "Variable Dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "overall size",
+      "전체 크기",
+      "total dimensions",
+      "전체 규격"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 687,
+    "term": "Diameter",
+    "ko": "지름",
+    "category": "작품기술",
+    "definition": "원형 작품의 중심을 지나는 최대 지름. 두께나 높이가 별도인 경우 추가로 기록한다.",
+    "example": "지름 60cm, 깊이 4cm.",
+    "related": [
+      "Dimension",
+      "Overall dimensions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "diameter",
+      "직경",
+      "ø",
+      "지름"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 688,
+    "term": "Duration",
+    "ko": "재생시간·지속시간",
+    "category": "작품기술",
+    "definition": "시간 기반 작품의 재생 길이. 여러 채널이 서로 다른 길이인 경우 채널별 지속시간을 구분한다.",
+    "example": "영상: 5분 20초; 음향: 8분 10초.",
+    "related": [
+      "Time-based Media",
+      "Video loop"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "running time",
+      "runtime",
+      "재생 시간",
+      "상영시간",
+      "재생시간·지속시간"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "국현 2022는 지속시간이 다른 복수 채널을 쉼표로 나열하고 시립 2026은 채널 간 시간 구분에 세미콜론을 사용한다. 동일 시간 여부와 동기화 조건을 별도로 확인한다."
+  },
+  {
+    "id": 689,
+    "term": "Variable installation",
+    "ko": "가변설치",
+    "category": "작품기술",
+    "definition": "전시 상황에 따라 작품의 배치나 설치 범위가 바뀔 수 있는 형식. 고정된 구성품 규격 및 작가 지침과 구분한다.",
+    "example": "가변설치; 개별 구성품 크기 별도 기록.",
+    "related": [
+      "Variable Dimensions",
+      "Installation instructions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "가변 설치",
+      "variable installation",
+      "가변설치"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "시립의 가변설치와 국현의 가변크기는 서로 관련된 규격 기술 표현이다. 가변이라고 해서 구성품의 실측이나 설치 조건이 불필요한 것은 아니다."
+  },
+  {
+    "id": 690,
+    "term": "Acquisition",
+    "ko": "수집·취득",
+    "category": "작품기술",
+    "definition": "미술관이 작품을 구입·기증 등으로 소장품에 편입하는 과정 또는 그 정보. 물리적 인수와 등록을 별도로 기록할 수 있다.",
+    "example": "수집 방법: 구입.",
+    "related": [
+      "Accessioning",
+      "Purchase"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 수집",
+      "acquisition",
+      "작품 취득",
+      "수집·취득"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 691,
+    "term": "Purchase",
+    "ko": "구입",
+    "category": "작품기술",
+    "definition": "대가를 지급해 작품을 취득하는 수집 방식. 계약 조건, 작품 구성과 수량 등 거래 정보를 관리한다.",
+    "example": "구입 작품의 인수·등록 정보를 확인했다.",
+    "related": [
+      "Acquisition",
+      "Donation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 구입",
+      "purchase acquisition",
+      "구입"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 692,
+    "term": "Donation",
+    "ko": "기증",
+    "category": "작품기술",
+    "definition": "기증자가 작품을 무상으로 이전하는 수집 방식. 기증 주체와 협약 내용, 크레디트 표기를 확인한다.",
+    "example": "수집 방법: 개인 소장가 기증.",
+    "related": [
+      "Acquisition",
+      "Credit line"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gift",
+      "donation acquisition",
+      "작품 기증",
+      "기증"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 693,
+    "term": "Artist gift",
+    "ko": "작가 기증",
+    "category": "작품기술",
+    "definition": "작가 본인이 작품을 기증하는 수집 형태. 실제 기증자 및 기증 범위를 확인한다.",
+    "example": "작가 기증으로 기록했다.",
+    "related": [
+      "Donation",
+      "Credit line"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gift of the artist",
+      "artist donation",
+      "작가 기증"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 694,
+    "term": "Estate gift",
+    "ko": "유족 기증",
+    "category": "작품기술",
+    "definition": "작가 유족 또는 관련 유산 관리 주체가 작품을 기증하는 형태. 기증자의 권한과 협약 내용을 확인한다.",
+    "example": "유족 기증; 기증자 정보 별도 관리.",
+    "related": [
+      "Donation",
+      "Credit line"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gift of the artist's family",
+      "artist estate gift",
+      "유족 기증"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 695,
+    "term": "Private collector gift",
+    "ko": "개인 소장가 기증",
+    "category": "작품기술",
+    "definition": "개인 소장가가 작품을 기증하는 방식. 소장 이력 및 합의된 공개 표기를 구분해 관리한다.",
+    "example": "개인 소장가 기증.",
+    "related": [
+      "Donation",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "gift of a private collector",
+      "collector donation",
+      "개인 소장가 기증"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격"
+  },
+  {
+    "id": 696,
+    "term": "Credit line",
+    "ko": "크레디트 라인",
+    "category": "작품기술",
+    "definition": "소장처·수집 방식·기증자 등 작품 공개 시 필요한 공헌 및 소장 정보의 표기. 기관 협약과 공개 범위를 고려한다.",
+    "example": "소장처와 기증 크레디트를 별도로 확인했다.",
+    "related": [
+      "Donation",
+      "Label"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "credit line",
+      "수집 정보 표기",
+      "소장처 표기",
+      "크레디트 라인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.13–34, 69–77; 시립 2026 pp.10–23, 40–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "작품정보·수집·규격",
+    "practice": "시립 2026은 기증 주체별 표기를 다루며, 기증 협약에서 정한 표현이 있으면 반영한다."
+  },
+  {
+    "id": 697,
+    "term": "Edition unknown",
+    "ko": "에디션 미상",
+    "category": "에디션",
+    "definition": "에디션 정보를 충분히 확인할 수 없는 상태. 유일본과 구별하고 확인 가능한 번호·수량은 별도 기록한다.",
+    "example": "에디션: 미상, 작가 확인 필요.",
+    "related": [
+      "Edition",
+      "Unique"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "에디션미상",
+      "unknown edition",
+      "에디션 미상"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션",
+    "practice": "국현 2022는 에디션 정보 일부만 확인된 경우 확인된 내용만 기술한다. 시립 2026 역시 확인 불가능한 에디션을 유일본과 구별한다."
+  },
+  {
+    "id": 698,
+    "term": "Edition size",
+    "ko": "총 에디션 수",
+    "category": "에디션",
+    "definition": "정규 에디션으로 승인된 전체 수량. AP 등 별도 제작본 포함 여부는 작가와 기록으로 확인한다.",
+    "example": "총 에디션 10점, AP 2점 별도.",
+    "related": [
+      "Edition",
+      "Artist’s Proof / Artist's Proof"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "edition size",
+      "총판수",
+      "총 에디션",
+      "총 제작 수량",
+      "총 에디션 수"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션",
+    "practice": "시립 2026은 정규 에디션과 A.P. 수를 함께 괄호에 기록하는 예시가 있고 국현 2022는 해당 에디션 번호와 정규·AP 수량을 별도 확인하도록 안내한다."
+  },
+  {
+    "id": 699,
+    "term": "Edition number",
+    "ko": "에디션 번호",
+    "category": "에디션",
+    "definition": "개별 작품에 부여한 에디션상의 식별 번호. 실제 제작 순서나 품질 차이를 반드시 뜻하지는 않는다.",
+    "example": "ed. 3/10.",
+    "related": [
+      "Edition",
+      "Edition size"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "edition number",
+      "에디션 순번",
+      "개별 에디션",
+      "에디션 번호"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션"
+  },
+  {
+    "id": 700,
+    "term": "Closed edition",
+    "ko": "폐쇄 에디션",
+    "category": "에디션",
+    "definition": "제작 또는 발행 수량이 정해진 복수 제작 작품. 오픈 에디션과 구분하며 승인된 총수를 확인한다.",
+    "example": "한정 에디션 20점과 AP 2점.",
+    "related": [
+      "Open edition",
+      "Edition size"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "limited edition",
+      "한정 에디션",
+      "제한판",
+      "폐쇄 에디션"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션"
+  },
+  {
+    "id": 701,
+    "term": "Cancellation proof",
+    "ko": "폐판쇄",
+    "category": "에디션",
+    "definition": "판화 에디션 종료 뒤 원판의 폐기·변경 사실을 보여주기 위해 인쇄된 본. 일반 에디션에 포함되는지 별도 확인한다.",
+    "example": "폐판 표시가 있는 인쇄본을 별도 기록했다.",
+    "related": [
+      "Matrix",
+      "Proof"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cancellation print",
+      "폐판 인쇄본",
+      "폐판쇄"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션"
+  },
+  {
+    "id": 702,
+    "term": "State",
+    "ko": "판의 상태",
+    "category": "에디션",
+    "definition": "제작 과정에서 원판이 변경되어 구별되는 단계. 같은 상태에서 여러 인쇄본이 제작될 수 있다.",
+    "example": "두 번째 상태에서 찍은 판화.",
+    "related": [
+      "State proof",
+      "Impression"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "print state",
+      "판 상태",
+      "스테이트",
+      "판의 상태"
+    ],
+    "source": "참고 영역: 국현 2022 p.77; 시립 2026 p.42. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "에디션"
+  },
+  {
+    "id": 703,
+    "term": "Collection classification",
+    "ko": "소장품 분류",
+    "category": "작품기술",
+    "definition": "미술관의 등록·연구·보존·관리를 위해 소장품을 유형별로 구분하는 체계. 시립 2026은 조각과 설치를 분리한 12분류, 국현 2022는 조각·설치를 묶은 11부문을 적용한다.",
+    "example": "영상이 통합된 설치 작품의 분류를 작품 성격에 맞춰 검토했다.",
+    "related": [
+      "Painting I",
+      "Painting II",
+      "New Media Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 분류",
+      "장르 분류",
+      "collection category",
+      "소장품 분류"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준",
+    "practice": "기관별 분류는 운영 목적의 기준이다. 두 지침의 차이가 장르의 보편적 정의 차이를 의미하는 것은 아니다."
+  },
+  {
+    "id": 704,
+    "term": "Painting I",
+    "ko": "회화 I",
+    "category": "작품기술",
+    "definition": "두 지침의 분류 항목으로 동아시아 전통 재료 및 기법 중심의 회화를 가리킨다. 작가의 국적이나 제작 시대만으로 판별하지 않는다.",
+    "example": "한지에 수묵을 사용한 작품을 회화 I로 검토했다.",
+    "related": [
+      "Painting II",
+      "Ink wash",
+      "Hanji"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "회화1",
+      "회화Ⅰ",
+      "전통 회화",
+      "회화 I"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준",
+    "practice": "국현 2022: 먹·색 중심으로 기술하고 시립 2026: 수묵·수묵담채·수묵채색·채색을 구분하는 기준을 제시한다."
+  },
+  {
+    "id": 705,
+    "term": "Painting II",
+    "ko": "회화 II",
+    "category": "작품기술",
+    "definition": "캔버스, 종이, 패널 등과 다양한 표현 재료를 활용하는 평면 회화의 소장품 분류 항목. 전통 회화 재료를 쓴 경우라도 작업의 성격을 함께 고려한다.",
+    "example": "캔버스에 유채인 작품의 회화 II 분류를 확인했다.",
+    "related": [
+      "Painting I",
+      "Oil paint",
+      "Canvas"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "회화2",
+      "회화Ⅱ",
+      "일반 회화",
+      "회화 II"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 706,
+    "term": "Photography",
+    "ko": "사진",
+    "category": "작품기술",
+    "definition": "빛과 감광 공정 또는 디지털 이미지의 생성·변환·출력을 바탕으로 하는 작품 영역. 촬영 방식과 최종 출력 방식은 서로 구별한다.",
+    "example": "사진 작품의 인화 공정과 촬영 연도를 기록했다.",
+    "related": [
+      "Photographic paper",
+      "Digital Print",
+      "Capture date"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "photographic art",
+      "사진 작품",
+      "사진"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 707,
+    "term": "Printmaking",
+    "ko": "판화",
+    "category": "작품기술",
+    "definition": "원판이나 매개 공정을 활용해 이미지를 인쇄하는 예술 분야. 디지털 출력 및 유일쇄 등도 제작 의도에 따라 포함될 수 있다.",
+    "example": "판화지에 에칭, 애쿼틴트.",
+    "related": [
+      "Relief Printing",
+      "Intaglio",
+      "Planographic Printing",
+      "Stencil Printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "print art",
+      "판화 작품",
+      "판화"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 708,
+    "term": "Design",
+    "ko": "디자인",
+    "category": "작품기술",
+    "definition": "기능·목적과 조형성을 함께 고려한 작업 영역. 도안·프로토타입·인쇄물·완성품 등 다양한 형태로 수집될 수 있다.",
+    "example": "의자와 디자인 도안을 하나의 프로젝트 자료로 검토했다.",
+    "related": [
+      "Industrial design",
+      "Graphic design",
+      "Prototype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "design collection",
+      "디자인 작품",
+      "디자인"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 709,
+    "term": "Architecture",
+    "ko": "건축",
+    "category": "작품기술",
+    "definition": "공간의 설계·조성과 구축 과정을 반영하는 영역. 미술관에서는 도면, 모형, 사진, 영상, 디지털 자료 등을 소장할 수 있다.",
+    "example": "건축 프로젝트의 모형과 드로잉을 구성별로 기록했다.",
+    "related": [
+      "Architectural drawing",
+      "Architectural model"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "architectural collection",
+      "건축 작품",
+      "건축"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 710,
+    "term": "Artwork documentation",
+    "ko": "작품 기술",
+    "category": "작품기술",
+    "definition": "작가, 작품명, 제작연도, 재료·기법, 규격, 에디션 등 작품의 식별과 관리를 위한 정보를 체계적으로 기록하는 활동.",
+    "example": "작가 제공 서류와 작품 실물의 정보가 일치하는지 대조했다.",
+    "related": [
+      "Materials and techniques",
+      "Cataloguing",
+      "Accession Number"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소장품 기술",
+      "collection description",
+      "catalogue record",
+      "작품 기술"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 711,
+    "term": "Object",
+    "ko": "오브제",
+    "category": "작품기술",
+    "definition": "작품에서 사용되거나 제시되는 사물. 기성품·발견된 사물·제작 오브제 등 구체적인 구성과 역할이 다를 수 있다.",
+    "example": "설치에 사용된 오브제의 명칭과 수량을 기록했다.",
+    "related": [
+      "Found Object",
+      "Readymade",
+      "Component"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "objet",
+      "사물",
+      "object art",
+      "오브제"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준",
+    "practice": "국현 2022는 기성품 오브제의 실제 사물 명칭을 사용할 수 있다고 본다. 작품 구성 목록과 공개 캡션의 상세도는 목적에 맞게 관리한다."
+  },
+  {
+    "id": 712,
+    "term": "Mount",
+    "ko": "마운트",
+    "category": "작품기술",
+    "definition": "작품을 지지하거나 부착하는 바탕 구조 또는 판재. 인화지와 매트, 액자의 규격을 구분할 수 있다.",
+    "example": "인화지: 30×40cm, 마운트: 40×50cm.",
+    "related": [
+      "Mounting",
+      "Mat board",
+      "Backing board"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마운트판",
+      "mounting board",
+      "마운트"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 713,
+    "term": "Print format",
+    "ko": "출력 형식",
+    "category": "작품기술",
+    "definition": "최종 이미지를 물질적 지지체에 형성한 공정을 지칭한다. 사진의 경우 촬영 수단, 마운팅 방식, 장비 상표를 공정명과 구분한다.",
+    "example": "사진 파일은 디지털 C-프린트로 제작하고 디아섹 마운팅했다.",
+    "related": [
+      "Photography",
+      "Digital C-print",
+      "Diasec"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "출력 방식",
+      "인화 출력",
+      "print process",
+      "출력 형식"
+    ],
+    "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
+    "topic": "분류 및 기록 기준"
   }
 ];
