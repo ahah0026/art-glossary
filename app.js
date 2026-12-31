@@ -3,7 +3,7 @@ const terms=window.ART_TERMS||[], cats=["전체","재료","기법","매체","조
 const redirects={45:309,71:249,129:253,194:269};
 let category="전체",savedOnly=false,sort=0,selected=null;
 const storageKey="art-glossary-saved-v2";
-const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9가-힣]/g,"");
+const norm=s=>String(s||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/æ/g,"ae").replace(/œ/g,"oe").replace(/ß/g,"ss").replace(/[^a-z0-9가-힣]/g,"");
 const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const getSaved=()=>{try{return [...new Set(JSON.parse(localStorage.getItem(storageKey)||"[]").map(x=>redirects[x]||x))]}catch(e){return []}};
 const setSaved=a=>{try{localStorage.setItem(storageKey,JSON.stringify(a))}catch(e){}};

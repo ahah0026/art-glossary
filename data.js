@@ -70,8 +70,7 @@ window.ART_TERMS = [
     "definition": "천연 또는 합성 고분자 물질을 포괄하는 용어입니다. 미술에서는 결합재, 코팅재, 주형·캐스팅 재료 등으로 쓰이며, 구체적인 종류가 확인되면 에폭시 수지 등으로 명시하는 것이 정확합니다.",
     "example": "The artist embedded found objects in clear resin.",
     "related": [
-      "Epoxy resin",
-      "Polyester resin"
+      "Polyester Resin"
     ],
     "antonyms": []
   },
@@ -83,8 +82,7 @@ window.ART_TERMS = [
     "definition": "에폭시기를 포함하는 수지와 경화제를 반응시켜 단단한 재료를 만드는 열경화성 수지 계열입니다. 접착, 코팅, 주형 및 캐스팅 등에 사용됩니다.",
     "example": "The object was encapsulated in epoxy resin.",
     "related": [
-      "Resin",
-      "Epoxy resin"
+      "Resin"
     ],
     "antonyms": []
   },
@@ -109,8 +107,7 @@ window.ART_TERMS = [
     "definition": "미술 재료 문맥에서 아크릴 수지 또는 아크릴 물감을 가리킬 수 있는 다의어입니다. 작품 설명에서는 ‘아크릴 물감’, ‘아크릴판’, ‘아크릴 수지’처럼 실제 재료 형태를 구체화하는 것이 좋습니다.",
     "example": "The work combines acrylic paint and acrylic sheet.",
     "related": [
-      "Acrylic paint",
-      "PMMA"
+      "Acrylic Paint"
     ],
     "antonyms": []
   },
@@ -134,7 +131,6 @@ window.ART_TERMS = [
     "definition": "빛을 흡수·반사해 색을 나타내는 미세한 고체 입자입니다. 일반적으로 물이나 용매에 녹지 않으며, 결합재와 혼합해 물감이나 코팅 재료를 만듭니다.",
     "example": "The pigment was mixed with a binder.",
     "related": [
-      "Colorant",
       "Dye"
     ],
     "antonyms": []
@@ -159,8 +155,7 @@ window.ART_TERMS = [
     "definition": "안료 입자를 서로 결합시키고 바탕면에 부착시키는 매질입니다. 아교, 건성유, 아크릴 에멀션 등이 예이며 물감의 물성과 표현에 영향을 줍니다.",
     "example": "Egg yolk served as the binder in the paint.",
     "related": [
-      "Medium",
-      "Vehicle"
+      "Medium"
     ],
     "antonyms": []
   },
@@ -184,9 +179,7 @@ window.ART_TERMS = [
     "category": "재료",
     "definition": "다른 물질을 용해하거나 희석하는 액체입니다. 미술 재료에서는 세척, 희석, 바인더 조절 등에 사용되며 용제의 종류에 따라 안전성과 재료 반응이 달라집니다.",
     "example": "The artist used a solvent to thin the varnish.",
-    "related": [
-      "Thinner"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -196,9 +189,7 @@ window.ART_TERMS = [
     "category": "재료",
     "definition": "작품 표면에 얇은 보호막이나 광택층을 형성하는 투명 코팅 재료입니다. 광택 조절과 표면 보호에 쓰이며, 회화 보존에서는 제거 가능성과 노화 특성도 중요합니다.",
     "example": "A removable varnish was applied to the painting.",
-    "related": [
-      "Coating"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -221,7 +212,6 @@ window.ART_TERMS = [
     "definition": "나무판을 회화나 부조 등의 바탕재로 사용한 것을 뜻합니다. 단일 목재판인지 집성판인지, 표면에 바탕칠이 있는지에 따라 보존 특성이 달라질 수 있습니다.",
     "example": "The painting is executed on a wood panel.",
     "related": [
-      "Panel",
       "Support"
     ],
     "antonyms": []
@@ -245,10 +235,7 @@ window.ART_TERMS = [
     "category": "재료",
     "definition": "가느다란 유리 섬유를 직물이나 매트 형태로 만든 강화재입니다. 수지와 결합해 가볍고 강도가 높은 복합재를 만들며 조형물 제작에 활용됩니다.",
     "example": "The sculpture is made of fiberglass-reinforced resin.",
-    "related": [
-      "Glass fiber",
-      "Composite"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -271,8 +258,7 @@ window.ART_TERMS = [
     "definition": "원형의 형태를 본떠 주형을 만들거나, 주형을 이용해 재료에 형태를 부여하는 과정과 관련된 용어입니다. 문맥에 따라 ‘주형 제작’ 또는 ‘성형’으로 옮길 수 있습니다.",
     "example": "A silicone mold was prepared from the original object.",
     "related": [
-      "Casting",
-      "Mold"
+      "Casting"
     ],
     "antonyms": []
   },
@@ -284,8 +270,7 @@ window.ART_TERMS = [
     "definition": "목재·석재·석고 등 재료의 일부를 깎거나 제거해 형태를 만드는 기법입니다. 재료를 덧붙이는 소조와 구별되는 제작 방식입니다.",
     "example": "The figure was carved from limestone.",
     "related": [
-      "Sculpture",
-      "Subtractive process"
+      "Sculpture"
     ],
     "antonyms": []
   },
@@ -296,10 +281,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "점토·왁스 등 가소성 재료를 덧붙이거나 눌러 형태를 만드는 기법입니다. 조각에서 재료를 제거하는 carving과 대비되는 방식으로 설명할 수 있습니다.",
     "example": "The artist modeled the figure in clay.",
-    "related": [
-      "Sculpting",
-      "Additive process"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -309,9 +291,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "금속 부재를 열이나 압력 등을 이용해 접합하는 기술입니다. 조각에서는 구조를 만들거나 금속 요소를 연결하는 제작 방식으로 사용됩니다.",
     "example": "Steel components were joined by welding.",
-    "related": [
-      "Fabrication"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -346,7 +326,7 @@ window.ART_TERMS = [
     "definition": "물과 기름의 반발 원리를 이용해 평평한 석판 또는 금속판에서 이미지를 인쇄하는 평판화 기법입니다.",
     "example": "The print was produced using lithography.",
     "related": [
-      "Planographic printing"
+      "Planographic Printing"
     ],
     "antonyms": []
   },
@@ -357,9 +337,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "망사 스크린의 일부를 막고 열린 부분을 통해 잉크를 밀어내어 인쇄하는 공판화 기법입니다. 실크가 아닌 합성섬유 망사를 사용하는 경우도 많습니다.",
     "example": "The image was made by screen printing.",
-    "related": [
-      "Serigraphy"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -409,7 +387,7 @@ window.ART_TERMS = [
     "definition": "공간 전체 또는 특정 장소와의 관계 속에서 구성되는 작품 형식입니다. 오브제·영상·음향·빛 등 다양한 요소를 공간에 배치하며 관람자의 동선과 경험을 포함할 수 있습니다.",
     "example": "The installation transforms the gallery into an immersive environment.",
     "related": [
-      "Site-specific art"
+      "Site-specific Art"
     ],
     "antonyms": []
   },
@@ -432,9 +410,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "입체적 형태를 구성하는 미술 분야 또는 그 작품을 뜻합니다. 재료를 깎거나 덧붙이거나 조립·주조하는 등 다양한 제작 방식을 포함합니다.",
     "example": "The sculpture is made of cast bronze.",
-    "related": [
-      "Three-dimensional art"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -445,8 +421,7 @@ window.ART_TERMS = [
     "definition": "평면 바탕에서 형상이 돌출되거나 파여 입체감을 나타내는 조형 방식입니다. 돌출 정도에 따라 고부조·저부조 등으로 구분합니다.",
     "example": "The relief is carved into a stone slab.",
     "related": [
-      "High relief",
-      "Low relief"
+      "High Relief"
     ],
     "antonyms": []
   },
@@ -481,9 +456,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "실제 움직임이나 움직임의 효과를 작품의 핵심 요소로 활용하는 미술입니다. 모터·바람·관람자의 작용 등 다양한 방식으로 운동을 구현할 수 있습니다.",
     "example": "The kinetic sculpture moves in response to air currents.",
-    "related": [
-      "Motion"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -493,9 +466,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "1960년대 미국을 중심으로 전개된 미술 경향으로, 단순한 기하학적 형태와 산업 재료, 반복 구조 등을 통해 작가의 주관적 표현을 최소화하려 했습니다.",
     "example": "The work reflects the formal vocabulary of Minimalism.",
-    "related": [
-      "Minimal Art"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -505,9 +476,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "작품의 물질적 대상보다 아이디어·언어·지시·과정 등 개념적 측면을 중시하는 미술 경향입니다. 작품이 문서나 사진 등으로 제시되기도 합니다.",
     "example": "The instruction is an integral part of the conceptual artwork.",
-    "related": [
-      "Idea-based art"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -518,7 +487,7 @@ window.ART_TERMS = [
     "definition": "기성품을 선택하고 예술 작품으로 제시하는 방식 또는 그 대상입니다. 작가의 제작 행위보다 선택과 맥락 전환이 중요하게 작용합니다.",
     "example": "The readymade challenges conventional definitions of art.",
     "related": [
-      "Found object"
+      "Found Object"
     ],
     "antonyms": []
   },
@@ -543,8 +512,7 @@ window.ART_TERMS = [
     "definition": "동일한 작품을 복수 제작한 경우 그 제작 수량과 개별 작품의 순번을 나타내는 개념입니다. 판화·사진·복수 제작 조각 등에서 사용되며, 작품별 제작·인증 방식은 매체와 작가 관행에 따라 다릅니다.",
     "example": "Ed. 3/10 indicates the third impression in an edition of ten.",
     "related": [
-      "Limited edition",
-      "AP"
+      "Artist’s Proof / Artist's Proof"
     ],
     "antonyms": []
   },
@@ -556,7 +524,6 @@ window.ART_TERMS = [
     "definition": "프랑스어로 상업 유통용이 아님을 뜻하며 HC로 표기합니다. 판화에서 판매용 에디션과 별도로 제작·관리되는 비매품 판을 가리키는 경우가 많습니다.",
     "example": "The impression is marked HC.",
     "related": [
-      "HC",
       "Edition"
     ],
     "antonyms": []
@@ -581,7 +548,7 @@ window.ART_TERMS = [
     "definition": "동일한 에디션으로 복수 제작된 것이 아니라 하나의 독립된 작품으로 제작되었음을 강조할 때 쓰입니다. 다만 작품의 유일성은 제작 방식과 작가의 인증 자료를 함께 확인해야 합니다.",
     "example": "The work is described as a unique piece.",
     "related": [
-      "Unique work"
+      "Unique Work"
     ],
     "antonyms": []
   },
@@ -666,9 +633,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "물감을 두껍게 올려 붓질이나 나이프 자국 등 표면의 요철과 질감을 드러내는 회화 기법입니다.",
     "example": "The artist used impasto to create a textured surface.",
-    "related": [
-      "Thick application"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -678,9 +643,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "건조된 바탕 위에 투명하거나 반투명한 물감층을 얇게 겹쳐 색의 깊이와 광택을 조절하는 회화 기법입니다.",
     "example": "Several transparent glazes were layered over the underpainting.",
-    "related": [
-      "Layering"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -690,9 +653,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "최종 색채층을 올리기 전에 화면의 명암·구도·색조 등을 잡기 위해 먼저 그리는 밑층입니다.",
     "example": "The underpainting established the tonal structure.",
-    "related": [
-      "Ground layer"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -702,9 +663,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "요철이 있는 표면 위에 종이를 대고 문질러 그 무늬를 옮기는 기법입니다. 우연적 질감과 전사된 흔적을 활용합니다.",
     "example": "The artist used frottage to capture the texture of wood.",
-    "related": [
-      "Rubbing"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -714,9 +673,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "안료나 물감을 바른 두 표면을 맞붙였다 떼어내거나 전사해 우연한 무늬를 얻는 기법입니다. 초현실주의 미술 등에서 활용되었습니다.",
     "example": "Decalcomania produced an irregular, branching pattern.",
-    "related": [
-      "Transfer technique"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -726,9 +683,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "판에 그린 이미지나 잉크를 종이에 한 번 전사해 대체로 한 점의 독특한 인쇄물을 만드는 판화 기법입니다. 반복 인쇄가 가능한 일반 판화와 차이가 있습니다.",
     "example": "The monotype retains the qualities of a unique impression.",
-    "related": [
-      "Unique print"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -790,7 +745,7 @@ window.ART_TERMS = [
     "definition": "목판의 볼록한 부분에 잉크를 묻혀 종이에 찍는 볼록판화 기법입니다. 판을 파내는 방향과 목재의 결에 따라 표현 특성이 달라집니다.",
     "example": "The woodcut uses bold areas of black and white.",
     "related": [
-      "Relief printing"
+      "Relief Printing"
     ],
     "antonyms": []
   },
@@ -802,7 +757,7 @@ window.ART_TERMS = [
     "definition": "리놀륨 판재를 파내어 볼록한 부분에 잉크를 묻혀 인쇄하는 판화 기법입니다. 목판화와 유사하지만 판재의 결이 적어 비교적 자유롭게 조각할 수 있습니다.",
     "example": "The linocut has broad, clean contours.",
     "related": [
-      "Relief printing"
+      "Relief Printing"
     ],
     "antonyms": []
   },
@@ -814,7 +769,7 @@ window.ART_TERMS = [
     "definition": "디지털 파일을 잉크젯·레이저 등 디지털 출력 장치로 인쇄한 작품을 포괄하는 표현입니다. 정확한 장비·잉크·출력 방식이 확인되면 구체적으로 표기하는 것이 좋습니다.",
     "example": "The work is a pigment-based digital print.",
     "related": [
-      "Inkjet print"
+      "Inkjet Print"
     ],
     "antonyms": []
   },
@@ -826,7 +781,7 @@ window.ART_TERMS = [
     "definition": "미세한 잉크 방울을 분사해 종이나 다른 바탕재에 이미지를 출력하는 방식입니다. 안료 잉크인지 염료 잉크인지에 따라 재료 특성과 보존성이 달라질 수 있습니다.",
     "example": "The photograph was produced as an inkjet print.",
     "related": [
-      "Digital print"
+      "Digital Print"
     ],
     "antonyms": []
   },
@@ -839,7 +794,7 @@ window.ART_TERMS = [
     "example": "The video installation uses multiple synchronized screens.",
     "related": [
       "Installation",
-      "Video art"
+      "Video Art"
     ],
     "antonyms": []
   },
@@ -850,9 +805,7 @@ window.ART_TERMS = [
     "category": "매체",
     "definition": "내부에서 빛을 내는 상자형 구조물 또는 이를 이용해 이미지·텍스트 등을 제시하는 작품 형식입니다. 사진이나 투명 이미지의 후면 조명에 활용됩니다.",
     "example": "The photographic image is presented in a lightbox.",
-    "related": [
-      "Illuminated display"
-    ],
+    "related": [],
     "antonyms": []
   },
   {
@@ -863,8 +816,7 @@ window.ART_TERMS = [
     "definition": "안료 잉크를 사용해 출력한 디지털 프린트에 대해 쓰이는 표현입니다. ‘아카이벌’이라는 표기만으로 영구 보존성이 보장되는 것은 아니며 종이·잉크·출력 조건을 함께 확인해야 합니다.",
     "example": "The photograph is an archival pigment print on cotton paper.",
     "related": [
-      "Pigment print",
-      "Inkjet print"
+      "Inkjet Print"
     ],
     "antonyms": []
   },
@@ -2949,7 +2901,8 @@ window.ART_TERMS = [
       "데콜라주",
       "데콜라쥬",
       "Décollage",
-      "Decollage"
+      "Decollage",
+      "데꼴라주"
     ]
   },
   {
@@ -2960,7 +2913,6 @@ window.ART_TERMS = [
     "definition": "원래 기록을 지우거나 덮은 뒤 그 위에 다시 기록한 양피지를 뜻하며, 미술에서는 이전 흔적이 완전히 사라지지 않은 채 새로운 층위와 공존하는 상태를 비유합니다. 기억·역사·도시 공간의 중첩을 설명할 때 사용됩니다.",
     "example": "작품은 도시의 과거와 현재가 겹쳐진 팔림프세스트처럼 구성된다.",
     "related": [
-      "Layering",
       "Appropriation"
     ],
     "antonyms": [],
@@ -2978,8 +2930,7 @@ window.ART_TERMS = [
     "definition": "작가가 책의 형식, 페이지 순서, 텍스트, 이미지와 제본 등을 작품의 핵심 요소로 활용한 예술작품입니다. 일반적인 전시 도록이나 작품집과는 제작 목적과 작품으로서의 지위가 다릅니다.",
     "example": "작가는 접지 구조와 페이지 배열을 활용해 아티스트북을 제작했다.",
     "related": [
-      "Bookwork",
-      "Livre d’artiste"
+      "Artist’s Bookwork"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -2999,10 +2950,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "어두운 공간이나 상자에 작은 구멍 또는 렌즈를 두어 외부 풍경의 빛이 반대편 면에 상을 맺게 하는 광학 장치입니다. 사진술의 역사와 원근법 연구, 이미지 형성 원리를 설명할 때 중요합니다.",
     "example": "작가는 카메라 옵스큐라의 원리를 이용해 실내에 외부 풍경을 투사했다.",
-    "related": [
-      "Pinhole photography",
-      "Photography"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3054,7 +3002,7 @@ window.ART_TERMS = [
     "definition": "색상별로 분리된 이미지를 염료를 이용해 수용체에 차례로 전사하는 컬러 사진 인화 방식입니다. 크로모제닉 인화와는 이미지 형성 과정이 다릅니다.",
     "example": "작가는 염료 전사 인화 방식으로 컬러 사진을 제작했다.",
     "related": [
-      "Chromogenic Print"
+      "Chromogenic print"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3063,7 +3011,10 @@ window.ART_TERMS = [
       "Dye Transfer",
       "Dye transfer print",
       "Dye transfer",
-      "염료전사"
+      "염료전사",
+      "다이 트랜스퍼",
+      "다이 트랜스퍼 프린트",
+      "다이트랜스퍼"
     ]
   },
   {
@@ -3074,8 +3025,7 @@ window.ART_TERMS = [
     "definition": "장노출 촬영 중 움직이는 광원으로 화면에 선·면·문자 등의 흔적을 만드는 사진 기법입니다. 빛을 그리는 행위와 카메라의 노출 시간이 결합됩니다.",
     "example": "작가는 장노출 촬영으로 라이트 페인팅 이미지를 만들었다.",
     "related": [
-      "Luminogram",
-      "Long exposure"
+      "Luminogram"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3129,8 +3079,7 @@ window.ART_TERMS = [
     "definition": "어둠을 화면의 넓은 부분에 배치하고 인물이나 사물에 강한 빛을 집중시켜 극적인 대비를 만드는 회화 경향입니다. 단순한 명암 표현보다 어둠의 비중과 극적 조명 효과가 두드러집니다.",
     "example": "테네브리즘적 조명은 인물과 배경 사이의 극적인 대비를 만든다.",
     "related": [
-      "Chiaroscuro",
-      "Baroque"
+      "Chiaroscuro"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3146,9 +3095,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "대상이나 인체가 관찰자의 시선 방향으로 뻗어 있을 때 실제 비례와 달리 길이가 짧아 보이도록 표현하는 원근법적 기법입니다. 화면 안에서 깊이와 공간감을 강화합니다.",
     "example": "팔을 앞으로 뻗은 인물은 단축법으로 표현되었다.",
-    "related": [
-      "Perspective"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3199,9 +3146,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "특정한 시점이나 반사 장치에서 보았을 때에만 정상적인 형태로 인식되도록 왜곡해 구성한 이미지입니다. 관람자의 위치와 시각 경험을 작품의 조건으로 만듭니다.",
     "example": "비스듬한 시점에서 해골 이미지가 드러나는 아나모르포시스 작품이다.",
-    "related": [
-      "Perspective"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3217,9 +3162,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "실제 사물이나 공간처럼 보이도록 사실적으로 묘사해 관람자의 시각을 속이는 회화 기법입니다. 평면을 입체 또는 실제 공간처럼 인식하게 만드는 착시 효과가 핵심입니다.",
     "example": "벽면의 가짜 창문은 트롱프뢰유 기법으로 제작되었다.",
-    "related": [
-      "Illusionism"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3237,7 +3180,7 @@ window.ART_TERMS = [
     "definition": "자연환경이나 생태계, 인간과 환경의 관계를 주제 또는 작업 조건으로 다루는 미술 실천입니다. 자연 속 개입뿐 아니라 생태 위기와 환경 문제를 다루는 다양한 형식을 포함합니다.",
     "example": "작품은 하천 생태계의 변화를 기록하는 환경미술 프로젝트다.",
     "related": [
-      "Land Art",
+      "Land art",
       "Eco Art"
     ],
     "antonyms": [],
@@ -3274,7 +3217,7 @@ window.ART_TERMS = [
     "definition": "관람자나 참여자가 작품의 제작·진행·의사결정에 직접 관여하도록 구성한 예술 실천입니다. 참여의 방식과 권한, 참여자와 작가 사이의 관계가 작품의 핵심 요소가 됩니다.",
     "example": "관람객이 재료를 추가하면서 작품을 완성하는 참여미술이다.",
     "related": [
-      "Relational Aesthetics"
+      "Relational aesthetics"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3328,7 +3271,7 @@ window.ART_TERMS = [
     "definition": "작가의 신체를 재료·매체·주제로 삼는 예술 실천입니다. 신체의 한계, 정체성, 젠더, 권력 및 사회적 규범 등을 다루며 퍼포먼스와 사진·영상으로 나타날 수 있습니다.",
     "example": "작가는 신체의 움직임과 흔적을 통해 신체미술을 전개했다.",
     "related": [
-      "Performance Art"
+      "Performance art"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3346,7 +3289,7 @@ window.ART_TERMS = [
     "definition": "두 개 이상의 영상 채널을 함께 구성하여 하나의 작품으로 제시하는 방식입니다. 화면의 배열, 동기화 및 재생 장치가 작품 경험에 영향을 미칩니다.",
     "example": "작품은 세 개의 화면에 서로 다른 영상을 재생하는 다채널 비디오로 구성된다.",
     "related": [
-      "Single-channel Video"
+      "Single-channel video"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3384,7 +3327,7 @@ window.ART_TERMS = [
     "definition": "명시적인 규칙이나 절차인 알고리즘을 작품의 생성·변형·배열 과정에 활용하는 예술입니다. 생성예술과 겹치지만 알고리즘적 절차 자체를 강조할 때 사용됩니다.",
     "example": "작가는 알고리즘에 따라 선과 색의 배열이 변하는 작품을 제작했다.",
     "related": [
-      "Generative Art"
+      "Generative art"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -3528,9 +3471,7 @@ window.ART_TERMS = [
     "category": "매체",
     "definition": "컴퓨터 그래픽 기술로 생성하거나 합성한 이미지입니다. 정지 이미지와 영상 모두를 포함하며, 실제 촬영 이미지와 결합될 수도 있습니다.",
     "example": "작품에는 컴퓨터 생성 이미지와 실사 영상이 함께 사용되었다.",
-    "related": [
-      "3D Rendering"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3546,9 +3487,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "디지털 3차원 모델을 바탕으로 재료를 층층이 쌓거나 경화해 입체물을 제작하는 적층 제조 방식입니다. 출력 재료와 방식에 따라 표면 질감·강도·정밀도가 달라집니다.",
     "example": "디지털 모델을 바탕으로 3D 프린팅한 조형물이다.",
-    "related": [
-      "Additive Manufacturing"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3564,9 +3503,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "컴퓨터 수치 제어 장비로 절삭 공구를 움직여 재료를 깎아 형상을 만드는 가공 방식입니다. 목재·금속·플라스틱 등 다양한 재료의 정밀 가공에 활용됩니다.",
     "example": "목재 블록을 CNC 밀링으로 가공해 조각의 기본 형태를 만들었다.",
-    "related": [
-      "Subtractive Manufacturing"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3673,9 +3610,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "대형 조각·건축·설치작품 등을 제작하기 전에 형태와 비례, 공간 배치를 검토하기 위해 만든 축소 모형입니다. 최종 작품과 재료·크기가 다를 수 있습니다.",
     "example": "작가는 대형 공공조각의 마케트를 먼저 제작했다.",
-    "related": [
-      "Model"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -3782,9 +3717,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "20세기 초 이탈리아를 중심으로 전개된 아방가르드 운동으로, 속도·기계·도시·운동과 현대적 에너지를 찬미했습니다. 회화와 조각에서 움직임과 시간의 연속성을 표현하려 했습니다.",
     "example": "분절된 형태와 반복되는 선이 미래주의의 역동성을 드러낸다.",
-    "related": [
-      "Vorticism"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4012,9 +3945,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "미술관·공공기관 등 조직이 수집·관리하는 작품과 관련 자료를 가리키는 말입니다. 소장품은 수집 목적과 법적 소유 관계, 등록·관리 체계에 따라 구분해 기술할 필요가 있습니다.",
     "example": "작품은 기관 소장품으로 등록되어 보존·연구·전시의 대상이 된다.",
-    "related": [
-      "Collection"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4048,9 +3979,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "기관이 소장품을 식별하고 관리하기 위해 부여하는 고유 식별 번호입니다. 작품명이나 작가명이 변경되더라도 소장품 기록을 안정적으로 연결하는 기준이 됩니다.",
     "example": "등록번호를 기준으로 작품의 수장 위치와 관리 이력을 조회했다.",
-    "related": [
-      "Inventory Number"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4123,7 +4052,7 @@ window.ART_TERMS = [
     "definition": "책의 물리적 형식과 읽기·넘기기·접기·배열하기 등의 행위를 작품의 구조로 활용하는 작업을 가리킵니다. 아티스트북과 겹치는 범주지만 책이라는 형식의 개념적·조형적 사용을 강조할 수 있습니다.",
     "example": "페이지를 펼치고 접는 행위가 작품의 일부가 되는 북워크다.",
     "related": [
-      "Artist’s Book"
+      "Artist’s Book / Bookwork"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -4175,7 +4104,7 @@ window.ART_TERMS = [
     "definition": "과거의 행위·퍼포먼스·사건을 다시 실행하는 작업 또는 실천입니다. 원본의 반복인지 새로운 해석인지, 실행 주체와 조건이 어떻게 달라졌는지가 중요합니다.",
     "example": "작가는 역사적 퍼포먼스를 현재의 조건에서 재연했다.",
     "related": [
-      "Performance Art"
+      "Performance art"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -4265,7 +4194,7 @@ window.ART_TERMS = [
     "definition": "소리와 청취 경험을 주요 매체·재료·주제로 삼는 예술 실천입니다. 녹음된 음향, 현장 소리, 음향 장치, 공간의 울림과 관람자의 청취 행위 등을 포함합니다.",
     "example": "공간의 잔향과 현장음을 활용한 사운드 아트 작품이다.",
     "related": [
-      "Sound Installation"
+      "Sound installation"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -4513,9 +4442,7 @@ window.ART_TERMS = [
     "category": "재료",
     "definition": "실이나 섬유를 직조·편직·부직포 등의 방식으로 구성한 재료입니다. 미술 작품에서는 지지체·조형 재료·설치 요소로 사용되며 섬유의 종류와 조직을 확인해 표기할 수 있습니다.",
     "example": "면직물 위에 안료를 적용해 작품을 제작했다.",
-    "related": [
-      "Fiber"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4566,9 +4493,7 @@ window.ART_TERMS = [
     "category": "재료",
     "definition": "폴리에스터 필름의 상표명으로 널리 사용되는 명칭입니다. 투명도와 치수 안정성이 높아 드로잉·인쇄·설치 작업의 지지체나 보호 필름으로 활용됩니다.",
     "example": "투명 마일러 필름 위에 드로잉을 제작했다.",
-    "related": [
-      "PET Film"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4602,9 +4527,7 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "카본지를 사이에 두고 필기하거나 압력을 가해 원본의 글자와 선을 다른 종이에 전사하는 복사 방식입니다.",
     "example": "카본 복사 방식으로 도면의 선을 다른 종이에 옮겼다.",
-    "related": [
-      "Transfer"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -4621,7 +4544,7 @@ window.ART_TERMS = [
     "definition": "작품이나 인쇄물을 보드·패널 등 지지체에 부착하거나 고정하는 작업입니다. 접착제·테이프·기계적 고정 등 방법에 따라 가역성과 보존상 위험이 다릅니다.",
     "example": "인화지를 알루미늄 복합 패널에 마운팅했다.",
     "related": [
-      "Dry Mounting"
+      "Dry mounting"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -4708,8 +4631,7 @@ window.ART_TERMS = [
     "definition": "색채를 작은 점이나 분리된 붓질로 배치해 시각적 혼합 효과를 얻으려 한 신인상주의 회화 기법 및 경향입니다. 단순히 점으로 그린 모든 작품을 가리키는 말은 아닙니다.",
     "example": "보색의 작은 점들을 병치한 점묘주의 회화다.",
     "related": [
-      "Stippling",
-      "Neo-Impressionism"
+      "Stippling"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -4760,7 +4682,7 @@ window.ART_TERMS = [
     "definition": "회화 표면의 바니시나 물감층 등에 시간이 흐르며 형성된 미세한 균열망을 뜻합니다. 균열의 형태와 층위, 발생 원인은 재료와 환경에 따라 달라지므로 상태조사에서 구체적으로 기록해야 합니다.",
     "example": "표면에 형성된 크라클뤼르의 양상과 들뜸 여부를 조사했다.",
     "related": [
-      "Condition Report"
+      "Condition report"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -5009,7 +4931,7 @@ window.ART_TERMS = [
     "definition": "소장품을 일정 기간 다른 기관이나 주체에 빌려주거나 빌려오는 행위입니다. 대여 계약에는 기간·운송·보험·상태조사·전시 환경 및 책임 범위를 명시해야 합니다.",
     "example": "작품은 대여 계약과 상태조사를 거쳐 외부 기관에 출품되었다.",
     "related": [
-      "Condition Report"
+      "Condition report"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -5044,9 +4966,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "특정 작가의 작품을 가능한 한 포괄적으로 수록하고 기술·분류한 학술적 작품 목록입니다. 작품의 진위·제작연도·재료·소장 이력 연구에 중요한 참고 자료가 됩니다.",
     "example": "작가의 회화 작품은 카탈로그 레조네에 수록되어 있다.",
-    "related": [
-      "Catalogue"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5114,9 +5034,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "작품의 색채·선·형태·구도·공간·재료·표면 등 시각적 요소와 그 조직 방식을 분석하는 방법입니다.",
     "example": "형식 분석을 통해 화면의 비대칭적 구도와 색채 관계를 살폈다.",
-    "related": [
-      "Visual Analysis"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5132,9 +5050,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "이미지와 시각적 실천이 사회·정치·경제·기술 환경 속에서 생산되고 유통되며 소비되는 방식을 연구하는 분야입니다.",
     "example": "작품은 광고 이미지와 소비사회의 시각문화를 비판적으로 다룬다.",
-    "related": [
-      "Visual Studies"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5150,9 +5066,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "대상이나 현상을 미적 감상의 대상으로 구성하거나 미적 가치와 형식으로 전환하는 과정입니다. 사회적 문제의 미학화는 비판적 쟁점이 될 수 있습니다.",
     "example": "재난의 이미지를 아름답게 재현하는 방식은 미학화의 문제를 제기한다.",
-    "related": [
-      "Aesthetics"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5240,9 +5154,7 @@ window.ART_TERMS = [
     "category": "미술사",
     "definition": "감정의 명명이나 개인적 심리 상태에 한정되지 않고 신체와 환경 사이에서 발생하는 강도·감응·변화의 힘을 설명하는 개념입니다.",
     "example": "작품의 색채와 음향은 관람자의 신체적 정동을 유발한다.",
-    "related": [
-      "Emotion"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5349,7 +5261,7 @@ window.ART_TERMS = [
     "definition": "미술관·시장·교육기관·비평·전시 체계 등 예술의 생산과 유통, 평가와 보존을 조직하는 구조와 관행을 가리킵니다.",
     "example": "작품은 예술 제도가 작가의 지위와 작품의 가치를 형성하는 방식을 다룬다.",
     "related": [
-      "Institutional Critique"
+      "Institutional critique"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -5490,9 +5402,7 @@ window.ART_TERMS = [
     "category": "조형",
     "definition": "전시나 프로젝트에 포함된 작품 목록과 기본 정보를 정리한 문서입니다. 작품명·작가·연도·재료·규격·소장처·대여 정보 등이 포함될 수 있습니다.",
     "example": "전시 체크리스트를 기준으로 작품 반입과 설치를 확인했다.",
-    "related": [
-      "Catalogue"
-    ],
+    "related": [],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
@@ -5562,7 +5472,7 @@ window.ART_TERMS = [
     "definition": "설치 공간이나 배치 방식에 따라 작품의 전체 크기가 달라질 수 있음을 나타내는 규격 표기입니다. 개별 구성 요소의 크기와 설치 조건을 함께 기록하는 것이 바람직합니다.",
     "example": "설치작품의 규격은 가변 크기로 표기하고 설치 도면을 첨부했다.",
     "related": [
-      "Installation Art"
+      "Installation art"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
@@ -5589,5 +5499,170 @@ window.ART_TERMS = [
       "하이브리드 매체",
       "Hybrid Media"
     ]
+  },
+  {
+    "id": 395,
+    "term": "Geometric Abstraction",
+    "ko": "기하학적 추상",
+    "category": "미술사",
+    "definition": "원·사각형·삼각형 등 기하학적 형태와 질서 있는 구성을 중심으로 전개되는 추상미술입니다.",
+    "example": "기하학적 추상 작품은 반복되는 사각형과 선으로 구성되었다.",
+    "related": [
+      "Hard-edge Painting",
+      "Constructivism"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 396,
+    "term": "Social Practice",
+    "ko": "사회참여미술",
+    "category": "미술사",
+    "definition": "사회적 관계와 공동의 활동, 참여 과정을 작품의 주요 매체로 삼는 미술 실천입니다. 결과물보다 협업과 사회적 과정이 강조되기도 합니다.",
+    "example": "작가는 지역 주민과 장기간 협업하는 사회참여미술 프로젝트를 진행했다.",
+    "related": [
+      "Relational aesthetics",
+      "Public Art"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 397,
+    "term": "Video Art",
+    "ko": "비디오 아트",
+    "category": "매체",
+    "definition": "비디오 기술을 주요 매체로 활용하는 현대미술의 한 분야입니다. 단일 채널 영상부터 폐쇄회로 영상, 영상 설치까지 다양한 형식을 포함합니다.",
+    "example": "비디오 아트 작품은 모니터에 반복 재생되는 영상으로 제시되었다.",
+    "related": [
+      "Moving Image",
+      "Video Installation"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 398,
+    "term": "Multi-channel Video",
+    "ko": "다채널 비디오",
+    "category": "매체",
+    "definition": "두 개 이상의 영상 채널을 동시에 또는 상호 연관된 방식으로 제시하는 형식입니다. 화면 간의 관계와 동시성이 작품의 구조를 이룹니다.",
+    "example": "다채널 비디오 작품은 서로 다른 장면을 세 개의 스크린에 투사한다.",
+    "related": [
+      "Video Installation",
+      "Moving Image"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 399,
+    "term": "Digital Projection",
+    "ko": "디지털 프로젝션",
+    "category": "매체",
+    "definition": "디지털 영상 신호를 프로젝터로 투사해 이미지나 영상을 제시하는 방식입니다.",
+    "example": "작품은 고해상도 디지털 프로젝션으로 벽면에 제시되었다.",
+    "related": [
+      "Projection mapping",
+      "Video Installation"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 400,
+    "term": "Eco Art",
+    "ko": "생태미술",
+    "category": "미술사",
+    "definition": "생태계와 환경 문제를 다루며 지속가능성, 생물다양성, 인간과 비인간의 관계 등을 탐구하는 미술 실천입니다.",
+    "example": "작가는 재생 가능한 재료를 사용해 생태미술 프로젝트를 진행했다.",
+    "related": [
+      "Environmental Art",
+      "Land art"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 401,
+    "term": "Feminist Art",
+    "ko": "페미니스트 아트",
+    "category": "미술사",
+    "definition": "성별 권력관계와 여성의 재현, 제도적 배제 등을 비판적으로 다루는 미술 실천입니다.",
+    "example": "작품은 미술사에서 주변화된 여성의 노동과 경험을 드러낸다.",
+    "related": [
+      "Institutional critique"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 402,
+    "term": "Pastiche",
+    "ko": "패스티시",
+    "category": "기법",
+    "definition": "기존 작가나 양식의 특징을 모방하거나 혼합해 새로운 작품을 구성하는 방식입니다. 풍자적 비판을 반드시 전제하지는 않습니다.",
+    "example": "작품은 여러 미술사적 양식을 혼합한 패스티시로 구성되었다.",
+    "related": [
+      "Appropriation",
+      "Parody"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 403,
+    "term": "Parody",
+    "ko": "패러디",
+    "category": "기법",
+    "definition": "기존 작품·양식·이미지의 특징을 모방하거나 변형해 비판적·풍자적 의미를 만드는 방식입니다.",
+    "example": "작가는 유명한 회화의 구도를 패러디해 대중문화를 비판했다.",
+    "related": [
+      "Appropriation",
+      "Pastiche"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 404,
+    "term": "Stencil Printing",
+    "ko": "공판화",
+    "category": "기법",
+    "definition": "구멍이나 열린 부분을 통해 잉크를 통과시켜 인쇄하는 방식입니다. 실크스크린과 스텐실 기법이 포함됩니다.",
+    "example": "작가는 종이 스텐실을 이용해 반복적인 이미지를 찍었다.",
+    "related": [
+      "Screenprint"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 405,
+    "term": "Artist Proof",
+    "ko": "작가 인쇄본",
+    "category": "에디션",
+    "definition": "판화 에디션 가운데 작가가 보관하거나 별도로 지정하는 인쇄본입니다. 일반적으로 AP로 표기하며, 통상 에디션 수량과 구분해 관리합니다.",
+    "example": "작품 하단에는 3/20 대신 AP가 기재되어 있다.",
+    "related": [
+      "Edition",
+      "Hors Commerce"
+    ],
+    "antonyms": [],
+    "aliases": []
+  },
+  {
+    "id": 406,
+    "term": "Chine-collé",
+    "ko": "신 콜레",
+    "category": "기법",
+    "definition": "얇은 종이를 판화 인쇄 과정에서 다른 종이에 함께 붙여 인쇄하는 기법입니다. 얇은 종이의 질감과 색을 인쇄 이미지에 결합할 수 있습니다.",
+    "example": "작가는 얇은 일본 종이를 사용해 신 콜레 판화를 제작했다.",
+    "related": [
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": []
   }
 ];
