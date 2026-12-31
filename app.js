@@ -9,7 +9,7 @@ const setSaved=a=>localStorage.setItem(storageKey,JSON.stringify(a));
 function renderCats(){$("categories").innerHTML=cats.map(c=>`<button class="chip ${category===c?"active":""}" data-cat="${c}">${c}</button>`).join("");}
 function filtered(){
  const q=$("search").value.trim().toLowerCase(), saved=getSaved();
- return terms.filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.includes(t.id))&&(!q||[t.term,t.ko,t.definition,t.category,...t.related].join(" ").toLowerCase().includes(q)));
+ return terms.filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.includes(t.id))&&(!q||[t.term,t.ko,t.definition,t.category,...(t.aliases||[]),...t.related].join(" ").toLowerCase().includes(q)));
 }
 function renderList(){
  const list=filtered();$("count").textContent=`${list.length} TERMS`;$("listTitle").textContent=savedOnly?"즐겨찾기":category==="전체"?"전체 용어":category;

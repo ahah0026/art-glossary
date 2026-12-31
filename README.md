@@ -1,4 +1,4 @@
-# ART GLOSSARY v3.0
+# ART GLOSSARY v2.0
 미술 전문용어 사전 웹앱입니다.
 
 ## 배포

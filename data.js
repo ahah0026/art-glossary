@@ -2980,5 +2980,2652 @@ window.ART_TERMS = [
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
     "aliases": []
+  },
+  {
+    "id": 247,
+    "term": "Décollage",
+    "ko": "데콜라주",
+    "category": "기법",
+    "definition": "콜라주와 반대로, 이미 붙어 있거나 겹쳐진 포스터·종이층 등을 찢거나 벗겨내 아래층을 드러내는 작업 방식입니다. 1950년대 프랑스의 누보 레알리슴 작가들과도 관련되며, 도시의 흔적과 시간의 층위를 작품에 끌어들입니다.",
+    "example": "작가는 거리의 낡은 포스터를 여러 겹 벗겨내 데콜라주 작품을 제작했다.",
+    "related": [
+      "Collage",
+      "Nouveau Réalisme"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "데콜라주",
+      "데콜라쥬",
+      "Décollage",
+      "Decollage"
+    ]
+  },
+  {
+    "id": 248,
+    "term": "Palimpsest",
+    "ko": "팔림프세스트",
+    "category": "미술사",
+    "definition": "원래 기록을 지우거나 덮은 뒤 그 위에 다시 기록한 양피지를 뜻하며, 미술에서는 이전 흔적이 완전히 사라지지 않은 채 새로운 층위와 공존하는 상태를 비유합니다. 기억·역사·도시 공간의 중첩을 설명할 때 사용됩니다.",
+    "example": "작품은 도시의 과거와 현재가 겹쳐진 팔림프세스트처럼 구성된다.",
+    "related": [
+      "Layering",
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "팔림프세스트",
+      "Palimpsest"
+    ]
+  },
+  {
+    "id": 249,
+    "term": "Artist’s Book",
+    "ko": "아티스트북",
+    "category": "매체",
+    "definition": "작가가 책의 형식과 구조, 이미지, 텍스트, 제본 및 독서 경험을 작품의 핵심 요소로 다루어 제작한 책 형태의 예술작품입니다. 단순히 작품을 수록한 도록이나 화집과 구별됩니다.",
+    "example": "작가는 페이지의 순서와 접지 구조를 설계해 아티스트북을 제작했다.",
+    "related": [
+      "Bookwork",
+      "Livre d’artiste"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아티스트북",
+      "Artist Book",
+      "작가책"
+    ]
+  },
+  {
+    "id": 250,
+    "term": "Camera Obscura",
+    "ko": "카메라 옵스큐라",
+    "category": "기법",
+    "definition": "어두운 공간이나 상자에 작은 구멍 또는 렌즈를 두어 외부 풍경의 빛이 반대편 면에 상을 맺게 하는 광학 장치입니다. 사진술의 역사와 원근법 연구, 이미지 형성 원리를 설명할 때 중요합니다.",
+    "example": "작가는 카메라 옵스큐라의 원리를 이용해 실내에 외부 풍경을 투사했다.",
+    "related": [
+      "Pinhole photography",
+      "Photography"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "카메라 옵스큐라",
+      "Camera Obscura"
+    ]
+  },
+  {
+    "id": 251,
+    "term": "Grattage",
+    "ko": "그라타주",
+    "category": "기법",
+    "definition": "물감층을 여러 겹 바른 화면을 긁거나 긁어내 아래층의 색과 질감을 드러내는 기법입니다. 초현실주의 회화에서 우연적 표면 효과와 잠재적 형상을 생성하는 방식으로 활용되었습니다.",
+    "example": "작가는 마른 물감층을 긁어내 그라타주 효과를 만들었다.",
+    "related": [
+      "Frottage",
+      "Sgraffito"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "그라타주",
+      "Grattage"
+    ]
+  },
+  {
+    "id": 252,
+    "term": "Rayograph",
+    "ko": "레이오그래프",
+    "category": "기법",
+    "definition": "만 레이가 카메라 없이 감광지 위에 사물을 놓고 빛을 비추어 만든 사진 이미지에 붙인 명칭입니다. 일반적으로 포토그램의 한 유형으로 이해됩니다.",
+    "example": "레이오그래프는 사물과 빛이 직접 만든 사진 이미지다.",
+    "related": [
+      "Photogram"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "레이오그래프",
+      "Rayograph",
+      "레이오그램"
+    ]
+  },
+  {
+    "id": 253,
+    "term": "Dye Transfer",
+    "ko": "염료 전사 인화",
+    "category": "기법",
+    "definition": "분리된 색상별 염료 이미지를 수용체에 차례로 전사해 컬러 이미지를 만드는 사진 인화 방식입니다. 색의 안정성과 정밀한 색 재현이 특징이며, 일반적인 C-print와 구분됩니다.",
+    "example": "작가는 염료 전사 인화 방식으로 색채가 풍부한 사진을 제작했다.",
+    "related": [
+      "Chromogenic Print"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "염료전사",
+      "염료 전사 인화",
+      "Dye Transfer"
+    ]
+  },
+  {
+    "id": 254,
+    "term": "Light Painting",
+    "ko": "라이트 페인팅",
+    "category": "기법",
+    "definition": "장노출 촬영 중 움직이는 광원으로 화면에 선·면·문자 등의 흔적을 만드는 사진 기법입니다. 빛을 그리는 행위와 카메라의 노출 시간이 결합됩니다.",
+    "example": "작가는 장노출 촬영으로 라이트 페인팅 이미지를 만들었다.",
+    "related": [
+      "Luminogram",
+      "Long exposure"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "라이트 페인팅",
+      "Light Painting"
+    ]
+  },
+  {
+    "id": 255,
+    "term": "Alla Prima",
+    "ko": "알라 프리마",
+    "category": "기법",
+    "definition": "밑칠을 충분히 건조시키지 않은 상태에서 한 번의 작업 과정 또는 비교적 짧은 시간 안에 회화를 완성하는 기법입니다. 특히 유화에서 젖은 물감 위에 색을 덧입히는 방식과 관련됩니다.",
+    "example": "작가는 알라 프리마 방식으로 풍경화를 완성했다.",
+    "related": [
+      "Impasto"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "알라 프리마",
+      "Alla Prima",
+      "Wet-on-wet"
+    ]
+  },
+  {
+    "id": 256,
+    "term": "Chiaroscuro",
+    "ko": "키아로스쿠로",
+    "category": "조형",
+    "definition": "명암의 강한 대비를 통해 입체감과 극적인 공간 효과를 만드는 표현 원리입니다. 회화와 판화에서 빛과 어둠의 대비를 강조하는 방식으로 사용됩니다.",
+    "example": "강한 키아로스쿠로가 인물의 극적인 존재감을 부각한다.",
+    "related": [
+      "Tenebrism",
+      "Modeling"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "키아로스쿠로",
+      "명암법",
+      "Chiaroscuro"
+    ]
+  },
+  {
+    "id": 257,
+    "term": "Tenebrism",
+    "ko": "테네브리즘",
+    "category": "미술사",
+    "definition": "어둠을 화면의 넓은 부분에 배치하고 인물이나 사물에 강한 빛을 집중시켜 극적인 대비를 만드는 회화 경향입니다. 단순한 명암 표현보다 어둠의 비중과 극적 조명 효과가 두드러집니다.",
+    "example": "테네브리즘적 조명은 인물과 배경 사이의 극적인 대비를 만든다.",
+    "related": [
+      "Chiaroscuro",
+      "Baroque"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "테네브리즘",
+      "Tenebrism"
+    ]
+  },
+  {
+    "id": 258,
+    "term": "Foreshortening",
+    "ko": "단축법",
+    "category": "조형",
+    "definition": "대상이나 인체가 관찰자의 시선 방향으로 뻗어 있을 때 실제 비례와 달리 길이가 짧아 보이도록 표현하는 원근법적 기법입니다. 화면 안에서 깊이와 공간감을 강화합니다.",
+    "example": "팔을 앞으로 뻗은 인물은 단축법으로 표현되었다.",
+    "related": [
+      "Perspective"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "단축법",
+      "Foreshortening"
+    ]
+  },
+  {
+    "id": 259,
+    "term": "Atmospheric Perspective",
+    "ko": "공기 원근법",
+    "category": "조형",
+    "definition": "대기층의 영향으로 멀리 있는 대상일수록 윤곽이 흐려지고 색채 대비와 채도가 낮아지는 현상을 이용해 깊이를 표현하는 방법입니다.",
+    "example": "먼 산을 푸르고 흐릿하게 처리해 공기 원근법을 구현했다.",
+    "related": [
+      "Linear Perspective"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "공기원근법",
+      "대기 원근법",
+      "Atmospheric Perspective"
+    ]
+  },
+  {
+    "id": 260,
+    "term": "Linear Perspective",
+    "ko": "선 원근법",
+    "category": "조형",
+    "definition": "평행선이 하나 또는 여러 개의 소실점으로 수렴하는 방식으로 삼차원 공간을 평면에 표현하는 체계입니다. 르네상스 회화와 건축에서 체계화되었습니다.",
+    "example": "바닥 타일의 선들이 소실점으로 모이며 선 원근법을 형성한다.",
+    "related": [
+      "Atmospheric Perspective"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "선원근법",
+      "선 원근법",
+      "Linear Perspective"
+    ]
+  },
+  {
+    "id": 261,
+    "term": "Anamorphosis",
+    "ko": "아나모르포시스",
+    "category": "기법",
+    "definition": "특정한 시점이나 반사 장치에서 보았을 때에만 정상적인 형태로 인식되도록 왜곡해 구성한 이미지입니다. 관람자의 위치와 시각 경험을 작품의 조건으로 만듭니다.",
+    "example": "비스듬한 시점에서 해골 이미지가 드러나는 아나모르포시스 작품이다.",
+    "related": [
+      "Perspective"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아나모르포시스",
+      "왜상",
+      "Anamorphosis"
+    ]
+  },
+  {
+    "id": 262,
+    "term": "Trompe-l’œil",
+    "ko": "트롱프뢰유",
+    "category": "기법",
+    "definition": "실제 사물이나 공간처럼 보이도록 사실적으로 묘사해 관람자의 시각을 속이는 회화 기법입니다. 평면을 입체 또는 실제 공간처럼 인식하게 만드는 착시 효과가 핵심입니다.",
+    "example": "벽면의 가짜 창문은 트롱프뢰유 기법으로 제작되었다.",
+    "related": [
+      "Illusionism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "트롱프뢰유",
+      "눈속임 회화",
+      "Trompe-l’œil",
+      "Trompe l’oeil"
+    ]
+  },
+  {
+    "id": 263,
+    "term": "Environmental Art",
+    "ko": "환경미술",
+    "category": "매체",
+    "definition": "자연환경이나 생태계, 인간과 환경의 관계를 주제 또는 작업 조건으로 다루는 미술 실천입니다. 자연 속 개입뿐 아니라 생태 위기와 환경 문제를 다루는 다양한 형식을 포함합니다.",
+    "example": "작품은 하천 생태계의 변화를 기록하는 환경미술 프로젝트다.",
+    "related": [
+      "Land Art",
+      "Eco Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "환경미술",
+      "Environmental Art"
+    ]
+  },
+  {
+    "id": 264,
+    "term": "Public Art",
+    "ko": "공공미술",
+    "category": "매체",
+    "definition": "공공장소에서 제작·설치되거나 공중과의 관계를 중심으로 기획되는 미술입니다. 장소의 접근성, 지역사회 참여, 공공성 및 유지관리 조건 등이 중요한 쟁점이 됩니다.",
+    "example": "광장에 설치된 공공미술은 지역 주민의 참여로 완성되었다.",
+    "related": [
+      "Community Art",
+      "Site-specific Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "퍼블릭 아트",
+      "공공미술",
+      "Public Art"
+    ]
+  },
+  {
+    "id": 265,
+    "term": "Participatory Art",
+    "ko": "참여미술",
+    "category": "매체",
+    "definition": "관람자나 참여자가 작품의 제작·진행·의사결정에 직접 관여하도록 구성한 예술 실천입니다. 참여의 방식과 권한, 참여자와 작가 사이의 관계가 작품의 핵심 요소가 됩니다.",
+    "example": "관람객이 재료를 추가하면서 작품을 완성하는 참여미술이다.",
+    "related": [
+      "Relational Aesthetics"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "참여미술",
+      "Participatory Art"
+    ]
+  },
+  {
+    "id": 266,
+    "term": "Social Practice Art",
+    "ko": "사회참여미술",
+    "category": "매체",
+    "definition": "사회적 관계와 공동체, 공공 문제에 개입하는 과정 자체를 예술적 실천으로 다루는 작업입니다. 협업·조사·대화·교육·지역 활동 등 비전통적 매체와 방법을 포함할 수 있습니다.",
+    "example": "작가는 지역 주민과 협업해 사회참여미술 프로젝트를 진행했다.",
+    "related": [
+      "Community Art",
+      "Participatory Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "소셜 프랙티스",
+      "사회참여미술",
+      "Social Practice"
+    ]
+  },
+  {
+    "id": 267,
+    "term": "Community Art",
+    "ko": "공동체 미술",
+    "category": "매체",
+    "definition": "특정 공동체와의 협업이나 공동체의 경험·기억·문제를 중심으로 이루어지는 미술 실천입니다. 참여 주체와 의사결정 구조, 결과물의 소유와 지속성이 중요한 고려 사항입니다.",
+    "example": "주민 인터뷰와 공동 제작을 바탕으로 공동체 미술 프로젝트를 진행했다.",
+    "related": [
+      "Social Practice Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "커뮤니티 아트",
+      "공동체 미술",
+      "Community Art"
+    ]
+  },
+  {
+    "id": 268,
+    "term": "Body Art",
+    "ko": "신체미술",
+    "category": "매체",
+    "definition": "작가의 신체를 재료·매체·주제로 삼는 예술 실천입니다. 신체의 한계, 정체성, 젠더, 권력 및 사회적 규범 등을 다루며 퍼포먼스와 사진·영상으로 나타날 수 있습니다.",
+    "example": "작가는 신체의 움직임과 흔적을 통해 신체미술을 전개했다.",
+    "related": [
+      "Performance Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "바디 아트",
+      "신체미술",
+      "Body Art"
+    ]
+  },
+  {
+    "id": 269,
+    "term": "Multi-channel Video",
+    "ko": "다채널 비디오",
+    "category": "매체",
+    "definition": "두 개 이상의 영상 채널을 동시에 또는 연동해 재생하는 작품 형식입니다. 각 채널의 동기화, 스크린 배치, 사운드 구성과 관람자의 시선 이동이 작품 경험에 영향을 줍니다.",
+    "example": "세 개의 스크린에 동시 재생되는 다채널 비디오 작품이다.",
+    "related": [
+      "Single-channel Video"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "다채널 비디오",
+      "Multi-channel Video"
+    ]
+  },
+  {
+    "id": 270,
+    "term": "Moving Image",
+    "ko": "무빙 이미지",
+    "category": "매체",
+    "definition": "영화·비디오·디지털 영상 등 시간에 따라 변화하는 이미지 전반을 가리키는 용어입니다. 특정 기술이나 상영 형식에 한정되지 않고 영상 기반 예술을 폭넓게 설명할 때 사용됩니다.",
+    "example": "작가는 무빙 이미지와 사운드를 결합한 작업을 선보였다.",
+    "related": [
+      "Video Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "무빙이미지",
+      "무빙 이미지",
+      "Moving Image"
+    ]
+  },
+  {
+    "id": 271,
+    "term": "Algorithmic Art",
+    "ko": "알고리즘 아트",
+    "category": "매체",
+    "definition": "명시적인 규칙이나 절차인 알고리즘을 작품의 생성·변형·배열 과정에 활용하는 예술입니다. 생성예술과 겹치지만 알고리즘적 절차 자체를 강조할 때 사용됩니다.",
+    "example": "작가는 알고리즘에 따라 선과 색의 배열이 변하는 작품을 제작했다.",
+    "related": [
+      "Generative Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "알고리즘 아트",
+      "Algorithmic Art"
+    ]
+  },
+  {
+    "id": 272,
+    "term": "Net Art",
+    "ko": "넷 아트",
+    "category": "매체",
+    "definition": "인터넷과 네트워크의 기술적·사회적 조건을 매체이자 주제로 삼는 예술입니다. 웹사이트, 브라우저, 온라인 상호작용, 네트워크 데이터 등을 작품의 구성 요소로 활용합니다.",
+    "example": "작품은 웹 브라우저에서 관람자와 상호작용하는 넷 아트다.",
+    "related": [
+      "Digital Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "넷아트",
+      "넷 아트",
+      "Net Art",
+      "인터넷 아트"
+    ]
+  },
+  {
+    "id": 273,
+    "term": "Digital Art",
+    "ko": "디지털 아트",
+    "category": "매체",
+    "definition": "디지털 기술을 제작 도구·매체·유통 환경으로 활용하는 미술을 포괄하는 용어입니다. 디지털 이미지, 영상, 소프트웨어, 네트워크, 인터랙티브 작업 등을 포함할 수 있습니다.",
+    "example": "작가는 디지털 이미지와 프로그래밍을 결합해 작품을 제작했다.",
+    "related": [
+      "New Media Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디지털아트",
+      "디지털 아트",
+      "Digital Art"
+    ]
+  },
+  {
+    "id": 274,
+    "term": "New Media Art",
+    "ko": "뉴미디어 아트",
+    "category": "매체",
+    "definition": "디지털·전자·네트워크 기술 등 새로운 매체 환경을 활용하거나 그 사회문화적 영향을 탐구하는 미술입니다. 기술의 종류가 빠르게 변화하므로 특정 장비보다 매체와 관람 경험의 관계를 함께 살펴야 합니다.",
+    "example": "센서와 실시간 데이터를 활용한 뉴미디어 아트 작품이다.",
+    "related": [
+      "Digital Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "뉴미디어아트",
+      "뉴미디어 아트",
+      "New Media Art"
+    ]
+  },
+  {
+    "id": 275,
+    "term": "Interactive Art",
+    "ko": "인터랙티브 아트",
+    "category": "매체",
+    "definition": "관람자의 행동이나 입력, 주변 환경의 변화에 반응하도록 설계된 예술 형식입니다. 센서·소프트웨어·네트워크 등을 활용할 수 있으며 상호작용의 규칙과 반응 범위가 작품 경험을 결정합니다.",
+    "example": "관람객의 움직임에 따라 영상이 변화하는 인터랙티브 아트다.",
+    "related": [
+      "Participatory Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인터랙티브 아트",
+      "Interactive Art",
+      "상호작용 미술"
+    ]
+  },
+  {
+    "id": 276,
+    "term": "Virtual Reality",
+    "ko": "가상현실",
+    "category": "매체",
+    "definition": "컴퓨터가 생성한 3차원 환경을 사용자가 몰입적으로 경험하도록 하는 기술 및 환경입니다. 미술 작품에서는 헤드셋, 추적 장치, 소프트웨어와 가상공간의 설계가 작품 구성에 포함될 수 있습니다.",
+    "example": "관람객은 헤드셋을 착용하고 가상현실 작품을 경험한다.",
+    "related": [
+      "Augmented Reality"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "VR",
+      "가상현실",
+      "Virtual Reality"
+    ]
+  },
+  {
+    "id": 277,
+    "term": "Augmented Reality",
+    "ko": "증강현실",
+    "category": "매체",
+    "definition": "실제 환경에 디지털 이미지·정보 등을 겹쳐 보여주는 기술 및 경험입니다. 모바일 기기나 광학 장치를 통해 현실 공간과 가상 요소가 결합되며, 위치와 시점이 작품의 조건이 될 수 있습니다.",
+    "example": "휴대전화 화면에서 실제 조각 위로 디지털 형상이 겹쳐 보이는 증강현실 작품이다.",
+    "related": [
+      "Virtual Reality"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "AR",
+      "증강현실",
+      "Augmented Reality"
+    ]
+  },
+  {
+    "id": 278,
+    "term": "Mixed Reality",
+    "ko": "혼합현실",
+    "category": "매체",
+    "definition": "실제 환경과 디지털 객체가 상호작용하도록 결합한 환경을 가리킵니다. 증강현실보다 가상 객체의 공간적 배치와 실제 환경과의 상호작용을 강조하는 맥락에서 사용됩니다.",
+    "example": "혼합현실 환경에서 가상 조형물이 실제 공간의 벽면과 반응한다.",
+    "related": [
+      "Augmented Reality",
+      "Virtual Reality"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "MR",
+      "혼합현실",
+      "Mixed Reality"
+    ]
+  },
+  {
+    "id": 279,
+    "term": "Computer-generated Imagery",
+    "ko": "컴퓨터 생성 이미지",
+    "category": "매체",
+    "definition": "컴퓨터 그래픽 기술로 생성하거나 합성한 이미지입니다. 정지 이미지와 영상 모두를 포함하며, 실제 촬영 이미지와 결합될 수도 있습니다.",
+    "example": "작품에는 컴퓨터 생성 이미지와 실사 영상이 함께 사용되었다.",
+    "related": [
+      "3D Rendering"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "CGI",
+      "컴퓨터 생성 이미지",
+      "Computer-generated Imagery"
+    ]
+  },
+  {
+    "id": 280,
+    "term": "3D Printing",
+    "ko": "3D 프린팅",
+    "category": "기법",
+    "definition": "디지털 3차원 모델을 바탕으로 재료를 층층이 쌓거나 경화해 입체물을 제작하는 적층 제조 방식입니다. 출력 재료와 방식에 따라 표면 질감·강도·정밀도가 달라집니다.",
+    "example": "디지털 모델을 바탕으로 3D 프린팅한 조형물이다.",
+    "related": [
+      "Additive Manufacturing"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "쓰리디 프린팅",
+      "3D 프린팅",
+      "적층 제조"
+    ]
+  },
+  {
+    "id": 281,
+    "term": "CNC Milling",
+    "ko": "CNC 밀링",
+    "category": "기법",
+    "definition": "컴퓨터 수치 제어 장비로 절삭 공구를 움직여 재료를 깎아 형상을 만드는 가공 방식입니다. 목재·금속·플라스틱 등 다양한 재료의 정밀 가공에 활용됩니다.",
+    "example": "목재 블록을 CNC 밀링으로 가공해 조각의 기본 형태를 만들었다.",
+    "related": [
+      "Subtractive Manufacturing"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "CNC 밀링",
+      "수치제어 밀링",
+      "CNC Milling"
+    ]
+  },
+  {
+    "id": 282,
+    "term": "Laser Cutting",
+    "ko": "레이저 커팅",
+    "category": "기법",
+    "definition": "집중된 레이저 빔으로 재료를 절단하거나 표면에 각인하는 가공 방식입니다. 재료의 종류와 두께에 따라 절단면과 가공 결과가 달라집니다.",
+    "example": "아크릴 판을 레이저 커팅해 설치 구조물을 제작했다.",
+    "related": [
+      "CNC Milling"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "레이저 커팅",
+      "Laser Cutting"
+    ]
+  },
+  {
+    "id": 283,
+    "term": "Screenprint",
+    "ko": "실크스크린",
+    "category": "기법",
+    "definition": "망사 스크린의 열린 부분을 통해 잉크를 밀어 종이·천 등 지지체에 전사하는 판화 기법입니다. 색상별 판을 제작해 여러 차례 인쇄할 수 있습니다.",
+    "example": "실크스크린, 종이에 다색 인쇄.",
+    "related": [
+      "Lithography",
+      "Relief Printing"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "실크스크린",
+      "스크린프린트",
+      "Screenprint",
+      "Screen printing"
+    ]
+  },
+  {
+    "id": 284,
+    "term": "Planographic Printing",
+    "ko": "평판화",
+    "category": "기법",
+    "definition": "판면의 높낮이 차이가 아니라 화학적·물리적 성질의 차이를 이용해 인쇄하는 판화 방식입니다. 석판화와 오프셋 인쇄가 대표적입니다.",
+    "example": "석판화는 평판화의 대표적인 방식이다.",
+    "related": [
+      "Intaglio",
+      "Relief Printing"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "평판화",
+      "Planographic Printing"
+    ]
+  },
+  {
+    "id": 285,
+    "term": "Aluminium Composite Panel",
+    "ko": "알루미늄 복합 패널",
+    "category": "재료",
+    "definition": "알루미늄 표면재와 플라스틱 계열 심재 등을 결합한 판재입니다. 가볍고 평탄하며 강성이 있어 작품의 지지체나 마운팅 패널로 활용됩니다. 디본드는 이 계열 제품의 상표명 중 하나입니다.",
+    "example": "인쇄물을 알루미늄 복합 패널에 부착했다.",
+    "related": [
+      "Dibond"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "알루미늄 복합판",
+      "알루미늄 복합 패널",
+      "ACP"
+    ]
+  },
+  {
+    "id": 286,
+    "term": "Acrylic Resin",
+    "ko": "아크릴 수지",
+    "category": "재료",
+    "definition": "아크릴산 또는 메타크릴산 계열 단량체를 중합해 얻는 합성수지입니다. 미술에서는 아크릴 물감의 바인더, 투명 판재, 캐스팅 및 코팅 재료 등으로 사용되며 형태에 따라 구분해야 합니다.",
+    "example": "투명 아크릴 수지로 오브제를 주형 제작했다.",
+    "related": [
+      "Acrylic Paint",
+      "Resin"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아크릴 수지",
+      "Acrylic Resin"
+    ]
+  },
+  {
+    "id": 287,
+    "term": "Maquette",
+    "ko": "마케트",
+    "category": "조형",
+    "definition": "대형 조각·건축·설치작품 등을 제작하기 전에 형태와 비례, 공간 배치를 검토하기 위해 만든 축소 모형입니다. 최종 작품과 재료·크기가 다를 수 있습니다.",
+    "example": "작가는 대형 공공조각의 마케트를 먼저 제작했다.",
+    "related": [
+      "Model"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "마케트",
+      "모형",
+      "Maquette"
+    ]
+  },
+  {
+    "id": 288,
+    "term": "Post-Minimalism",
+    "ko": "포스트미니멀리즘",
+    "category": "미술사",
+    "definition": "미니멀리즘의 단순성과 반복을 출발점으로 삼으면서도 유연한 재료, 과정, 신체성, 우연성과 중력의 작용 등을 강조한 1960년대 후반 이후의 경향입니다.",
+    "example": "유연한 펠트의 처짐과 중력을 활용한 작업은 포스트미니멀리즘과 연결된다.",
+    "related": [
+      "Minimalism",
+      "Process Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "포스트미니멀리즘",
+      "Post-Minimalism"
+    ]
+  },
+  {
+    "id": 289,
+    "term": "Process Art",
+    "ko": "과정미술",
+    "category": "미술사",
+    "definition": "완성된 결과물보다 재료의 변화와 제작 과정, 우연적 사건을 작품의 핵심으로 강조하는 미술 경향입니다.",
+    "example": "재료가 녹고 굳는 과정을 드러내는 작업은 과정미술의 성격을 보인다.",
+    "related": [
+      "Post-Minimalism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "프로세스 아트",
+      "과정미술",
+      "Process Art"
+    ]
+  },
+  {
+    "id": 290,
+    "term": "Nouveau Réalisme",
+    "ko": "누보 레알리슴",
+    "category": "미술사",
+    "definition": "1960년대 프랑스에서 형성된 예술 운동으로, 도시의 기성품·폐기물·광고 이미지와 대중 소비사회의 흔적을 작품에 활용했습니다. 아상블라주와 데콜라주 등 다양한 실천과 연결됩니다.",
+    "example": "거리의 포스터를 벗겨내는 작업은 누보 레알리슴의 실천과 연결된다.",
+    "related": [
+      "Décollage",
+      "Assemblage"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "누보 레알리슴",
+      "신사실주의",
+      "Nouveau Réalisme"
+    ]
+  },
+  {
+    "id": 291,
+    "term": "Dada",
+    "ko": "다다",
+    "category": "미술사",
+    "definition": "제1차 세계대전 전후 유럽에서 전개된 반예술적·반전통적 아방가르드 운동입니다. 우연, 콜라주, 기성품, 언어유희 등을 통해 합리주의와 기존 예술 제도를 비판했습니다.",
+    "example": "다다 작가들은 우연과 기성품을 활용해 예술의 관습을 흔들었다.",
+    "related": [
+      "Surrealism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "다다이즘",
+      "다다",
+      "Dada"
+    ]
+  },
+  {
+    "id": 292,
+    "term": "Surrealism",
+    "ko": "초현실주의",
+    "category": "미술사",
+    "definition": "꿈·무의식·우연·비합리적 연상 등을 통해 현실의 논리와 다른 이미지와 세계를 탐구한 예술 운동입니다. 자동기술법과 데페이즈망 등 다양한 방법을 사용했습니다.",
+    "example": "서로 무관한 사물을 낯선 공간에 배치한 초현실주의 회화다.",
+    "related": [
+      "Dada"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "쉬르레알리슴",
+      "초현실주의",
+      "Surrealism"
+    ]
+  },
+  {
+    "id": 293,
+    "term": "Futurism",
+    "ko": "미래주의",
+    "category": "미술사",
+    "definition": "20세기 초 이탈리아를 중심으로 전개된 아방가르드 운동으로, 속도·기계·도시·운동과 현대적 에너지를 찬미했습니다. 회화와 조각에서 움직임과 시간의 연속성을 표현하려 했습니다.",
+    "example": "분절된 형태와 반복되는 선이 미래주의의 역동성을 드러낸다.",
+    "related": [
+      "Vorticism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "미래주의",
+      "Futurism"
+    ]
+  },
+  {
+    "id": 294,
+    "term": "Constructivism",
+    "ko": "구성주의",
+    "category": "미술사",
+    "definition": "혁명 이후 러시아에서 전개된 예술 경향으로, 예술을 사회적 생산과 건설의 과정에 연결하고 기하학적 구성과 산업 재료를 강조했습니다.",
+    "example": "금속과 유리의 기하학적 구조가 구성주의의 조형 원리를 보여준다.",
+    "related": [
+      "Suprematism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "구성주의",
+      "Constructivism"
+    ]
+  },
+  {
+    "id": 295,
+    "term": "Suprematism",
+    "ko": "절대주의",
+    "category": "미술사",
+    "definition": "카지미르 말레비치가 주창한 추상미술 경향으로, 기하학적 기본 형태와 순수한 색채를 통해 대상 재현에서 벗어난 회화의 자율성을 추구했습니다.",
+    "example": "검은 사각형과 단순한 기하학 형태가 절대주의의 특징을 보여준다.",
+    "related": [
+      "Constructivism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "수프리머티즘",
+      "절대주의",
+      "Suprematism"
+    ]
+  },
+  {
+    "id": 296,
+    "term": "De Stijl",
+    "ko": "데 스틸",
+    "category": "미술사",
+    "definition": "1917년 네덜란드에서 시작된 예술 운동으로, 수직·수평선과 기본색, 비대칭적 균형을 통해 보편적 질서와 조형적 순수성을 추구했습니다.",
+    "example": "수직·수평선과 삼원색의 구성은 데 스틸의 조형 언어를 보여준다.",
+    "related": [
+      "Bauhaus"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "데스틸",
+      "데 스틸",
+      "De Stijl"
+    ]
+  },
+  {
+    "id": 297,
+    "term": "Bauhaus",
+    "ko": "바우하우스",
+    "category": "미술사",
+    "definition": "1919년 독일에서 설립된 예술·디자인·건축 교육기관이자 그 교육 이념과 관련된 운동입니다. 예술과 공예, 산업 생산의 통합을 추구하며 현대 디자인과 건축에 큰 영향을 주었습니다.",
+    "example": "기능과 형태의 통합을 강조한 바우하우스의 디자인 원리가 드러난다.",
+    "related": [
+      "De Stijl"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "바우하우스",
+      "Bauhaus"
+    ]
+  },
+  {
+    "id": 298,
+    "term": "Abstract Expressionism",
+    "ko": "추상표현주의",
+    "category": "미술사",
+    "definition": "제2차 세계대전 이후 미국을 중심으로 전개된 회화 경향입니다. 제스처와 색면, 대형 화면 등을 통해 작가의 행위와 감각, 회화의 물질성을 강조했습니다.",
+    "example": "큰 화면의 제스처적 붓질은 추상표현주의 회화의 특징을 보여준다.",
+    "related": [
+      "Action Painting",
+      "Color Field Painting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "추상표현주의",
+      "Abstract Expressionism"
+    ]
+  },
+  {
+    "id": 299,
+    "term": "Color Field Painting",
+    "ko": "색면회화",
+    "category": "미술사",
+    "definition": "넓고 평평한 색면을 중심으로 화면을 구성해 색채 자체의 감각적·정서적 효과를 탐구한 회화 경향입니다. 추상표현주의의 한 흐름으로 논의되기도 합니다.",
+    "example": "넓게 펼쳐진 단일 색면이 색면회화의 특징을 보여준다.",
+    "related": [
+      "Abstract Expressionism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "컬러필드 페인팅",
+      "색면회화",
+      "Color Field Painting"
+    ]
+  },
+  {
+    "id": 300,
+    "term": "Op Art",
+    "ko": "옵 아트",
+    "category": "미술사",
+    "definition": "기하학적 패턴과 색채 대비 등을 이용해 시각적 진동·움직임·깊이의 착시를 유도하는 미술 경향입니다.",
+    "example": "반복되는 흑백 패턴이 망막적 움직임을 유발하는 옵 아트 작품이다.",
+    "related": [
+      "Kinetic Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "옵아트",
+      "옵 아트",
+      "Op Art",
+      "Optical Art"
+    ]
+  },
+  {
+    "id": 301,
+    "term": "Pop Art",
+    "ko": "팝 아트",
+    "category": "미술사",
+    "definition": "대중매체·광고·만화·소비상품 등 대중문화의 이미지와 기호를 예술의 소재와 형식으로 활용한 미술 경향입니다. 대량생산과 소비사회의 시각문화를 비판하거나 재맥락화합니다.",
+    "example": "광고 이미지를 반복해 소비사회의 시각문화를 드러낸 팝 아트 작품이다.",
+    "related": [
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "팝아트",
+      "팝 아트",
+      "Pop Art"
+    ]
+  },
+  {
+    "id": 302,
+    "term": "Photorealism",
+    "ko": "극사실주의",
+    "category": "미술사",
+    "definition": "사진 이미지를 정밀하게 재현하거나 사진의 시각적 특성을 회화·조각으로 옮기는 미술 경향입니다. 단순한 사실적 묘사보다 사진 매체와 현실 재현의 관계를 다루기도 합니다.",
+    "example": "사진처럼 정밀한 표면 묘사가 극사실주의 회화의 특징을 보여준다.",
+    "related": [
+      "Hyperrealism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "포토리얼리즘",
+      "극사실주의",
+      "Photorealism"
+    ]
+  },
+  {
+    "id": 303,
+    "term": "Hyperrealism",
+    "ko": "하이퍼리얼리즘",
+    "category": "미술사",
+    "definition": "현실을 사진보다 더 선명하거나 세밀하게 보이도록 재구성하는 극사실적 미술 경향입니다. 회화와 조각에서 재현의 정확성뿐 아니라 현실감과 인공성의 관계를 탐구합니다.",
+    "example": "피부와 의복의 세부를 과장할 정도로 정밀하게 묘사한 하이퍼리얼리즘 조각이다.",
+    "related": [
+      "Photorealism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "하이퍼리얼리즘",
+      "Hyperrealism"
+    ]
+  },
+  {
+    "id": 304,
+    "term": "Transavantgarde",
+    "ko": "트랜스아방가르드",
+    "category": "미술사",
+    "definition": "1970년대 말 이후 이탈리아에서 등장한 회화 경향으로, 개념미술과 미니멀리즘 이후 회화적 표현과 역사적 양식의 자유로운 재사용을 강조했습니다.",
+    "example": "역사적 회화 양식을 자유롭게 재해석한 작품은 트랜스아방가르드와 연결된다.",
+    "related": [
+      "Neo-Expressionism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "트랜스아방가르드",
+      "Transavantgarde"
+    ]
+  },
+  {
+    "id": 305,
+    "term": "Neo-Expressionism",
+    "ko": "신표현주의",
+    "category": "미술사",
+    "definition": "1970년대 말부터 1980년대에 두드러진 회화 경향으로, 강렬한 색채와 거친 붓질, 구상적 이미지 및 역사·신화적 주제를 활용해 회화의 표현성을 강조했습니다.",
+    "example": "거친 붓질과 강렬한 색채가 신표현주의적 특징을 드러낸다.",
+    "related": [
+      "Transavantgarde"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "네오익스프레셔니즘",
+      "신표현주의",
+      "Neo-Expressionism"
+    ]
+  },
+  {
+    "id": 306,
+    "term": "Institutional Collection",
+    "ko": "기관 소장품",
+    "category": "조형",
+    "definition": "미술관·공공기관 등 조직이 수집·관리하는 작품과 관련 자료를 가리키는 말입니다. 소장품은 수집 목적과 법적 소유 관계, 등록·관리 체계에 따라 구분해 기술할 필요가 있습니다.",
+    "example": "작품은 기관 소장품으로 등록되어 보존·연구·전시의 대상이 된다.",
+    "related": [
+      "Collection"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "기관소장품",
+      "기관 소장품",
+      "Institutional Collection"
+    ]
+  },
+  {
+    "id": 307,
+    "term": "Preventive Conservation",
+    "ko": "예방보존",
+    "category": "조형",
+    "definition": "작품에 직접 개입하기보다 환경 관리, 취급·운송·전시 방식 등을 조절해 손상 위험을 줄이는 보존 활동입니다. 온습도·조도·오염물질·해충·재난 관리 등이 포함됩니다.",
+    "example": "수장고의 온습도와 조도를 관리하는 것은 예방보존의 기본이다.",
+    "related": [
+      "Conservation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "예방적 보존",
+      "예방보존",
+      "Preventive Conservation"
+    ]
+  },
+  {
+    "id": 308,
+    "term": "Accession Number",
+    "ko": "등록번호",
+    "category": "조형",
+    "definition": "기관이 소장품을 식별하고 관리하기 위해 부여하는 고유 식별 번호입니다. 작품명이나 작가명이 변경되더라도 소장품 기록을 안정적으로 연결하는 기준이 됩니다.",
+    "example": "등록번호를 기준으로 작품의 수장 위치와 관리 이력을 조회했다.",
+    "related": [
+      "Inventory Number"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "어세션 넘버",
+      "등록번호",
+      "Accession Number"
+    ]
+  },
+  {
+    "id": 309,
+    "term": "Artist’s Proof",
+    "ko": "작가 보관용",
+    "category": "에디션",
+    "definition": "판화나 사진 등 에디션 작품에서 작가가 보관하는 별도의 인쇄본 또는 출력본을 뜻합니다. 일반 에디션과 구분해 AP 등으로 표기하며, 수량과 관리 방식은 작품별로 확인해야 합니다.",
+    "example": "작품은 AP 2/3으로 표기된 작가 보관용이다.",
+    "related": [
+      "Edition"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "AP",
+      "작가 보관용",
+      "Artist’s Proof"
+    ]
+  },
+  {
+    "id": 310,
+    "term": "Unique Work",
+    "ko": "유일작",
+    "category": "에디션",
+    "definition": "동일한 작품의 에디션으로 복수 제작되지 않은 단일 작품을 가리키는 표현입니다. 작품의 유일성은 작가의 제작·발행 조건과 자료를 통해 확인해야 합니다.",
+    "example": "작품은 에디션이 없는 유일작으로 제작되었다.",
+    "related": [
+      "Edition"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "유니크 워크",
+      "유일작",
+      "Unique Work"
+    ]
+  },
+  {
+    "id": 311,
+    "term": "Multiple",
+    "ko": "멀티플",
+    "category": "에디션",
+    "definition": "동일하거나 유사한 형태로 복수 제작되는 입체 작품 또는 오브제를 가리킵니다. 판화 에디션과 달리 조각·디자인 오브제의 반복 제작 맥락에서 사용되기도 합니다.",
+    "example": "작가는 산업적으로 제작된 멀티플 작품을 한정 수량으로 발행했다.",
+    "related": [
+      "Edition"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "멀티플",
+      "Multiple"
+    ]
+  },
+  {
+    "id": 312,
+    "term": "Artist’s Bookwork",
+    "ko": "북워크",
+    "category": "매체",
+    "definition": "책의 물리적 형식과 읽기·넘기기·접기·배열하기 등의 행위를 작품의 구조로 활용하는 작업을 가리킵니다. 아티스트북과 겹치는 범주지만 책이라는 형식의 개념적·조형적 사용을 강조할 수 있습니다.",
+    "example": "페이지를 펼치고 접는 행위가 작품의 일부가 되는 북워크다.",
+    "related": [
+      "Artist’s Book"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "북워크",
+      "Bookwork"
+    ]
+  },
+  {
+    "id": 313,
+    "term": "Ephemera",
+    "ko": "에페메라",
+    "category": "매체",
+    "definition": "전단·초대장·티켓·포스터 등 일시적 사용을 목적으로 제작된 인쇄물과 기록물을 뜻합니다. 미술에서는 전시·행위·운동의 맥락을 보여주는 자료이자 작품의 일부로 수집되기도 합니다.",
+    "example": "전시 초대장과 공연 전단은 프로젝트의 에페메라 자료로 보존되었다.",
+    "related": [
+      "Archive"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "에페메라",
+      "Ephemera"
+    ]
+  },
+  {
+    "id": 314,
+    "term": "Archive",
+    "ko": "아카이브",
+    "category": "조형",
+    "definition": "활동과 사건의 증거가 되는 문서·이미지·영상·물건 등을 체계적으로 수집·분류·보존한 기록 자료 또는 그 관리 체계입니다. 예술가 아카이브는 작품의 제작·전시·수용 맥락을 연구하는 데 활용됩니다.",
+    "example": "작가의 편지와 스케치, 전시 기록을 아카이브로 구축했다.",
+    "related": [
+      "Ephemera",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아카이브",
+      "Archive"
+    ]
+  },
+  {
+    "id": 315,
+    "term": "Re-enactment",
+    "ko": "재연",
+    "category": "매체",
+    "definition": "과거의 행위·퍼포먼스·사건을 다시 실행하는 작업 또는 실천입니다. 원본의 반복인지 새로운 해석인지, 실행 주체와 조건이 어떻게 달라졌는지가 중요합니다.",
+    "example": "작가는 역사적 퍼포먼스를 현재의 조건에서 재연했다.",
+    "related": [
+      "Performance Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "리이낵트먼트",
+      "재연",
+      "Re-enactment"
+    ]
+  },
+  {
+    "id": 316,
+    "term": "Remediation",
+    "ko": "재매개",
+    "category": "미술사",
+    "definition": "하나의 매체가 다른 매체의 형식·관습·표현 방식을 차용하거나 변형하는 과정을 설명하는 개념입니다. 회화의 사진화, 영화의 디지털화 등 매체 간 전환과 관계를 분석할 때 사용됩니다.",
+    "example": "작품은 회화 이미지를 디지털 화면으로 옮기는 재매개 과정을 드러낸다.",
+    "related": [
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "리미디에이션",
+      "재매개",
+      "Remediation"
+    ]
+  },
+  {
+    "id": 317,
+    "term": "Intermediality",
+    "ko": "상호매체성",
+    "category": "미술사",
+    "definition": "서로 다른 매체가 작품 안에서 결합하거나 서로의 표현 방식을 참조하는 관계를 가리킵니다. 단순한 매체 병치뿐 아니라 매체 간 경계와 전환을 탐구할 때 사용됩니다.",
+    "example": "영상과 조각의 상호매체성이 관람자의 공간 경험을 구성한다.",
+    "related": [
+      "Remediation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인터미디어리티",
+      "상호매체성",
+      "Intermediality"
+    ]
+  },
+  {
+    "id": 318,
+    "term": "Synesthesia",
+    "ko": "공감각",
+    "category": "조형",
+    "definition": "한 감각의 자극이 다른 감각의 경험과 연결되거나, 서로 다른 감각 요소를 함께 지각하는 현상입니다. 미술에서는 색과 소리, 형태와 촉각 등을 결합하는 표현을 설명할 때 사용됩니다.",
+    "example": "작품은 색채와 음향을 연결해 공감각적 경험을 유도한다.",
+    "related": [
+      "Multisensory Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "시네스테시아",
+      "공감각",
+      "Synesthesia"
+    ]
+  },
+  {
+    "id": 319,
+    "term": "Multisensory Art",
+    "ko": "다감각 미술",
+    "category": "매체",
+    "definition": "시각뿐 아니라 청각·촉각·후각·미각·신체 움직임 등 여러 감각을 작품 경험에 포함하는 예술 형식입니다.",
+    "example": "향과 소리, 촉각적 재료를 함께 사용하는 다감각 미술 작품이다.",
+    "related": [
+      "Synesthesia"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "멀티센서리 아트",
+      "다감각 미술",
+      "Multisensory Art"
+    ]
+  },
+  {
+    "id": 320,
+    "term": "Sound Art",
+    "ko": "사운드 아트",
+    "category": "매체",
+    "definition": "소리와 청취 경험을 주요 매체·재료·주제로 삼는 예술 실천입니다. 녹음된 음향, 현장 소리, 음향 장치, 공간의 울림과 관람자의 청취 행위 등을 포함합니다.",
+    "example": "공간의 잔향과 현장음을 활용한 사운드 아트 작품이다.",
+    "related": [
+      "Sound Installation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "사운드아트",
+      "사운드 아트",
+      "Sound Art"
+    ]
+  },
+  {
+    "id": 321,
+    "term": "Acousmatic Sound",
+    "ko": "아쿠스마틱 사운드",
+    "category": "매체",
+    "definition": "소리의 발생원이 직접 보이지 않는 상태에서 청취되는 소리를 뜻합니다. 소리와 그 원천의 시각적 연결을 끊어 청취 자체에 집중하게 하는 음향 작업에서 중요하게 다뤄집니다.",
+    "example": "보이지 않는 음원에서 재생되는 아쿠스마틱 사운드가 공간을 채운다.",
+    "related": [
+      "Sound Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아쿠스마틱",
+      "아쿠스마틱 사운드",
+      "Acousmatic Sound"
+    ]
+  },
+  {
+    "id": 322,
+    "term": "Field Recording",
+    "ko": "필드 레코딩",
+    "category": "기법",
+    "definition": "스튜디오가 아닌 특정 장소와 환경에서 실제 소리를 녹음하는 작업 방식입니다. 자연음·도시 소음·사람의 목소리 등 현장의 음향을 기록하거나 작품의 재료로 사용합니다.",
+    "example": "작가는 시장의 소리를 필드 레코딩해 사운드 작업에 활용했다.",
+    "related": [
+      "Sound Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "필드레코딩",
+      "필드 레코딩",
+      "Field Recording"
+    ]
+  },
+  {
+    "id": 323,
+    "term": "Found Footage",
+    "ko": "파운드 푸티지",
+    "category": "매체",
+    "definition": "기존에 촬영·제작된 영화나 영상 자료를 가져와 재편집하거나 새로운 맥락에서 사용하는 영상 작업 방식입니다. 원본의 출처와 재사용 방식, 저작권 및 맥락 변화가 중요한 쟁점입니다.",
+    "example": "작가는 뉴스 영상과 홈무비를 재편집한 파운드 푸티지 작품을 제작했다.",
+    "related": [
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "파운드푸티지",
+      "파운드 푸티지",
+      "Found Footage"
+    ]
+  },
+  {
+    "id": 324,
+    "term": "Photomontage",
+    "ko": "포토몽타주",
+    "category": "기법",
+    "definition": "여러 사진이나 사진 조각을 결합·편집해 하나의 새로운 이미지를 만드는 기법입니다. 사진의 현실 기록성에 개입해 새로운 공간과 의미를 구성할 수 있습니다.",
+    "example": "서로 다른 시대의 사진을 결합한 포토몽타주 작품이다.",
+    "related": [
+      "Collage"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "포토몽타주",
+      "사진몽타주",
+      "Photomontage"
+    ]
+  },
+  {
+    "id": 325,
+    "term": "Dépaysement",
+    "ko": "데페이즈망",
+    "category": "기법",
+    "definition": "사물이나 이미지를 원래의 맥락에서 분리해 낯선 장소나 관계 속에 배치함으로써 익숙한 대상에 이질감과 새로운 의미를 부여하는 초현실주의적 전략입니다.",
+    "example": "일상 사물을 낯선 공간에 배치한 데페이즈망 기법이 사용되었다.",
+    "related": [
+      "Surrealism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "데페이즈망",
+      "Dépaysement"
+    ]
+  },
+  {
+    "id": 326,
+    "term": "Automatism",
+    "ko": "자동기술법",
+    "category": "기법",
+    "definition": "의식적 통제와 합리적 판단을 최소화하고 즉흥적이고 자발적인 행위로 이미지나 텍스트를 생성하는 방법입니다. 초현실주의에서 무의식의 표현을 탐구하는 방식으로 사용되었습니다.",
+    "example": "작가는 자동기술법으로 떠오르는 선과 형태를 화면에 기록했다.",
+    "related": [
+      "Surrealism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "오토마티즘",
+      "자동기술법",
+      "Automatism"
+    ]
+  },
+  {
+    "id": 327,
+    "term": "Gestural Abstraction",
+    "ko": "제스처 추상",
+    "category": "미술사",
+    "definition": "붓질·몸짓·행위의 흔적을 화면에 드러내는 추상회화의 경향입니다. 작가의 신체적 움직임과 제작 행위가 이미지의 중요한 구성 요소가 됩니다.",
+    "example": "빠르고 역동적인 붓질이 제스처 추상의 특징을 보여준다.",
+    "related": [
+      "Action Painting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "제스처 추상",
+      "Gestural Abstraction"
+    ]
+  },
+  {
+    "id": 328,
+    "term": "Action Painting",
+    "ko": "액션 페인팅",
+    "category": "미술사",
+    "definition": "회화를 완성된 이미지보다 작가의 신체적 행위와 제작 과정의 기록으로 이해하는 추상표현주의의 한 경향입니다. 물감을 흘리거나 뿌리고 던지는 행위 등이 화면에 직접 반영됩니다.",
+    "example": "물감을 뿌리고 흘린 흔적이 액션 페인팅의 제작 행위를 드러낸다.",
+    "related": [
+      "Gestural Abstraction"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "액션페인팅",
+      "액션 페인팅",
+      "Action Painting"
+    ]
+  },
+  {
+    "id": 329,
+    "term": "Hard-edge Painting",
+    "ko": "하드에지 페인팅",
+    "category": "미술사",
+    "definition": "색면 사이의 경계를 날카롭고 명확하게 처리하고 붓질의 흔적이나 색의 번짐을 최소화한 추상회화 경향입니다.",
+    "example": "명확한 색면 경계와 평탄한 표면이 하드에지 페인팅의 특징이다.",
+    "related": [
+      "Color Field Painting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "하드에지 페인팅",
+      "Hard-edge Painting"
+    ]
+  },
+  {
+    "id": 330,
+    "term": "Shaped Canvas",
+    "ko": "셰이프드 캔버스",
+    "category": "매체",
+    "definition": "전통적인 직사각형 틀에서 벗어나 비정형·기하학적 형태로 제작된 캔버스 또는 회화입니다. 화면의 외곽 형태가 작품 구성의 일부가 됩니다.",
+    "example": "다각형 외곽을 가진 셰이프드 캔버스 작품이다.",
+    "related": [
+      "Hard-edge Painting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "셰이프드 캔버스",
+      "Shaped Canvas"
+    ]
+  },
+  {
+    "id": 331,
+    "term": "Support",
+    "ko": "지지체",
+    "category": "재료",
+    "definition": "안료나 이미지, 조형 요소를 지탱하는 바탕 재료 또는 구조를 뜻합니다. 회화의 캔버스·종이·패널뿐 아니라 사진 인화지와 설치작품의 구조체도 문맥에 따라 지지체가 될 수 있습니다.",
+    "example": "작품의 지지체는 목재 패널이며 그 위에 안료층이 형성되어 있다.",
+    "related": [
+      "Ground"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "서포트",
+      "지지체",
+      "Support"
+    ]
+  },
+  {
+    "id": 332,
+    "term": "Ground",
+    "ko": "바탕층",
+    "category": "재료",
+    "definition": "회화나 드로잉에서 지지체의 표면을 준비하기 위해 적용하는 초기 층 또는 바탕 재료입니다. 안료의 접착과 흡수, 표면 질감에 영향을 주며 프라이머와 겹쳐 사용되기도 합니다.",
+    "example": "캔버스에 바탕층을 적용한 뒤 유채로 채색했다.",
+    "related": [
+      "Gesso",
+      "Primer"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "그라운드",
+      "바탕칠",
+      "Ground"
+    ]
+  },
+  {
+    "id": 333,
+    "term": "Primer",
+    "ko": "프라이머",
+    "category": "재료",
+    "definition": "후속 재료가 잘 부착되도록 표면에 먼저 적용하는 준비용 코팅 또는 바탕 재료입니다. 회화에서는 젯소와 유사한 기능을 할 수 있으나 제품 성분과 용도는 구분해 확인해야 합니다.",
+    "example": "금속 표면에 프라이머를 도포한 뒤 채색했다.",
+    "related": [
+      "Ground",
+      "Gesso"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "프라이머",
+      "Primer"
+    ]
+  },
+  {
+    "id": 334,
+    "term": "Textile",
+    "ko": "직물",
+    "category": "재료",
+    "definition": "실이나 섬유를 직조·편직·부직포 등의 방식으로 구성한 재료입니다. 미술 작품에서는 지지체·조형 재료·설치 요소로 사용되며 섬유의 종류와 조직을 확인해 표기할 수 있습니다.",
+    "example": "면직물 위에 안료를 적용해 작품을 제작했다.",
+    "related": [
+      "Fiber"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "텍스타일",
+      "직물",
+      "Textile"
+    ]
+  },
+  {
+    "id": 335,
+    "term": "Nonwoven Fabric",
+    "ko": "부직포",
+    "category": "재료",
+    "definition": "실을 직조하거나 편직하지 않고 섬유를 물리적·화학적·열적 방식으로 결합해 만든 시트 형태의 재료입니다.",
+    "example": "부직포를 겹쳐 입체적인 표면을 구성했다.",
+    "related": [
+      "Textile"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "논우븐",
+      "부직포",
+      "Nonwoven Fabric"
+    ]
+  },
+  {
+    "id": 336,
+    "term": "Tyvek",
+    "ko": "타이벡",
+    "category": "재료",
+    "definition": "폴리에틸렌 섬유를 고밀도로 결합해 만든 부직포형 시트 소재의 상표명입니다. 종이처럼 인쇄하거나 접을 수 있으면서도 가볍고 내구성이 있어 미술·디자인 작업에 활용됩니다.",
+    "example": "타이벡 시트에 인쇄한 뒤 접어 입체 구조를 만들었다.",
+    "related": [
+      "Nonwoven Fabric"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "타이벡",
+      "Tyvek"
+    ]
+  },
+  {
+    "id": 337,
+    "term": "Mylar",
+    "ko": "마일러",
+    "category": "재료",
+    "definition": "폴리에스터 필름의 상표명으로 널리 사용되는 명칭입니다. 투명도와 치수 안정성이 높아 드로잉·인쇄·설치 작업의 지지체나 보호 필름으로 활용됩니다.",
+    "example": "투명 마일러 필름 위에 드로잉을 제작했다.",
+    "related": [
+      "PET Film"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "마일러",
+      "Mylar",
+      "폴리에스터 필름"
+    ]
+  },
+  {
+    "id": 338,
+    "term": "Tracing Paper",
+    "ko": "트레이싱지",
+    "category": "재료",
+    "definition": "반투명한 종이로, 아래에 놓인 도면이나 이미지를 비춰 보며 따라 그리거나 복사하는 데 사용됩니다. 미술 작품에서는 드로잉 지지체나 복사·전사 과정의 재료로 활용됩니다.",
+    "example": "트레이싱지에 연필과 목탄으로 드로잉했다.",
+    "related": [
+      "Paper"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "트레이싱 페이퍼",
+      "트레이싱지",
+      "Tracing Paper"
+    ]
+  },
+  {
+    "id": 339,
+    "term": "Carbon Copy",
+    "ko": "카본 복사",
+    "category": "기법",
+    "definition": "카본지를 사이에 두고 필기하거나 압력을 가해 원본의 글자와 선을 다른 종이에 전사하는 복사 방식입니다.",
+    "example": "카본 복사 방식으로 도면의 선을 다른 종이에 옮겼다.",
+    "related": [
+      "Transfer"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "카본카피",
+      "카본 복사",
+      "Carbon Copy"
+    ]
+  },
+  {
+    "id": 340,
+    "term": "Mounting",
+    "ko": "마운팅",
+    "category": "기법",
+    "definition": "작품이나 인쇄물을 보드·패널 등 지지체에 부착하거나 고정하는 작업입니다. 접착제·테이프·기계적 고정 등 방법에 따라 가역성과 보존상 위험이 다릅니다.",
+    "example": "인화지를 알루미늄 복합 패널에 마운팅했다.",
+    "related": [
+      "Dry Mounting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "마운팅",
+      "Mounting"
+    ]
+  },
+  {
+    "id": 341,
+    "term": "Turpentine",
+    "ko": "테레빈유",
+    "category": "재료",
+    "definition": "소나무 수지에서 얻는 휘발성 용제로, 전통적으로 유화 물감의 희석과 붓 세척에 사용되었습니다. 정제 정도와 제품 종류에 따라 특성과 안전성이 다릅니다.",
+    "example": "테레빈유를 사용해 유화 물감을 희석했다.",
+    "related": [
+      "Solvent"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "터펜타인",
+      "테레빈유",
+      "Turpentine"
+    ]
+  },
+  {
+    "id": 342,
+    "term": "Hatching",
+    "ko": "해칭",
+    "category": "기법",
+    "definition": "짧거나 긴 평행선을 반복해 명암과 질감을 표현하는 드로잉·판화 기법입니다. 선의 간격·방향·굵기를 조절해 톤을 형성합니다.",
+    "example": "평행선을 겹쳐 인물의 그림자를 해칭으로 표현했다.",
+    "related": [
+      "Cross-hatching"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "해칭",
+      "Hatching"
+    ]
+  },
+  {
+    "id": 343,
+    "term": "Cross-hatching",
+    "ko": "크로스해칭",
+    "category": "기법",
+    "definition": "서로 다른 방향의 선을 교차해 겹쳐 그리면서 명암과 입체감을 표현하는 기법입니다.",
+    "example": "교차하는 선의 밀도를 높여 크로스해칭으로 어두운 영역을 만들었다.",
+    "related": [
+      "Hatching"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "크로스해칭",
+      "Cross-hatching"
+    ]
+  },
+  {
+    "id": 344,
+    "term": "Stippling",
+    "ko": "스티플링",
+    "category": "기법",
+    "definition": "점의 크기와 밀도를 조절해 명암·질감·형태를 표현하는 기법입니다. 드로잉과 판화, 인쇄 이미지에서 활용됩니다.",
+    "example": "점의 밀도를 달리하는 스티플링으로 명암을 표현했다.",
+    "related": [
+      "Pointillism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "스티플링",
+      "점묘",
+      "Stippling"
+    ]
+  },
+  {
+    "id": 345,
+    "term": "Pointillism",
+    "ko": "점묘주의",
+    "category": "미술사",
+    "definition": "색채를 작은 점이나 분리된 붓질로 배치해 시각적 혼합 효과를 얻으려 한 신인상주의 회화 기법 및 경향입니다. 단순히 점으로 그린 모든 작품을 가리키는 말은 아닙니다.",
+    "example": "보색의 작은 점들을 병치한 점묘주의 회화다.",
+    "related": [
+      "Stippling",
+      "Neo-Impressionism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "점묘주의",
+      "Pointillism"
+    ]
+  },
+  {
+    "id": 346,
+    "term": "Sfumato",
+    "ko": "스푸마토",
+    "category": "기법",
+    "definition": "윤곽선을 뚜렷하게 드러내지 않고 색조와 명암을 부드럽게 겹쳐 형태가 연기처럼 자연스럽게 이어지도록 하는 회화 기법입니다.",
+    "example": "얼굴의 윤곽을 부드럽게 흐린 스푸마토 기법이 사용되었다.",
+    "related": [
+      "Chiaroscuro"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "스푸마토",
+      "Sfumato"
+    ]
+  },
+  {
+    "id": 347,
+    "term": "Pentimento",
+    "ko": "펜티멘토",
+    "category": "조형",
+    "definition": "회화 제작 과정에서 작가가 수정하거나 덮은 이전 형태가 시간이 지나면서 드러나는 현상입니다. 적외선·엑스선 조사 등을 통해 확인되기도 하며 제작 과정 연구에 중요한 단서가 됩니다.",
+    "example": "적외선 촬영에서 밑그림의 수정 흔적인 펜티멘토가 확인되었다.",
+    "related": [
+      "Underpainting"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "펜티멘토",
+      "Pentimento"
+    ]
+  },
+  {
+    "id": 348,
+    "term": "Craquelure",
+    "ko": "크라클뤼르",
+    "category": "재료",
+    "definition": "회화 표면의 바니시나 물감층 등에 시간이 흐르며 형성된 미세한 균열망을 뜻합니다. 균열의 형태와 층위, 발생 원인은 재료와 환경에 따라 달라지므로 상태조사에서 구체적으로 기록해야 합니다.",
+    "example": "표면에 형성된 크라클뤼르의 양상과 들뜸 여부를 조사했다.",
+    "related": [
+      "Condition Report"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "크라클뤼르",
+      "균열망",
+      "Craquelure"
+    ]
+  },
+  {
+    "id": 349,
+    "term": "Efflorescence",
+    "ko": "백화현상",
+    "category": "재료",
+    "definition": "벽돌·석재·콘크리트 등 다공성 재료 내부의 수용성 염류가 수분 이동을 통해 표면으로 이동해 결정화되는 현상입니다.",
+    "example": "석재 표면에 염류가 이동해 백화현상이 나타났다.",
+    "related": [
+      "Salt Crystallization"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "백화",
+      "백화현상",
+      "Efflorescence"
+    ]
+  },
+  {
+    "id": 350,
+    "term": "Salt Crystallization",
+    "ko": "염 결정화",
+    "category": "재료",
+    "definition": "재료 내부나 표면에서 염류가 결정으로 성장하는 현상입니다. 결정 성장 과정에서 압력이 발생해 다공성 재료의 박리·분말화·균열을 유발할 수 있습니다.",
+    "example": "수분 증발로 염 결정화가 진행되어 표면 박리가 발생했다.",
+    "related": [
+      "Efflorescence"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "염결정화",
+      "염 결정화",
+      "Salt Crystallization"
+    ]
+  },
+  {
+    "id": 351,
+    "term": "Aging",
+    "ko": "에이징",
+    "category": "재료",
+    "definition": "시간의 경과에 따라 재료의 색·물성·구조가 변화하는 현상입니다. 자연적 노화와 인위적으로 오래된 듯한 효과를 내는 처리 모두에 사용되므로 문맥을 명확히 해야 합니다.",
+    "example": "작품의 종이 지지체에서 자연적인 에이징에 따른 황변이 관찰된다.",
+    "related": [
+      "Patina"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "에이징",
+      "노화",
+      "Aging"
+    ]
+  },
+  {
+    "id": 352,
+    "term": "Time-based Media",
+    "ko": "시간기반매체",
+    "category": "매체",
+    "definition": "영상·음향·소프트웨어 등 시간의 흐름에 따라 재생되거나 작동하는 매체를 가리킵니다. 작품의 재생 시간, 소프트웨어·하드웨어 의존성, 설치 및 보존 전략이 중요합니다.",
+    "example": "작품은 재생 시간과 소프트웨어 환경을 고려해야 하는 시간기반매체다.",
+    "related": [
+      "Moving Image"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "타임베이스드 미디어",
+      "시간기반매체",
+      "Time-based Media"
+    ]
+  },
+  {
+    "id": 353,
+    "term": "Digital Preservation",
+    "ko": "디지털 보존",
+    "category": "조형",
+    "definition": "디지털 파일과 소프트웨어 기반 작품의 장기적 접근 가능성과 진본성을 유지하기 위한 관리 활동입니다. 파일 무결성 검사, 복제, 포맷 이전, 에뮬레이션 및 기술 환경 기록 등이 포함됩니다.",
+    "example": "디지털 보존을 위해 원본 파일과 재생 환경 정보를 함께 관리한다.",
+    "related": [
+      "Time-based Media"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디지털 프리저베이션",
+      "디지털 보존",
+      "Digital Preservation"
+    ]
+  },
+  {
+    "id": 354,
+    "term": "Emulation",
+    "ko": "에뮬레이션",
+    "category": "기법",
+    "definition": "현재의 컴퓨터 환경에서 과거의 하드웨어·운영체제·소프트웨어 작동 방식을 모방해 오래된 디지털 작품을 실행하는 방법입니다.",
+    "example": "에뮬레이션을 통해 구형 운영체제에서 제작된 작품을 재현했다.",
+    "related": [
+      "Migration"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "에뮬레이션",
+      "Emulation"
+    ]
+  },
+  {
+    "id": 355,
+    "term": "Migration",
+    "ko": "마이그레이션",
+    "category": "기법",
+    "definition": "디지털 파일이나 데이터를 새로운 포맷·시스템으로 이전해 지속적인 접근과 사용이 가능하도록 하는 보존 전략입니다. 이전 과정에서 원본의 특성이 달라질 수 있어 변경 사항을 기록해야 합니다.",
+    "example": "영상 파일을 새로운 포맷으로 마이그레이션하고 변환 이력을 기록했다.",
+    "related": [
+      "Emulation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "마이그레이션",
+      "Migration"
+    ]
+  },
+  {
+    "id": 356,
+    "term": "Born-digital",
+    "ko": "본 디지털",
+    "category": "매체",
+    "definition": "처음부터 디지털 환경에서 생성된 자료나 작품을 뜻합니다. 아날로그 자료를 스캔·변환한 디지털화 자료와 구별됩니다.",
+    "example": "작품은 아날로그 원본의 디지털 복제본이 아닌 본 디지털 작업이다.",
+    "related": [
+      "Digitization"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "본디지털",
+      "본 디지털",
+      "Born-digital"
+    ]
+  },
+  {
+    "id": 357,
+    "term": "Digitization",
+    "ko": "디지털화",
+    "category": "기법",
+    "definition": "아날로그 문서·이미지·음향 등을 스캔이나 디지털 녹음 등의 방식으로 디지털 데이터로 변환하는 과정입니다. 본 디지털 자료와 구분됩니다.",
+    "example": "종이 드로잉을 고해상도로 스캔해 디지털화했다.",
+    "related": [
+      "Born-digital"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디지타이제이션",
+      "디지털화",
+      "Digitization"
+    ]
+  },
+  {
+    "id": 358,
+    "term": "Metadata",
+    "ko": "메타데이터",
+    "category": "조형",
+    "definition": "자료나 작품 자체를 설명하는 구조화된 정보입니다. 제목·작가·제작연도·재료·규격·권리·기술 정보 등이 포함될 수 있으며, 검색·관리·연계의 기반이 됩니다.",
+    "example": "작품의 메타데이터에 재료와 제작연도, 권리 정보를 입력했다.",
+    "related": [
+      "Cataloguing"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "메타데이터",
+      "Metadata"
+    ]
+  },
+  {
+    "id": 359,
+    "term": "Cataloguing",
+    "ko": "목록화",
+    "category": "조형",
+    "definition": "작품과 자료를 식별하고 검색·관리할 수 있도록 일정한 기준에 따라 기술 정보를 작성하고 목록으로 정리하는 과정입니다.",
+    "example": "수집 작품의 제목과 재료, 규격을 기준에 따라 목록화했다.",
+    "related": [
+      "Metadata"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "카탈로깅",
+      "목록화",
+      "Cataloguing"
+    ]
+  },
+  {
+    "id": 360,
+    "term": "Accessioning",
+    "ko": "수장 등록",
+    "category": "조형",
+    "definition": "기관이 작품을 공식적으로 수집한 뒤 소장품으로 등록하고 식별·관리 체계에 편입하는 행정·기술적 절차입니다. 기관별 규정에 따라 등록 단계와 용어 사용이 다를 수 있습니다.",
+    "example": "기증 심의가 완료된 작품은 수장 등록 절차를 거쳤다.",
+    "related": [
+      "Accession Number"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "어세셔닝",
+      "수장 등록",
+      "Accessioning"
+    ]
+  },
+  {
+    "id": 361,
+    "term": "Deaccession",
+    "ko": "소장품 제적",
+    "category": "조형",
+    "definition": "기관의 소장품을 공식적인 소장품 지위에서 제외하는 절차 또는 행위를 뜻합니다. 법령·기관 정책에 따른 엄격한 심의와 기록 관리가 요구됩니다.",
+    "example": "소장품 제적은 기관의 수집 정책과 관련 규정에 따라 심의된다.",
+    "related": [
+      "Accessioning"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디액세션",
+      "소장품 제적",
+      "Deaccession"
+    ]
+  },
+  {
+    "id": 362,
+    "term": "Loan",
+    "ko": "대여",
+    "category": "조형",
+    "definition": "소장품을 일정 기간 다른 기관이나 주체에 빌려주거나 빌려오는 행위입니다. 대여 계약에는 기간·운송·보험·상태조사·전시 환경 및 책임 범위를 명시해야 합니다.",
+    "example": "작품은 대여 계약과 상태조사를 거쳐 외부 기관에 출품되었다.",
+    "related": [
+      "Condition Report"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "론",
+      "대여",
+      "Loan"
+    ]
+  },
+  {
+    "id": 363,
+    "term": "Exhibition History",
+    "ko": "전시 이력",
+    "category": "조형",
+    "definition": "작품이 출품된 전시의 명칭·장소·기간·주최 기관 등을 시간순으로 기록한 정보입니다. 작품의 수용과 유통, 연구 맥락을 파악하는 데 활용됩니다.",
+    "example": "전시 이력에는 개인전과 단체전의 출품 기록이 포함된다.",
+    "related": [
+      "Provenance"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "전시이력",
+      "전시 이력",
+      "Exhibition History"
+    ]
+  },
+  {
+    "id": 364,
+    "term": "Catalogue Raisonné",
+    "ko": "카탈로그 레조네",
+    "category": "조형",
+    "definition": "특정 작가의 작품을 가능한 한 포괄적으로 수록하고 기술·분류한 학술적 작품 목록입니다. 작품의 진위·제작연도·재료·소장 이력 연구에 중요한 참고 자료가 됩니다.",
+    "example": "작가의 회화 작품은 카탈로그 레조네에 수록되어 있다.",
+    "related": [
+      "Catalogue"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "카탈로그 레조네",
+      "Catalogue Raisonné"
+    ]
+  },
+  {
+    "id": 365,
+    "term": "Œuvre",
+    "ko": "외브르",
+    "category": "조형",
+    "definition": "작가가 제작한 작품 전체 또는 특정 시기의 작품군을 가리키는 프랑스어 표현입니다. 개별 작품이 아니라 작가의 창작 활동 전체를 논의할 때 사용됩니다.",
+    "example": "이 연작은 작가의 초기 외브르에서 중요한 위치를 차지한다.",
+    "related": [
+      "Catalogue Raisonné"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "외브르",
+      "Œuvre",
+      "Oeuvre"
+    ]
+  },
+  {
+    "id": 366,
+    "term": "Motif",
+    "ko": "모티프",
+    "category": "조형",
+    "definition": "작품에서 반복되거나 주제·형식의 출발점이 되는 시각적 요소, 대상, 이미지 또는 관념입니다.",
+    "example": "창문 모티프는 작가의 여러 회화에서 반복적으로 등장한다.",
+    "related": [
+      "Iconography"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "모티프",
+      "Motif"
+    ]
+  },
+  {
+    "id": 367,
+    "term": "Iconology",
+    "ko": "도상해석학",
+    "category": "미술사",
+    "definition": "작품의 도상과 상징을 넘어 그것이 형성된 시대의 세계관·문화적 가치·사회적 조건을 해석하는 연구 방법입니다.",
+    "example": "도상해석학은 작품의 상징을 시대의 사상과 연결해 읽는다.",
+    "related": [
+      "Iconography"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아이코놀로지",
+      "도상해석학",
+      "Iconology"
+    ]
+  },
+  {
+    "id": 368,
+    "term": "Formal Analysis",
+    "ko": "형식 분석",
+    "category": "미술사",
+    "definition": "작품의 색채·선·형태·구도·공간·재료·표면 등 시각적 요소와 그 조직 방식을 분석하는 방법입니다.",
+    "example": "형식 분석을 통해 화면의 비대칭적 구도와 색채 관계를 살폈다.",
+    "related": [
+      "Visual Analysis"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "포멀 어낼리시스",
+      "형식 분석",
+      "Formal Analysis"
+    ]
+  },
+  {
+    "id": 369,
+    "term": "Visual Culture",
+    "ko": "시각문화",
+    "category": "미술사",
+    "definition": "이미지와 시각적 실천이 사회·정치·경제·기술 환경 속에서 생산되고 유통되며 소비되는 방식을 연구하는 분야입니다.",
+    "example": "작품은 광고 이미지와 소비사회의 시각문화를 비판적으로 다룬다.",
+    "related": [
+      "Visual Studies"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "비주얼 컬처",
+      "시각문화",
+      "Visual Culture"
+    ]
+  },
+  {
+    "id": 370,
+    "term": "Aestheticization",
+    "ko": "미학화",
+    "category": "미술사",
+    "definition": "대상이나 현상을 미적 감상의 대상으로 구성하거나 미적 가치와 형식으로 전환하는 과정입니다. 사회적 문제의 미학화는 비판적 쟁점이 될 수 있습니다.",
+    "example": "재난의 이미지를 아름답게 재현하는 방식은 미학화의 문제를 제기한다.",
+    "related": [
+      "Aesthetics"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "에스테티사이제이션",
+      "미학화",
+      "Aestheticization"
+    ]
+  },
+  {
+    "id": 371,
+    "term": "Modernity",
+    "ko": "근대성",
+    "category": "미술사",
+    "definition": "근대 사회의 제도·기술·도시·주체 경험과 그에 따른 변화의 조건을 가리키는 개념입니다. 미술사에서는 근대적 시각성, 도시 경험, 시간 의식 등을 분석하는 데 사용됩니다.",
+    "example": "작품은 도시의 속도와 단절을 통해 근대성을 탐구한다.",
+    "related": [
+      "Modernism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "모더니티",
+      "근대성",
+      "Modernity"
+    ]
+  },
+  {
+    "id": 372,
+    "term": "Modernism",
+    "ko": "모더니즘",
+    "category": "미술사",
+    "definition": "근대 사회의 변화에 대응해 전통적 재현과 관습을 비판하고 매체의 자율성·형식 실험·새로운 시각 언어를 추구한 예술 경향을 포괄하는 개념입니다.",
+    "example": "작품은 회화의 평면성과 매체의 자율성을 탐구하는 모더니즘의 문제의식을 보여준다.",
+    "related": [
+      "Modernity",
+      "Postmodernism"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "모더니즘",
+      "Modernism"
+    ]
+  },
+  {
+    "id": 373,
+    "term": "Hybridity",
+    "ko": "혼종성",
+    "category": "미술사",
+    "definition": "서로 다른 문화·매체·양식·정체성 요소가 결합하고 상호작용해 새로운 형식이나 의미를 만드는 상태를 가리킵니다.",
+    "example": "작품은 전통 회화와 디지털 이미지의 혼종성을 드러낸다.",
+    "related": [
+      "Intermediality"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "하이브리디티",
+      "혼종성",
+      "Hybridity"
+    ]
+  },
+  {
+    "id": 374,
+    "term": "Intertextuality",
+    "ko": "상호텍스트성",
+    "category": "미술사",
+    "definition": "하나의 텍스트나 이미지가 다른 텍스트·이미지·문화적 표현을 인용하거나 참조하며 의미를 형성하는 관계를 뜻합니다.",
+    "example": "작품은 미술사적 도상과 대중매체 이미지를 인용해 상호텍스트성을 형성한다.",
+    "related": [
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인터텍스추얼리티",
+      "상호텍스트성",
+      "Intertextuality"
+    ]
+  },
+  {
+    "id": 375,
+    "term": "Affect",
+    "ko": "정동",
+    "category": "미술사",
+    "definition": "감정의 명명이나 개인적 심리 상태에 한정되지 않고 신체와 환경 사이에서 발생하는 강도·감응·변화의 힘을 설명하는 개념입니다.",
+    "example": "작품의 색채와 음향은 관람자의 신체적 정동을 유발한다.",
+    "related": [
+      "Emotion"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "어펙트",
+      "정동",
+      "Affect"
+    ]
+  },
+  {
+    "id": 376,
+    "term": "Spectatorship",
+    "ko": "관람성",
+    "category": "미술사",
+    "definition": "관람자가 작품을 보고 해석하는 위치와 조건, 시선의 권력 및 관람 행위의 사회적 구성을 분석하는 개념입니다.",
+    "example": "작품은 관람자의 위치를 바꾸어 전통적인 관람성을 재구성한다.",
+    "related": [
+      "Gaze"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "스펙테이터십",
+      "관람성",
+      "Spectatorship"
+    ]
+  },
+  {
+    "id": 377,
+    "term": "Gaze",
+    "ko": "응시",
+    "category": "미술사",
+    "definition": "보는 행위가 권력·욕망·정체성·사회적 관계와 맺는 구조를 분석하는 개념입니다. 단순한 시선과 달리 누가 누구를 어떤 위치에서 보는지에 주목합니다.",
+    "example": "작품은 관람자와 재현 대상 사이의 응시 관계를 드러낸다.",
+    "related": [
+      "Spectatorship"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "게이즈",
+      "응시",
+      "Gaze"
+    ]
+  },
+  {
+    "id": 378,
+    "term": "Aura",
+    "ko": "아우라",
+    "category": "미술사",
+    "definition": "작품이 지닌 고유한 현존성과 거리감, 역사적·물질적 독특성을 설명하는 개념입니다. 복제기술 시대의 예술작품과 원본성 논의에서 발터 벤야민의 이론과 연결됩니다.",
+    "example": "대량 복제 이미지와 원본 작품의 아우라 차이가 논의된다.",
+    "related": [
+      "Reproduction"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "아우라",
+      "Aura"
+    ]
+  },
+  {
+    "id": 379,
+    "term": "Reproduction",
+    "ko": "복제",
+    "category": "미술사",
+    "definition": "원본의 이미지나 형태를 사진·인쇄·주조·디지털 기술 등으로 다시 제작하는 과정 또는 결과물입니다. 기술복제와 예술작품의 원본성·유통·가치 문제를 논의할 때 중요합니다.",
+    "example": "사진 복제는 작품 이미지의 유통 방식을 바꾸었다.",
+    "related": [
+      "Aura",
+      "Edition"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "리프로덕션",
+      "복제",
+      "Reproduction"
+    ]
+  },
+  {
+    "id": 380,
+    "term": "Appropriation Art",
+    "ko": "차용미술",
+    "category": "미술사",
+    "definition": "기존 이미지나 예술작품을 가져와 새로운 맥락에서 제시함으로써 원본성·저작권·재현·문화적 권력 등을 질문하는 미술 실천입니다.",
+    "example": "차용미술은 이미 유통된 이미지를 재배치해 새로운 의미를 만든다.",
+    "related": [
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "어프로프리에이션 아트",
+      "차용미술",
+      "Appropriation Art"
+    ]
+  },
+  {
+    "id": 381,
+    "term": "Institution",
+    "ko": "제도",
+    "category": "미술사",
+    "definition": "미술관·시장·교육기관·비평·전시 체계 등 예술의 생산과 유통, 평가와 보존을 조직하는 구조와 관행을 가리킵니다.",
+    "example": "작품은 예술 제도가 작가의 지위와 작품의 가치를 형성하는 방식을 다룬다.",
+    "related": [
+      "Institutional Critique"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인스티튜션",
+      "제도",
+      "Institution"
+    ]
+  },
+  {
+    "id": 382,
+    "term": "Curatorial Practice",
+    "ko": "큐레토리얼 실천",
+    "category": "조형",
+    "definition": "전시와 소장품 연구, 자료 조사, 작품 선택·배치, 해석과 공공 프로그램 등을 통해 의미와 지식의 구조를 구성하는 큐레이터의 실천입니다.",
+    "example": "큐레토리얼 실천은 작품 간 관계를 설정해 전시의 논지를 구성한다.",
+    "related": [
+      "Curatorship"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "큐레토리얼 프랙티스",
+      "큐레토리얼 실천",
+      "Curatorial Practice"
+    ]
+  },
+  {
+    "id": 383,
+    "term": "Curatorship",
+    "ko": "큐레이터십",
+    "category": "조형",
+    "definition": "큐레이터의 역할과 전문성, 전시·수집·연구·해석을 수행하는 책임과 권한을 가리키는 개념입니다.",
+    "example": "큐레이터십은 소장품 연구와 전시 기획, 공공적 해석을 포괄한다.",
+    "related": [
+      "Curatorial Practice"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "큐레이터십",
+      "Curatorship"
+    ]
+  },
+  {
+    "id": 384,
+    "term": "Display",
+    "ko": "디스플레이",
+    "category": "매체",
+    "definition": "작품과 사물을 공간에 배치하고 관람자에게 제시하는 방식입니다. 받침대·진열장·벽면·조명·동선 등 전시 장치가 작품의 해석과 접근성에 영향을 줍니다.",
+    "example": "진열장과 조명의 디스플레이 방식이 작품의 관람 경험을 결정한다.",
+    "related": [
+      "Exhibition Design"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디스플레이",
+      "Display"
+    ]
+  },
+  {
+    "id": 385,
+    "term": "Exhibition Design",
+    "ko": "전시 디자인",
+    "category": "매체",
+    "definition": "전시 공간의 구조·동선·조명·그래픽·가구·매체 장치 등을 설계해 작품과 관람자의 관계를 구성하는 작업입니다.",
+    "example": "전시 디자인은 작품의 배치와 관람 동선을 함께 고려한다.",
+    "related": [
+      "Display"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "엑시비션 디자인",
+      "전시 디자인",
+      "Exhibition Design"
+    ]
+  },
+  {
+    "id": 386,
+    "term": "Interpretation",
+    "ko": "해석·해설",
+    "category": "조형",
+    "definition": "작품과 전시의 의미를 관람자에게 전달하고 이해를 돕기 위해 맥락·자료·언어를 구성하는 활동입니다. 전시 텍스트와 교육 프로그램, 디지털 콘텐츠 등이 포함됩니다.",
+    "example": "전시 해설은 작품의 역사적 맥락과 재료 정보를 함께 제공한다.",
+    "related": [
+      "Curatorial Practice"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인터프리테이션",
+      "해석",
+      "Interpretation"
+    ]
+  },
+  {
+    "id": 387,
+    "term": "Wall Text",
+    "ko": "월 텍스트",
+    "category": "매체",
+    "definition": "전시 공간의 벽면에 설치하는 작품·작가·전시 설명문입니다. 작품 캡션과 구분되며 전시의 주제와 해석적 맥락을 간결하게 전달합니다.",
+    "example": "월 텍스트는 전시의 핵심 개념과 작품 간 관계를 소개한다.",
+    "related": [
+      "Label"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "월텍스트",
+      "월 텍스트",
+      "Wall Text"
+    ]
+  },
+  {
+    "id": 388,
+    "term": "Label",
+    "ko": "작품 라벨",
+    "category": "매체",
+    "definition": "전시장 내 작품 옆에 부착해 작가명·작품명·제작연도·재료·규격·소장처 등 기본 정보를 제공하는 표기물입니다. 기관의 표기 지침과 작품 정보의 확정 여부를 반영해야 합니다.",
+    "example": "작품 라벨에는 작가명과 작품명, 제작연도, 재료를 표기했다.",
+    "related": [
+      "Wall Text"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "레이블",
+      "작품 라벨",
+      "Label"
+    ]
+  },
+  {
+    "id": 389,
+    "term": "Checklist",
+    "ko": "체크리스트",
+    "category": "조형",
+    "definition": "전시나 프로젝트에 포함된 작품 목록과 기본 정보를 정리한 문서입니다. 작품명·작가·연도·재료·규격·소장처·대여 정보 등이 포함될 수 있습니다.",
+    "example": "전시 체크리스트를 기준으로 작품 반입과 설치를 확인했다.",
+    "related": [
+      "Catalogue"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "체크리스트",
+      "Checklist"
+    ]
+  },
+  {
+    "id": 390,
+    "term": "Installation View",
+    "ko": "설치 전경",
+    "category": "조형",
+    "definition": "전시 공간에 작품이 설치된 상태를 촬영한 사진 또는 기록 이미지입니다. 작품의 개별 이미지뿐 아니라 배치·공간·관람 환경을 보여주는 자료로 활용됩니다.",
+    "example": "설치 전경 사진은 작품 간 거리와 전시 공간의 구성을 기록한다.",
+    "related": [
+      "Documentation"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "인스톨레이션 뷰",
+      "설치 전경",
+      "Installation View"
+    ]
+  },
+  {
+    "id": 391,
+    "term": "Scale",
+    "ko": "축척",
+    "category": "조형",
+    "definition": "도면이나 모형에서 실제 대상과 표현된 크기 사이의 비율입니다. 작품 규격과 설치 도면을 비교할 때 축척과 실제 치수를 구분해야 합니다.",
+    "example": "설치 도면은 1:20 축척으로 작성되었다.",
+    "related": [
+      "Dimension"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "스케일",
+      "축척",
+      "Scale"
+    ]
+  },
+  {
+    "id": 392,
+    "term": "Dimension",
+    "ko": "규격",
+    "category": "조형",
+    "definition": "작품의 가로·세로·높이·깊이·직경 등 물리적 크기를 수치로 나타낸 정보입니다. 작품의 형태와 설치 조건에 따라 측정 기준과 단위를 명확히 해야 합니다.",
+    "example": "작품 규격은 가로 120, 세로 80cm로 기록되었다.",
+    "related": [
+      "Scale"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "디멘션",
+      "규격",
+      "Dimension"
+    ]
+  },
+  {
+    "id": 393,
+    "term": "Variable Dimensions",
+    "ko": "가변 크기",
+    "category": "조형",
+    "definition": "설치 공간이나 배치 방식에 따라 작품의 전체 크기가 달라질 수 있음을 나타내는 규격 표기입니다. 개별 구성 요소의 크기와 설치 조건을 함께 기록하는 것이 바람직합니다.",
+    "example": "설치작품의 규격은 가변 크기로 표기하고 설치 도면을 첨부했다.",
+    "related": [
+      "Installation Art"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "가변규격",
+      "가변 크기",
+      "Variable Dimensions"
+    ]
+  },
+  {
+    "id": 394,
+    "term": "Hybrid Media",
+    "ko": "하이브리드 매체",
+    "category": "매체",
+    "definition": "서로 다른 매체나 기술 체계가 결합해 하나의 작품 형식과 경험을 구성하는 상태를 가리킵니다.",
+    "example": "아날로그 필름과 실시간 디지털 영상이 결합된 하이브리드 매체 작업이다.",
+    "related": [
+      "Intermediality"
+    ],
+    "antonyms": [],
+    "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
+    "aliases": [
+      "하이브리드 미디어",
+      "하이브리드 매체",
+      "Hybrid Media"
+    ]
   }
 ];
