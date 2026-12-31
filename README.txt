@@ -1,20 +1,10 @@
-ART GLOSSARY - 첫 번째 버전
+ART GLOSSARY 3.2 - ICON UPDATE ONLY
 
-구성 파일:
-- index.html: 앱 화면
-- style.css: 디자인
-- app.js: 검색, 즐겨찾기, 개인 용어 추가
-- data.js: 기본 용어 데이터
-- manifest.json: 홈 화면 설치 정보
-- service-worker.js: 오프라인 캐시
-- icon-192.png / icon-512.png: 앱 아이콘
+압축을 푼 뒤 아래 4개 파일을 GitHub 저장소 최상위(root)에 업로드하여 기존 파일을 덮어씁니다.
+- index.html
+- manifest.json
+- icon-192.png
+- icon-512.png
 
-배포:
-모든 파일을 GitHub 저장소의 최상위 폴더(root)에 업로드하고
-Settings > Pages > Deploy from a branch > main / (root) > Save
-순서로 GitHub Pages를 활성화하세요.
-
-중요:
-이 버전은 브라우저 localStorage에 개인 용어와 즐겨찾기를 저장합니다.
-브라우저 데이터 삭제 시 개인 저장 데이터가 사라질 수 있습니다.
-AI API는 아직 연결되지 않았습니다.
+app.js와 data.js는 포함하지 않았으므로 기존 검색 수정 및 사전 데이터는 그대로 유지됩니다.
+아이콘이 이미 홈 화면에 추가된 상태라면 iOS가 이전 아이콘을 보관할 수 있습니다. 업로드 후 기존 홈 화면 아이콘을 제거하고 Safari에서 사이트를 다시 열어 홈 화면에 다시 추가하면 새 아이콘이 적용됩니다.
