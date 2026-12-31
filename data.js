@@ -549,19 +549,6 @@ window.ART_TERMS = [
     "antonyms": []
   },
   {
-    "id": 45,
-    "term": "Artist's Proof",
-    "ko": "작가 보관용 판·작가 증정판",
-    "category": "에디션",
-    "definition": "판화 제작 과정에서 작가가 보관하거나 확인용으로 사용하는 판을 뜻하며 AP로 표기하기도 합니다. 에디션 본판과 별도로 관리되는 경우가 많지만, 구체적인 수량과 관행은 작가·판화공방에 따라 다릅니다.",
-    "example": "The print is marked AP and signed by the artist.",
-    "related": [
-      "AP",
-      "Edition"
-    ],
-    "antonyms": []
-  },
-  {
     "id": 46,
     "term": "Hors Commerce",
     "ko": "비매품 판",
@@ -865,18 +852,6 @@ window.ART_TERMS = [
     "example": "The photographic image is presented in a lightbox.",
     "related": [
       "Illuminated display"
-    ],
-    "antonyms": []
-  },
-  {
-    "id": 71,
-    "term": "Artist's Book",
-    "ko": "아티스트 북",
-    "category": "매체",
-    "definition": "책의 형식과 물성을 작품의 구성 요소로 활용하는 예술가 제작 출판물입니다. 단순히 작품을 수록한 도록과 달리 책 자체가 독립적인 예술적 구조를 갖습니다.",
-    "example": "The artist's book is conceived as an artwork.",
-    "related": [
-      "Book art"
     ],
     "antonyms": []
   },
@@ -1560,18 +1535,6 @@ window.ART_TERMS = [
     "category": "기법",
     "definition": "디지털 이미지 데이터를 감광성 컬러 인화지에 노광하여 제작하는 크로모제닉 프린트이다.",
     "example": "디지털 C-print",
-    "related": [],
-    "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
-  },
-  {
-    "id": 129,
-    "term": "Dye transfer print",
-    "ko": "다이 트랜스퍼 프린트",
-    "category": "기법",
-    "definition": "분리된 색상 정보를 염료로 지지체에 옮기는 컬러 인화 방식이다.",
-    "example": "다이 트랜스퍼 프린트",
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
@@ -2346,18 +2309,6 @@ window.ART_TERMS = [
     "aliases": []
   },
   {
-    "id": 194,
-    "term": "Multichannel video",
-    "ko": "다채널 비디오",
-    "category": "매체",
-    "definition": "둘 이상의 독립적인 영상 채널을 사용하는 작품이다.",
-    "example": "3채널 비디오, 컬러, 사운드",
-    "related": [],
-    "antonyms": [],
-    "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
-  },
-  {
     "id": 195,
     "term": "Projection mapping",
     "ko": "프로젝션 맵핑",
@@ -3021,11 +2972,11 @@ window.ART_TERMS = [
   },
   {
     "id": 249,
-    "term": "Artist’s Book",
-    "ko": "아티스트북",
+    "term": "Artist’s Book / Bookwork",
+    "ko": "아티스트북·작가책",
     "category": "매체",
-    "definition": "작가가 책의 형식과 구조, 이미지, 텍스트, 제본 및 독서 경험을 작품의 핵심 요소로 다루어 제작한 책 형태의 예술작품입니다. 단순히 작품을 수록한 도록이나 화집과 구별됩니다.",
-    "example": "작가는 페이지의 순서와 접지 구조를 설계해 아티스트북을 제작했다.",
+    "definition": "작가가 책의 형식, 페이지 순서, 텍스트, 이미지와 제본 등을 작품의 핵심 요소로 활용한 예술작품입니다. 일반적인 전시 도록이나 작품집과는 제작 목적과 작품으로서의 지위가 다릅니다.",
+    "example": "작가는 접지 구조와 페이지 배열을 활용해 아티스트북을 제작했다.",
     "related": [
       "Bookwork",
       "Livre d’artiste"
@@ -3034,8 +2985,11 @@ window.ART_TERMS = [
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
       "아티스트북",
+      "작가책",
+      "Artist’s Book",
       "Artist Book",
-      "작가책"
+      "Bookwork",
+      "Artist's Book"
     ]
   },
   {
@@ -3094,20 +3048,22 @@ window.ART_TERMS = [
   },
   {
     "id": 253,
-    "term": "Dye Transfer",
+    "term": "Dye Transfer / Dye Transfer Print",
     "ko": "염료 전사 인화",
     "category": "기법",
-    "definition": "분리된 색상별 염료 이미지를 수용체에 차례로 전사해 컬러 이미지를 만드는 사진 인화 방식입니다. 색의 안정성과 정밀한 색 재현이 특징이며, 일반적인 C-print와 구분됩니다.",
-    "example": "작가는 염료 전사 인화 방식으로 색채가 풍부한 사진을 제작했다.",
+    "definition": "색상별로 분리된 이미지를 염료를 이용해 수용체에 차례로 전사하는 컬러 사진 인화 방식입니다. 크로모제닉 인화와는 이미지 형성 과정이 다릅니다.",
+    "example": "작가는 염료 전사 인화 방식으로 컬러 사진을 제작했다.",
     "related": [
       "Chromogenic Print"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
-      "염료전사",
       "염료 전사 인화",
-      "Dye Transfer"
+      "Dye Transfer",
+      "Dye transfer print",
+      "Dye transfer",
+      "염료전사"
     ]
   },
   {
@@ -3384,11 +3340,11 @@ window.ART_TERMS = [
   },
   {
     "id": 269,
-    "term": "Multi-channel Video",
+    "term": "Multi-channel / Multichannel Video",
     "ko": "다채널 비디오",
     "category": "매체",
-    "definition": "두 개 이상의 영상 채널을 동시에 또는 연동해 재생하는 작품 형식입니다. 각 채널의 동기화, 스크린 배치, 사운드 구성과 관람자의 시선 이동이 작품 경험에 영향을 줍니다.",
-    "example": "세 개의 스크린에 동시 재생되는 다채널 비디오 작품이다.",
+    "definition": "두 개 이상의 영상 채널을 함께 구성하여 하나의 작품으로 제시하는 방식입니다. 화면의 배열, 동기화 및 재생 장치가 작품 경험에 영향을 미칩니다.",
+    "example": "작품은 세 개의 화면에 서로 다른 영상을 재생하는 다채널 비디오로 구성된다.",
     "related": [
       "Single-channel Video"
     ],
@@ -3396,7 +3352,10 @@ window.ART_TERMS = [
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
       "다채널 비디오",
-      "Multi-channel Video"
+      "Multi-channel Video",
+      "Multi channel video",
+      "Multichannel video",
+      "다채널 영상"
     ]
   },
   {
@@ -4102,20 +4061,23 @@ window.ART_TERMS = [
   },
   {
     "id": 309,
-    "term": "Artist’s Proof",
-    "ko": "작가 보관용",
+    "term": "Artist’s Proof / Artist's Proof",
+    "ko": "작가 교정쇄·작가 보관본",
     "category": "에디션",
-    "definition": "판화나 사진 등 에디션 작품에서 작가가 보관하는 별도의 인쇄본 또는 출력본을 뜻합니다. 일반 에디션과 구분해 AP 등으로 표기하며, 수량과 관리 방식은 작품별로 확인해야 합니다.",
-    "example": "작품은 AP 2/3으로 표기된 작가 보관용이다.",
+    "definition": "에디션 작품 제작 과정에서 작가가 확인하거나 보관하기 위해 별도로 지정한 인쇄본 또는 작품입니다. 일반 판매용 번호와 구분되며 A.P.로 표기하기도 합니다.",
+    "example": "이 판화는 일반 에디션과 구분되는 작가 보관본이다.",
     "related": [
       "Edition"
     ],
     "antonyms": [],
     "source": "편집부 작성 초안 · 개별 전문 출처 대조 필요",
     "aliases": [
-      "AP",
+      "Artist proof",
       "작가 보관용",
-      "Artist’s Proof"
+      "AP",
+      "Artist’s Proof",
+      "A.P.",
+      "Artist's Proof"
     ]
   },
   {
