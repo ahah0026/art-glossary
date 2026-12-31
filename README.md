@@ -1,9 +1,23 @@
-# ART GLOSSARY 4.0 — 두 미술관 기술 지침 통합판
+# ART GLOSSARY 5.0 — 미술사 확장판
 
 ## 설치 / 갱신
-이 ZIP의 최상위 파일 전체를 기존 GitHub Pages 저장소 **ahah0026/art-glossary** 최상위(main 브랜치)에 덮어 업로드합니다. ZIP 자체가 아니라 압축을 푼 파일을 업로드합니다. 기존 홈 화면 아이콘은 새로 만들 필요가 없습니다. Pages 배포가 끝난 후 Safari에서 앱 페이지를 새로고침해 하단 VERSION 4.0과 전체 702 TERMS를 확인하세요. 필터·즐겨찾기·검색이 꺼진 초기 전체 화면에서 702개입니다.
+이 ZIP의 최상위 파일 전체를 기존 GitHub Pages 저장소 **ahah0026/art-glossary** 최상위(main 브랜치)에 덮어 업로드합니다. ZIP 자체가 아니라 압축을 푼 파일을 업로드합니다. 기존 홈 화면 아이콘은 새로 만들 필요가 없습니다. Pages 배포가 끝난 후 Safari에서 앱 페이지를 새로고침해 하단 VERSION 5.0과 전체 1102 TERMS를 확인하세요. 필터·즐겨찾기·검색이 꺼진 초기 전체 화면에서 1102개입니다.
 
-## 내용
+## 5.0 신규 내용
+- 4.0의 702개 용어, ID, 정의, 별칭, 관련 용어 데이터를 그대로 유지하고 신규 400개를 추가하여 총 1,102개.
+- 신규 항목: 미술사 345개, 조형(건축 구조·양식) 55개. 인물 분류나 개별 작가·미술사학자 항목은 추가하지 않음.
+- 고대–중세–르네상스–근현대의 미술사, 세계 여러 지역 미술, 도상학·회화 장르, 비평 및 미술사 방법론 포함.
+- 영문·한국어 표제 및 별칭 검색, 관련 용어 이동. 검색용 정규화 인덱스를 한 번 계산하고 표제어 완전 일치를 우선 표시.
+- 청록색 아이콘·기존 디자인·즐겨찾기 저장 키·오프라인 지원 유지.
+
+## 5.0 편집 참고 범위
+- E. H. Gombrich, *The Story of Art*, 16th ed. (Phaidon, 1995): [공개 목차 및 대표 검색어](https://books.google.com/books/about/The_Story_of_Art_16th_Edition.html?id=rJFUAAAAMAAJ).
+- Fred S. Kleiner, *Gardner's Art Through the Ages: A Global History*, 16th ed.: [출판사 공개 목차](https://www.cengage.com/c/gardner-s-art-through-the-ages-a-global-history-16e-kleiner/9781337630702PF).
+- Marilyn Stokstad & Michael W. Cothren, *Art History*, 6th ed.: [출판사 공개 목차](https://www.pearson.com/en-us/subject-catalog/p/Stokstad-Art-History-Subscription-6th-Edition/P200000003089/9780134485041).
+- Smarthistory, [Reframing Art History](https://smarthistory.org/reframing-art-history/), [공개 용어집](https://smarthistory.org/glossary-2/), [세계미술사 학습 범위](https://smarthistory.org/curated-guide/world-art-history-syllabus/), [르네상스–근현대 유럽 학습 범위](https://smarthistory.org/curated-guide/renaissance-to-the-modern-era-europe-syllabus/). 공개 검색 결과 및 노출된 용어 목록을 참고.
+- 유료 상업 교재의 완전한 색인과 본문은 직접 입수하거나 일대일 대조하지 않았다. 공개 자료의 범위를 참고하여 표제어를 독자적으로 선별하고 뜻풀이 및 대표적 학습 사례를 작성했다. 개별 항목의 책별 쪽수나 인용을 의미하지 않는다. 작품명과 용어의 번역 표기는 여러 관행이 있을 수 있다.
+
+## 4.0 유지 내용
 - 기존 402개에서 명확한 중복 7개를 통합하고 신규 307개를 추가해 총 702개.
 - 기존 즐겨찾기 저장 키 유지 및 중복 ID 매핑.
 - 새 '작품기술' 분류 63개.
@@ -19,7 +33,10 @@
 
 신규 정의·가상 예시는 위 지침을 참고하여 사전용으로 직접 작성했습니다. 직접 등장하는 명칭과 이를 이해하기 위한 연관 개념을 함께 포함합니다. 각 기관의 실제 최신 내부 업무 지침이나 작가의 제작 기록을 대체하지 않습니다. 이 앱은 두 기관의 공식 사전이 아닙니다.
 
-## 테스트 검색어
+## 5.0 테스트 검색어
+로마네스크, 고딕, 도리스 양식, 펜던티브, 매너리즘, 아르누보, 신인상주의, 카라바조주의, 바니타스, 트롱프뢰유, 파토스 공식, 예술의지, 시대의 눈, 단색화, 간다라, 상감청자, 진경산수화, 베닌 청동작품.
+
+## 기존 용어 테스트 검색어
 데콜라주, 다이 트랜스퍼 프린트, 디아섹, 검 바이크로메이트, 디지털 젤라틴 실버 프린트, 수묵담채, 분체도장, 사후 주조, 에디션 미상, 가변설치, E.A.
 
 새 버전 표시가 보이지 않는 경우 앱을 삭제하기보다 먼저 Safari에서 접속해 새로고침하고 배포 완료 여부를 확인하세요. 즐겨찾기 보존을 위해 사이트 데이터 삭제는 권하지 않습니다.

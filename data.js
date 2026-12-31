@@ -12178,5 +12178,7774 @@ window.ART_TERMS = [
     ],
     "source": "참고 영역: 국현 2022 pp.8–9, 37–77; 시립 2026 pp.6–9, 24–43. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "분류 및 기록 기준"
+  },
+  {
+    "id": 714,
+    "term": "Prehistoric art",
+    "ko": "선사미술",
+    "category": "미술사",
+    "definition": "문자 기록 이전 사회의 시각 문화와 물질문화. 동굴벽화, 바위 그림, 입체물, 거석 구조 등 다양한 형식을 포괄한다.",
+    "example": "라스코 동굴벽화와 빌렌도르프 소상은 서로 다른 선사미술의 사례다.",
+    "related": [
+      "Paleolithic",
+      "Neolithic",
+      "Rock art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "선사 시대 미술",
+      "prehistoric"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 715,
+    "term": "Paleolithic",
+    "ko": "구석기 시대",
+    "category": "미술사",
+    "definition": "석기를 사용한 선사 시대의 긴 시기. 지역에 따라 편년과 문화 양상이 다르며 후기 구석기에는 다양한 조형물이 나타난다.",
+    "example": "쇼베 동굴의 동물 그림은 후기 구석기 시각문화의 사례다.",
+    "related": [
+      "Prehistoric art",
+      "Rock art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구석기",
+      "Palaeolithic"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 716,
+    "term": "Neolithic",
+    "ko": "신석기 시대",
+    "category": "미술사",
+    "definition": "정착, 농경, 목축 등이 여러 지역에서 발전한 선사 시대의 분류. 토기·직조·거석 건축 등과 관련되지만 지역별 시기가 다르다.",
+    "example": "신석기 유적의 토기는 일상과 의례를 함께 연구하는 자료다.",
+    "related": [
+      "Prehistoric art",
+      "Megalith"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "신석기",
+      "neolithic art"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 717,
+    "term": "Rock art",
+    "ko": "암각·암벽미술",
+    "category": "미술사",
+    "definition": "바위 표면에 그리거나 새긴 형상. 안료를 바른 암벽화와 표면을 깎은 암각화 등을 구분한다.",
+    "example": "반구천 암각화에는 동물과 사람 등의 형상이 새겨져 있다.",
+    "related": [
+      "Petroglyph",
+      "Cave painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "암벽미술"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 718,
+    "term": "Petroglyph",
+    "ko": "암각화",
+    "category": "미술사",
+    "definition": "바위의 표면을 쪼거나 긁거나 파서 만든 이미지. 대상과 제작 시기는 고고학적 맥락으로 해석한다.",
+    "example": "울주 대곡리 반구대 암각화에서 고래 형상을 볼 수 있다.",
+    "related": [
+      "Rock art",
+      "Incised carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "petroglyphs",
+      "바위 새김"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 719,
+    "term": "Cave painting",
+    "ko": "동굴벽화",
+    "category": "미술사",
+    "definition": "동굴 내부의 자연 벽면이나 천장에 그린 그림. 동물·기호 등의 의미와 용도는 충분한 증거 없이 단정할 수 없다.",
+    "example": "라스코 동굴에는 여러 동물 이미지가 남아 있다.",
+    "related": [
+      "Rock art",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cave art",
+      "동굴 회화"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 720,
+    "term": "Megalith",
+    "ko": "거석",
+    "category": "미술사",
+    "definition": "큰 돌을 세우거나 배열하여 만든 구조물. 묘지, 의례, 장소 표시 등의 기능을 가진 사례가 있다.",
+    "example": "스톤헨지의 거대한 석재는 거석 구조의 일부다.",
+    "related": [
+      "Dolmen",
+      "Trilithon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "megalithic monument",
+      "거석문화"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 721,
+    "term": "Dolmen",
+    "ko": "고인돌",
+    "category": "미술사",
+    "definition": "여러 받침돌과 덮개돌 등으로 구성된 거석 무덤 형식. 지역과 시대에 따라 구조가 다르다.",
+    "example": "고창·화순·강화 고인돌 유적에서 다양한 구조를 볼 수 있다.",
+    "related": [
+      "Megalith",
+      "Burial mound"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "지석묘",
+      "dolmen tomb"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 722,
+    "term": "Trilithon",
+    "ko": "트릴리톤",
+    "category": "미술사",
+    "definition": "두 개의 수직 석재 위에 한 개의 수평 석재를 올린 구조. 보와 기둥의 결합 원리를 보여 준다.",
+    "example": "스톤헨지 중앙부의 거석 배열은 트릴리톤을 포함한다.",
+    "related": [
+      "Megalith",
+      "Post-and-lintel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "삼석 구조",
+      "trilith"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 723,
+    "term": "Burial mound",
+    "ko": "봉분·고분",
+    "category": "미술사",
+    "definition": "매장 시설 위에 흙이나 돌을 쌓아 형성한 무덤 구조. 외형뿐 아니라 내부 시설·부장품의 관계가 중요하다.",
+    "example": "신라 고분의 봉분과 석실 구조를 구분해 연구한다.",
+    "related": [
+      "Dolmen",
+      "Funerary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "tumuli",
+      "tumulus",
+      "봉토분"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 724,
+    "term": "Mesopotamian art",
+    "ko": "메소포타미아 미술",
+    "category": "미술사",
+    "definition": "티그리스와 유프라테스 강 유역을 중심으로 발전한 여러 도시·왕국의 미술. 신전, 부조, 인장 등과 종교·권력이 긴밀히 연관된다.",
+    "example": "우르의 지구라트와 아시리아 궁전 부조는 서로 다른 시기의 사례다.",
+    "related": [
+      "Ziggurat",
+      "Cylinder seal",
+      "Assyrian art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "메소포타미아",
+      "고대 근동 미술"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 725,
+    "term": "Sumerian art",
+    "ko": "수메르 미술",
+    "category": "미술사",
+    "definition": "기원전 4~3천년기 남부 메소포타미아 도시 문화의 미술. 봉헌상과 인장, 신전 건축 등이 주요 자료다.",
+    "example": "텔 아스마르의 봉헌상은 크게 열린 눈이 특징적이다.",
+    "related": [
+      "Mesopotamian art",
+      "Votive offering"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수메르"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 726,
+    "term": "Akkadian art",
+    "ko": "아카드 미술",
+    "category": "미술사",
+    "definition": "메소포타미아의 아카드 왕조와 관련된 미술. 왕의 신성한 권위와 정치적 지배를 드러내는 이미지가 중요하다.",
+    "example": "나람신 승전비는 인물의 위계와 산악 공간을 결합한다.",
+    "related": [
+      "Mesopotamian art",
+      "Stele"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아카드"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 727,
+    "term": "Assyrian art",
+    "ko": "아시리아 미술",
+    "category": "미술사",
+    "definition": "고대 아시리아 궁전과 왕권을 중심으로 발전한 미술. 대규모 석조 부조와 문지기 수호상 등이 알려져 있다.",
+    "example": "니네베 궁전의 사자 사냥 부조가 대표적이다.",
+    "related": [
+      "Mesopotamian art",
+      "Lamassu",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아시리아"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 728,
+    "term": "Ziggurat",
+    "ko": "지구라트",
+    "category": "미술사",
+    "definition": "메소포타미아에서 여러 층의 높이로 쌓아 올린 대형 신전 관련 기단 구조. 이집트 피라미드와 기능이 다르다.",
+    "example": "우르의 지구라트는 도시의 종교적 중심을 표시했다.",
+    "related": [
+      "Mesopotamian art",
+      "Pyramid"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ziggurat temple",
+      "계단식 신전 기단"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 729,
+    "term": "Cylinder seal",
+    "ko": "원통인장",
+    "category": "미술사",
+    "definition": "원통형 표면에 새긴 무늬를 점토 위에서 굴려 연속된 이미지와 식별 표시를 남기는 인장.",
+    "example": "고대 메소포타미아에서는 문서·용기의 봉인에 원통인장을 사용했다.",
+    "related": [
+      "Mesopotamian art",
+      "Seal"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "cylinder seals",
+      "원통형 인장"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 730,
+    "term": "Stele",
+    "ko": "스텔레·석비",
+    "category": "미술사",
+    "definition": "문자 또는 이미지가 새겨진 세워 놓는 석판이나 기념 구조. 법령, 승전, 매장, 봉헌 등 기능이 다양하다.",
+    "example": "함무라비 법전 석비는 법문과 왕의 이미지를 결합한다.",
+    "related": [
+      "Incised carving",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "stela",
+      "기념비",
+      "비석"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 731,
+    "term": "Lamassu",
+    "ko": "라마수",
+    "category": "미술사",
+    "definition": "인간의 머리와 날개, 황소나 사자 몸 등을 결합한 고대 근동의 수호 형상. 궁전 출입구의 권위를 나타냈다.",
+    "example": "아시리아 궁전 입구의 라마수는 측면과 정면에서 서로 다른 모습으로 보인다.",
+    "related": [
+      "Assyrian art",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "앗시리아 수호상",
+      "lamassu sculpture"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 732,
+    "term": "Ancient Egyptian art",
+    "ko": "고대 이집트 미술",
+    "category": "미술사",
+    "definition": "나일강 유역의 다양한 시대에 제작된 미술. 제의, 왕권, 매장 문화와 이미지의 지속적 효력이 중요한 해석 맥락이다.",
+    "example": "피라미드, 장례 벽화, 왕의 조각은 제작 목적이 각각 다르다.",
+    "related": [
+      "Pyramid",
+      "Funerary art",
+      "Amarna art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이집트 미술",
+      "Egyptian art"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 733,
+    "term": "Pyramid",
+    "ko": "피라미드",
+    "category": "미술사",
+    "definition": "고대 이집트 왕실 무덤에 사용된 각뿔형 거대 구조물. 신전과 장례 시설의 복합체 일부로 이해한다.",
+    "example": "기자의 쿠푸왕 피라미드는 고왕국 시대의 왕릉이다.",
+    "related": [
+      "Ancient Egyptian art",
+      "Funerary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "각뿔형 무덤",
+      "Egyptian pyramid"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 734,
+    "term": "Mastaba",
+    "ko": "마스타바",
+    "category": "미술사",
+    "definition": "경사진 벽과 평평한 상부를 가진 고대 이집트의 무덤 상부 건축. 지하 매장실 및 제의 공간과 연결된다.",
+    "example": "사카라의 여러 마스타바는 매장 문화 연구 자료다.",
+    "related": [
+      "Pyramid",
+      "Funerary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "mastabah",
+      "평지붕 무덤"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 735,
+    "term": "Funerary art",
+    "ko": "장례미술",
+    "category": "미술사",
+    "definition": "사후 세계나 추모, 죽은 자의 지위와 기억에 관련된 시각·물질 문화. 여러 문화권에서 서로 다른 형태를 취한다.",
+    "example": "이집트 관과 중국의 묘장용 명기는 다른 장례 문화의 사례다.",
+    "related": [
+      "Sarcophagus",
+      "Burial mound"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "묘장미술",
+      "매장 미술"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 736,
+    "term": "Sarcophagus",
+    "ko": "석관·사르코파구스",
+    "category": "미술사",
+    "definition": "시신 또는 내부 관을 넣는 석재 등으로 만든 관. 장식과 명문이 신앙·지위·기억의 자료가 된다.",
+    "example": "고대 로마의 부조 석관은 장례 도상을 포함한다.",
+    "related": [
+      "Funerary art",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "sarcophagi",
+      "관곽"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 737,
+    "term": "Hierarchy of scale",
+    "ko": "위계적 비례",
+    "category": "미술사",
+    "definition": "인물이나 사물의 중요도에 따라 화면의 크기를 다르게 표현하는 방식. 실제 신체 크기나 원근법과 별개다.",
+    "example": "이집트 왕의 형상이 주변 인물보다 크게 표현되는 경우가 있다.",
+    "related": [
+      "Canon of proportions",
+      "Composition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "위계적 크기",
+      "hierarchical scale"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 738,
+    "term": "Composite view",
+    "ko": "복합 시점",
+    "category": "미술사",
+    "definition": "한 형상에 서로 다른 관찰 방향을 결합하여 특징을 드러내는 표현. 하나의 고정된 광학 시점과 구별된다.",
+    "example": "고대 이집트 인체의 정면 어깨와 측면 얼굴 표현에서 볼 수 있다.",
+    "related": [
+      "Hierarchy of scale",
+      "Representation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "composite pose",
+      "복합적 재현"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 739,
+    "term": "Canon of proportions",
+    "ko": "비례 규범",
+    "category": "미술사",
+    "definition": "인체 등의 각 부분의 관계를 일정한 비율 체계로 조직하는 규칙. 시대·문화별 미적 및 종교적 관념이 반영된다.",
+    "example": "폴리클레이토스의 인체 비례 이론은 그리스 조각 연구에 중요하다.",
+    "related": [
+      "Classical art",
+      "Idealism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캐논",
+      "canon",
+      "비례법"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 740,
+    "term": "Amarna art",
+    "ko": "아마르나 미술",
+    "category": "미술사",
+    "definition": "이집트 제18왕조 아케나톤 시대와 연관된 미술. 길게 표현된 신체와 왕실의 친밀한 장면 등이 나타나 기존 왕실 표현과 차이를 보인다.",
+    "example": "아케나톤과 가족을 묘사한 부조가 대표적 사례다.",
+    "related": [
+      "Ancient Egyptian art",
+      "Composite view"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아마르나 양식",
+      "아마르나 시대"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 741,
+    "term": "Fayum mummy portrait",
+    "ko": "파이윰 미라 초상",
+    "category": "미술사",
+    "definition": "로마 지배기 이집트에서 미라에 결합한 목판 등에 그린 초상 회화. 왁스나 템페라를 사용한 사례가 있다.",
+    "example": "목판에 엔코스틱으로 그린 미라 초상은 고대 초상화 연구 자료다.",
+    "related": [
+      "Encaustic",
+      "Portraiture",
+      "Funerary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Faiyum portrait",
+      "파이윰 초상화"
+    ],
+    "topic": "선사·고대 서아시아·이집트",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 742,
+    "term": "Aegean art",
+    "ko": "에게해 미술",
+    "category": "미술사",
+    "definition": "청동기 시대 에게해의 키클라데스, 미노스, 미케네 등 여러 문화의 미술을 포괄하는 연구 범위.",
+    "example": "크노소스 궁전 벽화와 키클라데스 소상은 다른 지역 문화를 보여 준다.",
+    "related": [
+      "Cycladic art",
+      "Minoan art",
+      "Mycenaean art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Aegean",
+      "에게 미술"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 743,
+    "term": "Cycladic art",
+    "ko": "키클라데스 미술",
+    "category": "미술사",
+    "definition": "에게해 키클라데스 제도 청동기 문화의 미술. 간결하게 조형화한 대리석 인물상이 잘 알려져 있다.",
+    "example": "팔을 몸 앞에 접은 대리석 소상은 키클라데스 조각의 주요 유형이다.",
+    "related": [
+      "Aegean art",
+      "Marble"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "키클라데스",
+      "Cycladic"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 744,
+    "term": "Minoan art",
+    "ko": "미노스 미술",
+    "category": "미술사",
+    "definition": "청동기 시대 크레타의 궁전 문화와 관련된 미술. 벽화와 해양 모티프가 있는 도자 등이 주요 자료다.",
+    "example": "크노소스 궁전의 황소 도약 벽화가 알려져 있다.",
+    "related": [
+      "Aegean art",
+      "Fresco"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미노아 미술",
+      "크레타 미술"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 745,
+    "term": "Mycenaean art",
+    "ko": "미케네 미술",
+    "category": "미술사",
+    "definition": "청동기 시대 그리스 본토 궁전 문화의 미술. 요새, 묘실, 금속공예 등이 주요 유물이다.",
+    "example": "미케네의 사자문은 거대한 석조 건축과 조각의 사례다.",
+    "related": [
+      "Aegean art",
+      "Tholos"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미케나이 미술",
+      "Mycenaean"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 746,
+    "term": "Geometric period",
+    "ko": "기하학 양식 시대",
+    "category": "미술사",
+    "definition": "기원전 9~8세기 전후 그리스 미술에서 기하학 문양과 도식화된 인물이 두드러지는 시기.",
+    "example": "디필론 암포라의 장례 장면은 기하학 문양과 결합된다.",
+    "related": [
+      "Greek vase painting",
+      "Amphora"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그리스 기하학 시대",
+      "Geometric art"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 747,
+    "term": "Archaic period",
+    "ko": "아르카익 시대",
+    "category": "미술사",
+    "definition": "기원전 7세기 무렵부터 기원전 480년경까지의 그리스 미술을 구분하는 통상적 시대명. 지역과 작품에 따라 양상이 다양하다.",
+    "example": "쿠로스와 코레 조각은 아르카익 시대의 주요 인체 형식이다.",
+    "related": [
+      "Kouros",
+      "Kore",
+      "Classical art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고졸기",
+      "고졸 양식",
+      "archaic art"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 748,
+    "term": "Classical art",
+    "ko": "그리스 고전기 미술",
+    "category": "미술사",
+    "definition": "그리스 고전기(대략 기원전 480~323년)의 미술. 인체·건축의 균형과 다양한 자연주의적 표현이 발전했으며 후대 고전주의와 구분한다.",
+    "example": "파르테논 신전과 폴리클레이토스의 조각이 대표적 연구 대상이다.",
+    "related": [
+      "Contrapposto",
+      "Canon of proportions",
+      "Hellenistic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고전기",
+      "Classical period",
+      "고전주의 양식"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 749,
+    "term": "Hellenistic art",
+    "ko": "헬레니즘 미술",
+    "category": "미술사",
+    "definition": "알렉산드로스 사후부터 로마의 지배 확대 시기까지 여러 왕국과 문화가 교류한 미술. 역동적 형상, 다양한 인물 표현 등 폭넓은 양상을 보인다.",
+    "example": "사모트라케의 니케와 라오콘 군상이 비교 대상이 된다.",
+    "related": [
+      "Classical art",
+      "Roman art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "헬레니즘 시대",
+      "Hellenistic period"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 750,
+    "term": "Kouros",
+    "ko": "쿠로스",
+    "category": "미술사",
+    "definition": "그리스 아르카익 시대의 나체 남성 청년 입상 유형. 봉헌 및 무덤 기념 기능을 가진 사례가 있다.",
+    "example": "아나비소스 쿠로스는 정면성 있는 인체 표현을 보여 준다.",
+    "related": [
+      "Kore",
+      "Archaic period"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "청년 입상",
+      "kouroi"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 751,
+    "term": "Kore",
+    "ko": "코레",
+    "category": "미술사",
+    "definition": "그리스 아르카익 시대에 제작된 옷을 입은 여성 입상 유형. 봉헌 등의 맥락에서 제작되었다.",
+    "example": "페플로스 코레는 옷과 장식에 관한 연구 자료다.",
+    "related": [
+      "Kouros",
+      "Archaic period"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소녀 입상",
+      "korai"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 752,
+    "term": "Contrapposto",
+    "ko": "콘트라포스토",
+    "category": "미술사",
+    "definition": "서 있는 인물이 한쪽 다리에 체중을 두면서 골반과 어깨 등이 비대칭적으로 반응하는 자세. 자연스러운 균형 표현에 활용된다.",
+    "example": "도리포로스의 자세에서 체중을 지탱하는 다리와 쉬는 다리를 구분할 수 있다.",
+    "related": [
+      "Classical art",
+      "Canon of proportions"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "contraposto",
+      "대응 자세",
+      "대립 균형"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 753,
+    "term": "Archaic smile",
+    "ko": "고졸기 미소",
+    "category": "미술사",
+    "definition": "그리스 아르카익 시대 조각에 나타나는 입꼬리가 위로 향한 표현. 특정 인물의 실제 감정을 뜻한다고 단정할 수 없다.",
+    "example": "아르카익 쿠로스의 얼굴에서 전형적인 입 표현을 볼 수 있다.",
+    "related": [
+      "Archaic period",
+      "Kouros"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아르카익 스마일"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 754,
+    "term": "Severe style",
+    "ko": "엄격 양식",
+    "category": "미술사",
+    "definition": "고졸기 후기에서 고전기 초기에 나타나는 그리스 조각 양식의 명칭. 이전의 관례적 미소에서 벗어나 인체의 구조와 자세를 새롭게 탐구한다.",
+    "example": "크리티오스 소년은 초기 고전기 조각의 사례다.",
+    "related": [
+      "Archaic period",
+      "Classical art",
+      "Contrapposto"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "엄정 양식",
+      "early classical style"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 755,
+    "term": "Greek vase painting",
+    "ko": "그리스 도기화",
+    "category": "미술사",
+    "definition": "그리스 도기의 표면에 인물·신화·일상 등을 그린 미술. 흑회식과 적회식 등의 기술을 구분한다.",
+    "example": "엑세키아스의 암포라에는 영웅의 장면이 묘사되어 있다.",
+    "related": [
+      "Black-figure pottery",
+      "Red-figure pottery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그리스 도자화",
+      "그리스 항아리 그림",
+      "vase painting"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 756,
+    "term": "Black-figure pottery",
+    "ko": "흑회식 도기",
+    "category": "미술사",
+    "definition": "도기 바탕에 검은 형상을 만들고 세부를 새겨 드러내는 고대 그리스 도기 장식 기법.",
+    "example": "엑세키아스의 아킬레우스와 아이아스 장면은 흑회식 사례다.",
+    "related": [
+      "Greek vase painting",
+      "Red-figure pottery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑상식",
+      "흑화식",
+      "black figure"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 757,
+    "term": "Red-figure pottery",
+    "ko": "적회식 도기",
+    "category": "미술사",
+    "definition": "인물 부분의 적색 바탕을 남기고 주변을 검게 채우며 세부를 붓으로 표현하는 도기 기법.",
+    "example": "에우프로니오스의 크라테르에서 인체 표현의 세부를 볼 수 있다.",
+    "related": [
+      "Greek vase painting",
+      "Black-figure pottery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "적상식",
+      "적화식",
+      "red figure"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 758,
+    "term": "Amphora",
+    "ko": "암포라",
+    "category": "미술사",
+    "definition": "양쪽 손잡이가 있는 저장·운반용 도기 형식. 의례, 상, 묘지 표지 등 다른 기능의 사례도 존재한다.",
+    "example": "판아테나이아 경기의 상품 암포라는 문화사 자료이기도 하다.",
+    "related": [
+      "Greek vase painting",
+      "Krater"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "amphorae",
+      "양이 항아리"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 759,
+    "term": "Krater",
+    "ko": "크라테르",
+    "category": "미술사",
+    "definition": "포도주와 물을 섞는 데 사용된 큰 그리스 그릇 유형. 형태에 따라 다양한 종류가 있다.",
+    "example": "기원전 6세기의 볼류트 크라테르에는 복수의 그림 장면이 나타난다.",
+    "related": [
+      "Amphora",
+      "Greek vase painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "crater vessel",
+      "혼합용 항아리"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 760,
+    "term": "Kylix",
+    "ko": "킬릭스",
+    "category": "미술사",
+    "definition": "두 손잡이와 낮고 넓은 그릇을 가진 그리스 음용 용기 유형. 안쪽 바닥에도 그림이 그려지는 경우가 많다.",
+    "example": "연회 장면을 그린 적회식 킬릭스가 전해진다.",
+    "related": [
+      "Krater",
+      "Red-figure pottery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "kylikes",
+      "술잔"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 761,
+    "term": "Etruscan art",
+    "ko": "에트루리아 미술",
+    "category": "미술사",
+    "definition": "로마 이전 및 동시기 이탈리아 중부 에트루리아 문화의 미술. 묘지 벽화, 테라코타, 금속공예 등으로 알려져 있다.",
+    "example": "부부 석관은 장례 기념물의 독특한 표현을 보여 준다.",
+    "related": [
+      "Roman art",
+      "Funerary art",
+      "Terracotta"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Etruscan",
+      "에트루리아"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 762,
+    "term": "Roman art",
+    "ko": "고대 로마 미술",
+    "category": "미술사",
+    "definition": "로마 공화정과 제정 등 다양한 역사적 맥락의 미술. 그리스 전통을 변용하면서 초상, 기념 건축, 벽화 등이 발전했다.",
+    "example": "아우구스투스 초상과 폼페이 벽화는 서로 다른 기능을 갖는다.",
+    "related": [
+      "Classical art",
+      "Verism",
+      "Roman wall painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "로마 미술",
+      "Roman imperial art"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 763,
+    "term": "Verism",
+    "ko": "베리즘·사실적 초상",
+    "category": "미술사",
+    "definition": "로마 공화정기 초상 연구에서 주름과 노화의 특징을 강조한 표현을 지칭한다. 실제 외모의 단순 복제라기보다 덕목과 신분을 시각화할 수 있다.",
+    "example": "주름을 뚜렷하게 나타낸 로마 공화정기의 노인 초상 흉상.",
+    "related": [
+      "Roman art",
+      "Portraiture",
+      "Naturalism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "veristic portrait",
+      "로마 사실주의"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 764,
+    "term": "Roman wall painting",
+    "ko": "로마 벽화",
+    "category": "미술사",
+    "definition": "로마 건축 실내의 장식 회화. 폼페이 등지의 유물을 통해 건축적 환영과 장식 배열의 변화를 연구한다.",
+    "example": "폼페이의 여러 저택에서 벽면 구획과 환영적 건축 표현을 볼 수 있다.",
+    "related": [
+      "Fresco",
+      "Trompe-l’œil",
+      "Roman art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Pompeian painting",
+      "폼페이 벽화",
+      "Roman fresco"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 765,
+    "term": "Triumphal arch",
+    "ko": "개선문",
+    "category": "미술사",
+    "definition": "승리나 통치자의 업적 등을 기념하기 위해 독립적으로 세운 아치형 구조. 조각 및 명문이 정치적 기능을 수행한다.",
+    "example": "로마 티투스 개선문은 제국의 기념 건축 사례다.",
+    "related": [
+      "Roman art",
+      "Arch",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "기념 아치"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 766,
+    "term": "Cameo",
+    "ko": "카메오",
+    "category": "미술사",
+    "definition": "서로 다른 색층을 가진 보석이나 재료를 양각으로 깎아 형상을 표현하는 장식 조각.",
+    "example": "로마 황실 카메오는 작은 규모에 정치적 도상을 구성한다.",
+    "related": [
+      "Raised carving",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "양각 보석 조각",
+      "cameo carving"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 767,
+    "term": "Roman mosaic",
+    "ko": "로마 모자이크",
+    "category": "미술사",
+    "definition": "작은 돌이나 유리 조각을 배열하여 바닥이나 벽에 무늬 및 이미지를 구성한 로마 시대의 장식 형식.",
+    "example": "폼페이의 알렉산드로스 모자이크에는 전투 장면이 나타난다.",
+    "related": [
+      "Mosaic",
+      "Tessera",
+      "Roman art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "로마 모자이크화"
+    ],
+    "topic": "에게해·그리스·로마",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 768,
+    "term": "Post-and-lintel",
+    "ko": "가구식 구조",
+    "category": "조형",
+    "definition": "수직 지지재 위에 수평 보를 올려 하중을 전달하는 기본 건축 방식. 아치와 다른 구조 원리다.",
+    "example": "그리스 신전의 기둥과 엔타블러처에서 볼 수 있다.",
+    "related": [
+      "Trilithon",
+      "Entablature"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "기둥과 보"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 769,
+    "term": "Classical order",
+    "ko": "고전 기둥 양식",
+    "category": "조형",
+    "definition": "고대 그리스·로마 건축에서 기둥과 그 위 구조의 비례·장식을 조직하는 체계. 도리스·이오니아·코린트 양식 등이 있다.",
+    "example": "파르테논은 도리스 양식 중심이며 이오니아적 요소도 포함한다.",
+    "related": [
+      "Doric order",
+      "Ionic order",
+      "Corinthian order"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "classical orders",
+      "오더",
+      "order"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 770,
+    "term": "Doric order",
+    "ko": "도리스 양식",
+    "category": "조형",
+    "definition": "그리스의 대표적 고전 기둥 양식. 일반적으로 단순한 주두와 트리글리프·메토프가 교대하는 프리즈가 특징이다.",
+    "example": "파르테논 외부 열주의 양식을 관찰한다.",
+    "related": [
+      "Classical order",
+      "Triglyph",
+      "Metope"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도리아식",
+      "도릭 오더",
+      "Doric"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 771,
+    "term": "Ionic order",
+    "ko": "이오니아 양식",
+    "category": "조형",
+    "definition": "그리스 고전 기둥 양식 중 소용돌이 장식의 주두와 비교적 가느다란 기둥이 알려져 있다.",
+    "example": "아테네 에레크테이온 건축의 이오니아 요소를 살펴볼 수 있다.",
+    "related": [
+      "Classical order",
+      "Volute"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이오니아식",
+      "아이오닉 오더",
+      "Ionic"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 772,
+    "term": "Corinthian order",
+    "ko": "코린트 양식",
+    "category": "조형",
+    "definition": "아칸서스 잎을 모티프로 한 화려한 주두가 특징인 고전 기둥 양식. 로마 건축에서도 널리 사용되었다.",
+    "example": "로마 판테온의 현관에 코린트 양식 기둥이 있다.",
+    "related": [
+      "Classical order",
+      "Capital"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코린트식",
+      "코린티안",
+      "Corinthian"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 773,
+    "term": "Capital",
+    "ko": "주두",
+    "category": "조형",
+    "definition": "기둥의 가장 위에서 상부 구조와 연결되는 부분. 하중 전달과 장식 모두에 관여한다.",
+    "example": "이오니아 주두는 볼류트를 포함한다.",
+    "related": [
+      "Classical order",
+      "Volute"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "capital of column",
+      "기둥머리"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 774,
+    "term": "Volute",
+    "ko": "볼류트",
+    "category": "조형",
+    "definition": "나선형으로 말린 장식 요소. 이오니아식 주두와 다양한 장식미술에서 사용된다.",
+    "example": "이오니아식 기둥머리에 대칭적 볼류트가 있다.",
+    "related": [
+      "Capital",
+      "Ionic order"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소용돌이 장식",
+      "volutes"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 775,
+    "term": "Entablature",
+    "ko": "엔타블러처",
+    "category": "조형",
+    "definition": "고전 건축의 기둥 위에 놓인 수평부 전체. 아키트레이브, 프리즈, 코니스 등으로 나뉜다.",
+    "example": "도리스 신전의 상부 수평 구조는 열주와 함께 비례를 구성한다.",
+    "related": [
+      "Architrave",
+      "Frieze",
+      "Cornice"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "상인방 구조",
+      "엔타블러취어"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 776,
+    "term": "Architrave",
+    "ko": "아키트레이브",
+    "category": "조형",
+    "definition": "고전 양식에서 기둥 위 엔타블러처의 아랫부분을 이루는 수평 보 성격의 요소.",
+    "example": "도리스 신전에서 주두 위 아키트레이브가 놓인다.",
+    "related": [
+      "Entablature",
+      "Capital"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "architrave beam",
+      "상인방"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 777,
+    "term": "Frieze",
+    "ko": "프리즈",
+    "category": "조형",
+    "definition": "벽이나 엔타블러처의 수평 띠 형태 장식. 연속적인 부조 또는 분절된 문양을 담을 수 있다.",
+    "example": "파르테논의 이오니아식 프리즈는 행렬 도상으로 알려져 있다.",
+    "related": [
+      "Entablature",
+      "Relief",
+      "Metope"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "띠장식",
+      "friezes"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 778,
+    "term": "Triglyph",
+    "ko": "트리글리프",
+    "category": "조형",
+    "definition": "도리스식 프리즈에서 세로 홈으로 구성된 장식 부분. 메토프와 번갈아 배치된다.",
+    "example": "도리스 신전의 프리즈에서 트리글리프 사이에 메토프가 놓인다.",
+    "related": [
+      "Doric order",
+      "Metope"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "세로 홈 장식",
+      "triglyphs"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 779,
+    "term": "Metope",
+    "ko": "메토프",
+    "category": "조형",
+    "definition": "도리스식 프리즈에서 트리글리프 사이에 위치하는 사각 구획. 부조를 새기는 경우가 많다.",
+    "example": "파르테논 메토프에는 신화적 투쟁 장면이 나타난다.",
+    "related": [
+      "Triglyph",
+      "Doric order",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "metopes",
+      "도리스식 부조판"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 780,
+    "term": "Cornice",
+    "ko": "코니스",
+    "category": "조형",
+    "definition": "벽이나 엔타블러처 상부에서 돌출되어 마감되는 수평 요소. 빗물 배수와 시각적 마감에 관여한다.",
+    "example": "고전 신전의 수평 코니스가 프리즈 위를 마감한다.",
+    "related": [
+      "Entablature",
+      "Pediment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "처마 돌림띠",
+      "cornices"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 781,
+    "term": "Pediment",
+    "ko": "페디먼트",
+    "category": "조형",
+    "definition": "고전 신전 등에서 지붕 경사와 수평부 사이에 형성되는 삼각형 상부 요소. 내부에 조각을 배치할 수 있다.",
+    "example": "파르테논의 박공 조각은 신화적 장면을 표현했다.",
+    "related": [
+      "Cornice",
+      "Tympanum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "박공",
+      "삼각형 박공",
+      "pediments"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 782,
+    "term": "Cella",
+    "ko": "셀라·신전 내실",
+    "category": "조형",
+    "definition": "고전 신전 내부의 중심 공간으로 신상 등을 모시는 경우가 많다.",
+    "example": "그리스 신전의 열주 안쪽에 셀라가 있다.",
+    "related": [
+      "Classical order",
+      "Peristyle"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "naos",
+      "나오스"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 783,
+    "term": "Peristyle",
+    "ko": "페리스타일·주랑",
+    "category": "조형",
+    "definition": "건물이나 안뜰을 둘러 배치한 기둥 열. 동선과 경계 공간을 형성한다.",
+    "example": "로마 주택의 안뜰을 둘러싼 주랑.",
+    "related": [
+      "Colonnade",
+      "Cella"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "peristyle colonnade",
+      "둘레 열주"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 784,
+    "term": "Colonnade",
+    "ko": "열주",
+    "category": "조형",
+    "definition": "여러 기둥을 연속해서 배열한 구조나 공간. 상부 구조를 지지하거나 통로를 구획한다.",
+    "example": "신전의 외부 열주나 광장의 주랑에서 볼 수 있다.",
+    "related": [
+      "Peristyle",
+      "Post-and-lintel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "colonnades",
+      "기둥열"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 785,
+    "term": "Agora",
+    "ko": "아고라",
+    "category": "조형",
+    "definition": "고대 그리스 도시에서 상업·정치·사회적 교류가 이루어진 공공 광장.",
+    "example": "아테네 아고라는 공적 생활과 건축의 관계를 보여준다.",
+    "related": [
+      "Acropolis",
+      "Forum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고대 그리스 광장"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 786,
+    "term": "Acropolis",
+    "ko": "아크로폴리스",
+    "category": "조형",
+    "definition": "그리스 도시의 높은 지대에 형성된 주요 공간. 방어·종교적 중심이 되는 경우가 많다.",
+    "example": "아테네 아크로폴리스에서 파르테논 신전을 볼 수 있다.",
+    "related": [
+      "Agora",
+      "Classical art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도시 고지"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 787,
+    "term": "Forum",
+    "ko": "포룸",
+    "category": "조형",
+    "definition": "고대 로마에서 정치·종교·상업 활동이 집중된 공공 공간. 바실리카와 기념 건축이 함께 배치되기도 했다.",
+    "example": "포룸 로마눔에는 여러 시대의 공공 건축 유구가 남아 있다.",
+    "related": [
+      "Agora",
+      "Basilica"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포럼",
+      "로마 광장"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 788,
+    "term": "Tholos",
+    "ko": "톨로스",
+    "category": "조형",
+    "definition": "그리스 세계에서 원형 평면 건축 또는 벌집형 묘실 등을 가리키는 용어. 시대와 기능에 따라 구분한다.",
+    "example": "미케네의 아트레우스 보고는 톨로스형 무덤의 사례다.",
+    "related": [
+      "Mycenaean art",
+      "Corbel vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "tholos tomb",
+      "원형 건축"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 789,
+    "term": "Arch",
+    "ko": "아치",
+    "category": "조형",
+    "definition": "곡선형 또는 뾰족한 구조로 개구부를 넘겨 하중을 지지부에 전달하는 방식.",
+    "example": "로마 수도교에서 아치의 반복을 볼 수 있다.",
+    "related": [
+      "Keystone",
+      "Vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "홍예",
+      "아치 구조"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 790,
+    "term": "Keystone",
+    "ko": "키스톤·쐐기돌",
+    "category": "조형",
+    "definition": "석조 아치의 정점에서 아치 돌들의 결합을 마무리하는 부재. 구조 형식에 따라 역할이 달라진다.",
+    "example": "반원 아치의 가장 높은 곳에 키스톤이 놓인다.",
+    "related": [
+      "Arch",
+      "Voussoir"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아치 꼭대기 돌"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 791,
+    "term": "Voussoir",
+    "ko": "부소와르·아치 돌",
+    "category": "조형",
+    "definition": "아치를 이루도록 쐐기형으로 가공한 돌. 연속된 배열로 압축 하중을 전달한다.",
+    "example": "석조 아치의 곡선은 여러 부소와르로 구성된다.",
+    "related": [
+      "Arch",
+      "Keystone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쐐기형 아치석",
+      "voussoirs"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 792,
+    "term": "Vault",
+    "ko": "볼트·궁륭",
+    "category": "조형",
+    "definition": "아치 구조를 입체적으로 확장하여 천장이나 지붕을 구성하는 방식. 배럴·교차·리브 볼트 등 여러 형식이 있다.",
+    "example": "로마와 중세 건축의 석조 천장에서 볼 수 있다.",
+    "related": [
+      "Barrel vault",
+      "Groin vault",
+      "Rib vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "볼트 천장",
+      "vaulting",
+      "궁륭천장"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 793,
+    "term": "Barrel vault",
+    "ko": "배럴 볼트",
+    "category": "조형",
+    "definition": "아치를 길이 방향으로 연장한 반원통형 천장 구조. 길게 뻗은 공간을 덮을 수 있다.",
+    "example": "로마네스크 교회 일부의 신랑에 사용되었다.",
+    "related": [
+      "Vault",
+      "Arch"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "통형 궁륭",
+      "터널 볼트",
+      "통형 볼트"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 794,
+    "term": "Groin vault",
+    "ko": "교차 볼트",
+    "category": "조형",
+    "definition": "두 배럴 볼트가 교차하여 형성된 천장 구조. 교차선과 하중의 집중을 이해하는 데 중요한 형식이다.",
+    "example": "로마 건축과 로마네스크 건축에서 볼 수 있다.",
+    "related": [
+      "Barrel vault",
+      "Rib vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "groined vault",
+      "십자 궁륭"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 795,
+    "term": "Rib vault",
+    "ko": "리브 볼트",
+    "category": "조형",
+    "definition": "천장에 아치형 리브를 배열해 볼트의 구조와 형상을 조직하는 방식. 고딕 교회에서 다양한 형태로 발전했다.",
+    "example": "샤르트르 대성당의 천장 구조에서 관찰할 수 있다.",
+    "related": [
+      "Gothic art",
+      "Vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "늑골 궁륭",
+      "ribbed vault"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 796,
+    "term": "Corbel vault",
+    "ko": "내쌓기 궁륭",
+    "category": "조형",
+    "definition": "석재의 각 층을 점차 안쪽으로 돌출시켜 공간을 좁히고 덮는 방식. 아치의 쐐기돌 구조와 구별된다.",
+    "example": "미케네의 벌집형 묘실은 내쌓기 구조로 이루어졌다.",
+    "related": [
+      "Tholos",
+      "Arch"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코르벨 볼트",
+      "corbelled vault",
+      "내민 쌓기"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 797,
+    "term": "Dome",
+    "ko": "돔",
+    "category": "조형",
+    "definition": "곡면으로 위를 덮는 지붕 또는 천장 구조. 원형 공간뿐 아니라 펜던티브 등으로 사각 평면과 연결될 수 있다.",
+    "example": "로마 판테온과 피렌체 대성당의 돔은 서로 다른 구조적 해결을 보여 준다.",
+    "related": [
+      "Pendentive",
+      "Oculus"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "원개",
+      "cupola",
+      "반구형 지붕"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 798,
+    "term": "Pendentive",
+    "ko": "펜던티브",
+    "category": "조형",
+    "definition": "사각형 공간에서 원형 돔의 하부를 연결하는 만곡된 삼각형 부분.",
+    "example": "하기아 소피아에서 원형 돔과 사각형 하부 구조를 연결한다.",
+    "related": [
+      "Dome",
+      "Byzantine art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "돔 받침 삼각구면",
+      "pendentives"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 799,
+    "term": "Squinch",
+    "ko": "스퀸치",
+    "category": "조형",
+    "definition": "정사각 공간 모서리를 아치 등의 구조로 가로질러 상부의 돔이나 다각형 구조를 지지하는 방식.",
+    "example": "이슬람 건축의 돔 전이 구조에서 스퀸치를 관찰할 수 있다.",
+    "related": [
+      "Pendentive",
+      "Dome"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "squinches",
+      "모서리 아치"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 800,
+    "term": "Oculus",
+    "ko": "오쿨루스",
+    "category": "조형",
+    "definition": "벽이나 돔의 원형 개구부. 조명 및 환기, 상징적 효과를 가질 수 있다.",
+    "example": "로마 판테온 돔 꼭대기의 오쿨루스는 자연광을 들인다.",
+    "related": [
+      "Dome",
+      "Coffer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "oculus opening",
+      "원형 개구부"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 801,
+    "term": "Coffer",
+    "ko": "코퍼·격자 천장",
+    "category": "조형",
+    "definition": "천장이나 볼트의 움푹 들어간 반복 구획. 장식과 구조적 경량화 등에 활용된다.",
+    "example": "판테온 돔 내부의 사각형 코퍼가 대표적이다.",
+    "related": [
+      "Dome",
+      "Vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "coffers",
+      "coffered ceiling",
+      "천장 격자"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 802,
+    "term": "Basilica",
+    "ko": "바실리카",
+    "category": "조형",
+    "definition": "로마의 공공 장방형 건물 유형 및 이를 변용한 초기 기독교 교회 유형. 중앙 신랑과 측랑 등이 중심이다.",
+    "example": "초기 기독교 교회의 평면을 바실리카 구조와 비교한다.",
+    "related": [
+      "Nave",
+      "Apse",
+      "Aisle"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "basilican church",
+      "바실리카식"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 803,
+    "term": "Nave",
+    "ko": "신랑",
+    "category": "조형",
+    "definition": "교회 건축에서 회중이 위치하는 주된 길게 이어진 공간. 측랑 및 트랜셉트와 구별된다.",
+    "example": "고딕 대성당의 높은 신랑 천장을 관찰한다.",
+    "related": [
+      "Basilica",
+      "Aisle",
+      "Clerestory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "중앙 신랑",
+      "church nave"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 804,
+    "term": "Aisle",
+    "ko": "측랑",
+    "category": "조형",
+    "definition": "교회 등에서 중앙 공간의 양옆에 위치한 통로 또는 구획 공간.",
+    "example": "바실리카의 중앙 신랑 양쪽에 측랑이 배치된다.",
+    "related": [
+      "Nave",
+      "Basilica"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "측면 통로",
+      "side aisle"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 805,
+    "term": "Apse",
+    "ko": "앱스·후진",
+    "category": "조형",
+    "definition": "교회 등 건물 끝부분의 반원형 또는 다각형 돌출 공간. 제단 등이 배치되는 사례가 많다.",
+    "example": "비잔틴 교회 앱스에 모자이크가 장식되기도 한다.",
+    "related": [
+      "Basilica",
+      "Altar"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "후진부",
+      "apse church"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 806,
+    "term": "Transept",
+    "ko": "트랜셉트·익랑",
+    "category": "조형",
+    "definition": "교회 신랑과 직각으로 교차하여 십자형 평면을 이루는 공간. 예배 공간을 확장하거나 특정 기능을 맡는다.",
+    "example": "중세 순례 교회의 십자형 평면에서 익랑이 보인다.",
+    "related": [
+      "Nave",
+      "Basilica"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수랑",
+      "cross arm"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 807,
+    "term": "Clerestory",
+    "ko": "클리어스토리·고창",
+    "category": "조형",
+    "definition": "중앙 신랑 등 높은 벽면의 윗부분에 마련한 창 또는 창층. 내부에 자연광을 들인다.",
+    "example": "고딕 대성당 신랑의 고창은 스테인드글라스로 구성될 수 있다.",
+    "related": [
+      "Nave",
+      "Gothic art",
+      "Stained glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "clerestory windows",
+      "고창층"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 808,
+    "term": "Ambulatory",
+    "ko": "회랑·주보랑",
+    "category": "조형",
+    "definition": "제단 또는 앱스 주변을 돌아 이동할 수 있도록 만든 통로. 순례 교회에서 예배와 이동을 조정하는 기능이 있다.",
+    "example": "성유물 참배 공간 뒤에 회랑이 놓인 로마네스크 교회.",
+    "related": [
+      "Apse",
+      "Romanesque art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "앰뷸러토리",
+      "ambulatory church"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 809,
+    "term": "Tympanum",
+    "ko": "팀파눔",
+    "category": "조형",
+    "definition": "문인방이나 출입구 아치 사이의 반원형 또는 삼각형 면. 중세 교회 조각의 주요 위치다.",
+    "example": "오툉 대성당 입구 팀파눔에는 최후의 심판 도상이 있다.",
+    "related": [
+      "Pediment",
+      "Archivolt",
+      "Last Judgment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "탱파눔",
+      "문 위 고막벽",
+      "tympan"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 810,
+    "term": "Archivolt",
+    "ko": "아키볼트",
+    "category": "조형",
+    "definition": "아치 곡선을 따라 이어지는 돌림띠나 장식 부재. 중세 교회의 문과 창에서 자주 볼 수 있다.",
+    "example": "로마네스크 교회 출입구의 여러 겹 아키볼트를 살펴본다.",
+    "related": [
+      "Arch",
+      "Tympanum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "archivolts",
+      "아치 장식띠"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 811,
+    "term": "Flying buttress",
+    "ko": "플라잉 버트레스",
+    "category": "조형",
+    "definition": "높은 건물의 측압을 바깥 버트레스로 전달하는 아치형 외부 지지 구조.",
+    "example": "노트르담 대성당 등의 고딕 건축에서 볼 수 있다.",
+    "related": [
+      "Buttress",
+      "Gothic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "공중부벽",
+      "비량",
+      "날아가는 버트레스"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 812,
+    "term": "Buttress",
+    "ko": "버트레스·부벽",
+    "category": "조형",
+    "definition": "벽체에 붙거나 가까이 놓여 횡력을 지지하는 구조 부재. 부벽과 아치를 연결한 형식도 있다.",
+    "example": "고딕 교회의 외벽 버트레스가 볼트의 구조에 관여한다.",
+    "related": [
+      "Flying buttress",
+      "Vault"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "버팀벽",
+      "부벽 구조"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 813,
+    "term": "Pointed arch",
+    "ko": "첨두아치",
+    "category": "조형",
+    "definition": "상부의 두 곡선이 뾰족하게 만나는 아치 형식. 중세 유럽과 이슬람 건축 등 다양한 전통에서 사용되었다.",
+    "example": "고딕 교회의 창과 천장 리브에 첨두아치가 보인다.",
+    "related": [
+      "Arch",
+      "Gothic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "뾰족 아치",
+      "ogival arch"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 814,
+    "term": "Rose window",
+    "ko": "장미창",
+    "category": "조형",
+    "definition": "원형 창 안에 방사형으로 나눈 석조 창살과 유리 장식을 놓은 형식. 고딕 교회에서 대표적으로 볼 수 있다.",
+    "example": "샤르트르 대성당의 장미창이 알려져 있다.",
+    "related": [
+      "Stained glass",
+      "Tracery"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "rose windows",
+      "로즈 윈도"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 815,
+    "term": "Tracery",
+    "ko": "트레이서리",
+    "category": "조형",
+    "definition": "창의 열린 면을 기하학적 또는 곡선형 석조 무늬로 구획하는 장식·구조 요소.",
+    "example": "고딕 창의 섬세한 트레이서리가 빛과 색을 나눈다.",
+    "related": [
+      "Gothic art",
+      "Rose window"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "창살 장식",
+      "석조 창살"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 816,
+    "term": "Facade",
+    "ko": "파사드·정면",
+    "category": "조형",
+    "definition": "건축물의 주요 외부 면, 특히 정면을 지칭한다. 입구의 배치와 장식이 건축의 의미를 전달한다.",
+    "example": "알베르티의 산타마리아 노벨라 정면의 비례를 살펴본다.",
+    "related": [
+      "Elevation drawing",
+      "Architecture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "건축 정면"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 817,
+    "term": "Rustication",
+    "ko": "러스티케이션",
+    "category": "조형",
+    "definition": "석재의 이음새 또는 표면을 두드러지게 처리하여 견고한 시각적 효과를 내는 마감 방식.",
+    "example": "르네상스 피렌체의 팔라초 메디치 하층부에서 볼 수 있다.",
+    "related": [
+      "Facade",
+      "Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "거친 표면 석조",
+      "rusticated masonry"
+    ],
+    "topic": "건축 구조·양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 818,
+    "term": "Early Christian art",
+    "ko": "초기 기독교 미술",
+    "category": "미술사",
+    "definition": "로마 제국 후기부터 기독교 공동체의 신앙과 의례에 관련된 미술. 고전적 이미지 전통을 새 의미로 변용하기도 했다.",
+    "example": "로마 카타콤 벽화의 선한 목자 이미지를 볼 수 있다.",
+    "related": [
+      "Catacomb",
+      "Basilica",
+      "Byzantine art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "초기 그리스도교 미술",
+      "early Christian"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 819,
+    "term": "Catacomb",
+    "ko": "카타콤",
+    "category": "미술사",
+    "definition": "지하 통로와 매장 공간으로 구성된 묘지. 초기 기독교뿐 아니라 다른 공동체도 사용하였다.",
+    "example": "로마 카타콤에서 매장실의 회화 장식이 발견된다.",
+    "related": [
+      "Early Christian art",
+      "Funerary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "catacombs",
+      "지하 공동묘지"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 820,
+    "term": "Byzantine art",
+    "ko": "비잔틴 미술",
+    "category": "미술사",
+    "definition": "동로마 제국과 그 영향권의 미술. 예배 공간, 모자이크, 성상, 궁정 예술 등 다양한 전통을 포함한다.",
+    "example": "라벤나 산 비탈레 성당의 모자이크가 알려져 있다.",
+    "related": [
+      "Icon",
+      "Pendentive",
+      "Mosaic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비잔티움 미술",
+      "Byzantine"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 821,
+    "term": "Icon",
+    "ko": "성상·이콘",
+    "category": "미술사",
+    "definition": "정교회 전통 등을 중심으로 예배와 경건의 대상으로 제작된 거룩한 인물의 이미지. 모든 종교 회화와 같은 개념은 아니다.",
+    "example": "블라디미르의 성모 이콘은 성상 전통의 사례다.",
+    "related": [
+      "Byzantine art",
+      "Iconoclasm"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "icon painting",
+      "이콘화",
+      "성화"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 822,
+    "term": "Iconoclasm",
+    "ko": "성상 파괴",
+    "category": "미술사",
+    "definition": "종교적·정치적 이유로 이미지의 사용을 반대하거나 파괴하는 활동. 비잔틴 성상 논쟁은 특정 역사적 사례다.",
+    "example": "8~9세기 비잔틴의 성상 논쟁은 이미지의 신학적 역할과 관련된다.",
+    "related": [
+      "Icon",
+      "Byzantine art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "성상파괴운동",
+      "iconoclastic controversy",
+      "이코노클라즘"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 823,
+    "term": "Illuminated manuscript",
+    "ko": "채색 필사본",
+    "category": "미술사",
+    "definition": "손으로 쓰고 안료, 금박, 장식 글자와 삽화 등을 더한 책. 제작 환경과 독자에 따라 형식이 다양하다.",
+    "example": "켈스의 서는 초기 중세 채색 필사본으로 알려져 있다.",
+    "related": [
+      "Miniature",
+      "Initial",
+      "Gold leaf"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "장식 필사본",
+      "illuminated book",
+      "illuminations"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 824,
+    "term": "Miniature",
+    "ko": "세밀화",
+    "category": "미술사",
+    "definition": "책이나 작은 독립 지지체에 그린 섬세한 회화. 단순히 규모를 축소한 모형이라는 뜻과 구별된다.",
+    "example": "페르시아 필사본에 서사 장면을 그린 세밀화가 있다.",
+    "related": [
+      "Illuminated manuscript",
+      "Persian painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "miniature painting",
+      "미니어처 회화"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 825,
+    "term": "Initial",
+    "ko": "장식 머리글자",
+    "category": "미술사",
+    "definition": "필사본의 장이나 단락 시작에 배치한 장식적 첫 글자. 내부에 인물과 서사를 그리는 경우도 있다.",
+    "example": "중세 성서 필사본의 머리글자 장식을 연구할 수 있다.",
+    "related": [
+      "Illuminated manuscript",
+      "Miniature"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "decorated initial",
+      "historiated initial",
+      "이니셜"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 826,
+    "term": "Insular art",
+    "ko": "인술라 미술",
+    "category": "미술사",
+    "definition": "중세 초 아일랜드와 브리튼 제도를 중심으로 전개된 미술 전통. 복잡한 얽힘 문양과 장식 필사본으로 알려져 있다.",
+    "example": "린디스판 복음서의 장식은 인술라 전통과 연관된다.",
+    "related": [
+      "Illuminated manuscript",
+      "Interlace"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도서 미술",
+      "Hiberno-Saxon art",
+      "섬 미술"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 827,
+    "term": "Interlace",
+    "ko": "인터레이스·얽힘 문양",
+    "category": "미술사",
+    "definition": "리본이나 끈처럼 이어지는 선이 서로 교차하여 반복되는 장식 방식. 여러 문화와 시대에 나타난다.",
+    "example": "인술라 필사본의 장식에 복잡한 인터레이스가 보인다.",
+    "related": [
+      "Insular art",
+      "Ornament"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "interlacing",
+      "편대 문양",
+      "결구 문양"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 828,
+    "term": "Carolingian art",
+    "ko": "카롤링거 미술",
+    "category": "미술사",
+    "definition": "8~9세기 카롤링거 왕조권의 미술. 고전 전통의 선택적 부흥과 궁정·수도원 중심의 제작이 특징적인 맥락이다.",
+    "example": "아헨의 팔라틴 예배당과 채색 필사본이 주요 연구 대상이다.",
+    "related": [
+      "Ottonian art",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카롤루스 왕조 미술",
+      "Carolingian renaissance"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 829,
+    "term": "Ottonian art",
+    "ko": "오토 왕조 미술",
+    "category": "미술사",
+    "definition": "10~11세기 신성로마제국 오토 왕조와 관련된 미술. 제국과 교회의 권위를 시각화한 공예·건축·필사본이 중요하다.",
+    "example": "베르나르트의 청동문을 포함한 힐데스하임의 작품이 알려져 있다.",
+    "related": [
+      "Carolingian art",
+      "Romanesque art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오토니안 미술",
+      "Ottonian"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 830,
+    "term": "Romanesque art",
+    "ko": "로마네스크 미술",
+    "category": "미술사",
+    "definition": "대략 11~12세기 서유럽에서 전개된 건축과 미술의 여러 지역 양식. 순례 교회, 궁륭, 문 조각 등이 대표적이다.",
+    "example": "생 세르냉 성당의 평면과 오툉 성당의 입구 조각을 볼 수 있다.",
+    "related": [
+      "Gothic art",
+      "Barrel vault",
+      "Tympanum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "로마네스크",
+      "Romanesque"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 831,
+    "term": "Gothic art",
+    "ko": "고딕 미술",
+    "category": "미술사",
+    "definition": "12세기 중엽 프랑스에서 발전해 유럽 여러 지역으로 퍼진 중세 미술·건축 양식. 첨두아치·리브 볼트·채광의 결합으로 유명하다.",
+    "example": "샤르트르 대성당의 조각과 스테인드글라스는 고딕 미술의 사례다.",
+    "related": [
+      "Romanesque art",
+      "Pointed arch",
+      "Flying buttress"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고딕",
+      "고딕 양식",
+      "Gothic architecture"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 832,
+    "term": "International Gothic",
+    "ko": "국제 고딕",
+    "category": "미술사",
+    "definition": "14세기 말~15세기 초 유럽 궁정 문화에서 공유된 미술 경향. 우아한 인체, 세밀한 자연 묘사, 풍부한 장식이 특징적이다.",
+    "example": "랭부르 형제의 베리 공작의 매우 호화로운 기도서가 관련된다.",
+    "related": [
+      "Gothic art",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "국제 고딕 양식",
+      "International Gothic style"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 833,
+    "term": "Pilgrimage art",
+    "ko": "순례미술",
+    "category": "미술사",
+    "definition": "성지나 성유물에 찾아가는 순례 활동과 관련된 건축·장식·휴대용 물품 등. 이동과 예배의 동선도 연구 대상이다.",
+    "example": "산티아고 데 콤포스텔라 대성당은 중요한 순례지였다.",
+    "related": [
+      "Relic",
+      "Ambulatory",
+      "Romanesque art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "순례 교회",
+      "pilgrimage church"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 834,
+    "term": "Relic",
+    "ko": "성유물",
+    "category": "미술사",
+    "definition": "성인과 신성한 인물에 관련된 신체 일부 또는 물건 등으로 특별한 신앙적 의미를 갖는 대상.",
+    "example": "중세 교회는 성유물을 모시기 위한 공간을 마련했다.",
+    "related": [
+      "Reliquary",
+      "Pilgrimage art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "relics",
+      "종교 유물"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 835,
+    "term": "Reliquary",
+    "ko": "성유물함",
+    "category": "미술사",
+    "definition": "성유물을 보관하고 드러내기 위해 제작한 용기나 조형물. 귀금속과 보석, 다양한 형태가 사용되었다.",
+    "example": "성 포아 성유물함은 좌상 형태의 중세 공예품이다.",
+    "related": [
+      "Relic",
+      "Gold",
+      "Pilgrimage art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "reliquaries",
+      "성해함"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 836,
+    "term": "Islamic art",
+    "ko": "이슬람 미술",
+    "category": "미술사",
+    "definition": "이슬람 사회와 교류권에서 발전한 다양한 시각 및 물질문화. 종교 건축뿐 아니라 세속적 회화·직물·도자 등도 포함한다.",
+    "example": "알함브라 궁전과 페르시아 채색 필사본은 서로 다른 전통을 보여 준다.",
+    "related": [
+      "Mosque",
+      "Arabesque",
+      "Muqarnas"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Islamic visual culture",
+      "이슬람권 미술"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 837,
+    "term": "Mosque",
+    "ko": "모스크",
+    "category": "미술사",
+    "definition": "무슬림의 공동 기도 공간을 중심으로 한 건축 유형. 지역과 역사에 따라 평면, 돔, 미나레트의 구성이 다르다.",
+    "example": "코르도바 대모스크의 열주 구조에서 지역적 발전을 볼 수 있다.",
+    "related": [
+      "Mihrab",
+      "Minaret",
+      "Qibla"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마스지드",
+      "이슬람 사원"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 838,
+    "term": "Mihrab",
+    "ko": "미흐라브",
+    "category": "미술사",
+    "definition": "모스크의 기도 방향 벽에 설치되는 장식 벽감 등 방향 표시 요소. 메카를 향하는 방향을 나타낸다.",
+    "example": "모스크의 미흐라브에는 기하 문양이나 명문이 장식될 수 있다.",
+    "related": [
+      "Mosque",
+      "Qibla"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미흐랍",
+      "기도 방향 벽감"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 839,
+    "term": "Qibla",
+    "ko": "키블라",
+    "category": "미술사",
+    "definition": "무슬림이 기도할 때 향하는 메카의 카바 방향. 모스크 배치와 벽면의 방향 설정에 관여한다.",
+    "example": "모스크의 키블라 벽에 미흐라브가 마련된다.",
+    "related": [
+      "Mihrab",
+      "Mosque"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "qiblah",
+      "기도 방향"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 840,
+    "term": "Minaret",
+    "ko": "미나레트",
+    "category": "미술사",
+    "definition": "모스크와 결합되는 높은 탑 형태의 구조물. 예배 알림 및 도시 경관의 표지 역할을 하기도 한다.",
+    "example": "사마라 대모스크의 나선형 미나레트가 알려져 있다.",
+    "related": [
+      "Mosque",
+      "Islamic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미나렛",
+      "첨탑"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 841,
+    "term": "Arabesque",
+    "ko": "아라베스크",
+    "category": "미술사",
+    "definition": "반복되고 이어지는 식물형·기하학적 장식의 한 유형. 이슬람 장식 전통과 특히 관련되지만 모든 이슬람 문양을 뜻하지는 않는다.",
+    "example": "알함브라의 벽면 장식에서 반복되는 식물과 기하 무늬를 볼 수 있다.",
+    "related": [
+      "Islamic art",
+      "Ornament"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아라베스크 문양",
+      "식물 덩굴 문양"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 842,
+    "term": "Muqarnas",
+    "ko": "무카르나스",
+    "category": "미술사",
+    "definition": "작은 층과 구획을 입체적으로 반복해 벽감이나 돔 전이부를 구성하는 이슬람 건축 장식 형식.",
+    "example": "알함브라에서 무카르나스 천장 장식을 볼 수 있다.",
+    "related": [
+      "Islamic art",
+      "Dome",
+      "Squinch"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "무카르나",
+      "종유석 장식",
+      "muqarnas vault"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 843,
+    "term": "Aniconism",
+    "ko": "비성상주의",
+    "category": "미술사",
+    "definition": "특정 종교적·사회적 맥락에서 인물 등의 형상 표현을 피하거나 제한하는 관행. 모든 이미지의 부재나 성상 파괴와 동일하지 않다.",
+    "example": "이슬람 종교 건축에서는 문자와 기하 장식이 두드러지는 경우가 많다.",
+    "related": [
+      "Iconoclasm",
+      "Islamic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "형상 회피",
+      "aniconic art"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 844,
+    "term": "Persian painting",
+    "ko": "페르시아 회화",
+    "category": "미술사",
+    "definition": "이란과 페르시아 문화권의 여러 회화 전통. 필사본의 문학적·궁정적 서사와 정교한 색채 구성이 대표적이다.",
+    "example": "샤나메 채색 필사본에 왕과 영웅 이야기의 장면이 그려졌다.",
+    "related": [
+      "Miniature",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페르시아 세밀화",
+      "이란 회화"
+    ],
+    "topic": "중세·비잔틴·이슬람",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 845,
+    "term": "Renaissance",
+    "ko": "르네상스",
+    "category": "미술사",
+    "definition": "14~16세기 유럽, 특히 이탈리아에서 고전 고대의 유산에 대한 새로운 관심과 다양한 지적·예술적 실험이 전개된 역사적 시기와 문화 운동.",
+    "example": "피렌체와 로마에서 건축·조각·회화의 새로운 시도들이 나타났다.",
+    "related": [
+      "Humanism",
+      "Early Renaissance",
+      "High Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "문예부흥",
+      "르네상스 미술"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 846,
+    "term": "Early Renaissance",
+    "ko": "초기 르네상스",
+    "category": "미술사",
+    "definition": "주로 15세기 이탈리아의 미술사적 시기명. 원근법, 고전 건축, 조각의 인체 연구 등 여러 실험이 이루어졌다.",
+    "example": "마사초의 성 삼위일체가 공간 표현의 사례다.",
+    "related": [
+      "Renaissance",
+      "Quattrocento",
+      "Linear Perspective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "초기 르네상스 미술",
+      "Early Renaissance art"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 847,
+    "term": "High Renaissance",
+    "ko": "전성기 르네상스",
+    "category": "미술사",
+    "definition": "15세기 말~16세기 초 이탈리아 미술에 적용하는 통상적 시대명. 고전적 구성, 인체 연구와 그림의 공간 통합 등 다양한 성과와 연관된다.",
+    "example": "라파엘로의 아테네 학당과 레오나르도의 최후의 만찬이 자주 논의된다.",
+    "related": [
+      "Early Renaissance",
+      "Mannerism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "성기 르네상스",
+      "르네상스 전성기"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 848,
+    "term": "Trecento",
+    "ko": "트레첸토",
+    "category": "미술사",
+    "definition": "1300년대 이탈리아를 가리키는 시대 명칭. 초기 르네상스와의 관계 속에서 조토와 시에나 회화 등이 논의된다.",
+    "example": "조토의 스크로베니 예배당 벽화가 이 시기의 중요한 사례다.",
+    "related": [
+      "Renaissance",
+      "Gothic art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "14세기 이탈리아",
+      "trecento art"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 849,
+    "term": "Quattrocento",
+    "ko": "콰트로첸토",
+    "category": "미술사",
+    "definition": "1400년대 이탈리아의 시대 명칭. 초기 르네상스의 인체, 원근법 및 건축적 연구와 관련된다.",
+    "example": "브루넬레스키와 마사초의 활동 시기를 이해하는 용어다.",
+    "related": [
+      "Early Renaissance",
+      "Humanism",
+      "Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "15세기 이탈리아",
+      "quattrocento art",
+      "400년대 이탈리아 미술"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 850,
+    "term": "Cinquecento",
+    "ko": "친퀘첸토",
+    "category": "미술사",
+    "definition": "1500년대 이탈리아의 문화·미술을 가리키는 시대 명칭. 전성기 르네상스뿐 아니라 매너리즘 등 여러 양상을 포함한다.",
+    "example": "미켈란젤로의 활동 전반은 친퀘첸토의 다양한 변화를 보여 준다.",
+    "related": [
+      "High Renaissance",
+      "Mannerism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "16세기 이탈리아",
+      "cinquecento art",
+      "500년대 이탈리아 미술"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 851,
+    "term": "Northern Renaissance",
+    "ko": "북유럽 르네상스",
+    "category": "미술사",
+    "definition": "15~16세기 알프스 북쪽 유럽의 다양한 예술 전개. 유화의 효과, 세밀한 관찰, 판화와 인문주의, 종교개혁 등이 중요한 맥락이다.",
+    "example": "얀 반 에이크와 알브레히트 뒤러의 작품을 비교할 수 있다.",
+    "related": [
+      "Renaissance",
+      "Oil paint",
+      "Reformation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "북방 르네상스",
+      "Northern Renaissance art"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 852,
+    "term": "Humanism",
+    "ko": "인문주의",
+    "category": "미술사",
+    "definition": "고전 문헌, 언어, 역사와 인간의 지적 능력에 관심을 둔 사상적 전통. 르네상스 미술의 후원과 고전 주제 재해석에 연결된다.",
+    "example": "라파엘로의 아테네 학당에는 고대 철학자들의 도상이 나타난다.",
+    "related": [
+      "Renaissance",
+      "Classical art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "휴머니즘",
+      "르네상스 인문주의"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 853,
+    "term": "Mannerism",
+    "ko": "매너리즘",
+    "category": "미술사",
+    "definition": "16세기 유럽, 특히 이탈리아에서 전성기 르네상스 이후 전개된 경향을 지칭한다. 길어진 인체와 불안정한 공간 등 다양한 의도적 변형이 나타난다.",
+    "example": "폰토르모의 십자가에서 내림과 파르미자니노의 긴 목의 성모를 비교한다.",
+    "related": [
+      "High Renaissance",
+      "Cinquecento"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마니에리스모",
+      "마니에리즘",
+      "manierism"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 854,
+    "term": "Disegno",
+    "ko": "디세뇨",
+    "category": "미술사",
+    "definition": "르네상스 미술론에서 드로잉 및 설계, 구상과 지적 발상을 포괄하는 개념. 특히 피렌체의 미술론과 연관된다.",
+    "example": "바사리는 회화·조각·건축에서 디세뇨의 공통성을 논의했다.",
+    "related": [
+      "Drawing",
+      "Colorito",
+      "Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소묘론",
+      "disegno theory",
+      "소묘와 설계"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 855,
+    "term": "Colorito",
+    "ko": "콜로리토",
+    "category": "미술사",
+    "definition": "베네치아 회화론에서 색채를 통해 형상과 분위기를 구성하는 행위 및 효과를 지칭하는 개념. 디세뇨와의 대립은 지나치게 단순화하지 않는다.",
+    "example": "티치아노의 회화는 색채와 붓질의 역할을 살피기 좋은 사례다.",
+    "related": [
+      "Disegno",
+      "Venetian painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "colore",
+      "채색론",
+      "콜로리토 회화",
+      "색채 중심 회화"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 856,
+    "term": "Venetian painting",
+    "ko": "베네치아 회화",
+    "category": "미술사",
+    "definition": "베네치아와 그 영향권에서 발전한 회화 경향. 16세기 유화의 색과 빛, 질감 표현이 중요하지만 일률적 양식은 아니다.",
+    "example": "조르조네의 폭풍과 티치아노의 회화가 자주 비교된다.",
+    "related": [
+      "Colorito",
+      "High Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베네치아파",
+      "Venetian school"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 857,
+    "term": "Florentine school",
+    "ko": "피렌체파",
+    "category": "미술사",
+    "definition": "피렌체를 중심으로 활동한 여러 세대 작가와 회화·조각·건축 전통을 지칭하는 편의적 명칭.",
+    "example": "마사초, 보티첼리, 미켈란젤로 등은 서로 다른 피렌체 전통에 속한다.",
+    "related": [
+      "Disegno",
+      "Early Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Florentine painting",
+      "피렌체 회화"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 858,
+    "term": "Sienese school",
+    "ko": "시에나파",
+    "category": "미술사",
+    "definition": "중세 후기와 르네상스 시에나의 다양한 회화 전통. 금지 배경과 섬세한 선, 서사·공간 표현 등이 함께 나타난다.",
+    "example": "두초의 마에스타는 시에나 회화의 대표작이다.",
+    "related": [
+      "Trecento",
+      "International Gothic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Sienese painting",
+      "시에나 회화"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 859,
+    "term": "Patronage",
+    "ko": "예술 후원",
+    "category": "미술사",
+    "definition": "작품 제작을 재정적·사회적으로 지원하거나 의뢰하는 관계. 의뢰 조건과 작가의 선택, 종교·정치 목적 등을 함께 분석한다.",
+    "example": "르네상스의 메디치 가문 후원은 미술 생산과 밀접하다.",
+    "related": [
+      "Commission",
+      "Art market",
+      "Social history of art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "patron",
+      "후원자",
+      "메세나",
+      "미술 후원",
+      "패트로니지",
+      "art patronage"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 860,
+    "term": "Commission",
+    "ko": "작품 주문·의뢰",
+    "category": "미술사",
+    "definition": "특정 작품의 제작을 의뢰하는 계약이나 관계. 사용 목적, 주제, 규격 등의 조건이 작품에 영향을 줄 수 있다.",
+    "example": "교회가 제단화 제작을 의뢰한 계약을 다양한 사료로 연구한다.",
+    "related": [
+      "Patronage",
+      "Altarpiece"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "commissioned work",
+      "주문 제작",
+      "작품 위촉",
+      "위임 제작",
+      "커미션"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 861,
+    "term": "Reformation",
+    "ko": "종교개혁",
+    "category": "미술사",
+    "definition": "16세기 유럽에서 전개된 기독교 제도와 신앙의 변화. 성상·예배·인쇄물의 사용과 미술 후원에도 다양한 영향을 주었다.",
+    "example": "네덜란드 성상 파괴와 종교 회화의 변화를 관련 맥락에서 연구한다.",
+    "related": [
+      "Iconoclasm",
+      "Counter-Reformation",
+      "Northern Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Protestant Reformation",
+      "프로테스탄트 종교개혁"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 862,
+    "term": "Counter-Reformation",
+    "ko": "가톨릭 개혁·반종교개혁",
+    "category": "미술사",
+    "definition": "종교개혁 전후 가톨릭교회의 개혁과 대응을 포괄하는 명칭. 종교 이미지의 교육, 감정 호소, 예배에 관한 논의와 관련된다.",
+    "example": "17세기 로마의 종교 미술과 후원을 해석하는 역사적 배경이다.",
+    "related": [
+      "Reformation",
+      "Baroque"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대항종교개혁",
+      "Catholic Reformation"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 863,
+    "term": "Baroque",
+    "ko": "바로크",
+    "category": "미술사",
+    "definition": "주로 17세기 유럽과 광범위한 교류권에서 전개된 미술·건축 경향. 극적인 구성, 빛, 감각적 효과와 다양한 정치·종교적 맥락을 고려한다.",
+    "example": "베르니니의 성 테레사의 황홀경, 카라바조의 회화가 자주 논의된다.",
+    "related": [
+      "Counter-Reformation",
+      "Tenebrism",
+      "Rococo"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바로크 미술",
+      "baroque art"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 864,
+    "term": "Caravaggism",
+    "ko": "카라바조주의",
+    "category": "미술사",
+    "definition": "카라바조의 강한 명암, 일상적 모델, 극적인 회화적 구성에서 영향을 받은 여러 작가의 경향.",
+    "example": "아르테미시아 젠틸레스키와 위트레흐트 카라바조파의 작품을 비교할 수 있다.",
+    "related": [
+      "Baroque",
+      "Tenebrism",
+      "Chiaroscuro"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카라바지즘",
+      "Caravaggisti"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 865,
+    "term": "Bolognese school",
+    "ko": "볼로냐파",
+    "category": "미술사",
+    "definition": "16세기 말~17세기 볼로냐를 중심으로 한 회화 전통. 카라치 일가의 고전적 구성 및 자연 관찰과 관련된다.",
+    "example": "안니발레 카라치의 파르네세 궁전 천장화가 사례다.",
+    "related": [
+      "Baroque",
+      "Classicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Bolognese painting",
+      "볼로냐 회화"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 866,
+    "term": "Dutch Golden Age painting",
+    "ko": "네덜란드 황금시대 회화",
+    "category": "미술사",
+    "definition": "17세기 네덜란드 공화국의 회화에 적용하는 시대명. 다양한 구매자층과 함께 초상·풍속·풍경·정물 등 여러 장르가 성장했다.",
+    "example": "렘브란트, 베르메르, 루이스달 등의 작품에서 장르의 다양성을 볼 수 있다.",
+    "related": [
+      "Genre painting",
+      "Still life",
+      "Landscape painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "17세기 네덜란드 회화",
+      "Dutch Golden Age"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 867,
+    "term": "Rococo",
+    "ko": "로코코",
+    "category": "미술사",
+    "definition": "18세기 유럽, 특히 프랑스에서 발달한 장식과 미술 경향. 비대칭 곡선, 섬세한 장식 및 사적 실내 문화 등과 관련된다.",
+    "example": "바토의 키테라섬의 순례와 프라고나르의 그네가 자주 논의된다.",
+    "related": [
+      "Baroque",
+      "Fête galante",
+      "Neoclassicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "로코코 미술",
+      "rococo style"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 868,
+    "term": "Fête galante",
+    "ko": "페트 갈랑트",
+    "category": "미술사",
+    "definition": "18세기 프랑스 회화에서 정원이나 야외의 세련된 사교와 연애 장면을 다룬 장르. 바토의 회화와 긴밀히 연관된다.",
+    "example": "바토의 키테라섬의 순례는 이 장르의 대표적 사례다.",
+    "related": [
+      "Rococo",
+      "Genre painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "fetes galantes",
+      "우아한 야외 유희"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 869,
+    "term": "Enlightenment",
+    "ko": "계몽주의",
+    "category": "미술사",
+    "definition": "17~18세기 유럽에서 이성, 경험, 지식의 비판적 검토를 강조한 다양한 사상 운동. 미술 제도와 시민 문화에도 영향을 주었다.",
+    "example": "18세기 공공 미술 전시와 미술 비평의 발전을 해석하는 배경이다.",
+    "related": [
+      "Neoclassicism",
+      "Salon",
+      "Art criticism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "계몽사상",
+      "Age of Enlightenment"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 870,
+    "term": "Classicism",
+    "ko": "고전주의",
+    "category": "미술사",
+    "definition": "그리스·로마 및 고전적 전통에 근거한 질서, 절제, 규범 등을 추구하는 여러 시대의 경향. 특정 시대의 신고전주의와 구분한다.",
+    "example": "푸생의 역사화는 17세기 고전주의와 연결된다.",
+    "related": [
+      "Classical art",
+      "Neoclassicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "classicism art",
+      "고전적 양식"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 871,
+    "term": "Neoclassicism",
+    "ko": "신고전주의",
+    "category": "미술사",
+    "definition": "18세기 후반~19세기 초 고대 유적과 고전 미술에 대한 새로운 관심 속에서 나타난 미술·건축 경향. 정치·도덕·시민적 주제와 결합하기도 했다.",
+    "example": "자크루이 다비드의 호라티우스 형제의 맹세와 카노바의 조각이 관련된다.",
+    "related": [
+      "Classicism",
+      "Enlightenment",
+      "Romanticism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "네오클래시시즘",
+      "neoclassical art"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 872,
+    "term": "Grand tour",
+    "ko": "그랜드 투어",
+    "category": "미술사",
+    "definition": "주로 17~19세기 유럽의 상류층이 고대 유적과 미술을 경험하기 위해 여행한 관행. 미술 수집과 고전 취향 형성에 영향을 주었다.",
+    "example": "이탈리아 풍경과 유적을 그린 베두타가 여행객의 수집 대상이 되었다.",
+    "related": [
+      "Veduta",
+      "Neoclassicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대여행"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 873,
+    "term": "Veduta",
+    "ko": "베두타",
+    "category": "미술사",
+    "definition": "도시의 건축·공간과 경관을 비교적 구체적으로 그린 회화 유형. 실제 장소를 묘사하거나 일부를 변형할 수 있다.",
+    "example": "카날레토의 베네치아 도시 경관화가 대표적이다.",
+    "related": [
+      "Grand tour",
+      "Landscape painting",
+      "Cityscape"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "vedute",
+      "도시 경관화",
+      "베두테"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 874,
+    "term": "Capriccio",
+    "ko": "카프리치오",
+    "category": "미술사",
+    "definition": "실제 또는 가상의 건축물·유적을 자유롭게 결합한 풍경 회화 유형. 정확한 지형 기록과는 목적이 다르다.",
+    "example": "피라네시의 건축적 상상과 파니니의 유적 풍경을 참고할 수 있다.",
+    "related": [
+      "Veduta",
+      "Landscape painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "capricci",
+      "환상 건축 풍경",
+      "환상 경관화",
+      "카프리초"
+    ],
+    "topic": "르네상스·바로크·18세기",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 875,
+    "term": "Romanticism",
+    "ko": "낭만주의",
+    "category": "미술사",
+    "definition": "18세기 말~19세기 전반 유럽 등에서 감정, 상상력, 자연, 역사와 개인의 주관을 다양하게 강조한 예술 경향.",
+    "example": "들라크루아의 민중을 이끄는 자유의 여신과 터너의 풍경화를 비교한다.",
+    "related": [
+      "Sublime",
+      "Neoclassicism",
+      "Realism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "로맨티시즘",
+      "낭만주의 미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 876,
+    "term": "Sublime",
+    "ko": "숭고",
+    "category": "미술사",
+    "definition": "압도적 규모나 위력, 두려움과 경외 등의 복합적 감정을 통해 경험되는 미학적 개념. 단순한 아름다움과 구별되어 논의되었다.",
+    "example": "프리드리히의 안개 바다 위의 방랑자는 자연과 인간의 관계를 생각하게 한다.",
+    "related": [
+      "Romanticism",
+      "Aesthetics"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "숭고미",
+      "the sublime"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 877,
+    "term": "Picturesque",
+    "ko": "픽처레스크",
+    "category": "미술사",
+    "definition": "18세기 이후 경관 미학에서 거칠고 다변적이며 그림을 연상시키는 장면에 관심을 둔 개념. 숭고나 아름다움과 비교되었다.",
+    "example": "폐허와 나무가 어우러진 정원 및 풍경화가 논의 대상이다.",
+    "related": [
+      "Landscape painting",
+      "Sublime"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "회화적 아름다움",
+      "그림 같은 풍경"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 878,
+    "term": "Realism",
+    "ko": "사실주의",
+    "category": "미술사",
+    "definition": "19세기 중엽 특히 프랑스에서 동시대의 일상과 사회적 현실을 회화의 중요한 주제로 삼으려 했던 경향. 일반적인 사실적 표현과 구별한다.",
+    "example": "쿠르베의 오르낭의 매장과 밀레의 이삭 줍는 여인들이 대표적이다.",
+    "related": [
+      "Naturalism",
+      "Romanticism",
+      "Social Realism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "리얼리즘",
+      "19세기 사실주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 879,
+    "term": "Naturalism",
+    "ko": "자연주의",
+    "category": "미술사",
+    "definition": "대상을 관찰하여 실제와 가까운 형상과 공간으로 표현하는 성향. 19세기 특정 경향을 가리키는 경우와 넓은 표현 개념을 구별한다.",
+    "example": "그리스 고전기 인체상과 르네상스 회화에 다른 자연주의적 표현이 나타난다.",
+    "related": [
+      "Realism",
+      "Mimesis"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "내추럴리즘",
+      "자연주의적 표현"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 880,
+    "term": "Barbizon school",
+    "ko": "바르비종파",
+    "category": "미술사",
+    "definition": "19세기 프랑스 바르비종과 퐁텐블로 주변에서 자연과 농촌을 관찰하며 활동한 여러 풍경화가의 경향.",
+    "example": "테오도르 루소와 밀레의 농촌 풍경과 인물화를 비교한다.",
+    "related": [
+      "Realism",
+      "Landscape painting",
+      "Plein air"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바르비종 회화",
+      "Barbizon painting"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 881,
+    "term": "Plein air",
+    "ko": "외광회화",
+    "category": "미술사",
+    "definition": "야외에서 실제 빛과 대기를 관찰하며 그리는 방식. 완성작 전부를 야외에서 제작했다는 뜻은 아니다.",
+    "example": "인상주의 작가들은 시시각각 변하는 햇빛을 야외에서 관찰했다.",
+    "related": [
+      "Impressionism",
+      "Landscape painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "플레네르",
+      "야외 제작",
+      "en plein air",
+      "외광파"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 882,
+    "term": "Impressionism",
+    "ko": "인상주의",
+    "category": "미술사",
+    "definition": "1870년대 전후 프랑스에서 독립 전시를 중심으로 전개된 경향. 현대 생활, 순간의 빛, 색채와 붓질에 대한 다양한 탐구가 나타났다.",
+    "example": "모네의 인상, 해돋이와 모리조의 회화가 관련된다.",
+    "related": [
+      "Plein air",
+      "Post-Impressionism",
+      "Neo-Impressionism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인상파",
+      "임프레셔니즘"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 883,
+    "term": "Post-Impressionism",
+    "ko": "후기 인상주의",
+    "category": "미술사",
+    "definition": "19세기 후반 인상주의 이후 여러 상이한 실험을 묶어 부르는 후대의 용어. 색채, 구조, 상징, 표현 등 작가별 지향이 다르다.",
+    "example": "세잔과 반 고흐, 고갱, 쇠라의 작품을 서로 구분해 이해한다.",
+    "related": [
+      "Impressionism",
+      "Symbolism",
+      "Neo-Impressionism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "후기인상파",
+      "포스트 인상주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 884,
+    "term": "Neo-Impressionism",
+    "ko": "신인상주의",
+    "category": "미술사",
+    "definition": "19세기 말 쇠라·시냐크 등이 색채 이론과 분할된 붓질을 통해 시각적 혼합 효과를 탐구한 경향.",
+    "example": "쇠라의 그랑드자트 섬의 일요일 오후가 대표적이다.",
+    "related": [
+      "Divisionism",
+      "Pointillism",
+      "Impressionism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "신인상파"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 885,
+    "term": "Divisionism",
+    "ko": "분할주의",
+    "category": "미술사",
+    "definition": "서로 다른 색의 작은 요소를 나누어 놓아 관람 거리에서 광학적 효과를 얻는 회화 방식. 점묘 형태로만 한정되지 않는다.",
+    "example": "시냐크의 항구 풍경에서 색채 분할을 볼 수 있다.",
+    "related": [
+      "Neo-Impressionism",
+      "Pointillism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색채 분할",
+      "divisionist painting"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 886,
+    "term": "Symbolism",
+    "ko": "상징주의",
+    "category": "미술사",
+    "definition": "19세기 후반 문학과 미술에서 직접적인 외관 재현보다 내면·꿈·신화·관념의 암시를 중시한 다양한 경향.",
+    "example": "모로의 신화적 회화와 르동의 몽환적 이미지가 관련된다.",
+    "related": [
+      "Allegory",
+      "Art Nouveau",
+      "Surrealism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "상징파",
+      "symbolist art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 887,
+    "term": "Art Nouveau",
+    "ko": "아르누보",
+    "category": "미술사",
+    "definition": "19세기 말~20세기 초 회화, 디자인, 건축에 나타난 국제적 양식. 식물형 곡선과 통합 장식이 알려져 있으나 지역별로 다르다.",
+    "example": "오르타의 건축과 무하의 포스터에서 장식적 선을 볼 수 있다.",
+    "related": [
+      "Arts and Crafts",
+      "Vienna Secession",
+      "Art Deco"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유겐트슈틸",
+      "Jugendstil",
+      "신예술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 888,
+    "term": "Arts and Crafts",
+    "ko": "미술공예운동",
+    "category": "미술사",
+    "definition": "19세기 후반 영국 등에서 산업 생산의 문제를 비판하고 디자인과 수공예, 일상 환경의 질을 강조한 운동.",
+    "example": "윌리엄 모리스의 직물과 벽지가 대표적이다.",
+    "related": [
+      "Art Nouveau",
+      "Design"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아츠 앤 크래프츠",
+      "Arts & Crafts Movement"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 889,
+    "term": "Vienna Secession",
+    "ko": "빈 분리파",
+    "category": "미술사",
+    "definition": "1897년 빈에서 기존 미술 제도와 구별되는 전시 및 예술 활동을 추구한 집단과 운동. 회화·디자인·건축의 교류가 중요하다.",
+    "example": "클림트와 올브리히의 분리파 활동이 잘 알려져 있다.",
+    "related": [
+      "Art Nouveau",
+      "Symbolism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비엔나 분리파",
+      "Wiener Secession"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 890,
+    "term": "Pre-Raphaelite Brotherhood",
+    "ko": "라파엘전파",
+    "category": "미술사",
+    "definition": "1848년 영국에서 성립한 작가 집단. 르네상스 이전 미술과 문학, 세밀한 자연 관찰 등에서 자극을 받았다.",
+    "example": "밀레이의 오필리아에서 정교한 식물 묘사와 문학적 이야기를 볼 수 있다.",
+    "related": [
+      "Symbolism",
+      "Naturalism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Pre-Raphaelite"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 891,
+    "term": "Aestheticism",
+    "ko": "유미주의",
+    "category": "미술사",
+    "definition": "19세기 후반 예술을 도덕적 교훈이나 실용적 목적으로 환원하지 않고 감각과 미적 경험을 중시한 경향.",
+    "example": "휘슬러의 녹턴 연작은 색채와 분위기의 미학을 보여 주는 사례다.",
+    "related": [
+      "Art for art's sake",
+      "Symbolism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "탐미주의",
+      "Aesthetic movement"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 892,
+    "term": "Art for art's sake",
+    "ko": "예술지상주의",
+    "category": "미술사",
+    "definition": "예술의 가치를 외부의 도덕·정치·실용적 목적에만 종속시키지 않으려는 미학적 주장. 서로 다른 역사적 논의를 포괄한다.",
+    "example": "19세기 유미주의와 이후 예술의 자율성 논쟁에 관련된다.",
+    "related": [
+      "Aestheticism",
+      "Autonomy of art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "예술을 위한 예술",
+      "l'art pour l'art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 893,
+    "term": "Japonisme",
+    "ko": "자포니슴",
+    "category": "미술사",
+    "definition": "19세기 후반 유럽에서 일본의 판화와 조형에 대한 관심이 작품의 구도·색채·장식에 영향을 준 현상. 교역과 수집 맥락도 고려한다.",
+    "example": "반 고흐가 우키요에 이미지를 재해석한 회화가 알려져 있다.",
+    "related": [
+      "Ukiyo-e",
+      "Impressionism",
+      "Cultural appropriation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "자포니즘",
+      "일본취미",
+      "Japonism"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 894,
+    "term": "Orientalism",
+    "ko": "오리엔탈리즘",
+    "category": "미술사",
+    "definition": "유럽 등이 이른바 동양을 특정 이미지와 담론으로 구성하는 관행. 19세기 회화의 주제 및 식민 권력에 대한 비판적 분석에 쓰인다.",
+    "example": "들라크루아와 제롬의 북아프리카·서아시아를 소재로 한 작품을 맥락화한다.",
+    "related": [
+      "Romanticism",
+      "Postcolonial art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동양주의",
+      "orientalist painting"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 895,
+    "term": "Salon",
+    "ko": "살롱",
+    "category": "미술사",
+    "definition": "프랑스의 공식 미술 전시 등 특정 전시 제도를 가리키며, 시대에 따라 출품 선정과 수상 구조가 달라졌다.",
+    "example": "19세기 파리 살롱의 심사 제도가 미술가의 명성과 경력에 영향을 주었다.",
+    "related": [
+      "Academicism",
+      "Salon des Refusés"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파리 살롱",
+      "Salon exhibition"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 896,
+    "term": "Salon des Refusés",
+    "ko": "낙선전",
+    "category": "미술사",
+    "definition": "1863년 프랑스 공식 살롱에 낙선한 작품을 별도로 공개한 전시. 기존 전시 제도와 새로운 회화의 관계를 논의하는 사례다.",
+    "example": "마네의 풀밭 위의 점심 식사가 1863년 낙선전에 전시되었다.",
+    "related": [
+      "Salon",
+      "Academicism",
+      "Avant-garde"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "살롱 데 르퓌제",
+      "Salon of the Refused"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 897,
+    "term": "Academicism",
+    "ko": "아카데미즘",
+    "category": "미술사",
+    "definition": "미술 아카데미의 교육, 장르 위계, 규범 등에 기반한 경향. 특정 시대 제도에 따라 의미가 달라진다.",
+    "example": "19세기 프랑스 아카데미의 역사화 및 인체 연구 전통과 연결된다.",
+    "related": [
+      "History painting",
+      "Salon",
+      "Avant-garde"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아카데미 미술",
+      "관학파",
+      "academic art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 898,
+    "term": "Avant-garde",
+    "ko": "아방가르드",
+    "category": "미술사",
+    "definition": "기존 예술 관습과 제도를 비판하고 새로운 실천을 개척한다고 여겨지는 예술적 태도와 운동. 혁신의 방향은 다양하다.",
+    "example": "다다와 미래주의는 서로 다른 역사적 아방가르드 운동이다.",
+    "related": [
+      "Dada",
+      "Modernism",
+      "Neo-avant-garde"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전위미술",
+      "전위"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 899,
+    "term": "Expressionism",
+    "ko": "표현주의",
+    "category": "미술사",
+    "definition": "감정과 주관적 경험을 강조하며 형상·색채를 변형하는 미술 경향. 특히 20세기 초 독일어권 운동과 관련된다.",
+    "example": "키르히너와 뭉크의 회화에서 표현적 변형을 비교할 수 있다.",
+    "related": [
+      "Die Brücke",
+      "Der Blaue Reiter",
+      "Fauvism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "표현파",
+      "익스프레셔니즘"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 900,
+    "term": "Fauvism",
+    "ko": "야수주의",
+    "category": "미술사",
+    "definition": "1905년 전후 프랑스에서 마티스와 드랭 등의 자유롭고 강렬한 색채 실험을 지칭한 경향.",
+    "example": "마티스의 모자를 쓴 여인에서 비자연주의적 색채를 볼 수 있다.",
+    "related": [
+      "Expressionism",
+      "Color theory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포비슴",
+      "포비즘",
+      "야수파"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 901,
+    "term": "Die Brücke",
+    "ko": "다리파",
+    "category": "미술사",
+    "definition": "1905년 드레스덴에서 결성된 독일 표현주의 작가 집단. 직접적 표현과 강한 색·목판화 등이 관련된다.",
+    "example": "키르히너의 도시 장면과 다리파의 목판화가 알려져 있다.",
+    "related": [
+      "Expressionism",
+      "Woodcut"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브뤼케",
+      "브뤼케파",
+      "The Bridge"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 902,
+    "term": "Der Blaue Reiter",
+    "ko": "청기사파",
+    "category": "미술사",
+    "definition": "1911년 무렵 뮌헨에서 칸딘스키, 프란츠 마르크 등이 결성한 전시와 출판을 중심으로 한 집단. 색과 정신성 등 다양한 실험을 했다.",
+    "example": "칸딘스키와 마르크의 색채 및 추상 실험이 관련된다.",
+    "related": [
+      "Expressionism",
+      "Abstraction"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "블라우에 라이터",
+      "Blue Rider",
+      "청기사"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 903,
+    "term": "Cubism",
+    "ko": "입체주의",
+    "category": "미술사",
+    "definition": "20세기 초 피카소와 브라크 등이 대상의 형태와 시점을 분해·재구성한 회화 실험. 단일 투시 공간에 도전했다.",
+    "example": "아비뇽의 처녀들과 브라크의 풍경은 입체주의 성립과 관련된다.",
+    "related": [
+      "Analytical Cubism",
+      "Synthetic Cubism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "큐비즘",
+      "큐비슴",
+      "입체파"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 904,
+    "term": "Analytical Cubism",
+    "ko": "분석적 입체주의",
+    "category": "미술사",
+    "definition": "대략 1909~1912년 피카소·브라크의 입체주의에서 형상을 작은 면과 시점으로 분해하는 경향을 지칭한다.",
+    "example": "브라크의 포르투갈인에서 분절된 면과 문자 요소를 볼 수 있다.",
+    "related": [
+      "Cubism",
+      "Synthetic Cubism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분석적 큐비즘"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 905,
+    "term": "Synthetic Cubism",
+    "ko": "종합적 입체주의",
+    "category": "미술사",
+    "definition": "1912년 이후 콜라주, 문자와 재료의 결합 등을 통해 화면의 형상을 종합하는 입체주의 경향.",
+    "example": "피카소의 등나무 의자가 있는 정물과 파피에 콜레 작업이 관련된다.",
+    "related": [
+      "Cubism",
+      "Papier collé",
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종합적 큐비즘",
+      "통합적 입체주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 906,
+    "term": "Papier collé",
+    "ko": "파피에 콜레",
+    "category": "미술사",
+    "definition": "신문지, 벽지 등 종이를 화면에 붙여 조형 요소로 사용하는 콜라주 방식. 판화 공정의 신 콜레와 구별한다.",
+    "example": "브라크는 종이를 붙이고 드로잉과 결합하는 파피에 콜레를 실험했다.",
+    "related": [
+      "Synthetic Cubism",
+      "Collage",
+      "Chine-collé"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 붙이기",
+      "종이 콜라주"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 907,
+    "term": "Orphism",
+    "ko": "오르피즘",
+    "category": "미술사",
+    "definition": "1910년대 로베르 들로네 등의 색채와 빛, 리듬을 강조한 추상적 회화 경향으로 비평가 아폴리네르의 명명과 관련된다.",
+    "example": "로베르 들로네의 원형 구성은 색채와 동시 대비를 탐구했다.",
+    "related": [
+      "Cubism",
+      "Abstraction",
+      "Simultaneity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오르피슴",
+      "오르피스무스",
+      "오르피즘 미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 908,
+    "term": "Simultaneity",
+    "ko": "동시성",
+    "category": "미술사",
+    "definition": "하나의 화면에서 색이나 지각 요소가 동시에 상호 작용하는 효과 혹은 서로 다른 시공간 요소의 결합. 작가마다 의미가 다르다.",
+    "example": "들로네 부부의 회화와 디자인에서 색의 동시적 관계를 볼 수 있다.",
+    "related": [
+      "Orphism",
+      "Color theory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "simultané",
+      "동시 대비",
+      "simultanism"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 909,
+    "term": "Vorticism",
+    "ko": "보티시즘",
+    "category": "미술사",
+    "definition": "1910년대 영국에서 역동적 기하 형태와 산업적 현대성을 탐구한 전위 운동. 윈덤 루이스의 활동과 관련된다.",
+    "example": "잡지 BLAST와 보티시즘 회화가 대표적이다.",
+    "related": [
+      "Futurism",
+      "Cubism",
+      "Avant-garde"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보티시즘 미술",
+      "소용돌이주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 910,
+    "term": "Metaphysical painting",
+    "ko": "형이상학적 회화",
+    "category": "미술사",
+    "definition": "1910년대 이탈리아에서 데 키리코와 카라 등이 낯선 광장, 사물, 그림자와 비현실적 공간을 탐구한 회화 경향.",
+    "example": "데 키리코의 신비로운 도시 광장이 초현실주의에 영향을 주었다.",
+    "related": [
+      "Surrealism",
+      "Uncanny"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "형이상학 회화",
+      "Pittura metafisica"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 911,
+    "term": "Purism",
+    "ko": "퓌리슴·순수주의",
+    "category": "미술사",
+    "definition": "제1차 세계대전 이후 오장팡과 르 코르뷔지에 등이 명료한 형태와 질서 있는 정물 구성을 추구한 경향.",
+    "example": "일상 용기를 단순한 기하 형태로 구성한 정물화가 대표적이다.",
+    "related": [
+      "Cubism",
+      "Modernism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "푸리즘",
+      "Purisme"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 912,
+    "term": "Neue Sachlichkeit",
+    "ko": "신즉물주의",
+    "category": "미술사",
+    "definition": "1920년대 독일의 여러 회화 경향을 지칭하며 표현주의 이후 냉정한 관찰, 사회 풍자, 명료한 표현 등이 나타났다.",
+    "example": "오토 딕스와 게오르게 그로스의 사회 비판적 회화가 관련된다.",
+    "related": [
+      "Expressionism",
+      "Realism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "새로운 즉물성",
+      "New Objectivity"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 913,
+    "term": "Social Realism",
+    "ko": "사회적 사실주의",
+    "category": "미술사",
+    "definition": "사회적 불평등과 노동·정치적 현실을 비판적으로 다루는 다양한 사실주의적 미술 경향. 국가의 규범적 사회주의 리얼리즘과 동일하지 않다.",
+    "example": "대공황기의 일부 미국 회화와 멕시코 벽화 운동에서 관련 경향을 볼 수 있다.",
+    "related": [
+      "Realism",
+      "Socialist Realism",
+      "Mexican muralism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "social realist art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 914,
+    "term": "Socialist Realism",
+    "ko": "사회주의 리얼리즘",
+    "category": "미술사",
+    "definition": "1930년대 소련에서 제도화되어 여러 사회주의 국가로 확산된 규범적 예술 원칙. 노동과 혁명 등의 이상화에 관한 국가 정책과 관련된다.",
+    "example": "소련 시대의 공식 역사화와 노동자 도상을 제도적 맥락에서 해석한다.",
+    "related": [
+      "Social Realism",
+      "Propaganda art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사회주의적 사실주의",
+      "사회주의 사실주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 915,
+    "term": "Mexican muralism",
+    "ko": "멕시코 벽화 운동",
+    "category": "미술사",
+    "definition": "20세기 초 멕시코 혁명 이후 공공 벽화를 통해 역사, 민족 정체성, 사회적 문제를 표현한 운동.",
+    "example": "디에고 리베라와 오로스코, 시케이로스의 대형 벽화가 알려져 있다.",
+    "related": [
+      "Social Realism",
+      "Mural painting",
+      "Indigenismo"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "멕시코 벽화",
+      "멕시코 벽화주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 916,
+    "term": "Indigenismo",
+    "ko": "인디헤니스모",
+    "category": "미술사",
+    "definition": "라틴아메리카에서 원주민의 문화와 사회적 처지 등을 중심으로 논의된 정치·문화·예술의 다양한 흐름. 원주민 자신의 실천과 외부의 재현을 구분한다.",
+    "example": "페루·멕시코 등지의 근대 미술에서 관련 경향을 볼 수 있다.",
+    "related": [
+      "Mexican muralism",
+      "Postcolonial art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인디헤니슴",
+      "원주민주의"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 917,
+    "term": "Harlem Renaissance",
+    "ko": "할렘 르네상스",
+    "category": "미술사",
+    "definition": "1920~1930년대 미국의 흑인 문화·문학·음악·시각예술이 활발하게 전개된 역사적 운동. 인종 정체성과 사회적 표현이 중요한 맥락이다.",
+    "example": "애런 더글러스의 벽화적 회화가 대표적인 시각미술 사례다.",
+    "related": [
+      "Modernism",
+      "Social Realism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑인 르네상스",
+      "New Negro Movement"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 918,
+    "term": "Art Deco",
+    "ko": "아르데코",
+    "category": "미술사",
+    "definition": "1920~1930년대 장식미술, 건축, 패션 등이 기하학적 형태와 고급 재료, 산업 시대의 이미지를 결합한 국제적 양식.",
+    "example": "뉴욕 크라이슬러 빌딩은 아르데코 건축의 유명한 사례다.",
+    "related": [
+      "Art Nouveau",
+      "Modern architecture"
+    ],
+    "antonyms": [],
+    "aliases": [],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 919,
+    "term": "Art Informel",
+    "ko": "앵포르멜",
+    "category": "미술사",
+    "definition": "제2차 세계대전 이후 유럽에서 비정형적 추상, 제스처, 물질적 흔적 등을 추구한 여러 회화 경향을 지칭한다.",
+    "example": "포트리에와 뒤뷔페의 물질적 회화가 관련 맥락에서 논의된다.",
+    "related": [
+      "Tachisme",
+      "Matière",
+      "Abstract Expressionism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "앙포르멜",
+      "Informel",
+      "informal art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 920,
+    "term": "Tachisme",
+    "ko": "타시슴",
+    "category": "미술사",
+    "definition": "전후 유럽에서 얼룩과 즉흥적인 붓질, 불규칙한 흔적을 강조한 추상 회화의 경향.",
+    "example": "볼스와 마티외의 작품에서 비정형의 표현적 흔적을 살필 수 있다.",
+    "related": [
+      "Art Informel",
+      "Gestural Abstraction"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "타시즘",
+      "tachism"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 921,
+    "term": "Art Brut",
+    "ko": "아르 브뤼",
+    "category": "미술사",
+    "definition": "장 뒤뷔페가 제도적 예술교육과 관습 바깥의 독자적 창작을 논의하며 사용한 개념. 작가를 특정 정체성으로 환원하지 않도록 주의한다.",
+    "example": "뒤뷔페가 수집하고 연구한 여러 창작물과 관련된다.",
+    "related": [
+      "Outsider art",
+      "Primitivism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "생의 미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 922,
+    "term": "Outsider art",
+    "ko": "아웃사이더 아트",
+    "category": "미술사",
+    "definition": "제도적 미술계와 다른 조건에서 제작된 창작을 다루는 논의. 아르 브뤼와 겹치지만 맥락과 범위가 동일하지 않다.",
+    "example": "전문 미술교육을 거치지 않은 작가의 독자적인 조형 실천이 논의된다.",
+    "related": [
+      "Art Brut",
+      "Institution"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "외부자 미술",
+      "아웃사이더 미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 923,
+    "term": "Abstract art",
+    "ko": "추상미술",
+    "category": "미술사",
+    "definition": "대상의 외형을 직접 재현하기보다 형태, 색, 물질, 관계 등 독자적 조형 요소를 중심으로 하는 광범위한 미술 범주.",
+    "example": "칸딘스키, 몬드리안, 말레비치의 상이한 추상을 비교해 볼 수 있다.",
+    "related": [
+      "Abstraction",
+      "Geometric Abstraction",
+      "Non-objective art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비재현 미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 924,
+    "term": "Non-objective art",
+    "ko": "비대상 미술",
+    "category": "미술사",
+    "definition": "외부 대상의 직접 재현을 목적으로 하지 않는 미술의 개념. 추상미술 전체와 완전히 동의어는 아니다.",
+    "example": "말레비치의 검은 사각형은 비대상적 미술 논의와 관련된다.",
+    "related": [
+      "Abstract art",
+      "Suprematism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비대상성",
+      "nonobjectivity",
+      "nonrepresentational art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 925,
+    "term": "Lyrical abstraction",
+    "ko": "서정 추상",
+    "category": "미술사",
+    "definition": "감각과 즉흥적 움직임, 색채와 개인적 표현을 중시하는 추상 회화의 경향. 지역과 시기마다 적용 범위가 다르다.",
+    "example": "전후 프랑스의 여러 비정형 추상화가 관련된다.",
+    "related": [
+      "Tachisme",
+      "Abstract art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서정적 추상",
+      "abstraction lyrique"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 926,
+    "term": "Concrete art",
+    "ko": "구체미술",
+    "category": "미술사",
+    "definition": "추상적 자연 모방이 아니라 색·선·면 등의 조형 자체를 구체적 현실로 삼으려는 기하 추상 경향. 건축 재료인 콘크리트와 다르다.",
+    "example": "테오 반 두스부르흐의 이론과 라틴아메리카 구체미술 운동이 관련된다.",
+    "related": [
+      "De Stijl",
+      "Geometric Abstraction"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "콘크리트 아트",
+      "구체 예술",
+      "konkrete kunst"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 927,
+    "term": "Neo-Concretism",
+    "ko": "신구체주의",
+    "category": "미술사",
+    "definition": "1950년대 말 브라질에서 엄격한 기하학적 추상에 경험과 신체적·공간적 관계를 강조한 경향.",
+    "example": "리기아 클라크와 엘리우 오이치시카의 참여적 작업이 관련된다.",
+    "related": [
+      "Concrete art",
+      "Participatory Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "네오콘크리트",
+      "Neo-Concrete Art",
+      "신구체미술"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 928,
+    "term": "Neo-avant-garde",
+    "ko": "네오아방가르드",
+    "category": "미술사",
+    "definition": "전후 여러 작가가 역사적 아방가르드의 매체 실험과 제도 비판을 새로운 조건에서 재검토한 활동을 지칭하는 비평 개념.",
+    "example": "플럭서스나 누보 레알리슴은 전후 전위적 실험의 예로 논의된다.",
+    "related": [
+      "Avant-garde",
+      "Fluxus",
+      "Institutional critique"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "신전위"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 929,
+    "term": "Gutai",
+    "ko": "구타이",
+    "category": "미술사",
+    "definition": "1954년 일본에서 결성되어 물질, 몸의 행위, 새로운 표현 방식을 탐구한 전후 미술 집단. 구체미술과는 다른 고유 집단이다.",
+    "example": "시라가 가즈오와 시마모토 쇼조 등의 행위적 작업이 관련된다.",
+    "related": [
+      "Process Art",
+      "Performance art",
+      "Art Informel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구타이 미술협회",
+      "구체미술협회"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 930,
+    "term": "Mono-ha",
+    "ko": "모노하",
+    "category": "미술사",
+    "definition": "1960년대 말~1970년대 초 일본에서 사물과 장소, 재료 간의 관계를 중심으로 작업한 흐름. 이우환 등의 실천과 관련된다.",
+    "example": "돌과 철판 등의 관계를 제시한 설치 작업을 논의할 수 있다.",
+    "related": [
+      "Materiality",
+      "Site specificity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모노파",
+      "사물파"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 931,
+    "term": "Dansaekhwa",
+    "ko": "단색화",
+    "category": "미술사",
+    "definition": "1970년대 전후 한국에서 반복적 행위, 물질, 화면의 과정 등을 탐구한 다양한 회화 경향을 지칭하는 후대의 명칭. 모든 단색 회화를 뜻하지는 않는다.",
+    "example": "박서보의 묘법, 정상화, 하종현의 접합 등 서로 다른 작업을 비교한다.",
+    "related": [
+      "Materiality",
+      "Process Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "한국 단색화",
+      "단색조 회화",
+      "Korean monochrome painting"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 932,
+    "term": "Minjung art",
+    "ko": "민중미술",
+    "category": "미술사",
+    "definition": "1980년대 한국의 민주화 운동과 사회 현실 속에서 미술의 사회적 기능과 대중의 경험을 중시한 다양한 실천.",
+    "example": "현실과 발언, 두렁 등 여러 집단의 작업이 관련된다.",
+    "related": [
+      "Social Realism",
+      "Political art",
+      "Social Practice Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "people's art"
+    ],
+    "topic": "19세기·20세기 미술",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 933,
+    "term": "Situationist International",
+    "ko": "상황주의 인터내셔널",
+    "category": "미술사",
+    "definition": "1957년에 결성된 국제적 집단. 도시의 일상, 소비사회, 스펙터클을 비판하고 경험의 재구성을 실험했다.",
+    "example": "기 드보르의 스펙터클 비판과 도시 표류 활동이 연결된다.",
+    "related": [
+      "Détournement",
+      "Psychogeography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "상황주의",
+      "시추에이션",
+      "SI"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 934,
+    "term": "Détournement",
+    "ko": "데투른망",
+    "category": "미술사",
+    "definition": "기존 문화 이미지나 표현을 새로운 맥락으로 돌려 원래 의미와 권위를 비판적으로 바꾸는 방식. 상황주의와 관련된다.",
+    "example": "광고 이미지를 다른 문맥에 결합해 원래 메시지를 비판한다.",
+    "related": [
+      "Situationist International",
+      "Appropriation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "데투르느망",
+      "전용"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 935,
+    "term": "Psychogeography",
+    "ko": "심리지리학",
+    "category": "미술사",
+    "definition": "도시 공간의 구조와 이동이 개인의 경험 및 감정에 미치는 영향을 탐구하는 개념. 상황주의의 표류 실천과 연결된다.",
+    "example": "지정된 경로 없이 도시를 걸으며 장소에 따른 경험의 변화를 기록한다.",
+    "related": [
+      "Situationist International",
+      "Site specificity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "psychogeographie"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 936,
+    "term": "Medium specificity",
+    "ko": "매체 특정성",
+    "category": "미술사",
+    "definition": "특정 예술 매체가 가진 고유한 물질적·형식적 조건을 중심으로 예술을 이해하는 관점. 모더니즘 비평과 연관된다.",
+    "example": "회화의 평면성과 안료를 강조하는 모더니즘 비평에서 중요하다.",
+    "related": [
+      "Modernism",
+      "Formalism",
+      "Flatness"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매체 특수성",
+      "매체 고유성"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 937,
+    "term": "Flatness",
+    "ko": "평면성",
+    "category": "미술사",
+    "definition": "회화가 물질적으로 평평한 지지체 위에 형성된다는 조건 또는 이를 의식적으로 강조하는 조형적 태도.",
+    "example": "그린버그의 모더니즘 회화론에서 평면성이 중요한 개념으로 논의된다.",
+    "related": [
+      "Medium specificity",
+      "Modernism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "flatness in painting",
+      "회화 평면성"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 938,
+    "term": "Autonomy of art",
+    "ko": "예술의 자율성",
+    "category": "미술사",
+    "definition": "예술이 정치·종교·시장 등 외부 목적에 직접 종속되지 않는 고유 영역 또는 원리를 갖는다는 관념. 현실의 제도적 조건과 함께 비판적으로 논의된다.",
+    "example": "모더니즘의 매체 자율성과 제도 비판을 비교할 수 있다.",
+    "related": [
+      "Art for art's sake",
+      "Institutional critique"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "예술 자율성",
+      "artistic autonomy"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 939,
+    "term": "Dematerialization",
+    "ko": "탈물질화",
+    "category": "미술사",
+    "definition": "1960~1970년대 개념미술 등에서 작품의 물리적 대상보다 아이디어, 언어, 과정 등이 중시되는 경향을 설명하는 개념. 물질이 완전히 사라진다는 뜻은 아니다.",
+    "example": "지시문·텍스트 중심의 개념미술을 연구할 때 사용한다.",
+    "related": [
+      "Conceptual Art",
+      "Documentation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비물질화",
+      "dematerialisation",
+      "예술의 탈물질화"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 940,
+    "term": "Expanded field",
+    "ko": "확장된 장",
+    "category": "미술사",
+    "definition": "로절린드 크라우스가 조각과 건축, 경관 등의 관계 변화를 분석하며 제시한 개념. 조각을 단일 매체로 한정하지 않는다.",
+    "example": "대지미술과 건축적 구조물이 전통적인 조각 범주의 변화를 보여 준다.",
+    "related": [
+      "Land art",
+      "Installation art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "확장된 영역",
+      "expanded field of sculpture"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 941,
+    "term": "White cube",
+    "ko": "화이트 큐브",
+    "category": "미술사",
+    "definition": "중립적으로 보이는 흰 벽, 균일한 조명, 외부 환경과의 분리를 강조한 현대 전시장 모델. 그 이데올로기적 조건도 비판적으로 논의된다.",
+    "example": "브라이언 오도허티의 전시 공간 비평이 이 개념과 관련된다.",
+    "related": [
+      "Display",
+      "Institutional critique"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "white-cube gallery",
+      "백색 전시장"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 942,
+    "term": "Black box",
+    "ko": "블랙박스",
+    "category": "미술사",
+    "definition": "영상이나 공연 등을 위해 조명과 소리를 조절할 수 있도록 어둡게 구성한 전시·공연 공간. 화이트 큐브와 대비되는 경우가 많다.",
+    "example": "영상 설치의 명암과 음향을 위해 블랙박스를 조성한다.",
+    "related": [
+      "Video Installation",
+      "White cube"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "black box gallery",
+      "암실 전시장"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 943,
+    "term": "Art market",
+    "ko": "미술 시장",
+    "category": "미술사",
+    "definition": "화랑, 경매, 컬렉터, 작가 등 사이에서 작품이 유통·가격화되는 관계와 제도.",
+    "example": "미술품의 1차 시장과 2차 시장을 구분할 수 있다.",
+    "related": [
+      "Patronage",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미술품 시장",
+      "art trade"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 944,
+    "term": "Political art",
+    "ko": "정치미술",
+    "category": "미술사",
+    "definition": "권력, 국가, 제도, 사회적 갈등 등 정치적 문제를 소재 또는 실천 방식으로 다루는 미술.",
+    "example": "민중미술의 사회적 현실에 대한 이미지와 실천이 관련된다.",
+    "related": [
+      "Minjung art",
+      "Social Practice Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "정치적 미술",
+      "politically engaged art"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 945,
+    "term": "Propaganda art",
+    "ko": "선전미술",
+    "category": "미술사",
+    "definition": "정치적·사회적 주장을 특정 방향으로 확산하기 위한 시각 표현. 후원과 유통, 대상 관객, 표현 전략을 분석한다.",
+    "example": "전쟁 시기 포스터와 국가의 공식 미술을 역사적으로 검토한다.",
+    "related": [
+      "Political art",
+      "Socialist Realism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "political propaganda",
+      "프로파간다 미술"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 946,
+    "term": "Postcolonial art",
+    "ko": "탈식민주의 미술",
+    "category": "미술사",
+    "definition": "식민주의 및 그 지속되는 권력 관계를 비판적으로 탐구하는 다양한 미술 실천과 분석 관점.",
+    "example": "식민기 수집품의 재은유와 반환 문제를 다룬 동시대 작업이 관련된다.",
+    "related": [
+      "Orientalism",
+      "Decolonization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포스트콜로니얼 미술",
+      "postcolonialism in art"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 947,
+    "term": "Decolonization",
+    "ko": "탈식민화",
+    "category": "미술사",
+    "definition": "식민 통치 이후 지속되는 권력 구조와 지식의 위계를 재검토하고 변화시키는 과정. 미술관의 분류·수집·전시도 논의 대상이다.",
+    "example": "소장품의 출처·획득 과정을 검토하고 공동체의 해석을 반영하는 실천이 있다.",
+    "related": [
+      "Postcolonial art",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "decolonisation",
+      "탈식민"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 948,
+    "term": "Cultural appropriation",
+    "ko": "문화적 전유",
+    "category": "미술사",
+    "definition": "다른 문화의 상징이나 표현을 사용하는 행위에서 권력, 맥락, 출처, 동의 등을 검토하는 개념. 문화 교류 전체를 동일하게 판단하지 않는다.",
+    "example": "원주민 의례의 이미지를 사용하는 작품의 제작·유통 맥락을 검토한다.",
+    "related": [
+      "Appropriation",
+      "Postcolonial art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "문화적 차용",
+      "문화 전유"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 949,
+    "term": "Primitivism",
+    "ko": "프리미티비즘",
+    "category": "미술사",
+    "definition": "서구 근현대 예술에서 특정 비서구·선사·민속 형식 등을 원초적이라고 상상하고 차용한 경향. 해당 용어의 식민주의적 시각을 비판적으로 검토한다.",
+    "example": "1900년대 유럽 전위미술과 아프리카 조각의 관계를 연구할 때 등장한다.",
+    "related": [
+      "Cultural appropriation",
+      "Avant-garde"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "원시주의",
+      "원시주의 미술"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 950,
+    "term": "Art criticism",
+    "ko": "미술비평",
+    "category": "미술사",
+    "definition": "작품과 미술의 의미, 가치, 조형, 역사적·사회적 조건을 해석하고 논의하는 글과 실천.",
+    "example": "작품의 형식뿐 아니라 전시와 제도적 조건을 논의하는 비평문이 있다.",
+    "related": [
+      "Formal Analysis",
+      "Art historiography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 비평"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 951,
+    "term": "Art historiography",
+    "ko": "미술사학사",
+    "category": "미술사",
+    "definition": "미술의 역사가 어떤 질문, 사료, 분류, 관점으로 서술되어 왔는지 탐구하는 연구 영역.",
+    "example": "곰브리치와 뵐플린의 미술사 서술 및 분석 관점을 비교한다.",
+    "related": [
+      "Art criticism",
+      "Periodization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미술사 방법론",
+      "미술사 서술사",
+      "historiography"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 952,
+    "term": "Periodization",
+    "ko": "시대구분",
+    "category": "미술사",
+    "definition": "복잡한 역사적 변화를 일정한 시대나 범주로 구분하는 연구 방법. 시대의 경계는 지역과 관점에 따라 다를 수 있다.",
+    "example": "르네상스와 중세의 시기를 구분하면서 지역별 차이를 고려한다.",
+    "related": [
+      "Art historiography",
+      "Style"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시기 구분",
+      "편년",
+      "periodisation"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 953,
+    "term": "Style",
+    "ko": "양식",
+    "category": "미술사",
+    "definition": "작품이나 집단에서 반복되는 표현의 특징이나 조형적 선택. 하나의 동일한 본질로 고정하기보다 맥락별 차이를 본다.",
+    "example": "고딕 건축의 구조와 조각의 표현 특징을 구분하여 분석한다.",
+    "related": [
+      "Formal Analysis",
+      "Periodization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스타일",
+      "artistic style"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 954,
+    "term": "Aesthetics",
+    "ko": "미학",
+    "category": "미술사",
+    "definition": "감각, 아름다움, 예술적 경험과 판단, 예술의 의미 등을 철학적으로 탐구하는 분야.",
+    "example": "숭고와 아름다움의 관계는 주요 미학적 논의다.",
+    "related": [
+      "Sublime",
+      "Art criticism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "aesthetic theory",
+      "미적 판단"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 955,
+    "term": "Mimesis",
+    "ko": "미메시스",
+    "category": "미술사",
+    "definition": "예술과 현실, 행위, 이미지의 재현 관계를 논의하는 고대 그리스에서 이어지는 개념. 단순한 복사 이상의 의미로 분석된다.",
+    "example": "플라톤과 아리스토텔레스의 미메시스 개념을 비교한다.",
+    "related": [
+      "Representation",
+      "Naturalism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모방",
+      "재현론",
+      "mimesis theory"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 956,
+    "term": "Uncanny",
+    "ko": "언캐니·섬뜩한 낯섦",
+    "category": "미술사",
+    "definition": "익숙한 것이 낯설거나 불안하게 경험되는 감각을 설명하는 개념. 정신분석과 초현실주의 작품 해석에서 자주 사용된다.",
+    "example": "평범한 사물의 비정상적 배치가 불안을 일으키는 회화가 사례가 된다.",
+    "related": [
+      "Surrealism",
+      "Dépaysement"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "unheimlich",
+      "언하임리히",
+      "기괴한 낯섦"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 957,
+    "term": "Semiotics",
+    "ko": "기호학",
+    "category": "미술사",
+    "definition": "기호가 의미를 만들어 내고 전달하는 관계와 체계를 연구하는 분야. 이미지와 텍스트 해석에도 적용된다.",
+    "example": "광고의 색과 이미지가 의미를 만드는 방식을 분석한다.",
+    "related": [
+      "Iconography",
+      "Representation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "semiology",
+      "세미오틱스"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 958,
+    "term": "Phenomenology",
+    "ko": "현상학",
+    "category": "미술사",
+    "definition": "경험이 의식과 지각 속에서 어떻게 나타나는지 탐구하는 철학적 전통. 공간과 신체를 다루는 미술에서 자주 참조된다.",
+    "example": "미니멀리즘 조각과 관람자의 이동·지각 관계를 설명할 수 있다.",
+    "related": [
+      "Spectatorship",
+      "Minimalism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "phenomenological art",
+      "현상학적 경험"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 959,
+    "term": "Psychoanalysis",
+    "ko": "정신분석",
+    "category": "미술사",
+    "definition": "무의식, 욕망, 기억 등 심리 과정의 분석을 다루는 이론 및 실천. 작품 해석에 적용되며 작가의 심리 진단과 구별한다.",
+    "example": "초현실주의와 꿈의 이미지에 관한 미술비평에서 활용된다.",
+    "related": [
+      "Surrealism",
+      "Uncanny"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "psychoanalytic criticism",
+      "정신분석학"
+    ],
+    "topic": "현대미술·비평",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 960,
+    "term": "Allegory",
+    "ko": "알레고리·우의",
+    "category": "미술사",
+    "definition": "추상적 개념이나 복합적 관념을 인물·사물·서사로 표현하는 방식. 시대별 관습과 구체적 맥락을 해석해야 한다.",
+    "example": "저울을 든 정의의 의인상은 우의적 표현이다.",
+    "related": [
+      "Personification",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "우화적 표현",
+      "우의화",
+      "알레고리화"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 961,
+    "term": "Personification",
+    "ko": "의인화",
+    "category": "미술사",
+    "definition": "추상적 개념이나 자연 현상 등을 인간의 모습으로 나타내는 표현.",
+    "example": "유럽 미술에서 승리를 날개 달린 인물로 표현한 사례가 있다.",
+    "related": [
+      "Allegory",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "의인상"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 962,
+    "term": "Attribute",
+    "ko": "도상적 지물",
+    "category": "미술사",
+    "definition": "인물이나 주제를 식별하는 데 도움을 주는 특정 사물이나 특징.",
+    "example": "성 베드로의 열쇠는 그를 식별하는 단서가 된다.",
+    "related": [
+      "Iconography",
+      "Symbol"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "지물",
+      "도상 속성",
+      "iconographic attribute"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 963,
+    "term": "Symbol",
+    "ko": "상징",
+    "category": "미술사",
+    "definition": "자신의 직접적 모습 이외의 관념이나 의미를 전달하는 이미지·물건·행위.",
+    "example": "종교 미술의 상징은 문헌과 다른 도상을 함께 비교하여 해석한다.",
+    "related": [
+      "Iconography",
+      "Allegory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "상징물",
+      "symbolic representation"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 964,
+    "term": "Vanitas",
+    "ko": "바니타스",
+    "category": "미술사",
+    "definition": "재물과 즐거움, 지식 등의 덧없음과 죽음을 성찰하는 주제. 네덜란드의 17세기 정물화에서 두드러진다.",
+    "example": "해골과 꺼지는 촛불이 함께 묘사된 정물화가 대표적이다.",
+    "related": [
+      "Still life",
+      "Memento mori"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바니타스 정물",
+      "허무의 정물"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 965,
+    "term": "Memento mori",
+    "ko": "메멘토 모리",
+    "category": "미술사",
+    "definition": "죽음의 불가피성과 인간 삶의 유한함을 환기하는 주제 또는 상징.",
+    "example": "초상화에 그려진 해골이 삶의 유한함을 나타내기도 한다.",
+    "related": [
+      "Vanitas",
+      "Symbol"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "죽음을 기억하라"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 966,
+    "term": "History painting",
+    "ko": "역사화",
+    "category": "미술사",
+    "definition": "역사적 사건뿐 아니라 신화, 성서, 문학의 서사를 표현하는 회화 장르. 유럽 아카데미의 장르 위계에서 높은 지위를 가졌다.",
+    "example": "다비드의 《호라티우스 형제의 맹세》는 고대 로마의 서사를 다룬다.",
+    "related": [
+      "Academicism",
+      "Neoclassicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "역사 회화",
+      "역사화 장르"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 967,
+    "term": "Genre painting",
+    "ko": "풍속화",
+    "category": "미술사",
+    "definition": "일상의 생활, 노동, 여가, 의례 등을 주제로 삼는 회화. 특정 지역의 생활상을 그대로 기록한 것이라고 단정하지 않는다.",
+    "example": "김홍도의 《단원풍속도첩》은 조선 후기 풍속화의 사례다.",
+    "related": [
+      "History painting",
+      "Dutch Golden Age painting",
+      "Fête galante",
+      "Hwawon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "풍속 회화",
+      "장르화"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 968,
+    "term": "Portraiture",
+    "ko": "초상화",
+    "category": "미술사",
+    "definition": "특정 인물의 외모, 지위, 성격 또는 자기표현을 주제로 하는 시각 표현.",
+    "example": "벨라스케스의 궁정 초상화는 왕실의 지위와 재현을 보여 준다.",
+    "related": [
+      "Self-portrait",
+      "Fayum mummy portrait",
+      "Verism",
+      "Mughal painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인물 초상",
+      "portrait painting",
+      "portrait"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 969,
+    "term": "Self-portrait",
+    "ko": "자화상",
+    "category": "미술사",
+    "definition": "작가가 자신을 주제로 제작한 초상. 외양의 기록뿐 아니라 예술가의 자의식과 사회적 위치를 표현할 수 있다.",
+    "example": "렘브란트와 프리다 칼로는 여러 자화상을 제작했다.",
+    "related": [
+      "Portraiture",
+      "Representation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "자기 초상"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 970,
+    "term": "Landscape painting",
+    "ko": "풍경화",
+    "category": "미술사",
+    "definition": "자연이나 인공 환경의 모습을 주제로 하는 장르. 관찰과 상상, 장소의 사회적 의미를 함께 표현할 수 있다.",
+    "example": "터너의 풍경화에서는 빛과 대기 현상이 두드러진다.",
+    "related": [
+      "Sublime",
+      "Shanshui"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "풍경 회화",
+      "landscape art",
+      "산수와 풍경"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 971,
+    "term": "Still life",
+    "ko": "정물화",
+    "category": "미술사",
+    "definition": "꽃, 과일, 식기 등 움직이지 않는 대상의 배열을 주제로 하는 장르.",
+    "example": "세잔의 사과 정물에서 형태와 화면 구조를 분석할 수 있다.",
+    "related": [
+      "Vanitas",
+      "Dutch Golden Age painting",
+      "Chaekgeori"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "정물 회화",
+      "nature morte",
+      "stilleven"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 972,
+    "term": "Cityscape",
+    "ko": "도시풍경화",
+    "category": "미술사",
+    "definition": "거리·건물·광장 등 도시 환경을 주요 대상으로 삼은 이미지.",
+    "example": "카날레토의 베네치아 풍경에는 도시의 건축과 수로가 표현된다.",
+    "related": [
+      "Landscape painting",
+      "Veduta"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도시 풍경",
+      "urban landscape",
+      "townscape"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 973,
+    "term": "Pastoral",
+    "ko": "목가",
+    "category": "미술사",
+    "definition": "전원이나 목동의 생활을 이상화하는 예술적 주제. 도시와 자연의 관계를 해석하는 관습과 연관된다.",
+    "example": "아르카디아를 이상적 전원으로 그린 작품을 분석할 수 있다.",
+    "related": [
+      "Landscape painting",
+      "Arcadia"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전원적 주제",
+      "pastoral art"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 974,
+    "term": "Arcadia",
+    "ko": "아르카디아",
+    "category": "미술사",
+    "definition": "그리스의 실제 지역이면서 서구 문학과 미술에서 이상적인 전원 세계의 관습적 표상이 된 이름.",
+    "example": "푸생의 《아르카디아의 목자들》은 목가와 죽음의 주제를 결합한다.",
+    "related": [
+      "Pastoral",
+      "Memento mori"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아르카디아적 풍경",
+      "arcadian"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 975,
+    "term": "Altar",
+    "ko": "제단",
+    "category": "미술사",
+    "definition": "종교 의식에서 제물이나 의례의 중심이 되는 구조물 또는 영역.",
+    "example": "교회의 제단 위에는 제단화나 십자가가 놓이기도 한다.",
+    "related": [
+      "Altarpiece",
+      "Apse"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제례단",
+      "altar table"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 976,
+    "term": "Altarpiece",
+    "ko": "제단화",
+    "category": "미술사",
+    "definition": "제단 뒤나 위를 장식하는 회화·조각 및 복합 구조물. 여러 패널이 결합된 사례가 있다.",
+    "example": "반 에이크 형제의 헨트 제단화는 패널이 열리고 닫히는 구조를 가진다.",
+    "related": [
+      "Altar",
+      "Polyptych"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제단장식화",
+      "레타블로"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 977,
+    "term": "Predella",
+    "ko": "프레델라",
+    "category": "미술사",
+    "definition": "제단화 중심부 아래에 배치된 띠 모양의 그림이나 조각 부분. 관련 장면을 연속해서 보여 주기도 한다.",
+    "example": "르네상스 제단화의 하단에 성인의 생애 장면들이 묘사되기도 한다.",
+    "related": [
+      "Altarpiece",
+      "Narrative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제단화 하단부"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 978,
+    "term": "Annunciation",
+    "ko": "수태고지",
+    "category": "미술사",
+    "definition": "가브리엘 천사가 마리아에게 예수의 잉태를 알리는 기독교 도상.",
+    "example": "프라 안젤리코의 수태고지 벽화에 나타나는 공간과 인물의 관계를 분석할 수 있다.",
+    "related": [
+      "Iconography",
+      "Christian art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "성모영보",
+      "성모 수태고지"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 979,
+    "term": "Pietà",
+    "ko": "피에타",
+    "category": "미술사",
+    "definition": "죽은 예수의 몸을 안거나 받치는 성모 마리아를 나타낸 도상.",
+    "example": "미켈란젤로의 바티칸 피에타는 대리석으로 제작되었다.",
+    "related": [
+      "Christian art",
+      "Madonna and Child"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "피에따",
+      "비탄의 성모"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 980,
+    "term": "Last Judgment",
+    "ko": "최후의 심판",
+    "category": "미술사",
+    "definition": "기독교에서 종말의 심판을 표현하는 도상. 천국·지옥·심판자의 배치가 작품마다 다르다.",
+    "example": "시스티나 예배당의 미켈란젤로 벽화가 대표적이다.",
+    "related": [
+      "Christian art",
+      "Madonna and Child"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "최후심판",
+      "최종 심판"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 981,
+    "term": "Pantocrator",
+    "ko": "판토크라토르",
+    "category": "미술사",
+    "definition": "전능한 통치자·심판자로 나타나는 그리스도의 도상. 비잔틴 미술에서 두드러진다.",
+    "example": "비잔틴 교회의 돔이나 앱스 모자이크에서 나타난다.",
+    "related": [
+      "Byzantine art",
+      "Icon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전능자 그리스도",
+      "전능하신 그리스도"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 982,
+    "term": "Madonna and Child",
+    "ko": "성모자",
+    "category": "미술사",
+    "definition": "성모 마리아와 아기 예수를 함께 표현한 도상.",
+    "example": "라파엘로의 여러 성모자 회화가 대표적 사례다.",
+    "related": [
+      "Christian art",
+      "Pietà",
+      "Last Judgment",
+      "Sacra conversazione"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "성모자상",
+      "성모자도",
+      "Madonna"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 983,
+    "term": "Narrative art",
+    "ko": "서사미술",
+    "category": "미술사",
+    "definition": "사건이나 이야기를 시각적으로 전개하는 표현. 한 장면 또는 여러 장면을 사용한다.",
+    "example": "트라야누스 원주의 부조는 사건을 연속적으로 표현한다.",
+    "related": [
+      "History painting",
+      "Continuous narrative"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서사적 미술",
+      "이야기 그림"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 984,
+    "term": "Continuous narrative",
+    "ko": "연속서사",
+    "category": "미술사",
+    "definition": "동일 인물을 한 화면이나 연속된 공간에 반복하여 서로 다른 시간의 사건을 표현하는 방식.",
+    "example": "마사초의 《성 베드로의 세금》에는 여러 순간이 한 화면에 나타난다.",
+    "related": [
+      "Narrative art",
+      "History painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "연속 서사법",
+      "연속적 서사"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 985,
+    "term": "Composition",
+    "ko": "구도",
+    "category": "미술사",
+    "definition": "화면이나 공간 속에서 형상, 색, 선, 빈 공간 등을 조직하는 방식.",
+    "example": "르네상스의 삼각형 구도는 인물들의 안정된 배치를 만드는 데 활용되었다.",
+    "related": [
+      "Formal Analysis",
+      "Balance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "화면 구성",
+      "composition in art"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 986,
+    "term": "Balance",
+    "ko": "조형적 균형",
+    "category": "미술사",
+    "definition": "형태나 색채 등 조형 요소의 시각적 무게가 화면 또는 공간에서 관계를 이루는 방식.",
+    "example": "비대칭 구도에서도 색의 무게와 여백을 통해 균형을 형성할 수 있다.",
+    "related": [
+      "Composition",
+      "Symmetry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "균형",
+      "시각적 균형",
+      "visual balance"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 987,
+    "term": "Symmetry",
+    "ko": "대칭",
+    "category": "미술사",
+    "definition": "기준축 또는 중심을 중심으로 요소들이 대응되는 조형 관계.",
+    "example": "중앙축을 중심으로 구성한 건축 정면에서 확인할 수 있다.",
+    "related": [
+      "Composition",
+      "Balance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대칭성",
+      "symmetric composition"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 988,
+    "term": "Ornament",
+    "ko": "장식",
+    "category": "미술사",
+    "definition": "사물·건축·이미지 표면의 시각적 구조를 형성하는 장식적 요소. 기능적·상징적 의미도 가질 수 있다.",
+    "example": "이슬람 건축의 기하학적 장식이나 고딕 건축의 트레이서리가 사례다.",
+    "related": [
+      "Motif",
+      "Arabesque"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "장식 문양",
+      "ornamentation"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 989,
+    "term": "Idealism",
+    "ko": "이상화",
+    "category": "미술사",
+    "definition": "대상을 개별적인 외양 그대로보다 이상적 비례나 관념에 따라 표현하는 방식.",
+    "example": "고전기 그리스 조각의 신체 비례에서 이상화가 분석된다.",
+    "related": [
+      "Naturalism",
+      "Classical art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이상주의적 표현",
+      "idealization"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 990,
+    "term": "Color theory",
+    "ko": "색채론",
+    "category": "미술사",
+    "definition": "색의 지각과 혼합, 대비, 관계를 설명하는 이론들의 총칭.",
+    "example": "들라크루아와 신인상주의 작가들의 색채 사용을 분석하는 데 적용된다.",
+    "related": [
+      "Complementary colors",
+      "Pointillism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색 이론",
+      "colour theory"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 991,
+    "term": "Complementary colors",
+    "ko": "보색",
+    "category": "미술사",
+    "definition": "특정 색 체계에서 서로 대응하는 색의 관계. 색료와 빛의 혼합 체계에 따라 구체적인 관계가 달라진다.",
+    "example": "색상환에서 반대쪽 색을 인접 배치하여 대비를 강화할 수 있다.",
+    "related": [
+      "Color theory",
+      "Divisionism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보색 대비",
+      "complementary colours"
+    ],
+    "topic": "도상·주제·장르",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 992,
+    "term": "Shanshui",
+    "ko": "산수화",
+    "category": "미술사",
+    "definition": "산과 물을 주요 대상으로 표현하는 동아시아 회화 전통. 자연관·수양·공간 구성의 의미를 함께 연구한다.",
+    "example": "범관의 《계산행려도》와 조선의 산수화 전통을 비교할 수 있다.",
+    "related": [
+      "Landscape painting",
+      "Literati painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "산수",
+      "중국 산수화"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 993,
+    "term": "Literati painting",
+    "ko": "문인화",
+    "category": "미술사",
+    "definition": "문인의 교양과 서화 활동에 기반한 동아시아 회화 전통. 문학·서예·그림의 관계를 중요하게 다루는 사례가 많다.",
+    "example": "소식의 회화론과 조선 문인들의 묵죽을 관련 지어 연구한다.",
+    "related": [
+      "Shanshui",
+      "Four Gentlemen",
+      "Calligraphy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사대부화",
+      "wenrenhua",
+      "nanga"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 994,
+    "term": "Four Gentlemen",
+    "ko": "사군자",
+    "category": "미술사",
+    "definition": "매화·난초·국화·대나무의 네 가지 화목. 동아시아 문인화에서 품성과 절조 등을 나타내는 소재로 쓰였다.",
+    "example": "조선의 묵죽도와 묵란도를 비교할 수 있다.",
+    "related": [
+      "Literati painting",
+      "Ink wash"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매란국죽",
+      "매화 난초 국화 대나무"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 995,
+    "term": "Bird-and-flower painting",
+    "ko": "화조화",
+    "category": "미술사",
+    "definition": "꽃과 새 등 동식물을 주로 표현하는 동아시아 회화 장르.",
+    "example": "송대 궁정화와 조선의 화조도를 비교하여 소재와 표현법을 연구한다.",
+    "related": [
+      "Literati painting",
+      "Minhwa"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "화조도",
+      "화훼영모화",
+      "flower and bird painting"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 996,
+    "term": "True-view landscape",
+    "ko": "진경산수화",
+    "category": "미술사",
+    "definition": "조선 후기 실제 장소의 경관과 정체성을 표현한 산수화 전통. 실제 지형의 단순한 복사를 의미하지 않는다.",
+    "example": "정선의 《인왕제색도》와 《금강전도》가 대표적이다.",
+    "related": [
+      "Shanshui",
+      "Literati painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "진경산수",
+      "실경산수화와의 관계"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 997,
+    "term": "Minhwa",
+    "ko": "민화",
+    "category": "미술사",
+    "definition": "다양한 계층과 생활 공간에서 수용된 조선 후기 등의 채색화 전통을 포괄하는 현대적 분류. 제작자와 수용 양상은 작품별로 다르다.",
+    "example": "까치호랑이 그림, 책거리, 문자도 등이 민화 연구에서 다루어진다.",
+    "related": [
+      "Chaekgeori",
+      "Munja-do"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "민속회화",
+      "Korean folk painting"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 998,
+    "term": "Chaekgeori",
+    "ko": "책거리",
+    "category": "미술사",
+    "definition": "서책과 기물 등을 주요 소재로 배치한 조선 후기 회화. 책장 형태가 드러나는 책가도 등 다양한 형식이 있다.",
+    "example": "병풍에 서책·도자기·문방구를 그려 넣은 작품이 대표적이다.",
+    "related": [
+      "Minhwa",
+      "Still life"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "책가도",
+      "책거리 그림",
+      "chaekgado"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 999,
+    "term": "Munja-do",
+    "ko": "문자도",
+    "category": "미술사",
+    "definition": "한자의 획을 그림과 문양으로 구성하는 회화. 윤리적 가치나 길상적 의미를 나타내는 유형이 있다.",
+    "example": "효·제·충·신 등의 글자를 표현한 병풍이 있다.",
+    "related": [
+      "Minhwa",
+      "Calligraphy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "효제문자도"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1000,
+    "term": "Buddhist art",
+    "ko": "불교미술",
+    "category": "미술사",
+    "definition": "불교의 교리, 수행, 신앙, 의례 및 후원과 관련된 조각·회화·건축 등의 시각 문화.",
+    "example": "석굴암의 본존불과 고려 불화를 다양한 맥락에서 연구할 수 있다.",
+    "related": [
+      "Buddha",
+      "Bodhisattva",
+      "Stupa"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "buddhistic art"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1001,
+    "term": "Buddha",
+    "ko": "불타·부처",
+    "category": "미술사",
+    "definition": "깨달음을 이룬 존재를 가리키는 말. 미술에서는 석가모니불 등 여러 부처의 도상을 개별적으로 구별한다.",
+    "example": "불상의 손 모양이나 광배 등을 통해 도상을 분석한다.",
+    "related": [
+      "Mudra",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "붓다",
+      "불상",
+      "여래"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1002,
+    "term": "Bodhisattva",
+    "ko": "보살",
+    "category": "미술사",
+    "definition": "깨달음을 추구하며 중생을 위한 실천을 하는 존재를 가리킨다. 불교 전통별 해석과 도상이 다양하다.",
+    "example": "관음보살상은 여러 형태의 자비와 구제의 신앙을 표현한다.",
+    "related": [
+      "Buddhist art",
+      "Avalokiteshvara"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보디사트바",
+      "보살상"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1003,
+    "term": "Avalokiteshvara",
+    "ko": "관음보살",
+    "category": "미술사",
+    "definition": "대승불교의 자비와 구제에 관련된 보살. 지역과 전통에 따라 다양한 형상으로 나타난다.",
+    "example": "고려의 수월관음도는 관음보살의 대표적 회화 도상 가운데 하나다.",
+    "related": [
+      "Bodhisattva",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "관세음보살",
+      "관자재보살",
+      "Avalokiteśvara",
+      "Guanyin"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1004,
+    "term": "Mudra",
+    "ko": "수인",
+    "category": "미술사",
+    "definition": "불교·힌두교 등에서 의미를 지닌 손동작. 불상의 도상과 종교적 기능을 식별하는 단서다.",
+    "example": "항마촉지인은 석가모니의 깨달음과 관련된 손동작이다.",
+    "related": [
+      "Buddha",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "무드라",
+      "불상 수인",
+      "hand gesture"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1005,
+    "term": "Mandala",
+    "ko": "만다라",
+    "category": "미술사",
+    "definition": "우주와 깨달음의 질서 등을 상징적으로 구성한 종교적 이미지나 공간. 여러 불교·힌두교 전통에서 다양한 형태가 있다.",
+    "example": "티베트 불교의 만다라는 수행의 시각적 도구가 되기도 한다.",
+    "related": [
+      "Buddhist art",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "만다라 도상",
+      "만다라화"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1006,
+    "term": "Stupa",
+    "ko": "스투파",
+    "category": "미술사",
+    "definition": "불교의 사리나 기념 대상과 관련된 기념 건축물의 전통. 지역에 따라 형태와 구조가 다양하게 발전했다.",
+    "example": "인도 산치 대탑은 고대 스투파의 주요 사례다.",
+    "related": [
+      "Pagoda",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "불탑",
+      "탑파",
+      "솔도파"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1007,
+    "term": "Pagoda",
+    "ko": "탑·파고다",
+    "category": "미술사",
+    "definition": "동아시아 등의 다층 탑 건축을 지칭하는 용어. 불교 스투파 전통과 지역 건축법의 결합으로 발전했다.",
+    "example": "한국의 석탑과 중국·동아시아의 목탑 구조를 비교할 수 있다.",
+    "related": [
+      "Stupa",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "다층탑",
+      "목탑",
+      "석탑"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1008,
+    "term": "Halo",
+    "ko": "광배",
+    "category": "미술사",
+    "definition": "성스러운 인물의 머리 또는 몸 주변에 빛을 표현한 도상 요소.",
+    "example": "불상의 광배와 기독교 성인 이미지의 후광을 비교할 수 있다.",
+    "related": [
+      "Iconography",
+      "Buddha"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "후광",
+      "광륜",
+      "두광",
+      "nimbus"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1009,
+    "term": "Ushnisha",
+    "ko": "육계",
+    "category": "미술사",
+    "definition": "부처의 신체적 특징 가운데 하나로 표현되는 머리 윗부분의 돌출 형상.",
+    "example": "불상의 육계는 다른 신체 특징과 함께 도상 식별에 활용된다.",
+    "related": [
+      "Buddha",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "우슈니샤",
+      "uṣṇīṣa"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1010,
+    "term": "Thangka",
+    "ko": "탕카",
+    "category": "미술사",
+    "definition": "티베트 불교 전통의 휴대 가능한 종교 회화 형식. 천 바탕에 그리거나 직물로 만든 사례가 있다.",
+    "example": "수행에 쓰이는 만다라와 불보살 도상을 탕카에서 볼 수 있다.",
+    "related": [
+      "Buddhist art",
+      "Mandala"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "티베트 불화",
+      "탱카"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1011,
+    "term": "Gandhara art",
+    "ko": "간다라 미술",
+    "category": "미술사",
+    "definition": "오늘날 파키스탄과 아프가니스탄 일부를 포함한 고대 간다라 지역의 미술. 남아시아·서아시아·지중해의 다양한 문화적 접촉을 보여 준다.",
+    "example": "간다라 불상에서 긴 옷주름의 표현을 관찰할 수 있다.",
+    "related": [
+      "Buddhist art",
+      "Mathura art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "간다라",
+      "Gandhāra"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1012,
+    "term": "Mathura art",
+    "ko": "마투라 미술",
+    "category": "미술사",
+    "definition": "북인도 마투라 지역에서 발전한 조각 전통. 불교·자이나교·힌두교의 다양한 이미지가 제작되었다.",
+    "example": "쿠샨 시대 붉은 사암의 불상과 간다라 불상을 비교할 수 있다.",
+    "related": [
+      "Gandhara art",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마투라",
+      "Mathurā"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1013,
+    "term": "Gupta art",
+    "ko": "굽타 미술",
+    "category": "미술사",
+    "definition": "대체로 4~6세기의 인도 굽타 시대와 관련된 미술. 불교와 힌두교 조각·건축에서 중요한 양식이 형성되었다.",
+    "example": "사르나트의 불상 조각에서 굽타 시대 조형 특징을 볼 수 있다.",
+    "related": [
+      "Buddhist art",
+      "Mathura art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "굽타 왕조 미술",
+      "Gupta period art"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1014,
+    "term": "Hindu temple",
+    "ko": "힌두교 사원",
+    "category": "미술사",
+    "definition": "힌두교 신앙과 의례에 관련된 건축. 지역별 신전의 공간 조직과 외부 조각 장식이 다양하다.",
+    "example": "카주라호 사원군의 조각과 공간 구조가 주요 사례다.",
+    "related": [
+      "Mandala",
+      "Dravidian architecture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "힌두 사원",
+      "Hindu temple architecture"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1015,
+    "term": "Dravidian architecture",
+    "ko": "드라비다 건축",
+    "category": "미술사",
+    "definition": "특히 남인도 힌두 사원의 건축 전통을 분류하는 용어. 성소 위 상부 구조 및 사원 단지의 건축 요소가 중요하다.",
+    "example": "탄자부르의 브리하디슈바라 사원은 촐라 시대의 주요 사례다.",
+    "related": [
+      "Hindu temple",
+      "Chola bronzes"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "드라비다 양식",
+      "남인도 사원 양식"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1016,
+    "term": "Chola bronzes",
+    "ko": "촐라 청동조각",
+    "category": "미술사",
+    "definition": "남인도 촐라 시대와 관련된 청동 종교 조각 전통. 의례와 행렬에서 사용되는 이미지가 포함된다.",
+    "example": "춤추는 시바를 나타낸 나타라자 청동상이 대표적이다.",
+    "related": [
+      "Lost-wax casting",
+      "Hindu temple"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "촐라 청동상",
+      "Chola bronze"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1017,
+    "term": "Mughal painting",
+    "ko": "무굴 회화",
+    "category": "미술사",
+    "definition": "남아시아 무굴 제국의 궁정 및 관련 제작 환경에서 발전한 회화 전통. 페르시아계, 인도계, 유럽계 표현 요소가 교류했다.",
+    "example": "아크바르 시대 삽화본의 서사 장면과 초상화가 사례다.",
+    "related": [
+      "Miniature",
+      "Portraiture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "무굴 미니어처",
+      "Mughal miniature"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1018,
+    "term": "Rajput painting",
+    "ko": "라지푸트 회화",
+    "category": "미술사",
+    "definition": "라자스탄 등의 여러 궁정에서 발전한 남아시아 회화 전통. 신화, 시, 음악, 궁정 생활 등을 소재로 삼는다.",
+    "example": "크리슈나와 라다의 사랑을 묘사한 회화가 사례다.",
+    "related": [
+      "Mughal painting",
+      "Miniature"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라지푸트 미니어처",
+      "Rajasthani painting"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1019,
+    "term": "Angkor art",
+    "ko": "앙코르 미술",
+    "category": "미술사",
+    "definition": "캄보디아의 역사적 크메르 왕국과 앙코르 중심지의 종교 건축 및 조각 전통.",
+    "example": "앙코르와트의 사원 구조와 서사 부조가 주요 사례다.",
+    "related": [
+      "Hindu temple",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "크메르 미술",
+      "앙코르 양식",
+      "Khmer art"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1020,
+    "term": "Borobudur",
+    "ko": "보로부두르",
+    "category": "미술사",
+    "definition": "인도네시아 자바의 대규모 불교 기념 건축물. 층단, 스투파 및 서사 부조의 구성이 중요하다.",
+    "example": "순례와 관련하여 건축의 층과 부조의 전개를 연구한다.",
+    "related": [
+      "Stupa",
+      "Buddhist art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보로부두르 사원"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1021,
+    "term": "Goryeo inlaid celadon",
+    "ko": "고려 상감청자",
+    "category": "미술사",
+    "definition": "고려의 청자 장식 전통 가운데 태토에 무늬를 파고 백토와 흑토 등을 채운 후 유약을 입혀 소성하는 유형.",
+    "example": "운학문 상감청자에서 서로 다른 색의 문양을 볼 수 있다.",
+    "related": [
+      "Celadon",
+      "Inlay",
+      "Buncheong ware"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "상감청자",
+      "상감 기법 청자",
+      "inlaid celadon"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1022,
+    "term": "Buncheong ware",
+    "ko": "분청사기",
+    "category": "미술사",
+    "definition": "주로 조선 전기에 제작된 회청색 태토에 백토를 분장하여 장식한 도자기의 분류.",
+    "example": "인화·박지·귀얄 등 다양한 장식 방법을 지닌 분청사기가 있다.",
+    "related": [
+      "Goryeo inlaid celadon",
+      "Porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분청",
+      "분장회청사기",
+      "Buncheong"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1023,
+    "term": "Moon jar",
+    "ko": "달항아리",
+    "category": "미술사",
+    "definition": "달처럼 둥근 몸체를 지닌 조선 후기 대형 백자 항아리의 현대적 명칭. 접합 제작에서 비롯된 형태의 차이가 나타난다.",
+    "example": "조선 후기 백자 대호의 둥근 윤곽과 접합부를 관찰할 수 있다.",
+    "related": [
+      "Porcelain",
+      "Ceramic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "백자대호",
+      "baekja dalhangari"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1024,
+    "term": "Dancheong",
+    "ko": "단청",
+    "category": "미술사",
+    "definition": "목조 건축 등에 색과 문양을 베풀어 장식하고 표면을 마감하는 전통.",
+    "example": "한국 사찰의 보와 공포에 다양한 단청 문양이 나타난다.",
+    "related": [
+      "Ornament",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전통 건축 채색",
+      "dancheong painting"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1025,
+    "term": "Buddhist hanging scroll",
+    "ko": "괘불",
+    "category": "미술사",
+    "definition": "불교 의례에서 야외 등에 걸어 사용하는 대형 불화 형식.",
+    "example": "조선 후기 사찰의 대형 괘불은 의례 공간과 함께 연구된다.",
+    "related": [
+      "Buddhist art",
+      "Hanging scroll"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "괘불탱",
+      "괘불도",
+      "gwaebul"
+    ],
+    "topic": "동아시아·남아시아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1026,
+    "term": "Nok art",
+    "ko": "노크 미술",
+    "category": "미술사",
+    "definition": "오늘날 나이지리아 지역의 고대 노크 문화와 관련된 테라코타 조형 전통.",
+    "example": "인물의 눈과 머리 장식을 강조한 토제 조각이 알려져 있다.",
+    "related": [
+      "Terracotta",
+      "Sculpture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "노크 문화",
+      "Nok terracotta"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1027,
+    "term": "Ife art",
+    "ko": "이페 미술",
+    "category": "미술사",
+    "definition": "오늘날 나이지리아의 이페를 중심으로 발전한 요루바 미술 전통. 사실적인 인물의 머리와 다양한 재료의 조형물이 알려져 있다.",
+    "example": "이페의 테라코타 및 금속제 두상은 왕권과 종교적 맥락에서 연구된다.",
+    "related": [
+      "Nok art",
+      "Benin bronzes"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "일레이페",
+      "Ile-Ife art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1028,
+    "term": "Benin bronzes",
+    "ko": "베닌 청동작품",
+    "category": "미술사",
+    "definition": "역사적 베닌 왕국의 궁정 관련 금속 조각과 부조 등을 지칭하는 관용적 이름. 황동 작품도 포함된다.",
+    "example": "궁정 부조는 왕권의 표상과 식민기 약탈·반환 논의에서 연구된다.",
+    "related": [
+      "Provenance",
+      "Ife art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베닌 브론즈",
+      "Benin bronze plaques"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1029,
+    "term": "African mask traditions",
+    "ko": "아프리카 가면 전통",
+    "category": "미술사",
+    "definition": "다양한 아프리카 사회에서 가면과 복식, 연행이 결합된 시각 문화. 공동체별 실천과 의미를 구별해야 한다.",
+    "example": "가면의 조형물뿐 아니라 춤·음악·의례와 관련된 사용 맥락을 연구한다.",
+    "related": [
+      "Performance art",
+      "Primitivism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아프리카 가면",
+      "African masks"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1030,
+    "term": "Power figure",
+    "ko": "권능상",
+    "category": "미술사",
+    "definition": "특히 콩고 문화권 등의 일부 종교적 조형물과 관련해 사용하는 설명적 범주. 의례적 기능은 개별 전통에 따라 다르다.",
+    "example": "은키시 응콘디의 재료와 공동체의 의례적 사용을 함께 살핀다.",
+    "related": [
+      "African mask traditions",
+      "Ritual art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "nkisi",
+      "은키시",
+      "nkisi nkondi"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1031,
+    "term": "Ethiopian Christian art",
+    "ko": "에티오피아 기독교 미술",
+    "category": "미술사",
+    "definition": "에티오피아의 기독교 전통과 관련된 교회 건축, 성화, 필사본 등의 시각 문화.",
+    "example": "랄리벨라의 암석 교회와 채색 필사본이 주요 사례다.",
+    "related": [
+      "Christian art",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Ethiopian art",
+      "에티오피아 교회 미술"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1032,
+    "term": "Ritual art",
+    "ko": "의례미술",
+    "category": "미술사",
+    "definition": "종교적·사회적 의례 및 연행 속에서 기능하는 이미지와 물건을 설명하는 포괄적 용어.",
+    "example": "의례용 직물이나 가면의 의미는 실제 사용 맥락을 함께 고려한다.",
+    "related": [
+      "Performance art",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "의례용 미술",
+      "ritual object"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1033,
+    "term": "Olmec art",
+    "ko": "올메카 미술",
+    "category": "미술사",
+    "definition": "메소아메리카의 고대 올메카 문화와 관련된 조형 전통.",
+    "example": "거대한 석제 인물 두상은 올메카 미술의 대표적인 사례다.",
+    "related": [
+      "Mesoamerican art",
+      "Sculpture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "올멕 미술",
+      "Olmec culture"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1034,
+    "term": "Mesoamerican art",
+    "ko": "메소아메리카 미술",
+    "category": "미술사",
+    "definition": "오늘날 멕시코 및 중앙아메리카 일부에 걸친 역사적 여러 문화권의 미술을 연구하는 범주.",
+    "example": "올메카, 마야, 테오티우아칸, 멕시카의 미술을 개별적으로 구분한다.",
+    "related": [
+      "Olmec art",
+      "Maya art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "중앙아메리카 고대 미술",
+      "Mesoamerica"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1035,
+    "term": "Maya art",
+    "ko": "마야 미술",
+    "category": "미술사",
+    "definition": "메소아메리카의 다양한 마야 정치체 및 문화와 관련된 회화, 건축, 조각, 도자 등의 전통.",
+    "example": "보남팍의 벽화와 마야 비석의 문자·인물 표현을 연구한다.",
+    "related": [
+      "Mesoamerican art",
+      "Stele"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마야 문명 미술",
+      "Mayan art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1036,
+    "term": "Teotihuacan art",
+    "ko": "테오티우아칸 미술",
+    "category": "미술사",
+    "definition": "멕시코 고대 도시 테오티우아칸의 건축과 조각, 벽화 등과 관련된 미술.",
+    "example": "태양의 피라미드와 도시의 벽화 장식을 조사할 수 있다.",
+    "related": [
+      "Mesoamerican art",
+      "Pyramid"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "테오티우아칸",
+      "Teotihuacán"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1037,
+    "term": "Mexica art",
+    "ko": "멕시카 미술",
+    "category": "미술사",
+    "definition": "멕시카의 역사적 정치체와 관련된 종교·도시·조각의 시각 문화. 넓은 지역을 뜻하는 아즈텍 용어와의 차이에도 유의한다.",
+    "example": "테노치티틀란의 템플로 마요르와 관련 조각이 사례다.",
+    "related": [
+      "Mesoamerican art",
+      "Ritual art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아즈텍 미술",
+      "Aztec art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1038,
+    "term": "Andean art",
+    "ko": "안데스 미술",
+    "category": "미술사",
+    "definition": "남아메리카 안데스 지역의 여러 사회에서 발전한 직물, 도자, 금속공예, 건축 등의 시각 문화.",
+    "example": "모체 도자, 나스카 직물, 잉카 석조 건축을 각각 연구한다.",
+    "related": [
+      "Moche art",
+      "Inca art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "안데스 고대 미술",
+      "Andean visual culture"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1039,
+    "term": "Moche art",
+    "ko": "모체 미술",
+    "category": "미술사",
+    "definition": "페루 북부 해안 지역의 고대 모체 문화와 관련된 도자기, 벽화, 금속공예 전통.",
+    "example": "인물과 동물의 형태를 표현한 모체 도자기가 대표적이다.",
+    "related": [
+      "Andean art",
+      "Ceramic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모치카 미술",
+      "Mochica art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1040,
+    "term": "Inca art",
+    "ko": "잉카 미술",
+    "category": "미술사",
+    "definition": "안데스의 잉카 제국과 관련된 건축, 직물, 금속공예 및 조형 전통.",
+    "example": "마추픽추의 석조 건축은 지형과 정교한 석재 조립의 관계를 보여 준다.",
+    "related": [
+      "Andean art",
+      "Textile art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "잉카 제국 미술",
+      "Inka art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1041,
+    "term": "Quipu",
+    "ko": "키푸",
+    "category": "미술사",
+    "definition": "안데스 지역에서 끈의 매듭과 배열 등을 통해 정보를 기록하는 물질적 기록 체계.",
+    "example": "잉카 시대의 키푸를 직물·지식·행정의 관계에서 분석한다.",
+    "related": [
+      "Inca art",
+      "Textile art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "키푸 매듭 기록",
+      "khipu"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1042,
+    "term": "Oceanic art",
+    "ko": "오세아니아 미술",
+    "category": "미술사",
+    "definition": "태평양 여러 섬과 지역의 다양한 시각 문화. 지역별 역사와 현재의 공동체를 분리해 이해해야 한다.",
+    "example": "폴리네시아 조각과 멜라네시아의 의례용 물건을 개별적으로 연구한다.",
+    "related": [
+      "Ritual art",
+      "Moai"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "태평양 미술",
+      "Oceanian art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1043,
+    "term": "Moai",
+    "ko": "모아이",
+    "category": "미술사",
+    "definition": "라파누이의 거대한 인물 석상 전통. 석상의 위치와 의례적 장소, 조상 표상의 관계가 중요하다.",
+    "example": "아후 위에 세워진 모아이군이 알려져 있다.",
+    "related": [
+      "Oceanic art",
+      "Ritual art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모아이 석상",
+      "Rapa Nui moai"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1044,
+    "term": "Aboriginal Australian art",
+    "ko": "호주 원주민 미술",
+    "category": "미술사",
+    "definition": "호주 원주민의 다양한 역사와 살아 있는 시각 문화. 개별 공동체의 지식, 권리, 장소와의 연결을 존중해야 한다.",
+    "example": "아넘랜드의 수피화와 현대 서부 사막 회화는 서로 다른 전통이다.",
+    "related": [
+      "Rock art",
+      "Contemporary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "호주 애버리진 미술",
+      "First Nations Australian art"
+    ],
+    "topic": "아프리카·아메리카·오세아니아",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1045,
+    "term": "Schema and correction",
+    "ko": "도식과 수정",
+    "category": "미술사",
+    "definition": "곰브리치가 재현을 설명하며 논의한 개념. 제작자가 기존의 표현 도식을 활용하고 관찰 및 목적에 따라 수정하는 과정을 강조한다.",
+    "example": "『예술과 환영』에서 재현과 지각의 관계를 고찰한다.",
+    "related": [
+      "Art historiography",
+      "Mimesis"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도식 수정",
+      "schema correction",
+      "곰브리치 도식"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1046,
+    "term": "Pathosformel",
+    "ko": "파토스 공식",
+    "category": "미술사",
+    "definition": "아비 바르부르크가 고전 고대에서 이어지는 강렬한 감정 표현의 몸짓·형상과 그 변형을 설명하는 데 활용한 개념.",
+    "example": "르네상스 작품의 역동적인 몸짓을 고대 형상과 비교하는 연구가 관련된다.",
+    "related": [
+      "Afterlife of antiquity",
+      "Iconology"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파토스포르멜",
+      "정념 공식",
+      "pathos formula"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1047,
+    "term": "Afterlife of antiquity",
+    "ko": "고대의 사후생",
+    "category": "미술사",
+    "definition": "고대의 이미지와 표현 관습이 이후 시대에 재사용되고 변형되는 역사적 과정을 탐구하는 개념.",
+    "example": "르네상스에서 고전 고대의 형상이 새로운 의미로 사용되는 현상을 분석한다.",
+    "related": [
+      "Pathosformel",
+      "Renaissance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고대의 잔존",
+      "Nachleben der Antike",
+      "고대의 생존"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1048,
+    "term": "Linear and painterly",
+    "ko": "선적인 것과 회화적인 것",
+    "category": "미술사",
+    "definition": "뵐플린의 형식 분석에 등장하는 대립쌍. 윤곽선의 명료성과 색·명암의 시각적 효과를 비교하는 관점이다.",
+    "example": "르네상스와 바로크 작품의 형태 경계와 명암을 비교할 때 활용한다.",
+    "related": [
+      "Formal Analysis",
+      "Open and closed form",
+      "Plane and recession",
+      "Absolute and relative clarity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "선적 양식",
+      "회화적 양식",
+      "linear painterly"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1049,
+    "term": "Social history of art",
+    "ko": "미술의 사회사",
+    "category": "미술사",
+    "definition": "미술을 생산하는 사회적 관계, 경제, 계급, 후원, 관객 및 제도와 연결하여 연구하는 접근.",
+    "example": "19세기 파리 도시 공간과 근대 회화의 관계를 분석한다.",
+    "related": [
+      "Art historiography",
+      "Patronage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미술사회사",
+      "미술 사회사"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1050,
+    "term": "Reception history",
+    "ko": "수용사",
+    "category": "미술사",
+    "definition": "작품과 이미지가 서로 다른 시대·관객·제도에서 어떻게 이해되고 평가되었는지 연구한다.",
+    "example": "비평·전시·복제 이미지가 작품의 의미를 바꾸는 과정을 탐구한다.",
+    "related": [
+      "Art historiography",
+      "Spectatorship"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작품 수용사",
+      "reception studies"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1051,
+    "term": "Connoisseurship",
+    "ko": "감식안·감식학",
+    "category": "미술사",
+    "definition": "작품의 양식, 세부 특징, 제작 흔적을 비교하여 작가·시기·진위 등에 대한 판단을 발전시켜 온 방법. 과학 조사 및 문헌과 결합할 필요가 있다.",
+    "example": "회화의 필치와 재료 및 문헌 기록을 함께 비교해 귀속을 검토한다.",
+    "related": [
+      "Attribution",
+      "Art historiography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "감식",
+      "감정학",
+      "미술 감식"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1052,
+    "term": "Institutional theory of art",
+    "ko": "예술 제도론",
+    "category": "미술사",
+    "definition": "어떤 대상이 예술로 인정되는 데 미술계의 사회적 관습과 제도가 하는 역할을 다루는 이론. 제도비판이라는 미술 실천과는 구분한다.",
+    "example": "레디메이드가 어떤 조건에서 예술작품으로 인정되는지 논의할 때 참조한다.",
+    "related": [
+      "Artworld",
+      "Institutional critique"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "예술의 제도론",
+      "institutional theory"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1053,
+    "term": "Artworld",
+    "ko": "예술계",
+    "category": "미술사",
+    "definition": "예술의 생산·해석·평가가 이루어지는 사회적 및 담론적 환경. 단토의 논의에서는 이론과 역사적 지식의 역할이 강조된다.",
+    "example": "일상용품과 시각적으로 유사한 작품이 예술로 해석되는 조건을 논의한다.",
+    "related": [
+      "Institutional theory of art",
+      "Contemporary art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미술계",
+      "아트월드"
+    ],
+    "topic": "미술사 방법론·주요 이론",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1054,
+    "term": "Christian art",
+    "ko": "기독교 미술",
+    "category": "미술사",
+    "definition": "기독교 신앙과 관련된 회화, 조각, 건축, 공예, 필사본 등의 시각 문화. 종파와 시대별 도상 및 의례적 사용을 구분한다.",
+    "example": "초기 기독교 카타콤 벽화와 중세 제단화를 비교할 수 있다.",
+    "related": [
+      "Byzantine art",
+      "Altarpiece",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그리스도교 미술",
+      "Christian religious art"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1055,
+    "term": "Contemporary art",
+    "ko": "동시대미술",
+    "category": "미술사",
+    "definition": "현재와 가까운 시대의 미술 실천을 연구하는 범주. 시작 시기는 제도와 서술 방식마다 다르며 근대미술의 연대 구분과도 구별한다.",
+    "example": "설치, 영상, 퍼포먼스 등 다양한 매체와 사회적 실천을 포함한다.",
+    "related": [
+      "Modernism",
+      "Conceptual Art",
+      "Artworld"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컨템퍼러리 아트",
+      "현대미술"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1056,
+    "term": "Modern architecture",
+    "ko": "근대건축",
+    "category": "미술사",
+    "definition": "산업화와 새로운 재료·공법, 기능에 관한 논의 속에서 전개된 근대 건축의 여러 흐름.",
+    "example": "바우하우스 건축과 국제주의 양식을 비교할 수 있다.",
+    "related": [
+      "Bauhaus",
+      "International Style"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모더니즘 건축",
+      "modernist architecture"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1057,
+    "term": "Votive offering",
+    "ko": "봉헌물",
+    "category": "미술사",
+    "definition": "신이나 성스러운 존재에게 감사·기원 등의 목적으로 바치는 물건.",
+    "example": "고대 그리스 신역에 봉헌된 조각과 불교 발원품을 비교할 수 있다.",
+    "related": [
+      "Ritual art",
+      "Sanctuary"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "봉헌 공물",
+      "봉헌용 조각",
+      "votive object"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1058,
+    "term": "Ukiyo-e",
+    "ko": "우키요에",
+    "category": "미술사",
+    "definition": "에도 시대 도시문화와 관련된 회화 및 목판화 전통. 풍속, 연극, 여행 경관 등을 다뤘다.",
+    "example": "호쿠사이의 《가나가와 해변의 높은 파도 아래》는 다색 목판화 사례다.",
+    "related": [
+      "Woodcut",
+      "Japonisme"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "부세회",
+      "우끼요에"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1059,
+    "term": "Sutra illustration",
+    "ko": "경변상도",
+    "category": "미술사",
+    "definition": "불경의 내용이나 종교적 장면을 시각적으로 표현한 도상. 경전의 권두 삽화와 독립적인 대형 그림 등 다양한 형식이 있다.",
+    "example": "고려 사경의 권두 변상도는 글과 이미지가 결합된 사례다.",
+    "related": [
+      "Buddhist art",
+      "Narrative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "불경 변상도",
+      "변상도",
+      "transformation tableau"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1060,
+    "term": "Sutra copying",
+    "ko": "사경",
+    "category": "미술사",
+    "definition": "불경을 손으로 옮겨 쓰는 행위와 그 결과물. 신앙·수행·발원과 관련하여 정교하게 제작된 예가 있다.",
+    "example": "감지에 금·은니로 작성한 고려 사경이 대표적이다.",
+    "related": [
+      "Sutra illustration",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사경문",
+      "불경 필사",
+      "Buddhist manuscript"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1061,
+    "term": "Goryeo Buddhist painting",
+    "ko": "고려불화",
+    "category": "미술사",
+    "definition": "고려 시대에 제작된 불교 회화 전통. 불보살의 세밀한 표현과 의례·후원·신앙의 관계를 연구한다.",
+    "example": "수월관음도와 아미타여래도 등 다양한 도상이 알려져 있다.",
+    "related": [
+      "Buddhist art",
+      "Avalokiteshvara"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "Goryeo Buddhist art"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1062,
+    "term": "Hwawon",
+    "ko": "화원",
+    "category": "미술사",
+    "definition": "조선의 도화서 등 국가 기관에 소속되어 그림 관련 업무를 담당한 전문 화가를 가리킨다.",
+    "example": "의궤의 기록화와 어진 제작에는 화원의 전문 기술이 활용되었다.",
+    "related": [
+      "Patronage",
+      "Genre painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "도화서 화원",
+      "궁중화원",
+      "court painter"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1063,
+    "term": "Uigwe",
+    "ko": "의궤",
+    "category": "미술사",
+    "definition": "왕실 의례의 준비·진행·물품 등을 기록한 문헌 전통. 그림과 도설, 행렬 기록 등이 시각 문화 연구 자료가 된다.",
+    "example": "정조의 화성 행차 관련 의궤에서 행렬도를 연구할 수 있다.",
+    "related": [
+      "Narrative art",
+      "Hwawon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "조선왕조의궤",
+      "왕실 의례 기록",
+      "royal protocols"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1064,
+    "term": "Eojin",
+    "ko": "어진",
+    "category": "미술사",
+    "definition": "한국 역사에서 왕의 초상을 뜻한다. 제작·봉안 및 관리에는 정치적·의례적 의미가 있다.",
+    "example": "조선 태조 어진의 복식과 봉안 맥락을 연구한다.",
+    "related": [
+      "Portraiture",
+      "Hwawon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "왕의 초상",
+      "왕실 초상",
+      "royal portrait"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1065,
+    "term": "Irworobongdo",
+    "ko": "일월오봉도",
+    "category": "미술사",
+    "definition": "해·달과 다섯 산봉우리, 물과 소나무 등을 구성하는 조선 왕실 회화 도상.",
+    "example": "왕의 자리 뒤에 설치된 병풍의 구성과 왕권의 상징성을 분석한다.",
+    "related": [
+      "Folding screen",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "일월오악도",
+      "해와 달과 다섯 봉우리",
+      "Sun Moon and Five Peaks"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1066,
+    "term": "Sipjangsaengdo",
+    "ko": "십장생도",
+    "category": "미술사",
+    "definition": "장수와 길상을 상징하는 여러 자연물·동물을 표현한 한국 회화 도상. 세부 소재는 작품마다 달라질 수 있다.",
+    "example": "궁중과 민간의 장식 병풍에서 십장생 주제가 묘사된다.",
+    "related": [
+      "Minhwa",
+      "Symbol"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "십장생 그림",
+      "ten symbols of longevity"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1067,
+    "term": "Northern and Southern Schools",
+    "ko": "남북종론",
+    "category": "미술사",
+    "definition": "중국 회화의 계보를 남종과 북종으로 분류한 명대 회화론. 실제 지리적 구분보다 문인화의 가치를 강조한 역사적 서술로 이해한다.",
+    "example": "동기창의 회화론과 조선 후기의 남종화 수용을 연구한다.",
+    "related": [
+      "Literati painting",
+      "Art historiography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "남북종화론",
+      "남종화 북종화",
+      "Dong Qichang theory"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1068,
+    "term": "Six principles of painting",
+    "ko": "육법",
+    "category": "미술사",
+    "definition": "중국의 사혁에게 전해지는 회화 평가 및 제작에 관한 여섯 원칙. 기운생동, 골법용필 등의 항목이 포함된다.",
+    "example": "동아시아 회화론에서 필법과 생동감의 관계를 검토한다.",
+    "related": [
+      "Literati painting",
+      "Calligraphy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사혁 육법",
+      "기운생동",
+      "회화 육법",
+      "Six Canons"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1069,
+    "term": "Three distances",
+    "ko": "삼원법",
+    "category": "미술사",
+    "definition": "중국 산수화론에서 거론되는 고원·심원·평원의 공간 구성 방식. 근대 서구의 단일 소실점 원근법과 구분한다.",
+    "example": "곽희의 산수화론과 화면의 깊이 표현을 함께 살핀다.",
+    "related": [
+      "Shanshui",
+      "Linear Perspective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "삼원",
+      "고원 심원 평원"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1070,
+    "term": "Apsara",
+    "ko": "압사라",
+    "category": "미술사",
+    "definition": "인도 및 동남아시아의 종교·신화 전통에서 등장하는 천상의 존재. 조각과 회화에 다양한 모습으로 나타난다.",
+    "example": "앙코르 미술의 천상 인물 및 무희 조각을 연구할 수 있다.",
+    "related": [
+      "Angkor art",
+      "Iconography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "압사라상",
+      "천상 무희"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1071,
+    "term": "Torana",
+    "ko": "토라나",
+    "category": "미술사",
+    "definition": "남아시아 종교 건축에서 중요한 장소의 경계를 표시하는 장식적 문 구조.",
+    "example": "산치 대탑의 토라나에는 불교 관련 서사 부조가 표현되어 있다.",
+    "related": [
+      "Stupa",
+      "Narrative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "토라나 문",
+      "인도 의례문"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1072,
+    "term": "Spolia",
+    "ko": "스폴리아",
+    "category": "미술사",
+    "definition": "이전 건축물이나 기념물의 부재를 다른 건축에 재사용한 것. 실용적 이유뿐 아니라 정치적·상징적 의미도 연구한다.",
+    "example": "로마의 콘스탄티누스 개선문에서 이전 시기의 부조 재사용을 볼 수 있다.",
+    "related": [
+      "Triumphal arch",
+      "Provenance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "재사용 건축 부재",
+      "spolium"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1073,
+    "term": "Palimpsest in architecture",
+    "ko": "건축의 중층성",
+    "category": "미술사",
+    "definition": "여러 시대의 개조와 용도 변화가 한 건축물에 겹쳐 남아 있는 현상을 설명하는 관점.",
+    "example": "종교 건축의 개축과 재사용된 부재를 통해 변화의 흔적을 읽는다.",
+    "related": [
+      "Spolia",
+      "Palimpsest"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "건축 팔림프세스트",
+      "architectural palimpsest"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1074,
+    "term": "Horror vacui",
+    "ko": "호러 바쿠이",
+    "category": "미술사",
+    "definition": "화면 또는 표면의 빈 공간이 거의 없도록 문양이나 형상을 밀집시키는 표현에 사용하는 설명적 용어.",
+    "example": "장식 밀도가 높은 필사본 페이지나 공예품의 조형을 분석한다.",
+    "related": [
+      "Ornament",
+      "Composition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "공백 공포",
+      "공백 기피",
+      "fear of empty space"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1075,
+    "term": "Profile portrait",
+    "ko": "프로필 초상",
+    "category": "미술사",
+    "definition": "인물의 얼굴을 측면에서 묘사하는 초상 표현. 인물의 윤곽선과 시선의 방향을 강조한다.",
+    "example": "르네상스의 측면 초상은 고대 화폐의 인물상과 비교된다.",
+    "related": [
+      "Portraiture",
+      "Composition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "측면상"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1076,
+    "term": "Maniera greca",
+    "ko": "마니에라 그레카",
+    "category": "미술사",
+    "definition": "중세 말 이탈리아 회화와 관련해 비잔틴 계열의 표현 관습을 가리키는 역사적 명칭. 지역 간 영향 관계가 복잡하다.",
+    "example": "치마부에와 동시기의 제단화를 분석할 때 관련 표현을 살필 수 있다.",
+    "related": [
+      "Byzantine art",
+      "Altarpiece"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그리스풍",
+      "Byzantine manner"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1077,
+    "term": "Sacra conversazione",
+    "ko": "사크라 콘베르사치오네",
+    "category": "미술사",
+    "definition": "성모자와 여러 성인이 동일한 공간에 함께 배치되는 르네상스 제단화의 도상 유형. 실제 대화를 나타내는 것만은 아니다.",
+    "example": "지오반니 벨리니의 제단화는 이러한 구성의 사례다.",
+    "related": [
+      "Altarpiece",
+      "Madonna and Child"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "성스러운 대화",
+      "holy conversation"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1078,
+    "term": "Poussinistes and Rubenistes",
+    "ko": "푸생주의와 루벤스주의",
+    "category": "미술사",
+    "definition": "17세기 프랑스 아카데미에서 소묘와 색채의 우위를 둘러싸고 형성된 논쟁을 설명하는 표현.",
+    "example": "푸생과 루벤스의 회화가 서로 다른 회화 이상을 논의하는 기준으로 사용되었다.",
+    "related": [
+      "Academicism",
+      "Disegno",
+      "Colorito"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소묘와 색채 논쟁",
+      "푸생파 루벤스파"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1079,
+    "term": "Gesamtkunstwerk",
+    "ko": "총체예술",
+    "category": "미술사",
+    "definition": "여러 매체와 예술 형식의 통합을 추구하는 작품 또는 예술 이상. 19세기 독일의 논의 이후 건축과 디자인 등에도 적용된다.",
+    "example": "건축·가구·장식·그래픽을 통합한 아르누보 공간에서 관련 이상을 볼 수 있다.",
+    "related": [
+      "Art Nouveau",
+      "Intermedia"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종합예술작품",
+      "게잠트쿤스트베르크"
+    ],
+    "topic": "보완 용어·문화권",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1080,
+    "term": "Open and closed form",
+    "ko": "열린 형식과 닫힌 형식",
+    "category": "미술사",
+    "definition": "뵐플린의 형식 분석에서 화면 바깥으로 확장되는 듯한 구성과 화면 내부에서 완결되는 듯한 구성을 비교하는 대립쌍.",
+    "example": "르네상스의 안정적 배치와 바로크의 역동적인 구성을 비교한다.",
+    "related": [
+      "Linear and painterly",
+      "Composition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "개방 형식 폐쇄 형식",
+      "open closed form"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1081,
+    "term": "Plane and recession",
+    "ko": "평면과 깊이",
+    "category": "미술사",
+    "definition": "뵐플린의 형식 분석에서 대상이 평행한 층으로 배치되는 방식과 깊은 공간으로 연결되는 방식의 대립쌍.",
+    "example": "르네상스 회화의 평면적 층위와 바로크 회화의 깊이 방향 구성을 비교한다.",
+    "related": [
+      "Linear and painterly",
+      "Linear Perspective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "평면성 깊이",
+      "planes and recession"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1082,
+    "term": "Multiplicity and unity",
+    "ko": "다수성과 통일성",
+    "category": "미술사",
+    "definition": "뵐플린의 형식 분석에서 개별 부분의 독립성이 강한 구성과 전체적 효과에 통합되는 구성의 대비.",
+    "example": "여러 인물과 빛의 효과가 전체 화면을 하나로 연결하는 방식을 분석한다.",
+    "related": [
+      "Open and closed form",
+      "Formal Analysis"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "다원성과 통일",
+      "multiple unity"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1083,
+    "term": "Absolute and relative clarity",
+    "ko": "절대적 명료성과 상대적 명료성",
+    "category": "미술사",
+    "definition": "뵐플린의 형식 분석에서 사물의 형태가 분명히 드러나는 표현과 제한된 명료성으로 시각 효과를 형성하는 표현의 대비.",
+    "example": "명암 속에 일부 형상이 감춰지는 바로크 회화를 분석할 수 있다.",
+    "related": [
+      "Linear and painterly",
+      "Tenebrism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "절대 명료성 상대 명료성",
+      "clarity"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1084,
+    "term": "Pre-iconographical description",
+    "ko": "전도상학적 기술",
+    "category": "미술사",
+    "definition": "파노프스키의 해석 방법에서 이미지의 자연적·사실적 주제와 표현을 기술하는 단계. 문화적 주제의 식별 및 해석과 구별한다.",
+    "example": "그림 속 손동작, 인물, 사물 등의 외형과 행위를 먼저 기술한다.",
+    "related": [
+      "Iconography",
+      "Iconology"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전도상적 기술",
+      "전도상학적 묘사"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1085,
+    "term": "Haptic and optical",
+    "ko": "촉각적 시각성과 광학적 시각성",
+    "category": "미술사",
+    "definition": "미술사와 시각이론에서 조형물을 촉각적·근접적인 방식으로 지각하는 양상과 시각적·거리감 있는 방식의 지각을 논의하는 개념쌍. 이론마다 정의가 다르다.",
+    "example": "표면 질감과 공간적 깊이를 지각하는 여러 방법을 비교한다.",
+    "related": [
+      "Phenomenology",
+      "Formal Analysis"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "촉각적 시각",
+      "광학적 시각",
+      "haptic optical"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1086,
+    "term": "Kunstwollen",
+    "ko": "예술의지",
+    "category": "미술사",
+    "definition": "알로이스 리글의 미술사 이론에서 한 시대나 문화의 표현 방식이 단순한 재료·기술의 제한으로 환원되지 않음을 설명하는 개념.",
+    "example": "후기 로마 미술을 고전기 미술의 쇠퇴로만 해석하지 않는 관점과 연결된다.",
+    "related": [
+      "Art historiography",
+      "Style"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쿤스트볼렌",
+      "artistic will"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1087,
+    "term": "Period eye",
+    "ko": "시대의 눈",
+    "category": "미술사",
+    "definition": "마이클 백샌들이 특정 시대 사회의 경험과 시각 습관이 그림을 제작하고 이해하는 데 미치는 영향을 설명한 개념.",
+    "example": "15세기 이탈리아 상업과 설교, 춤 등의 경험을 회화 감상의 맥락과 연결한다.",
+    "related": [
+      "Social history of art",
+      "Reception history"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시대적 시각"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1088,
+    "term": "Artistic intentionality",
+    "ko": "예술적 의도",
+    "category": "미술사",
+    "definition": "작품의 제작과 의미에 대한 작가의 목표 및 선택을 연구하는 개념. 작품의 효과와 수용을 작가 의도로만 환원할 수는 없다.",
+    "example": "작가의 서신과 제작 자료를 비교하되 이후의 수용과 구분한다.",
+    "related": [
+      "Reception history",
+      "Art criticism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "작가 의도",
+      "artistic intention"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1089,
+    "term": "Paragone",
+    "ko": "파라고네",
+    "category": "미술사",
+    "definition": "르네상스 미술론에서 회화, 조각, 시 등 여러 예술 형식의 능력과 지위를 비교하는 논쟁.",
+    "example": "레오나르도의 회화와 조각에 관한 논의를 연구할 수 있다.",
+    "related": [
+      "Disegno",
+      "Medium specificity"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "예술 우열 논쟁",
+      "회화 조각 비교"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1090,
+    "term": "Ut pictura poesis",
+    "ko": "그림처럼 시도",
+    "category": "미술사",
+    "definition": "호라티우스에서 유래한 표현으로, 이후 서구 예술론에서 회화와 시의 관계를 논의하는 기준이 되었다.",
+    "example": "회화의 서사 표현과 문학의 관계를 분석하는 미술사적 맥락에서 참조한다.",
+    "related": [
+      "Narrative art",
+      "Paragone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "회화와 시의 비유",
+      "회화는 시처럼"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1091,
+    "term": "Ekphrasis",
+    "ko": "에크프라시스",
+    "category": "미술사",
+    "definition": "시각적 대상이나 장면을 언어로 생생하게 묘사하는 수사적 표현. 현대에는 미술작품과 문학의 관계를 분석할 때 사용된다.",
+    "example": "회화에 대한 시적 묘사와 실제 이미지의 관계를 비교한다.",
+    "related": [
+      "Art criticism",
+      "Representation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "에크프라시스 문학",
+      "작품의 언어적 묘사",
+      "ecphrasis"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1092,
+    "term": "Quadratura",
+    "ko": "콰드라투라",
+    "category": "미술사",
+    "definition": "천장이나 벽에 가상의 건축 공간을 원근법으로 그려 실제 건축이 연장되는 듯한 효과를 만드는 회화 방식.",
+    "example": "바로크 교회의 천장화에서 가상의 기둥과 돔이 실제 공간과 연결된다.",
+    "related": [
+      "Trompe-l’œil",
+      "Baroque"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "환영 건축화",
+      "건축 환영화"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1093,
+    "term": "Di sotto in sù",
+    "ko": "디 소토 인 수",
+    "category": "미술사",
+    "definition": "아래에서 위를 바라보는 시점을 반영해 천장화 등의 형상을 단축 및 왜곡하여 묘사하는 방식.",
+    "example": "만테냐의 만토바 천장화에서 위쪽으로 열린 듯한 공간을 볼 수 있다.",
+    "related": [
+      "Foreshortening",
+      "Trompe-l’œil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아래에서 위로",
+      "천장화 앙시법"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1094,
+    "term": "Mural painting",
+    "ko": "벽화",
+    "category": "미술사",
+    "definition": "건축물의 벽 또는 천장 표면과 결합하여 제작한 회화. 프레스코 외에도 다양한 재료와 제작 방식이 있다.",
+    "example": "멕시코 벽화운동과 고대 로마 벽화는 서로 다른 맥락의 벽화다.",
+    "related": [
+      "Fresco",
+      "Roman wall painting",
+      "Mexican muralism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "벽면 회화",
+      "mural",
+      "wall painting"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1095,
+    "term": "Textile art",
+    "ko": "섬유미술",
+    "category": "미술사",
+    "definition": "직조, 섬유, 실, 천 등의 재료와 제작 구조를 중심으로 전개된 시각예술의 넓은 범주.",
+    "example": "20세기 이후 직조 및 섬유를 공간에 설치한 작품에서도 나타난다.",
+    "related": [
+      "Textile",
+      "Weaving",
+      "Installation art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "텍스타일 아트",
+      "직물미술",
+      "fiber art",
+      "파이버 아트"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1096,
+    "term": "Post-medium condition",
+    "ko": "포스트매체 조건",
+    "category": "미술사",
+    "definition": "특정한 단일 전통 매체의 고유성만으로 작품을 설명하기 어려운 상황을 분석하는 미술비평적 개념. 크라우스의 매체 재고 논의와 관련된다.",
+    "example": "영상·사진·설치가 교차하는 작업의 매체적 조건을 검토한다.",
+    "related": [
+      "Medium specificity",
+      "Expanded field"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포스트미디엄",
+      "탈매체 조건"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1097,
+    "term": "Expanded cinema",
+    "ko": "확장영화",
+    "category": "미술사",
+    "definition": "전통 영화관의 단일 스크린과 고정된 관람 방식을 넘어 영사·공간·행위 등을 결합하는 실험적 영상 실천.",
+    "example": "여러 화면에 투사하거나 관람 공간 자체를 변화시키는 영상 작업이 있다.",
+    "related": [
+      "Video Art",
+      "Installation art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "익스팬디드 시네마",
+      "확장된 영화"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1098,
+    "term": "Eurocentrism",
+    "ko": "유럽중심주의",
+    "category": "미술사",
+    "definition": "유럽의 경험과 시대구분을 보편적 기준처럼 적용하는 관점을 비판적으로 지칭하는 말.",
+    "example": "비유럽 미술을 유럽 양식의 주변부로만 해석하는 서술을 검토한다.",
+    "related": [
+      "Art historiography",
+      "Postcolonial art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서구중심적 미술사"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1099,
+    "term": "Illusionism",
+    "ko": "환영주의",
+    "category": "미술사",
+    "definition": "그려진 이미지나 조형 구조가 실제 공간·물체처럼 느껴지도록 지각 효과를 사용하는 넓은 표현 경향.",
+    "example": "르네상스의 원근법과 바로크의 환영 천장화를 비교할 수 있다.",
+    "related": [
+      "Trompe-l’œil",
+      "Linear Perspective"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "일루저니즘",
+      "환영적 표현"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1100,
+    "term": "Cathedral",
+    "ko": "대성당",
+    "category": "미술사",
+    "definition": "주교의 좌석이 있는 교회. 크기나 양식보다 교회 조직에서의 기능에 따른 명칭이다.",
+    "example": "샤르트르 대성당은 고딕 건축의 주요 사례다.",
+    "related": [
+      "Gothic art",
+      "Basilica"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "주교좌 성당",
+      "cathedral church"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1101,
+    "term": "Temple",
+    "ko": "신전",
+    "category": "미술사",
+    "definition": "신앙과 의례가 이루어지는 종교 건축을 지칭하는 일반적 용어. 구조와 접근 방식은 문화마다 다르다.",
+    "example": "아테네 파르테논과 인도 힌두교 사원의 구조와 의례를 구분하여 연구한다.",
+    "related": [
+      "Sanctuary",
+      "Hindu temple",
+      "Classical order"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사원",
+      "temple architecture"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1102,
+    "term": "Sanctuary",
+    "ko": "성역",
+    "category": "미술사",
+    "definition": "종교적 의미가 부여되거나 의례를 위해 구획된 장소나 공간.",
+    "example": "고대 그리스 델포이의 신역에는 여러 도시의 봉헌물이 있었다.",
+    "related": [
+      "Votive offering",
+      "Temple"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "신역",
+      "성소",
+      "sacred precinct"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1103,
+    "term": "Monument",
+    "ko": "기념물",
+    "category": "미술사",
+    "definition": "인물이나 사건, 집단의 기억, 신앙 등을 지속적으로 나타내기 위해 제작되거나 의미를 부여받은 구조·조형물.",
+    "example": "기념비와 공공조각은 설치 장소와 사회적 기억의 관계 속에서 분석된다.",
+    "related": [
+      "Public Art",
+      "Ritual art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "기념 조형물",
+      "monumental art"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1104,
+    "term": "Dipinti",
+    "ko": "디핀티",
+    "category": "미술사",
+    "definition": "벽이나 사물의 표면에 안료 등으로 그려 넣은 글자나 기록. 표면을 긁어 새긴 명문과 구별한다.",
+    "example": "고대 로마 도시의 벽면에 그려진 글귀는 일상생활 연구 자료다.",
+    "related": [
+      "Graffiti",
+      "Roman wall painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그려진 명문",
+      "painted inscriptions"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1105,
+    "term": "Graffiti",
+    "ko": "그래피티",
+    "category": "미술사",
+    "definition": "공간이나 표면에 직접 남긴 문자·이미지를 포괄하는 용어. 고대의 긁어 새긴 기록과 현대 도시미술의 실천은 맥락이 다르다.",
+    "example": "현대 도시벽면의 글자와 이미지를 장소 및 표현 맥락과 연결하여 연구한다.",
+    "related": [
+      "Street art",
+      "Dipinti"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그라피티",
+      "낙서 미술",
+      "graffito"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1106,
+    "term": "Street art",
+    "ko": "스트리트 아트",
+    "category": "미술사",
+    "definition": "거리 등 공공 공간의 조건을 적극 활용하는 다양한 미술 활동. 그래피티, 스텐실, 포스터, 설치 등 여러 방식이 있다.",
+    "example": "도시의 특정 벽면과 보행 환경에 반응하는 작품을 살펴본다.",
+    "related": [
+      "Graffiti",
+      "Public Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "거리미술",
+      "거리 예술"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1107,
+    "term": "Harmony",
+    "ko": "조화",
+    "category": "미술사",
+    "definition": "여러 조형 요소가 서로 일관성이나 관계를 형성하여 전체가 조화롭게 느껴지는 상태를 설명하는 용어.",
+    "example": "색·형태·비례를 조정하여 화면 전체의 조화를 형성할 수 있다.",
+    "related": [
+      "Composition",
+      "Balance"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "조형적 조화",
+      "색채 조화"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1108,
+    "term": "Beauty",
+    "ko": "아름다움",
+    "category": "미술사",
+    "definition": "감각적 경험 및 미적 판단과 관련해 탐구해 온 개념. 역사적·문화적 맥락과 철학적 관점에 따라 다르게 정의된다.",
+    "example": "고전주의의 비례와 낭만주의의 숭고를 비교하는 미학적 논의가 있다.",
+    "related": [
+      "Aesthetics",
+      "Sublime"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미",
+      "beauty in art"
+    ],
+    "topic": "추가 미술사·비평 용어",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1109,
+    "term": "International Style",
+    "ko": "국제주의 양식",
+    "category": "조형",
+    "definition": "20세기 전반 근대 건축에서 장식의 절제, 기하학적 볼륨과 새로운 구조 기술 등을 특징으로 분류된 경향. 명칭은 1932년 뉴욕 현대미술관의 전시 및 관련 출판과 밀접하다.",
+    "example": "미스 반 데어 로에의 유리·철골 건축을 관련 맥락에서 연구한다.",
+    "related": [
+      "Modern architecture",
+      "Bauhaus"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인터내셔널 스타일",
+      "국제양식"
+    ],
+    "topic": "근현대 건축 양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1110,
+    "term": "Brutalism",
+    "ko": "브루탈리즘",
+    "category": "조형",
+    "definition": "20세기 중반 재료와 구조의 드러남, 덩어리와 공간 조직 등을 중시한 건축 경향. 노출 콘크리트가 잘 알려져 있지만 모든 노출 콘크리트 건축을 뜻하지 않는다.",
+    "example": "르 코르뷔지에의 위니테 다비타시옹과 전후 여러 공공건축을 비교한다.",
+    "related": [
+      "Modern architecture",
+      "International Style"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브루탈리스트 건축",
+      "뉴 브루탈리즘"
+    ],
+    "topic": "근현대 건축 양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1111,
+    "term": "Postmodern architecture",
+    "ko": "포스트모던 건축",
+    "category": "조형",
+    "definition": "20세기 후반 근대 건축의 규범을 비판적으로 재검토하며 역사적 인용, 장식, 맥락, 복합적인 의미 등을 활용한 여러 흐름.",
+    "example": "로버트 벤투리의 건축과 저술에서 근대주의의 재검토를 볼 수 있다.",
+    "related": [
+      "Postmodernism",
+      "Modern architecture"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "탈근대 건축"
+    ],
+    "topic": "근현대 건축 양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1112,
+    "term": "Deconstructivism",
+    "ko": "해체주의 건축",
+    "category": "조형",
+    "definition": "형태의 분절, 비정형적 구성, 축의 교란 등으로 건축의 익숙한 조직을 재검토하는 경향을 설명하는 명칭. 철학적 해체와 일대일로 대응하지 않는다.",
+    "example": "프랭크 게리의 일부 건축에서 분절된 형태를 관찰한다.",
+    "related": [
+      "Postmodern architecture",
+      "Composition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디컨스트럭티비즘",
+      "deconstructivist architecture"
+    ],
+    "topic": "근현대 건축 양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1113,
+    "term": "Beaux-Arts architecture",
+    "ko": "보자르 건축",
+    "category": "조형",
+    "definition": "프랑스 에콜 데 보자르의 건축 교육과 관련된 설계 전통. 고전주의적 구성, 축과 대칭, 기념비적 장식 등을 활용한 사례가 많다.",
+    "example": "19세기 후반 파리의 공공건축과 극장 건축에서 관련 특징을 연구한다.",
+    "related": [
+      "Classicism",
+      "Academicism"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보자르 양식",
+      "Beaux Arts"
+    ],
+    "topic": "근현대 건축 양식",
+    "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
   }
 ];

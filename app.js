@@ -8,7 +8,26 @@ const esc=s=>String(s||"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const getSaved=()=>{try{return [...new Set(JSON.parse(localStorage.getItem(storageKey)||"[]").map(x=>redirects[x]||Number(x)).filter(x=>terms.some(t=>t.id===x)))]}catch(e){return []}};
 const setSaved=a=>{try{localStorage.setItem(storageKey,JSON.stringify(a))}catch(e){}};
 function renderCats(){$("categories").innerHTML=cats.map(c=>`<button class="chip ${category===c?"active":""}" data-cat="${c}">${c}</button>`).join("");}
-function filtered(){const q=norm($("search").value),saved=getSaved();let list=terms.filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.includes(t.id)));if(q){list=list.map(t=>{const names=[t.term,t.ko,...(t.aliases||[])].map(norm);const score=names.includes(q)?0:names.some(n=>n.startsWith(q))?1:names.some(n=>n.includes(q))?2:[t.definition,t.practice,t.example,...(t.related||[])].some(n=>norm(n).includes(q))?3:99;return {t,score}}).filter(x=>x.score<99).sort((a,b)=>a.score-b.score).map(x=>x.t)}if(sort&&!q)list.sort((a,b)=>sort===1?a.ko.localeCompare(b.ko,"ko"):a.term.localeCompare(b.term,"en"));return list;}
+// Search keys are computed once so the larger offline dictionary remains responsive.
+const searchIndex=new Map(terms.map(t=>[t.id,{
+  primary:[t.term,t.ko].map(norm),
+  aliases:(t.aliases||[]).map(norm).filter(Boolean),
+  body:[t.definition,t.practice,t.example,...(t.related||[])].map(norm)
+}]));
+function filtered(){
+  const q=norm($("search").value),saved=new Set(getSaved());
+  let list=terms.filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.has(t.id)));
+  if(q){
+    list=list.map(t=>{
+      const ix=searchIndex.get(t.id);
+      const names=[...ix.primary,...ix.aliases];
+      const score=ix.primary.includes(q)?0:ix.aliases.includes(q)?1:names.some(n=>n.startsWith(q))?2:names.some(n=>n.includes(q))?3:ix.body.some(n=>n.includes(q))?4:99;
+      return {t,score};
+    }).filter(x=>x.score<99).sort((a,b)=>a.score-b.score).map(x=>x.t);
+  }
+  if(sort&&!q)list.sort((a,b)=>sort===1?a.ko.localeCompare(b.ko,"ko"):a.term.localeCompare(b.term,"en"));
+  return list;
+}
 function renderList(){const list=filtered();$("count").textContent=`${list.length} TERMS`;$("listTitle").textContent=savedOnly?"즐겨찾기":category==="전체"?"전체 용어":category;$("termList").innerHTML=list.length?list.map(t=>`<button class="term-row" data-id="${t.id}"><span class="term-main"><span class="term-en">${esc(t.term)}</span><span class="term-ko">${esc(t.ko)}</span></span><span class="term-cat">${esc(t.category)} <span class="arrow">›</span></span></button>`).join(""):'<div class="empty">검색 결과가 없습니다.</div>';}
 function closeDetail(){ $("detail").classList.add("hidden");$("termList").classList.remove("hidden");selected=null;}
 function openDetail(id){const t=terms.find(x=>x.id===id);if(!t)return;selected=id;$("termList").classList.add("hidden");$("detail").classList.remove("hidden");$("detail").innerHTML=`<button class="back" id="back">← 목록으로</button><h3>${esc(t.term)}</h3><div class="ko">${esc(t.ko)}</div><span class="tag">${esc(t.category)}</span><h4>DEFINITION · 뜻풀이</h4><p>${esc(t.definition)}</p><h4>EXAMPLE · 예문</h4><p class="example">${esc(t.example)}</p>${t.related.length?`<h4>RELATED TERMS · 관련 용어</h4><div class="related">${t.related.map(r=>`<button data-related="${esc(r)}">${esc(r)}</button>`).join("")}</div>`:""}${t.practice?`<h4>기관별 표기 및 실무 참고</h4><p class="practice">${esc(t.practice)}</p>`:""}${(t.topic||t.practice)&&t.source?`<p class="term-source">${esc(t.source)}</p>`:""}<div class="actions"><button class="primary" id="saveTerm">${getSaved().includes(id)?"★ 즐겨찾기 해제":"☆ 즐겨찾기"}</button><button id="copyTerm">내용 복사</button></div>`;$("detail").scrollIntoView({behavior:"smooth",block:"start"});$("back").onclick=closeDetail;$("saveTerm").onclick=()=>{let a=getSaved();setSaved(a.includes(id)?a.filter(x=>x!==id):[...a,id]);renderList();openDetail(id)};$("copyTerm").onclick=async()=>{try{await navigator.clipboard.writeText(`${t.term} (${t.ko})\n${t.definition}\n예문: ${t.example}`);$("copyTerm").textContent="복사했습니다"}catch(e){$("copyTerm").textContent="복사할 수 없습니다"}};$("detail").querySelectorAll("[data-related]").forEach(b=>b.onclick=()=>{const q=b.dataset.related;const t=terms.find(t=>norm(t.term)===norm(q))||terms.find(t=>[t.ko,...(t.aliases||[])].some(n=>norm(n)===norm(q)));if(t){openDetail(t.id)}else{$("search").value=q;category="전체";savedOnly=false;renderCats();renderList();closeDetail()}})}

@@ -1,4 +1,4 @@
-const CACHE = 'art-glossary-2027-01-01-v4';
+const CACHE = 'art-glossary-2027-01-01-v5-r2';
 const ASSETS = ['./', './index.html', './style.css', './data.js', './app.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 const scope = new URL('./', self.location.href);
 const appUrls = new Set(ASSETS.map(x => new URL(x, scope).pathname));
