@@ -3,83 +3,58 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#236a67">
+<meta name="theme-color" content="#2f817d">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="ART GLOSSARY">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="style.css?v=7.1">
-<title>ART GLOSSARY — 미술 전문용어 사전</title>
+<link rel="stylesheet" href="style.css?v=7.2">
+<title>ART GLOSSARY</title>
 </head>
 <body>
 <a class="skip-link" href="#search" id="skipSearch">검색으로 건너뛰기</a>
 <header class="top">
-  <div class="header-inner">
-    <div class="brand"><span class="brand-mark" aria-hidden="true">A</span><span class="brand-name" lang="en">ART GLOSSARY</span></div>
-    <button type="button" id="savedToggle" class="saved-btn" aria-pressed="false"><span id="savedIcon" aria-hidden="true">☆</span><span>즐겨찾기 보기</span></button>
-  </div>
+  <div class="brand"><span class="brand-mark" aria-hidden="true">A</span><div class="brand-text"><b lang="en">ART GLOSSARY</b><small lang="en" aria-hidden="true">ART HISTORY &amp; MATERIALS DICTIONARY</small></div></div>
+  <button type="button" id="savedToggle" class="saved-btn" aria-label="즐겨찾기 보기" aria-pressed="false"><span id="savedIcon" aria-hidden="true">☆</span></button>
 </header>
 <main id="main">
-  <section class="intro" aria-labelledby="pageTitle">
-    <h1 id="pageTitle">미술 전문용어 사전</h1>
-    <p class="sub">재료와 기법, 미술사와 작품 기록에 필요한 용어를 한곳에서 찾아보세요.</p>
+  <section class="intro">
+    <p class="eyebrow" lang="en" aria-hidden="true">A WORKING DICTIONARY</p>
+    <h1>미술 전문용어를 <em>정확하게 이해하기</em></h1>
+    <p class="sub">재료와 기법, 미술사와 비평까지 작품을 이해하는 언어를 모았습니다.</p>
   </section>
   <form class="search-form" role="search" aria-label="미술 용어 검색" id="searchForm">
-    <label for="search" class="field-label">용어 검색</label>
+    <label for="search" class="sr-only">영문 또는 한국어 용어 검색</label>
     <div class="search-wrap">
       <span class="search-icon" aria-hidden="true">⌕</span>
-      <input id="search" type="search" placeholder="한글 또는 영문" autocomplete="off" spellcheck="false" aria-describedby="searchHelp">
-      <button type="button" id="clearSearch">지우기</button>
+      <input id="search" type="search" placeholder="영문 또는 한국어 용어 검색" autocomplete="off" spellcheck="false">
+      <button type="button" id="clearSearch" aria-label="검색 지우기"><span aria-hidden="true">×</span></button>
     </div>
-    <p class="help" id="searchHelp">표제어와 별칭, 뜻풀이를 검색할 수 있습니다.</p>
   </form>
-  <fieldset class="filters">
-    <legend>분류</legend>
-    <div id="categories" class="categories"></div>
-  </fieldset>
+  <nav id="categories" class="categories" aria-label="용어 분류"></nav>
   <div class="tools" role="group" aria-label="보기 설정">
-    <div class="control">
-      <label for="sortSelect">정렬</label>
-      <select id="sortSelect"><option value="0">기본순</option><option value="1">가나다순</option><option value="2">ABC순</option></select>
-    </div>
-    <div class="control">
-      <label for="textSize">글자 크기</label>
-      <select id="textSize"><option value="100">기본 (100%)</option><option value="125">크게 (125%)</option><option value="150">더 크게 (150%)</option><option value="200">최대 (200%)</option></select>
-    </div>
-    <button type="button" id="randomTerm" class="random-btn">랜덤 용어</button>
+    <button type="button" id="sortToggle"><span id="sortLabel">정렬: 랜덤순</span></button>
+    <button type="button" id="randomTerm"><span>랜덤 용어</span></button>
   </div>
   <div id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
   <section id="listView" aria-labelledby="listTitle">
-    <div class="section-head">
-      <h2 id="listTitle" tabindex="-1">전체 용어</h2>
-      <p id="count" class="count"></p>
-    </div>
+    <div class="section-head"><div><p class="eyebrow" lang="en" aria-hidden="true">GLOSSARY</p><h2 id="listTitle" tabindex="-1">전체 용어</h2></div><span id="count" class="count" aria-hidden="true"></span><span id="countAccessible" class="sr-only"></span></div>
     <div id="pagerTop" class="pager" role="group" aria-label="용어 목록 페이지 이동" hidden>
-      <button type="button" id="prevTop">이전</button>
-      <span id="rangeTop" class="page-range"></span>
-      <button type="button" id="nextTop">다음</button>
+      <button type="button" id="prevTop"><span>이전</span></button><span id="rangeTop" class="page-range"></span><button type="button" id="nextTop"><span>다음</span></button>
     </div>
     <ul id="termList" class="term-list" role="list"></ul>
     <p id="empty" class="empty" hidden></p>
     <div id="pagerBottom" class="pager" role="group" aria-label="목록 하단 페이지 이동" hidden>
-      <button type="button" id="prevBottom">이전</button>
-      <span id="rangeBottom" class="page-range"></span>
-      <button type="button" id="nextBottom">다음</button>
+      <button type="button" id="prevBottom"><span>이전</span></button><span id="rangeBottom" class="page-range"></span><button type="button" id="nextBottom"><span>다음</span></button>
     </div>
   </section>
   <section id="detail" class="detail" aria-labelledby="detailTitle" hidden></section>
   <noscript><p class="empty">용어 검색을 이용하려면 JavaScript가 필요합니다.</p></noscript>
-  <section class="note" aria-labelledby="editorTitle">
-    <h2 id="editorTitle">편집 안내</h2>
-    <p>다양한 미술사 문헌과 공개 미술관 자료를 바탕으로 독자적으로 편집한 비공식 미술용어 사전입니다. 작품 기술은 실제 제작 기록과 대조해 주세요.</p>
-  </section>
+  <section class="note" aria-labelledby="editorTitle"><h2 id="editorTitle">편집 안내</h2><p>다양한 미술사 문헌과 공개 미술관 자료를 참고하여 편집한 비공식 미술용어 사전입니다. 실제 작품 기술은 작품의 제작 기록 등 근거 자료와 대조하세요.</p></section>
 </main>
-<footer>
-  <span class="version" lang="en">VERSION 7.1</span>
-  <p id="offlineStatus" role="status" aria-live="polite" aria-atomic="true">오프라인 준비 확인 중</p>
-</footer>
-<script src="data.js?v=7.1"></script>
-<script src="app.js?v=7.1"></script>
+<footer><b lang="en">ART GLOSSARY</b><div class="version-line"><span lang="en">VERSION 7.2</span><span aria-hidden="true"> · </span><span id="offlineStatus" role="status" aria-live="polite" aria-atomic="true">오프라인 준비 확인 중</span></div></footer>
+<script src="data.js?v=7.2"></script>
+<script src="app.js?v=7.2"></script>
 </body>
 </html>

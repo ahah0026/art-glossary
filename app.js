@@ -4,13 +4,29 @@ const terms=window.ART_TERMS||[];
 const cats=["전체","재료","기법","매체","조형","미술사","에디션","작품기술"];
 const $=id=>document.getElementById(id);
 const redirects={45:309,71:249,129:253,194:269,283:29,396:266,398:269,405:309,406:99,137:136,310:48};
-const storageKey="art-glossary-saved-v2",fontKey="art-glossary-text-size-v1",pageSize=50;
+const storageKey="art-glossary-saved-v2",lastFirstKey="art-glossary-last-first-v1",pageSize=50;
 const byId=new Map(terms.map(t=>[t.id,t]));
 let category="전체",savedOnly=false,sort=0,page=0,selected=null,returnTarget=null,noticeTimer=null;
 const norm=s=>String(s??"").toLowerCase().replace(/[a-z\u00c0-\u024f]/g,ch=>ch.normalize("NFD").replace(/[\u0300-\u036f]/g,"")).replace(/æ/g,"ae").replace(/œ/g,"oe").replace(/ß/g,"ss").replace(/[^a-z0-9가-힣]/g,"");
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=n=>n.toLocaleString("ko-KR");
-const sizes=["100","125","150","200"];
+// Shuffle the default browsing order once per page load, not on each render.
+function shuffleTerms(){
+  const order=[...terms];
+  for(let i=order.length-1;i>0;i--){
+    const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];
+  }
+  // Avoid immediately repeating the same first term on consecutive launches.
+  try{
+    const previous=Number(localStorage.getItem(lastFirstKey));
+    if(order.length>1&&order[0].id===previous){
+      const j=1+Math.floor(Math.random()*(order.length-1));[order[0],order[j]]=[order[j],order[0]];
+    }
+    if(order.length)localStorage.setItem(lastFirstKey,String(order[0].id));
+  }catch{}
+  return order;
+}
+let shuffledTerms=shuffleTerms();
 function readSaved(){
   try {
     const data=JSON.parse(localStorage.getItem(storageKey)||"[]");
@@ -30,7 +46,7 @@ function announce(message,delay=0){
 function cancelAnnouncement(){clearTimeout(noticeTimer);$("announcement").textContent=""}
 function focus(el,options){if(el)el.focus(options)}
 function renderCats(){
-  $("categories").innerHTML=cats.map(c=>`<button type="button" class="chip" data-cat="${c}" aria-pressed="false"><span class="chip-check" aria-hidden="true">✓</span><span>${c}</span></button>`).join("");
+  $("categories").innerHTML=cats.map(c=>`<button type="button" class="chip" data-cat="${c}" aria-pressed="false"><span class="chip-label">${c}</span></button>`).join("");
   updateCats();
 }
 function updateCats(){
@@ -45,7 +61,7 @@ const searchIndex=new Map(terms.map(t=>[t.id,{
 }]));
 function filtered(){
   const q=norm($("search").value);
-  let list=terms.filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.has(t.id)));
+  let list=(q||sort?terms:shuffledTerms).filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.has(t.id)));
   if(q){
     list=list.map(t=>{
       const ix=searchIndex.get(t.id),names=[...ix.primary,...ix.aliases];
@@ -63,12 +79,12 @@ function renderList({reset=false,notify=false,delay=0}={}){
   const start=page*pageSize,end=Math.min(start+pageSize,total);
   const title=savedOnly?"즐겨찾기":category==="전체"?"전체 용어":category;
   $("listTitle").textContent=title;
-  $("count").textContent=`총 ${fmt(total)}개`;
+  $("count").textContent=`${fmt(total)} TERMS`; $("countAccessible").textContent=`총 ${fmt(total)}개 용어`;
   $("termList").innerHTML=list.slice(start,end).map(t=>`<li><button type="button" class="term-row" data-id="${t.id}"><span class="term-main"><span class="term-en" lang="en">${esc(t.term)}</span><span class="term-ko">${esc(t.ko)}</span></span><span class="term-cat">${esc(t.category)}<span class="arrow" aria-hidden="true">›</span></span></button></li>`).join("");
   $("empty").hidden=total>0;
   $("empty").textContent=total?"":!terms.length?"용어 데이터를 불러오지 못했습니다. 페이지를 새로고침해 주세요.":savedOnly&&!saved.size?"아직 즐겨찾기한 용어가 없습니다.": "검색 결과가 없습니다. 검색어나 분류를 바꿔 보세요.";
   $("termList").hidden=!total;
-  const range=total?`${fmt(start+1)}–${fmt(end)}번째 · ${page+1}/${pages} 페이지`:"";
+  const range=total?`${fmt(start+1)}–${fmt(end)} · ${page+1}/${pages} 페이지`:"";
   for(const suffix of ["Top","Bottom"]){
     $("pager"+suffix).hidden=pages<=1;
     $("range"+suffix).textContent=range;
@@ -94,20 +110,21 @@ function validExamples(t){
 }
 function collectionExamples(examples){
   if(!examples.length)return "";
-  return `<h3>실제 소장품 표기</h3><ul class="collection-examples" role="list">${examples.map(e=>`<li class="collection-example"><span class="collection-museum" lang="en">${esc(e.museum)}</span><p class="collection-medium" lang="en">${esc(e.medium)}</p><a class="collection-link" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer"><span><span lang="en">${esc(e.museum)}</span> 작품 정보 (새 탭)</span></a></li>`).join("")}</ul>`;
+  return `<h3><span lang="en">COLLECTION</span> · 실제 소장품 표기</h3><ul class="collection-examples" role="list">${examples.map(e=>`<li class="collection-example"><span class="collection-museum" lang="en">${esc(e.museum)}</span><p class="collection-medium" lang="en">${esc(e.medium)}</p><a class="collection-link" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.museum)} 작품 정보 보기 (새 탭)">작품 정보 보기 <span aria-hidden="true">↗</span></a></li>`).join("")}</ul>`;
 }
 const byTerm=new Map(terms.map(t=>[t.term,t]));
 function relatedButtons(t){
   if(!t.related?.length)return "";
-  return `<h3>관련 용어</h3><div class="related">${t.related.map(r=>{
+  return `<h3><span lang="en">RELATED TERMS</span> · 관련 용어</h3><div class="related">${t.related.map(r=>{
     const rel=byTerm.get(r);
-    return `<button type="button" data-related="${esc(r)}"><span lang="en">${esc(r)}</span>${rel?`<span class="related-ko"> · ${esc(rel.ko)}</span>`:""}</button>`;
+    return `<button type="button" data-related="${esc(r)}"><span lang="en">${esc(r)}</span>${rel?`<span class="sr-only"> · ${esc(rel.ko)}</span>`:""}</button>`;
   }).join("")}</div>`;
 }
 function updateDetailFavorite(){
   const active=saved.has(selected);
   $("saveTerm").setAttribute("aria-pressed",String(active));
-  $("saveTermState").textContent=active?"★ 등록됨":"☆";
+  $("saveTermState").textContent=active?"★":"☆";
+  $("saveTermLabel").textContent="즐겨찾기";
 }
 function openDetail(id,origin){
   const t=byId.get(id);if(!t)return;
@@ -120,13 +137,13 @@ function openDetail(id,origin){
   $("detail").innerHTML=`<button type="button" class="back" id="back"><span aria-hidden="true">← </span>목록으로</button>
     <h2 id="detailTitle" tabindex="-1"><span lang="en">${esc(t.term)}</span><span class="ko">${esc(t.ko)}</span></h2>
     <span class="tag">${esc(t.category)}</span>
-    <h3>뜻풀이</h3><p>${esc(t.definition)}</p>
-    ${hasExample?"":`<h3>예문</h3><p class="example">${esc(t.example)}</p>`}
+    <h3><span lang="en">DEFINITION</span> · 뜻풀이</h3><p>${esc(t.definition)}</p>
+    ${hasExample?"":`<h3><span lang="en">EXAMPLE</span> · 예문</h3><p class="example">${esc(t.example)}</p>`}
     ${collectionExamples(examples)}
     ${relatedButtons(t)}
     ${t.practice?`<h3>작품 기록 참고</h3><p class="practice">${esc(t.practice)}</p>`:""}
     ${(t.topic||t.practice)&&t.source?`<p class="term-source">${esc(t.source)}</p>`:""}
-    <div class="actions"><button type="button" class="primary" id="saveTerm" aria-pressed="false">즐겨찾기 <span aria-hidden="true" id="saveTermState">☆</span></button><button type="button" id="copyTerm">내용 복사</button></div>
+    <div class="actions"><button type="button" class="primary" id="saveTerm" aria-label="즐겨찾기" aria-pressed="false"><span aria-hidden="true" id="saveTermState">☆</span> <span aria-hidden="true" id="saveTermLabel">즐겨찾기</span></button><button type="button" id="copyTerm">내용 복사</button></div>
     <p id="detailFeedback" role="status" aria-live="polite" aria-atomic="true"></p>`;
   updateDetailFavorite();
   $("back").onclick=()=>showList({restore:true});
@@ -176,7 +193,12 @@ $("search").addEventListener("compositionend",()=>onSearch(250));
 $("searchForm").addEventListener("submit",e=>{e.preventDefault();onSearch();focus($("listTitle"))});
 $("clearSearch").onclick=()=>{$("search").value="";onSearch();focus($("search"))};
 $("skipSearch").onclick=e=>{e.preventDefault();focus($("search"))};
-$("sortSelect").onchange=()=>{sort=Number($("sortSelect").value);showList({reset:true,notify:true})};
+$("sortToggle").onclick=()=>{
+  sort=(sort+1)%3;
+  if(sort===0)shuffledTerms=shuffleTerms();
+  $("sortLabel").textContent="정렬: "+["랜덤순","가나다순","ABC순"][sort];
+  showList({reset:true,notify:true});
+};
 $("randomTerm").disabled=!terms.length;
 $("randomTerm").onclick=()=>{
   const choices=terms.length>1?terms.filter(t=>t.id!==selected):terms;
@@ -194,13 +216,6 @@ for(const suffix of ["Top","Bottom"]){
 document.addEventListener("keydown",e=>{
   if(e.key==="Escape"&&selected!==null&&!e.isComposing&&!["INPUT","SELECT","TEXTAREA"].includes(e.target.tagName)){e.preventDefault();showList({restore:true})}
 });
-function setTextSize(value){document.documentElement.dataset.textSize=sizes.includes(value)?value:"100"}
-try{const stored=localStorage.getItem(fontKey);if(sizes.includes(stored))$("textSize").value=stored}catch{}
-setTextSize($("textSize").value);
-$("textSize").onchange=()=>{
-  const value=$("textSize").value;setTextSize(value);
-  try{localStorage.setItem(fontKey,value)}catch{announce("글자 크기는 이번 실행 중에만 유지됩니다.")}
-};
 // Report offline readiness only after the current service worker confirms its cache.
 let offlineReady=null, offlineCheck=0;
 function updateOfflineStatus(){
@@ -219,10 +234,10 @@ async function verifyOffline(reg){
       const channel=new MessageChannel();
       const timeout=setTimeout(()=>{channel.port1.close();resolve(null)},2200);
       channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();resolve(e.data)};
-      worker.postMessage({type:"CHECK_OFFLINE",version:"7.1"},[channel.port2]);
+      worker.postMessage({type:"CHECK_OFFLINE",version:"7.2"},[channel.port2]);
     });
     if(check!==offlineCheck)return;
-    offlineReady=!!(reply?.version==="7.1"&&reply.ready===true);
+    offlineReady=!!(reply?.version==="7.2"&&reply.ready===true);
   }catch{if(check!==offlineCheck)return;offlineReady=false}
   updateOfflineStatus();
 }

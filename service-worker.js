@@ -1,6 +1,6 @@
-const VERSION='7.1';
-const CACHE='art-glossary-2027-01-02-v7-1';
-const ASSETS=['./','./index.html','./style.css?v=7.1','./data.js?v=7.1','./app.js?v=7.1','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
+const VERSION='7.2';
+const CACHE='art-glossary-2027-01-02-v7-2';
+const ASSETS=['./','./index.html','./style.css?v=7.2','./data.js?v=7.2','./app.js?v=7.2','./manifest.json','./icon.svg','./icon-192.png','./icon-512.png'];
 const scope=new URL('./',self.location.href);
 const appUrls=new Set(ASSETS.map(x=>new URL(x,scope).pathname));
 const versionedUrls=new Set(ASSETS.filter(x=>x.includes('?')).map(x=>new URL(x,scope).href));
@@ -11,7 +11,7 @@ async function cleanPreviousCaches(all=false){
   const keys=await caches.keys();
   // An older worker's last in-flight request can recreate its cache during handover.
   // In later checks remove only known older version patterns, not an upcoming install.
-  const old=key=>key==='art-glossary-old'||/^art-glossary-(?:\d{4}-\d{2}-\d{2}-)?v(?:[0-6](?:[.-].*)?|7(?:[.-]0)?)$/.test(key);
+  const old=key=>key==='art-glossary-old'||/^art-glossary-(?:\d{4}-\d{2}-\d{2}-)?v(?:[0-6](?:[.-].*)?|7(?:[.-][01])?)$/.test(key);
   await Promise.all(keys.filter(key=>key!==CACHE&&(all?key.startsWith('art-glossary-'):old(key))).map(key=>caches.delete(key)));
 }
 self.addEventListener('activate',event=>{
