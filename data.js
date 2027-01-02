@@ -11,7 +11,23 @@ window.ART_TERMS = [
       "Stucco"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plaster",
+        "title": "Human Concretion",
+        "url": "https://www.moma.org/collection/works/80760",
+        "id": "80760"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plaster",
+        "title": "Richard Watson Gilder, Helena de Kay Gilder, and Rodman de Kay Gilder",
+        "url": "https://www.metmuseum.org/art/collection/search/17175",
+        "id": "17175"
+      }
+    ]
   },
   {
     "id": 2,
@@ -24,7 +40,23 @@ window.ART_TERMS = [
       "Plaster of Paris"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on gypsum",
+        "title": "Unistic Composition",
+        "url": "https://www.moma.org/collection/works/80536",
+        "id": "80536"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gypsum",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38229",
+        "id": "38229"
+      }
+    ]
   },
   {
     "id": 3,
@@ -38,7 +70,23 @@ window.ART_TERMS = [
       "Plaster"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood, stones, phragmites and plaster of Paris",
+        "title": "First Gate Ritual Series 10/78",
+        "url": "https://www.moma.org/collection/works/81520",
+        "id": "81520"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plaster-of-Paris",
+        "title": "Glassmaking Mold",
+        "url": "https://www.metmuseum.org/art/collection/search/4018",
+        "id": "4018"
+      }
+    ]
   },
   {
     "id": 4,
@@ -51,7 +99,16 @@ window.ART_TERMS = [
       "Plaster"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stucco",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38498",
+        "id": "38498"
+      }
+    ]
   },
   {
     "id": 5,
@@ -65,7 +122,23 @@ window.ART_TERMS = [
       "Primer"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic and gesso on newspaper",
+        "title": "Red Turtle",
+        "url": "https://www.moma.org/collection/works/33248",
+        "id": "33248"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass, gesso",
+        "title": "Looking Glass",
+        "url": "https://www.metmuseum.org/art/collection/search/4890",
+        "id": "4890"
+      }
+    ]
   },
   {
     "id": 6,
@@ -78,7 +151,23 @@ window.ART_TERMS = [
       "Polyester Resin"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Resin",
+        "title": "Candy Cube",
+        "url": "https://www.moma.org/collection/works/479667",
+        "id": "479667"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Resin",
+        "title": "\"Fashionista\" Necklace",
+        "url": "https://www.metmuseum.org/art/collection/search/500215",
+        "id": "500215"
+      }
+    ]
   },
   {
     "id": 7,
@@ -91,7 +180,23 @@ window.ART_TERMS = [
       "Resin"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Epoxy resin",
+        "title": "C2 Solid Chair",
+        "url": "https://www.moma.org/collection/works/102955",
+        "id": "102955"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Polyester and epoxy resin",
+        "title": "Bracelet",
+        "url": "https://www.metmuseum.org/art/collection/search/495350",
+        "id": "495350"
+      }
+    ]
   },
   {
     "id": 8,
@@ -105,7 +210,23 @@ window.ART_TERMS = [
       "Fiberglass"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyester resin",
+        "title": "Arctic Series Bathroom Accessories",
+        "url": "https://www.moma.org/collection/works/2762",
+        "id": "2762"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Polyester resin",
+        "title": "The Critic",
+        "url": "https://www.metmuseum.org/art/collection/search/484528",
+        "id": "484528"
+      }
+    ]
   },
   {
     "id": 9,
@@ -138,7 +259,23 @@ window.ART_TERMS = [
       "아크릴물감"
     ],
     "practice": "국현: 아크릴릭 물감 / 시립: 아크릴릭. 판재인 아크릴과 구별한다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic paint",
+        "title": "Lygia Sleeping and Dreaming (Portrait of Lygia Pape)",
+        "url": "https://www.moma.org/collection/works/128931",
+        "id": "128931"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Acrylic on canvas",
+        "title": "Night Journey",
+        "url": "https://www.metmuseum.org/art/collection/search/499035",
+        "id": "499035"
+      }
+    ]
   },
   {
     "id": 11,
@@ -151,7 +288,23 @@ window.ART_TERMS = [
       "Dye"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pigment print",
+        "title": "Figure with Iris",
+        "url": "https://www.moma.org/collection/works/44055",
+        "id": "44055"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood, pigment",
+        "title": "Hampatong (figure)",
+        "url": "https://www.metmuseum.org/art/collection/search/316008",
+        "id": "316008"
+      }
+    ]
   },
   {
     "id": 12,
@@ -164,7 +317,23 @@ window.ART_TERMS = [
       "Pigment"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dye transfer print",
+        "title": "Ireland",
+        "url": "https://www.moma.org/collection/works/43869",
+        "id": "43869"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton, dye",
+        "title": "Kanga (commemorative wrapper)",
+        "url": "https://www.metmuseum.org/art/collection/search/85581",
+        "id": "85581"
+      }
+    ]
   },
   {
     "id": 13,
@@ -177,7 +346,16 @@ window.ART_TERMS = [
       "Medium"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pigment in acrylic binder on paper",
+        "title": "Dhruva I",
+        "url": "https://www.metmuseum.org/art/collection/search/481694",
+        "id": "481694"
+      }
+    ]
   },
   {
     "id": 14,
@@ -202,7 +380,23 @@ window.ART_TERMS = [
     "example": "The artist used a solvent to thin the varnish.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint and solvent transfer",
+        "title": "Peanuts from Crops Suite",
+        "url": "https://www.moma.org/collection/works/65734",
+        "id": "65734"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Solvent transfer from broken stone embossment",
+        "title": "No Name (elephant) from Portfolio for Meyer Shapiro",
+        "url": "https://www.metmuseum.org/art/collection/search/346997",
+        "id": "346997"
+      }
+    ]
   },
   {
     "id": 16,
@@ -213,7 +407,23 @@ window.ART_TERMS = [
     "example": "A removable varnish was applied to the painting.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint with varnish",
+        "title": "Western Print",
+        "url": "https://www.moma.org/collection/works/62782",
+        "id": "62782"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Limestone, varnish",
+        "title": "Drawing",
+        "url": "https://www.metmuseum.org/art/collection/search/547968",
+        "id": "547968"
+      }
+    ]
   },
   {
     "id": 17,
@@ -226,7 +436,23 @@ window.ART_TERMS = [
       "Support"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dyed canvas",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/173199",
+        "id": "173199"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Canvas",
+        "title": "Portrait of Benjamin Franklin",
+        "url": "https://www.metmuseum.org/art/collection/search/486",
+        "id": "486"
+      }
+    ]
   },
   {
     "id": 18,
@@ -246,7 +472,23 @@ window.ART_TERMS = [
       "나무판",
       "나무 패널"
     ],
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on wood panel",
+        "title": "The Three Fates",
+        "url": "https://www.moma.org/collection/works/79241",
+        "id": "79241"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on wood panel",
+        "title": "Mountain and Sky",
+        "url": "https://www.metmuseum.org/art/collection/search/486392",
+        "id": "486392"
+      }
+    ]
   },
   {
     "id": 19,
@@ -270,7 +512,25 @@ window.ART_TERMS = [
     "example": "The sculpture is made of fiberglass-reinforced resin.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "glass fiber"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fiberglass",
+        "title": "Gyro Chair",
+        "url": "https://www.moma.org/collection/works/2490",
+        "id": "2490"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass, fiber",
+        "title": "Beads",
+        "url": "https://www.metmuseum.org/art/collection/search/320999",
+        "id": "320999"
+      }
+    ]
   },
   {
     "id": 21,
@@ -309,7 +569,16 @@ window.ART_TERMS = [
       "Sculpture"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Bamboo root carving",
+        "title": "清    竹根雕仙人弈棋|Chess playing in an immortal realm",
+        "url": "https://www.metmuseum.org/art/collection/search/39858",
+        "id": "39858"
+      }
+    ]
   },
   {
     "id": 24,
@@ -320,7 +589,16 @@ window.ART_TERMS = [
     "example": "The artist modeled the figure in clay.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Epoxy modeling compound, tar, and sand over found objects",
+        "title": "Augmented Objects",
+        "url": "https://www.moma.org/collection/works/189257",
+        "id": "189257"
+      }
+    ]
   },
   {
     "id": 25,
@@ -331,7 +609,16 @@ window.ART_TERMS = [
     "example": "Steel components were joined by welding.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Welding with copper, silver, copper and gold alloy (shakudō), and copper and silver alloy (shibuichi)",
+        "title": "山本晃作　接合せ鉢「朝凪」|Morning Calm (Asanagi) Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/839555",
+        "id": "839555"
+      }
+    ]
   },
   {
     "id": 26,
@@ -344,7 +631,25 @@ window.ART_TERMS = [
       "Intaglio"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "engraved"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Engraving",
+        "title": "Front cover from Frie Kunstnere , Volume 9",
+        "url": "https://www.moma.org/collection/works/14950",
+        "id": "14950"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Engraving",
+        "title": "Christ Carrying the Cross",
+        "url": "https://www.metmuseum.org/art/collection/search/336162",
+        "id": "336162"
+      }
+    ]
   },
   {
     "id": 27,
@@ -357,7 +662,25 @@ window.ART_TERMS = [
       "Intaglio"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "etchings"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Etching",
+        "title": "American Gas Station Project, Ithaca, New York, Perspective",
+        "url": "https://www.moma.org/collection/works/304",
+        "id": "304"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Etching",
+        "title": "The Genius of Castiglione",
+        "url": "https://www.metmuseum.org/art/collection/search/335668",
+        "id": "335668"
+      }
+    ]
   },
   {
     "id": 28,
@@ -370,7 +693,27 @@ window.ART_TERMS = [
       "Planographic Printing"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "lithograph",
+      "lithographs",
+      "lithographed"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lithography",
+        "title": "It's a Great Success - The New Shell Lubricating Oil",
+        "url": "https://www.moma.org/collection/works/6488",
+        "id": "6488"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lithography",
+        "title": "Design for a fan after Le Concert Agreable",
+        "url": "https://www.metmuseum.org/art/collection/search/915719",
+        "id": "915719"
+      }
+    ]
   },
   {
     "id": 29,
@@ -395,10 +738,30 @@ window.ART_TERMS = [
       "Serigraphy",
       "세리그래피",
       "세리그래프",
-      "스크린 인쇄"
+      "스크린 인쇄",
+      "screenprints",
+      "silkscreen",
+      "serigraph",
+      "silkscreen print"
     ],
     "practice": "국현은 스크린프린트로 통일하고 시립은 스크린프린트 또는 실크스크린을 권장한다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Serigraph",
+        "title": "The Diva is Dismissed",
+        "url": "https://www.moma.org/collection/works/8837",
+        "id": "8837"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Serigraph",
+        "title": "Cat's Cradle",
+        "url": "https://www.metmuseum.org/art/collection/search/282576",
+        "id": "282576"
+      }
+    ]
   },
   {
     "id": 30,
@@ -412,7 +775,23 @@ window.ART_TERMS = [
       "Mixed Media"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collage",
+        "title": "House for a Helicopter Pilot, project",
+        "url": "https://www.moma.org/collection/works/445093",
+        "id": "445093"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Collage",
+        "title": "[Assemblage on Wood Base with Driftwood, Feathers, Stones, and Shells]",
+        "url": "https://www.metmuseum.org/art/collection/search/282613",
+        "id": "282613"
+      }
+    ]
   },
   {
     "id": 31,
@@ -426,7 +805,23 @@ window.ART_TERMS = [
       "Mixed Media"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Assemblage of printed paper, paperboard, ink, and gouache on painted paperboard",
+        "title": "Bridget Riley's Comb",
+        "url": "https://www.moma.org/collection/works/96264",
+        "id": "96264"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Assemblage",
+        "title": "I Like Mike",
+        "url": "https://www.metmuseum.org/art/collection/search/841441",
+        "id": "841441"
+      }
+    ]
   },
   {
     "id": 32,
@@ -446,7 +841,23 @@ window.ART_TERMS = [
       "믹스드 미디어"
     ],
     "practice": "국현: 혼합재료 / 시립: 혼합매체. 공개 캡션을 간결하게 하더라도 확인된 상세 재료는 별도 보존·관리 기록으로 남긴다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mixed media",
+        "title": "Charrette Submission for The Museum of Modern Art Expansion 1997, New York, NY (First Phase)",
+        "url": "https://www.moma.org/collection/works/662",
+        "id": "662"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mixed media",
+        "title": "Working Table",
+        "url": "https://www.metmuseum.org/art/collection/search/884916",
+        "id": "884916"
+      }
+    ]
   },
   {
     "id": 33,
@@ -496,7 +907,23 @@ window.ART_TERMS = [
       "High Relief"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Relief",
+        "title": "Whitney Murders",
+        "url": "https://www.moma.org/collection/works/63411",
+        "id": "63411"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Relief",
+        "title": "When Hearts are Trumps by Tom Hall",
+        "url": "https://www.metmuseum.org/art/collection/search/339045",
+        "id": "339045"
+      }
+    ]
   },
   {
     "id": 37,
@@ -522,7 +949,16 @@ window.ART_TERMS = [
       "Relief"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pottery covered with glaze; decorated in high relief (Soma ware)",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/47940",
+        "id": "47940"
+      }
+    ]
   },
   {
     "id": 39,
@@ -670,7 +1106,23 @@ window.ART_TERMS = [
       "Polyptych"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Inkjet prints (diptych)",
+        "title": "11:45 pm, Griffith Park & Eye #4 (Roadside Victim),",
+        "url": "https://www.moma.org/collection/works/429655",
+        "id": "429655"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Diptych; ink on paper",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/700196",
+        "id": "700196"
+      }
+    ]
   },
   {
     "id": 50,
@@ -683,7 +1135,23 @@ window.ART_TERMS = [
       "Polyptych"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Inkjet prints (triptych)",
+        "title": "Sposa togolese disintegrata (Disintegrated Togolese Wife)",
+        "url": "https://www.moma.org/collection/works/481488",
+        "id": "481488"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Triptych of mezzotint sheets",
+        "title": "浜西勝則画 「着物―四季」|Kimono–Four Seasons",
+        "url": "https://www.metmuseum.org/art/collection/search/656756",
+        "id": "656756"
+      }
+    ]
   },
   {
     "id": 51,
@@ -710,7 +1178,23 @@ window.ART_TERMS = [
       "Oxidation"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bronze with polychromed patina",
+        "title": "Extend-Expand",
+        "url": "https://www.moma.org/collection/works/81732",
+        "id": "81732"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bronze, patina",
+        "title": "Escutcheon of a Lock",
+        "url": "https://www.metmuseum.org/art/collection/search/26489",
+        "id": "26489"
+      }
+    ]
   },
   {
     "id": 53,
@@ -748,7 +1232,16 @@ window.ART_TERMS = [
     "example": "The artist used impasto to create a textured surface.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gouache and watercolor in grisaille, light tan; gouache impasto in figure; black chalk (assumed) as underdrawing; ruled black pen and ink borders on off-white wove paper; 1-ply lining paper",
+        "title": "Design for window",
+        "url": "https://www.metmuseum.org/art/collection/search/17410",
+        "id": "17410"
+      }
+    ]
   },
   {
     "id": 56,
@@ -759,7 +1252,16 @@ window.ART_TERMS = [
     "example": "Several transparent glazes were layered over the underpainting.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Ten panels: Egg tempera with oil glazing over Permalba on a gesso ground on linen mounted to wood panels with a honeycomb interior",
+        "title": "America Today",
+        "url": "https://www.metmuseum.org/art/collection/search/499559",
+        "id": "499559"
+      }
+    ]
   },
   {
     "id": 57,
@@ -781,7 +1283,23 @@ window.ART_TERMS = [
     "example": "The artist used frottage to capture the texture of wood.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Frottage",
+        "title": "Frontispiece from Le Château étoilé",
+        "url": "https://www.moma.org/collection/works/60493",
+        "id": "60493"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Frottage",
+        "title": "Brick Wall and Pears",
+        "url": "https://www.metmuseum.org/art/collection/search/895503",
+        "id": "895503"
+      }
+    ]
   },
   {
     "id": 59,
@@ -792,7 +1310,16 @@ window.ART_TERMS = [
     "example": "Decalcomania produced an irregular, branching pattern.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Decalcomania (gouache transfer) on paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/33498",
+        "id": "33498"
+      }
+    ]
   },
   {
     "id": 60,
@@ -803,7 +1330,23 @@ window.ART_TERMS = [
     "example": "The monotype retains the qualities of a unique impression.",
     "related": [],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Monotype",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/59597",
+        "id": "59597"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Monotype",
+        "title": "Noah and the animals entering the ark",
+        "url": "https://www.metmuseum.org/art/collection/search/335675",
+        "id": "335675"
+      }
+    ]
   },
   {
     "id": 61,
@@ -817,7 +1360,25 @@ window.ART_TERMS = [
       "Intaglio"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "aquatints"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Aquatint",
+        "title": "Wrapper from The Dance of Man in Modern Times",
+        "url": "https://www.moma.org/collection/works/12008",
+        "id": "12008"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Aquatint",
+        "title": "Self-Portrait with Open Mouth",
+        "url": "https://www.metmuseum.org/art/collection/search/486727",
+        "id": "486727"
+      }
+    ]
   },
   {
     "id": 62,
@@ -830,7 +1391,25 @@ window.ART_TERMS = [
       "Intaglio"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [
+      "drypoints"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Drypoint",
+        "title": "Untitled, plate 1 of 10, from the illustrated book, Homely Girl, A Life, volume I",
+        "url": "https://www.moma.org/collection/works/10115",
+        "id": "10115"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Drypoint",
+        "title": "The Holy Family",
+        "url": "https://www.metmuseum.org/art/collection/search/358249",
+        "id": "358249"
+      }
+    ]
   },
   {
     "id": 63,
@@ -849,6 +1428,22 @@ window.ART_TERMS = [
       "인탈리오",
       "인타글리오",
       "intaglio print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Intaglio",
+        "title": "Peninsular: No. 8",
+        "url": "https://www.moma.org/collection/works/60989",
+        "id": "60989"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Intaglio",
+        "title": "Ground Rules (Intermission)",
+        "url": "https://www.metmuseum.org/art/collection/search/337231",
+        "id": "337231"
+      }
     ]
   },
   {
@@ -868,6 +1463,22 @@ window.ART_TERMS = [
       "블록판",
       "relief print",
       "block print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Relief print",
+        "title": "Tempel und Teehaus in Japan, Ausstellung im Gewerbemuseum, Basel",
+        "url": "https://www.moma.org/collection/works/6787",
+        "id": "6787"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Relief print",
+        "title": "Exhibition Announcement and Catalogue for a Cézanne show at the Galerie Vollard (May 9–June 10, 1898)",
+        "url": "https://www.metmuseum.org/art/collection/search/350458",
+        "id": "350458"
+      }
     ]
   },
   {
@@ -883,7 +1494,25 @@ window.ART_TERMS = [
     "antonyms": [],
     "aliases": [
       "목판",
-      "woodblock print"
+      "woodblock print",
+      "woodblock prints",
+      "woodcuts"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woodcut",
+        "title": "Helpt Deze Vlek Verwuderen Steunt Het Prins Bernhard Comite",
+        "url": "https://www.moma.org/collection/works/5065",
+        "id": "5065"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Woodcut",
+        "title": "Liverpool Shipping",
+        "url": "https://www.metmuseum.org/art/collection/search/377670",
+        "id": "377670"
+      }
     ]
   },
   {
@@ -900,7 +1529,24 @@ window.ART_TERMS = [
     "aliases": [
       "리놀륨판",
       "linoleum cut",
-      "리노컷"
+      "리노컷",
+      "linoleum cuts"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Linocut",
+        "title": "The Inland Printer, Christmas 1895",
+        "url": "https://www.moma.org/collection/works/5123",
+        "id": "5123"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Linocut",
+        "title": "Builders",
+        "url": "https://www.metmuseum.org/art/collection/search/491410",
+        "id": "491410"
+      }
     ]
   },
   {
@@ -915,7 +1561,23 @@ window.ART_TERMS = [
       "Computer print"
     ],
     "antonyms": [],
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Digital print",
+        "title": "Portrait of Dieter Roth",
+        "url": "https://www.moma.org/collection/works/60819",
+        "id": "60819"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Digital print",
+        "title": "Dance of Death, from \"Femfolio\"",
+        "url": "https://www.metmuseum.org/art/collection/search/634325",
+        "id": "634325"
+      }
+    ]
   },
   {
     "id": 68,
@@ -938,7 +1600,23 @@ window.ART_TERMS = [
       "디지털 잉크젯"
     ],
     "practice": "국현은 잉크젯 계열을 디지털잉크젯프린트로 통일한다. 시립은 안료 잉크 사용이 확인되면 피그먼트까지 표시할 수 있다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Digital inkjet print",
+        "title": "The Dream of a Thing ( El Sueño de una Cosa )",
+        "url": "https://www.moma.org/collection/works/96941",
+        "id": "96941"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Inkjet print",
+        "title": "Connie Chung",
+        "url": "https://www.metmuseum.org/art/collection/search/264997",
+        "id": "264997"
+      }
+    ]
   },
   {
     "id": 69,
@@ -960,7 +1638,23 @@ window.ART_TERMS = [
       "비디오설치"
     ],
     "practice": "작품 유형을 먼저 쓰고 채널 수·컬러 여부·음향 및 구성물을 구분하여 기록한다. 장비의 교체 가능 여부는 별도 관리한다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Nine-channel video installation (color, sound)",
+        "title": "Ten Thousand Waves",
+        "url": "https://www.moma.org/collection/works/162243",
+        "id": "162243"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Six-channel video installation",
+        "title": "Six Color Sun, Vertical Stack",
+        "url": "https://www.metmuseum.org/art/collection/search/922877",
+        "id": "922877"
+      }
+    ]
   },
   {
     "id": 70,
@@ -993,7 +1687,23 @@ window.ART_TERMS = [
       "장기보존용 안료 프린트"
     ],
     "practice": "아카이벌은 공정명이 아니다. 국현 2022는 디지털잉크젯프린트로 통일하고 시립 2026은 잉크 종류가 확인되면 디지털 잉크젯 피그먼트 프린트로 구체화할 수 있다.",
-    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성."
+    "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Archival pigment print",
+        "title": "Interval II",
+        "url": "https://www.moma.org/collection/works/198153",
+        "id": "198153"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mixografia® print on handmade paper and archival pigment print",
+        "title": "Far Nearer to the End of Things, Far Below These Meditations on Time and Death, We Rest Unmapped Tangled in Darkness",
+        "url": "https://www.metmuseum.org/art/collection/search/875740",
+        "id": "875740"
+      }
+    ]
   },
   {
     "id": 73,
@@ -1005,7 +1715,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "tempera paint"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Tempera pliage",
+        "title": "Three-Sided Elevation on Red",
+        "url": "https://www.moma.org/collection/works/60093",
+        "id": "60093"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tempera",
+        "title": "Costume Design",
+        "url": "https://www.metmuseum.org/art/collection/search/343037",
+        "id": "343037"
+      }
+    ]
   },
   {
     "id": 74,
@@ -1017,7 +1745,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Egg tempera on board",
+        "title": "Street Shadows",
+        "url": "https://www.moma.org/collection/works/38728",
+        "id": "38728"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Egg tempera on Masonite",
+        "title": "The Seven Deadly Sins: Lust",
+        "url": "https://www.metmuseum.org/art/collection/search/486322",
+        "id": "486322"
+      }
+    ]
   },
   {
     "id": 75,
@@ -1029,7 +1773,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Encaustic on canvas",
+        "title": "White Numbers",
+        "url": "https://www.moma.org/collection/works/78412",
+        "id": "78412"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Encaustic on limewood",
+        "title": "Portrait of a Youth with a Surgical Cut in one Eye",
+        "url": "https://www.metmuseum.org/art/collection/search/547768",
+        "id": "547768"
+      }
+    ]
   },
   {
     "id": 76,
@@ -1041,7 +1801,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fresco, six panels",
+        "title": "Dive Bomber and Tank",
+        "url": "https://www.moma.org/collection/works/80681",
+        "id": "80681"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Fresco",
+        "title": "Wall painting from the west wall of Room L of the Villa of P. Fannius Synistor at Boscoreale",
+        "url": "https://www.metmuseum.org/art/collection/search/247008",
+        "id": "247008"
+      }
+    ]
   },
   {
     "id": 77,
@@ -1077,7 +1853,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Earthenware, glazed and sgraffito",
+        "title": "Bowl with Face",
+        "url": "https://www.metmuseum.org/art/collection/search/812954",
+        "id": "812954"
+      }
+    ]
   },
   {
     "id": 80,
@@ -1089,7 +1874,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "grisaille, glass",
+        "title": "Button",
+        "url": "https://www.metmuseum.org/art/collection/search/114733",
+        "id": "114733"
+      }
+    ]
   },
   {
     "id": 81,
@@ -1113,7 +1907,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink wash on paper",
+        "title": "Casket, Cup and Apple",
+        "url": "https://www.moma.org/collection/works/37795",
+        "id": "37795"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wash",
+        "title": "Architectural design",
+        "url": "https://www.metmuseum.org/art/collection/search/363304",
+        "id": "363304"
+      }
+    ]
   },
   {
     "id": 83,
@@ -1129,9 +1939,26 @@ window.ART_TERMS = [
     "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [
       "과슈",
-      "구아슈 물감"
+      "구아슈 물감",
+      "gouache paint"
     ],
-    "practice": "두 지침의 권장 표기는 구아슈이다."
+    "practice": "두 지침의 권장 표기는 구아슈이다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gouache-lithograph",
+        "title": "Sure We'll Finish the Job, Victory Liberty Loan",
+        "url": "https://www.moma.org/collection/works/8868",
+        "id": "8868"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gouache",
+        "title": "Seated Young Woman",
+        "url": "https://www.metmuseum.org/art/collection/search/334822",
+        "id": "334822"
+      }
+    ]
   },
   {
     "id": 84,
@@ -1143,7 +1970,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "watercolour"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Watercolor",
+        "title": "House for Venice Biennale project, Venice, Italy (Aerial view)",
+        "url": "https://www.moma.org/collection/works/483",
+        "id": "483"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Watercolor",
+        "title": "The Artist's Garden at Saint-Clair",
+        "url": "https://www.metmuseum.org/art/collection/search/334087",
+        "id": "334087"
+      }
+    ]
   },
   {
     "id": 85,
@@ -1162,9 +2007,26 @@ window.ART_TERMS = [
       "유채",
       "유화",
       "유화물감",
-      "oil painting"
+      "oil painting",
+      "유채 물감"
     ],
-    "practice": "국현 2022는 유화 물감, 시립 2026은 유채를 사용한다."
+    "practice": "국현 2022는 유화 물감, 시립 2026은 유채를 사용한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on canvas",
+        "title": "Nijinsky",
+        "url": "https://www.moma.org/collection/works/36546",
+        "id": "36546"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil paint",
+        "title": "Stage design for monastery scene for a Maurice Maeterlinck play at Pitoëff Theatre, Paris",
+        "url": "https://www.metmuseum.org/art/collection/search/382603",
+        "id": "382603"
+      }
+    ]
   },
   {
     "id": 86,
@@ -1176,7 +2038,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "casein tempera"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Casein tempera on hardboard",
+        "title": "The World War had caused a great shortage in Northern industry and also citizens of foreign countries were returning home",
+        "url": "https://www.moma.org/collection/works/78526",
+        "id": "78526"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Casein tempera and wax on Chinese paper, mounted on Masonite",
+        "title": "Pastorale",
+        "url": "https://www.metmuseum.org/art/collection/search/488618",
+        "id": "488618"
+      }
+    ]
   },
   {
     "id": 87,
@@ -1188,7 +2068,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wax pastel",
+        "title": "Memory",
+        "url": "https://www.moma.org/collection/works/33014",
+        "id": "33014"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pastel",
+        "title": "Commerce",
+        "url": "https://www.metmuseum.org/art/collection/search/17509",
+        "id": "17509"
+      }
+    ]
   },
   {
     "id": 88,
@@ -1200,7 +2096,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil pastel on paper",
+        "title": "Dataw Island, S.C.",
+        "url": "https://www.moma.org/collection/works/472957",
+        "id": "472957"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil pastel on paper",
+        "title": "Traitor Series, Number 2",
+        "url": "https://www.metmuseum.org/art/collection/search/482048",
+        "id": "482048"
+      }
+    ]
   },
   {
     "id": 89,
@@ -1212,7 +2124,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Charcoal drawing",
+        "title": "Drawing after Gertrude Käsebier's portrait of Edward Steichen",
+        "url": "https://www.moma.org/collection/works/56107",
+        "id": "56107"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Charcoal",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/40651",
+        "id": "40651"
+      }
+    ]
   },
   {
     "id": 90,
@@ -1224,7 +2152,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Graphite",
+        "title": "Earth-Cloud House, project",
+        "url": "https://www.moma.org/collection/works/79",
+        "id": "79"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite",
+        "title": "The Kaunitz Sisters (Leopoldine, Caroline, and Ferdinandine)",
+        "url": "https://www.metmuseum.org/art/collection/search/334710",
+        "id": "334710"
+      }
+    ]
   },
   {
     "id": 91,
@@ -1236,7 +2180,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Watercolor and india ink on paper",
+        "title": "Design for Jute Rug",
+        "url": "https://www.moma.org/collection/works/3763",
+        "id": "3763"
+      },
+      {
+        "museum": "The Met",
+        "medium": "India ink wash",
+        "title": "Stairway and balcony, study for \"Interior of the Metropolitan Museum of Art when in 14th Street\"",
+        "url": "https://www.metmuseum.org/art/collection/search/13129",
+        "id": "13129"
+      }
+    ]
   },
   {
     "id": 92,
@@ -1248,7 +2208,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sumi ink on paper",
+        "title": "Hibernation",
+        "url": "https://www.metmuseum.org/art/collection/search/488901",
+        "id": "488901"
+      }
+    ]
   },
   {
     "id": 93,
@@ -1260,7 +2229,28 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "red chalk",
+      "적색 초크",
+      "레드 초크",
+      "붉은 분필"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sanguine on paper",
+        "title": "Nude Resting",
+        "url": "https://www.moma.org/collection/works/33084",
+        "id": "33084"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Red chalk",
+        "title": "The Last Supper, after Leonardo da Vinci",
+        "url": "https://www.metmuseum.org/art/collection/search/459194",
+        "id": "459194"
+      }
+    ]
   },
   {
     "id": 94,
@@ -1272,7 +2262,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silverpoint on prepared paper",
+        "title": "This is Ursus Dix (Das ist Ursus Dix)",
+        "url": "https://www.moma.org/collection/works/35683",
+        "id": "35683"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silverpoint on board",
+        "title": "Head of a Girl",
+        "url": "https://www.metmuseum.org/art/collection/search/487496",
+        "id": "487496"
+      }
+    ]
   },
   {
     "id": 95,
@@ -1284,7 +2290,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Metalpoint on paper",
+        "title": "James Rosenquist",
+        "url": "https://www.moma.org/collection/works/34940",
+        "id": "34940"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Metalpoint",
+        "title": "Study of a Figure",
+        "url": "https://www.metmuseum.org/art/collection/search/337597",
+        "id": "337597"
+      }
+    ]
   },
   {
     "id": 96,
@@ -1296,7 +2318,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "airbrushed"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Airbrushed color photograph",
+        "title": "Artwork for Cover of Esquire Magazine, September 1965",
+        "url": "https://www.moma.org/collection/works/114464",
+        "id": "114464"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Airbrush on paper",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/483209",
+        "id": "483209"
+      }
+    ]
   },
   {
     "id": 97,
@@ -1341,6 +2381,22 @@ window.ART_TERMS = [
       "Chine collé",
       "신콜레",
       "chine colle"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Etching with chine collé",
+        "title": "Portrait of Bourgeat as Vassaux (Portrait de Bourgeat ressemblant à Vassaux)",
+        "url": "https://www.moma.org/collection/works/60454",
+        "id": "60454"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Chine collé etching",
+        "title": "Nude Seated in the Studio",
+        "url": "https://www.metmuseum.org/art/collection/search/490768",
+        "id": "490768"
+      }
     ]
   },
   {
@@ -1353,7 +2409,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mezzotint",
+        "title": "Untitled (for Parkett no. 44)",
+        "url": "https://www.moma.org/collection/works/60936",
+        "id": "60936"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mezzotint",
+        "title": "Strata",
+        "url": "https://www.metmuseum.org/art/collection/search/353031",
+        "id": "353031"
+      }
+    ]
   },
   {
     "id": 101,
@@ -1365,7 +2437,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Soft ground etching",
+        "title": "Plate 15 from l'Avanguardia Internazionale, Volume 4/l'Avant-Garde Internationale, Volume 4/The International Avant-Garde, Volume 4",
+        "url": "https://www.moma.org/collection/works/24965",
+        "id": "24965"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Soft-ground etching",
+        "title": "Portrait of George Moore",
+        "url": "https://www.metmuseum.org/art/collection/search/337780",
+        "id": "337780"
+      }
+    ]
   },
   {
     "id": 102,
@@ -1377,7 +2465,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hard-ground etching",
+        "title": "Woman with Pig",
+        "url": "https://www.metmuseum.org/art/collection/search/933853",
+        "id": "933853"
+      }
+    ]
   },
   {
     "id": 103,
@@ -1389,7 +2486,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Spit bite aquatint, etching and xerograph with animal blood and alcohol on chine collé",
+        "title": "Temptation of St. Antony XXXVI - The Sun",
+        "url": "https://www.moma.org/collection/works/61103",
+        "id": "61103"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Spit bite aquatint",
+        "title": "Ravine, from \"Landscapes: Nature\"",
+        "url": "https://www.metmuseum.org/art/collection/search/337980",
+        "id": "337980"
+      }
+    ]
   },
   {
     "id": 104,
@@ -1401,7 +2514,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sugar-lift aquatint on chine collé",
+        "title": "Untitled (Black Arm)",
+        "url": "https://www.moma.org/collection/works/69322",
+        "id": "69322"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sugar-lift aquatint",
+        "title": "Yellow Span",
+        "url": "https://www.metmuseum.org/art/collection/search/353959",
+        "id": "353959"
+      }
+    ]
   },
   {
     "id": 105,
@@ -1413,7 +2542,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photogravure",
+        "title": "Portrait of John Masefield",
+        "url": "https://www.moma.org/collection/works/44164",
+        "id": "44164"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photogravure",
+        "title": "The Steerage",
+        "url": "https://www.metmuseum.org/art/collection/search/267836",
+        "id": "267836"
+      }
+    ]
   },
   {
     "id": 106,
@@ -1425,7 +2570,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "collograph"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collagraph",
+        "title": "Untitled (A Challenge)",
+        "url": "https://www.moma.org/collection/works/63020",
+        "id": "63020"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Collagraph",
+        "title": "Persephone",
+        "url": "https://www.metmuseum.org/art/collection/search/875844",
+        "id": "875844"
+      }
+    ]
   },
   {
     "id": 107,
@@ -1437,7 +2600,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Monoprint",
+        "title": "Ordinary Sante Fe Portrait No. 9",
+        "url": "https://www.moma.org/collection/works/57383",
+        "id": "57383"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Monoprint",
+        "title": "Foreplay",
+        "url": "https://www.metmuseum.org/art/collection/search/481672",
+        "id": "481672"
+      }
+    ]
   },
   {
     "id": 108,
@@ -1449,7 +2628,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "wood engravings"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood engraving",
+        "title": "Blake, after a Drawing by John Linnell (plate, folio 9) from Blake and the Youthful Ancients",
+        "url": "https://www.moma.org/collection/works/20256",
+        "id": "20256"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood engraving",
+        "title": "The Vision of Hell (Inferno)",
+        "url": "https://www.metmuseum.org/art/collection/search/338114",
+        "id": "338114"
+      }
+    ]
   },
   {
     "id": 109,
@@ -1461,7 +2658,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Letterpress",
+        "title": "Arkhitekturnye Fantazii",
+        "url": "https://www.moma.org/collection/works/515",
+        "id": "515"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Letterpress",
+        "title": "In the Evening, Lying on Her Bed, She Reread the Letter from Her Artilleryman at the Front (Le Soir, couchée dans son lit, elle relisait la lettre de son artilleur au front), from \"Les Mots en liberté futuristes\"",
+        "url": "https://www.metmuseum.org/art/collection/search/345670",
+        "id": "345670"
+      }
+    ]
   },
   {
     "id": 110,
@@ -1473,7 +2686,26 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "offset lithograph",
+      "offset lithographs"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Offset lithography",
+        "title": "Charles Shucker",
+        "url": "https://www.moma.org/collection/works/6019",
+        "id": "6019"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Offset lithography",
+        "title": "Throwing a Ball Once to Get Three Melodies and Fifteen Chords",
+        "url": "https://www.metmuseum.org/art/collection/search/658425",
+        "id": "658425"
+      }
+    ]
   },
   {
     "id": 111,
@@ -1485,7 +2717,26 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "photolithograph",
+      "photolithographs"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photolithograph",
+        "title": "Stracone Zludzenia",
+        "url": "https://www.moma.org/collection/works/4844",
+        "id": "4844"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photolithography",
+        "title": "Pen Sketches of Rapid Transit",
+        "url": "https://www.metmuseum.org/art/collection/search/666272",
+        "id": "666272"
+      }
+    ]
   },
   {
     "id": 112,
@@ -1497,7 +2748,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Risograph",
+        "title": "Here 1989",
+        "url": "https://www.metmuseum.org/art/collection/search/904141",
+        "id": "904141"
+      }
+    ]
   },
   {
     "id": 113,
@@ -1514,6 +2774,22 @@ window.ART_TERMS = [
     "aliases": [
       "스텐실",
       "stencil technique"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stencil",
+        "title": "Hamlet",
+        "url": "https://www.moma.org/collection/works/5772",
+        "id": "5772"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stencil",
+        "title": "Trial stencil, from Allen Holcomb account book",
+        "url": "https://www.metmuseum.org/art/collection/search/371383",
+        "id": "371383"
+      }
     ]
   },
   {
@@ -1526,7 +2802,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pochoir",
+        "title": "Still Life from the series Dix Pochoirs",
+        "url": "https://www.moma.org/collection/works/61636",
+        "id": "61636"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pochoir",
+        "title": "Icarus, plate VIII from the illustrated book \"Jazz\"",
+        "url": "https://www.metmuseum.org/art/collection/search/337069",
+        "id": "337069"
+      }
+    ]
   },
   {
     "id": 115,
@@ -1538,7 +2830,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "blind embossed"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Blind embossing",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/64707",
+        "id": "64707"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Blind embossing",
+        "title": "Side view of dog's head",
+        "url": "https://www.metmuseum.org/art/collection/search/921609",
+        "id": "921609"
+      }
+    ]
   },
   {
     "id": 116,
@@ -1550,7 +2860,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carbon pencil, pencil, and blind debossing on nine sheets of paper",
+        "title": "Contending with Contingency I",
+        "url": "https://www.moma.org/collection/works/427454",
+        "id": "427454"
+      }
+    ]
   },
   {
     "id": 117,
@@ -1562,7 +2881,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Embossing",
+        "title": "Bodegón I (Still Life I)",
+        "url": "https://www.moma.org/collection/works/63813",
+        "id": "63813"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Embossing",
+        "title": "Exotic symbols",
+        "url": "https://www.metmuseum.org/art/collection/search/769212",
+        "id": "769212"
+      }
+    ]
   },
   {
     "id": 118,
@@ -1658,7 +2993,26 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "albumen silver print",
+      "albumen photograph"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen print",
+        "title": "A Good Joke",
+        "url": "https://www.moma.org/collection/works/51946",
+        "id": "51946"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Albumen print",
+        "title": "Frances Crowell",
+        "url": "https://www.metmuseum.org/art/collection/search/271841",
+        "id": "271841"
+      }
+    ]
   },
   {
     "id": 126,
@@ -1677,6 +3031,22 @@ window.ART_TERMS = [
       "젤라틴실버프린트",
       "은염 인화",
       "silver gelatin print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print",
+        "title": "Bauhausbücher 11 (Bauhaus Books 11)",
+        "url": "https://www.moma.org/collection/works/8115",
+        "id": "8115"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver print",
+        "title": "11:00 A.M. Monday, May 9th, 1910. Newsies at Skeeter's Branch, Jefferson near Franklin. They were all smoking. Location: St. Louis, Missouri.",
+        "url": "https://www.metmuseum.org/art/collection/search/259797",
+        "id": "259797"
+      }
     ]
   },
   {
@@ -1698,9 +3068,26 @@ window.ART_TERMS = [
       "C-프린트",
       "씨프린트",
       "씨 프린트",
-      "크로모제닉프린트"
+      "크로모제닉프린트",
+      "chromogenic color print"
     ],
-    "practice": "국현: 통상 종이에 크로모제닉프린트 / 시립: 일반 인화지는 지지체 생략 가능."
+    "practice": "국현: 통상 종이에 크로모제닉프린트 / 시립: 일반 인화지는 지지체 생략 가능.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chromogenic print",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/44050",
+        "id": "44050"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Chromogenic print",
+        "title": "Schiphol",
+        "url": "https://www.metmuseum.org/art/collection/search/267175",
+        "id": "267175"
+      }
+    ]
   },
   {
     "id": 128,
@@ -1725,7 +3112,23 @@ window.ART_TERMS = [
       "디지털 씨프린트",
       "디지털 C print"
     ],
-    "practice": "두 지침 모두 람다·라이트젯의 장비명을 공정 중심 명칭으로 정리한다. 시립은 필요 시 상표를 보조 정보로 병기할 수 있다."
+    "practice": "두 지침 모두 람다·라이트젯의 장비명을 공정 중심 명칭으로 정리한다. 시립은 필요 시 상표를 보조 정보로 병기할 수 있다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Digital Chromogenic print",
+        "title": "Sense and Sense",
+        "url": "https://www.moma.org/collection/works/179339",
+        "id": "179339"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Digital c-print",
+        "title": "Untitled (Hope Chest Series)",
+        "url": "https://www.metmuseum.org/art/collection/search/321320",
+        "id": "321320"
+      }
+    ]
   },
   {
     "id": 130,
@@ -1737,7 +3140,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dye sublimation print",
+        "title": "Flash of the Spirit",
+        "url": "https://www.moma.org/collection/works/401353",
+        "id": "401353"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Dye sublimation print",
+        "title": "Vitruvian Figure (After Raphael)",
+        "url": "https://www.metmuseum.org/art/collection/search/890868",
+        "id": "890868"
+      }
+    ]
   },
   {
     "id": 131,
@@ -1752,6 +3171,22 @@ window.ART_TERMS = [
     "aliases": [
       "시아노타입",
       "cyanotype print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cyanotype",
+        "title": "George Davidson's Earth Measuring Apparatus, Yolo Base Line Project, near Davis, California",
+        "url": "https://www.moma.org/collection/works/45345",
+        "id": "45345"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cyanotype",
+        "title": "[Six Views including Two of a Person Diving off a Diving Board]",
+        "url": "https://www.metmuseum.org/art/collection/search/261784",
+        "id": "261784"
+      }
     ]
   },
   {
@@ -1764,7 +3199,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chromogenic print (photogram)",
+        "title": "Fish Scale, Véritable (Version 3)",
+        "url": "https://www.moma.org/collection/works/166270",
+        "id": "166270"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver print, photogram",
+        "title": "Untitled (Edges)",
+        "url": "https://www.metmuseum.org/art/collection/search/815522",
+        "id": "815522"
+      }
+    ]
   },
   {
     "id": 133,
@@ -1788,7 +3239,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Daguerreotype",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/44005",
+        "id": "44005"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Daguerreotype",
+        "title": "[Landscape]",
+        "url": "https://www.metmuseum.org/art/collection/search/267087",
+        "id": "267087"
+      }
+    ]
   },
   {
     "id": 135,
@@ -1800,7 +3267,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ambrotype",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/54681",
+        "id": "54681"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ambrotype",
+        "title": "[Chess Players]",
+        "url": "https://www.metmuseum.org/art/collection/search/267247",
+        "id": "267247"
+      }
+    ]
   },
   {
     "id": 136,
@@ -1815,6 +3298,22 @@ window.ART_TERMS = [
     "aliases": [
       "Ferrotype",
       "페로타이프"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Tintype",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/51010",
+        "id": "51010"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tintype",
+        "title": "President Abraham Lincoln",
+        "url": "https://www.metmuseum.org/art/collection/search/261559",
+        "id": "261559"
+      }
     ]
   },
   {
@@ -1827,7 +3326,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Platinum print",
+        "title": "Isadora Duncan",
+        "url": "https://www.moma.org/collection/works/43985",
+        "id": "43985"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Platinum print",
+        "title": "The Octopus",
+        "url": "https://www.metmuseum.org/art/collection/search/265166",
+        "id": "265166"
+      }
+    ]
   },
   {
     "id": 139,
@@ -1839,7 +3354,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Palladium print",
+        "title": "October Morning",
+        "url": "https://www.moma.org/collection/works/44045",
+        "id": "44045"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Palladium print",
+        "title": "Rebecca, New York",
+        "url": "https://www.metmuseum.org/art/collection/search/266162",
+        "id": "266162"
+      }
+    ]
   },
   {
     "id": 140,
@@ -1851,7 +3382,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carbon print",
+        "title": "Pussy Willow",
+        "url": "https://www.moma.org/collection/works/43974",
+        "id": "43974"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Carbon print",
+        "title": "The Dayspring from on High",
+        "url": "https://www.metmuseum.org/art/collection/search/269686",
+        "id": "269686"
+      }
+    ]
   },
   {
     "id": 141,
@@ -1863,7 +3410,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "salted paper print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Salted paper print",
+        "title": "Gibraltar, Looking South. Ape's Hill in Distance, from Artillery Summer House and Moorish Castle, town of Gibraltar looking North.towards Q. of Spains Chair./ from Road to Flat Bastion",
+        "url": "https://www.moma.org/collection/works/43896",
+        "id": "43896"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Salted paper print",
+        "title": "Wrack",
+        "url": "https://www.metmuseum.org/art/collection/search/282756",
+        "id": "282756"
+      }
+    ]
   },
   {
     "id": 142,
@@ -1875,7 +3440,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Color contact print",
+        "title": "Concorde is Dead (for Parkett no. 70)",
+        "url": "https://www.moma.org/collection/works/98749",
+        "id": "98749"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Contact print and red marker on photographic paper",
+        "title": "Design for Chess Pieces",
+        "url": "https://www.metmuseum.org/art/collection/search/491817",
+        "id": "491817"
+      }
+    ]
   },
   {
     "id": 143,
@@ -1918,9 +3499,26 @@ window.ART_TERMS = [
     "aliases": [
       "디보드",
       "디본드판",
-      "D-board"
+      "D-board",
+      "Dibond panel"
     ],
-    "practice": "디보드라는 표기만으로 디본드 상표 혹은 특정 제품인지 단정하지 말고 알루미늄 복합판 여부를 확인한다."
+    "practice": "디보드라는 표기만으로 디본드 상표 혹은 특정 제품인지 단정하지 말고 알루미늄 복합판 여부를 확인한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil and wax on linen and silkscreen ink on Dibond® panel",
+        "title": "What Are These Strange Feelings, with Form Cut from Untitled Painting",
+        "url": "https://www.moma.org/collection/works/196034",
+        "id": "196034"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Inkjet print mounted on Dibond in artist-selected frame",
+        "title": "Hmong Veteran, from the series 'Attention'",
+        "url": "https://www.metmuseum.org/art/collection/search/897885",
+        "id": "897885"
+      }
+    ]
   },
   {
     "id": 146,
@@ -1980,7 +3578,26 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "Xerograph",
+      "xerographic print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Portfolio of fourteen aquatints on xerograph with chine collé",
+        "title": "The Temptation of Saint Antony I-XIV",
+        "url": "https://www.moma.org/collection/works/64493",
+        "id": "64493"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Xerographic print",
+        "title": "Untitled (See Revolutionary Art by Emory Douglas, Minister of Culture)",
+        "url": "https://www.metmuseum.org/art/collection/search/915994",
+        "id": "915994"
+      }
+    ]
   },
   {
     "id": 151,
@@ -1996,7 +3613,16 @@ window.ART_TERMS = [
     "antonyms": [],
     "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [],
-    "practice": "지클레만으로 잉크 종류나 장기 보존성을 확정할 수 없다. 실제 잉크젯 공정을 확인한다."
+    "practice": "지클레만으로 잉크 종류나 장기 보존성을 확정할 수 없다. 실제 잉크젯 공정을 확인한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Giclée",
+        "title": "Legacy (From the series Homage to Luis Barragán)",
+        "url": "https://www.moma.org/collection/works/221522",
+        "id": "221522"
+      }
+    ]
   },
   {
     "id": 152,
@@ -2011,7 +3637,23 @@ window.ART_TERMS = [
     "antonyms": [],
     "source": "참고: 국립현대미술관(2022)·서울시립미술관(2026) 기술 지침. 설명 및 예시는 사전용으로 작성.",
     "aliases": [],
-    "practice": "제품·장비명보다는 최종 확인된 디지털 크로모제닉 프린트 공정을 기술한다."
+    "practice": "제품·장비명보다는 최종 확인된 디지털 크로모제닉 프린트 공정을 기술한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Black and white Lambda print",
+        "title": "zentrum (camera)",
+        "url": "https://www.moma.org/collection/works/143793",
+        "id": "143793"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Digital photo collage, lambda print",
+        "title": "Multitude 10",
+        "url": "https://www.metmuseum.org/art/collection/search/458037",
+        "id": "458037"
+      }
+    ]
   },
   {
     "id": 153,
@@ -2038,7 +3680,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bronze",
+        "title": "Folding Propeller",
+        "url": "https://www.moma.org/collection/works/1159",
+        "id": "1159"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bronze",
+        "title": "Bacchante and Infant Faun",
+        "url": "https://www.metmuseum.org/art/collection/search/11476",
+        "id": "11476"
+      }
+    ]
   },
   {
     "id": 155,
@@ -2050,7 +3708,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Brass",
+        "title": "Fruit Bowl",
+        "url": "https://www.moma.org/collection/works/2453",
+        "id": "2453"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Brass",
+        "title": "Plaque with Warrior and Attendants",
+        "url": "https://www.metmuseum.org/art/collection/search/316393",
+        "id": "316393"
+      }
+    ]
   },
   {
     "id": 156,
@@ -2062,7 +3736,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Aluminum",
+        "title": "Wear-Ever Mixing Bowl",
+        "url": "https://www.moma.org/collection/works/1834",
+        "id": "1834"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Aluminum",
+        "title": "Model T-21 E2 Helmet Prototype",
+        "url": "https://www.metmuseum.org/art/collection/search/35865",
+        "id": "35865"
+      }
+    ]
   },
   {
     "id": 157,
@@ -2074,7 +3764,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stainless steel",
+        "title": "Kunsthalle project, Dresden, Germany",
+        "url": "https://www.moma.org/collection/works/1014",
+        "id": "1014"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stainless steel",
+        "title": "Becca",
+        "url": "https://www.metmuseum.org/art/collection/search/480986",
+        "id": "480986"
+      }
+    ]
   },
   {
     "id": 158,
@@ -2086,7 +3792,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cor-Ten steel",
+        "title": "Monument",
+        "url": "https://www.moma.org/collection/works/81031",
+        "id": "81031"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Corten steel",
+        "title": "3 + 1",
+        "url": "https://www.metmuseum.org/art/collection/search/482968",
+        "id": "482968"
+      }
+    ]
   },
   {
     "id": 159,
@@ -2098,7 +3820,19 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "lost-wax cast",
+      "cire perdue"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Bronze (cire perdue)",
+        "title": "Dancing Girl",
+        "url": "https://www.metmuseum.org/art/collection/search/196525",
+        "id": "196525"
+      }
+    ]
   },
   {
     "id": 160,
@@ -2110,7 +3844,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "sand cast"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sand-cast aluminum",
+        "title": "W.W. Stool",
+        "url": "https://www.moma.org/collection/works/1981",
+        "id": "1981"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bronze (sand cast)",
+        "title": "Pair of Nine Light Candelabra with Six Figures, Masks, and Chimeras",
+        "url": "https://www.metmuseum.org/art/collection/search/191480",
+        "id": "191480"
+      }
+    ]
   },
   {
     "id": 161,
@@ -2122,7 +3874,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "patinated"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Patinated iron",
+        "title": "Coat Rack from the Villa Noailles",
+        "url": "https://www.moma.org/collection/works/126023",
+        "id": "126023"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Patinated plaster",
+        "title": "Self-Portrait",
+        "url": "https://www.metmuseum.org/art/collection/search/207591",
+        "id": "207591"
+      }
+    ]
   },
   {
     "id": 162,
@@ -2134,7 +3904,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Beeswax and metal armature",
+        "title": "Vanishing Point",
+        "url": "https://www.moma.org/collection/works/430307",
+        "id": "430307"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plaster, iron alloy armature",
+        "title": "Figure",
+        "url": "https://www.metmuseum.org/art/collection/search/480688",
+        "id": "480688"
+      }
+    ]
   },
   {
     "id": 163,
@@ -2170,7 +3956,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Marble",
+        "title": "Mother and Child",
+        "url": "https://www.moma.org/collection/works/80769",
+        "id": "80769"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Marble",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38574",
+        "id": "38574"
+      }
+    ]
   },
   {
     "id": 166,
@@ -2182,7 +3984,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Brass and alabaster",
+        "title": "Fleur lamp (model LP166)",
+        "url": "https://www.moma.org/collection/works/292760",
+        "id": "292760"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Alabaster",
+        "title": "Alabaster cinerary urn",
+        "url": "https://www.metmuseum.org/art/collection/search/246269",
+        "id": "246269"
+      }
+    ]
   },
   {
     "id": 167,
@@ -2194,7 +4012,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Terracotta",
+        "title": "Architectural block from the Imperial Hotel, Tokyo",
+        "url": "https://www.moma.org/collection/works/996",
+        "id": "996"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Terracotta",
+        "title": "Honoré de Balzac",
+        "url": "https://www.metmuseum.org/art/collection/search/191843",
+        "id": "191843"
+      }
+    ]
   },
   {
     "id": 168,
@@ -2213,7 +4047,23 @@ window.ART_TERMS = [
     "aliases": [
       "earthenware ceramic"
     ],
-    "practice": "국현 2022는 토기(Clayware), 도기(Earthenware), 석기, 자기로 구분한다."
+    "practice": "국현 2022는 토기(Clayware), 도기(Earthenware), 석기, 자기로 구분한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Earthenware",
+        "title": "Hors d'Oeuvre Dish",
+        "url": "https://www.moma.org/collection/works/4220",
+        "id": "4220"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Earthenware",
+        "title": "새 모양 토기 삼국|鳥形土器\t三國|Bird-shaped vessel",
+        "url": "https://www.metmuseum.org/art/collection/search/39496",
+        "id": "39496"
+      }
+    ]
   },
   {
     "id": 169,
@@ -2225,7 +4075,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stoneware",
+        "title": "Vase",
+        "url": "https://www.moma.org/collection/works/1084",
+        "id": "1084"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stoneware",
+        "title": "Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/19948",
+        "id": "19948"
+      }
+    ]
   },
   {
     "id": 170,
@@ -2237,7 +4103,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "porcelain ware"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Porcelain",
+        "title": "Mold for Rubber Toy Balloon",
+        "url": "https://www.moma.org/collection/works/1324",
+        "id": "1324"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Porcelain",
+        "title": "Century Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/1524",
+        "id": "1524"
+      }
+    ]
   },
   {
     "id": 171,
@@ -2249,7 +4133,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Slip-cast earthenware with metallic glaze",
+        "title": "Kitchen Storage Pot",
+        "url": "https://www.moma.org/collection/works/3829",
+        "id": "3829"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ceramic, slip",
+        "title": "Xantil (deity censer)",
+        "url": "https://www.metmuseum.org/art/collection/search/309861",
+        "id": "309861"
+      }
+    ]
   },
   {
     "id": 172,
@@ -2261,7 +4161,25 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "slip cast"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Slip-cast earthenware with metallic glaze",
+        "title": "Kitchen Storage Pot",
+        "url": "https://www.moma.org/collection/works/3829",
+        "id": "3829"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stoneware; slip-cast",
+        "title": "Sexigon Pitcher",
+        "url": "https://www.metmuseum.org/art/collection/search/668726",
+        "id": "668726"
+      }
+    ]
   },
   {
     "id": 173,
@@ -2297,7 +4215,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porcelain, raku",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/486956",
+        "id": "486956"
+      }
+    ]
   },
   {
     "id": 176,
@@ -2309,7 +4236,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "White porcelain, kiln brick",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/894291",
+        "id": "894291"
+      }
+    ]
   },
   {
     "id": 177,
@@ -2333,7 +4269,26 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [
+      "blown glass",
+      "glass blown"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Blown glass",
+        "title": "Glass Bricks",
+        "url": "https://www.moma.org/collection/works/1099",
+        "id": "1099"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Blown glass",
+        "title": "Chandelier",
+        "url": "https://www.metmuseum.org/art/collection/search/1974",
+        "id": "1974"
+      }
+    ]
   },
   {
     "id": 179,
@@ -2369,7 +4324,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stained glass",
+        "title": "Nuit de Noël",
+        "url": "https://www.moma.org/collection/works/79658",
+        "id": "79658"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stained glass",
+        "title": "Stained Glass Panel",
+        "url": "https://www.metmuseum.org/art/collection/search/5496",
+        "id": "5496"
+      }
+    ]
   },
   {
     "id": 182,
@@ -2381,7 +4352,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mosaic and modeled fresco",
+        "title": "Father D'Arcy",
+        "url": "https://www.moma.org/collection/works/78708",
+        "id": "78708"
+      },
+      {
+        "museum": "The Met",
+        "medium": "mosaic",
+        "title": "Button",
+        "url": "https://www.metmuseum.org/art/collection/search/115495",
+        "id": "115495"
+      }
+    ]
   },
   {
     "id": 183,
@@ -2405,7 +4392,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Crepe with crepe appliqué, lined and embroidered",
+        "title": "Chasuble",
+        "url": "https://www.moma.org/collection/works/79559",
+        "id": "79559"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wool appliqué",
+        "title": "Untitled (Men Fishing) (Appliqué picture)",
+        "url": "https://www.metmuseum.org/art/collection/search/833875",
+        "id": "833875"
+      }
+    ]
   },
   {
     "id": 185,
@@ -2417,7 +4420,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Embroidery on linen",
+        "title": "Sampler (Starting Over)",
+        "url": "https://www.moma.org/collection/works/80782",
+        "id": "80782"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk embroidery",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/39828",
+        "id": "39828"
+      }
+    ]
   },
   {
     "id": 186,
@@ -2429,7 +4448,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woven tapestry",
+        "title": "Tied to the Other Side",
+        "url": "https://www.moma.org/collection/works/444863",
+        "id": "444863"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk / Tapestry",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/68228",
+        "id": "68228"
+      }
+    ]
   },
   {
     "id": 187,
@@ -2441,7 +4476,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Weaving samples on paper",
+        "title": "Bauhaus Archive",
+        "url": "https://www.metmuseum.org/art/collection/search/484031",
+        "id": "484031"
+      }
+    ]
   },
   {
     "id": 188,
@@ -2453,7 +4497,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wool with cotton warp",
+        "title": "Mecca",
+        "url": "https://www.moma.org/collection/works/229411",
+        "id": "229411"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton, warp ikat",
+        "title": "Pua Sungkit",
+        "url": "https://www.metmuseum.org/art/collection/search/855877",
+        "id": "855877"
+      }
+    ]
   },
   {
     "id": 189,
@@ -2465,7 +4525,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk, metal weft",
+        "title": "Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/230257",
+        "id": "230257"
+      }
+    ]
   },
   {
     "id": 190,
@@ -2489,7 +4558,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Papier-mâché",
+        "title": "Standing Female Nude",
+        "url": "https://www.moma.org/collection/works/81709",
+        "id": "81709"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Papier mache",
+        "title": "Portrait Miniature of the Marquis de Lafayette",
+        "url": "https://www.metmuseum.org/art/collection/search/904",
+        "id": "904"
+      }
+    ]
   },
   {
     "id": 192,
@@ -2501,7 +4586,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Handmade paper, pulp painting, and collage",
+        "title": "Million Man March",
+        "url": "https://www.moma.org/collection/works/70481",
+        "id": "70481"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photo screenprint and monoprint on shaped handmade paper with pulp painting",
+        "title": "Cries & Pain",
+        "url": "https://www.metmuseum.org/art/collection/search/491994",
+        "id": "491994"
+      }
+    ]
   },
   {
     "id": 193,
@@ -2522,7 +4623,23 @@ window.ART_TERMS = [
       "단채널",
       "단채널영상"
     ],
-    "practice": "영상 채널 수는 화면 장비 수나 스테레오 음향의 채널 수와 동일한 개념이 아니다."
+    "practice": "영상 채널 수는 화면 장비 수나 스테레오 음향의 채널 수와 동일한 개념이 아니다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Single-channel video",
+        "title": "\"Picture a City\" Video for Bradford City Centre Master Plan, Bradford, West Yorkshire, England UK",
+        "url": "https://www.moma.org/collection/works/93266",
+        "id": "93266"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel video, color, sound, 6 min.",
+        "title": "Little Frank and His Carp",
+        "url": "https://www.metmuseum.org/art/collection/search/626861",
+        "id": "626861"
+      }
+    ]
   },
   {
     "id": 195,
@@ -2594,7 +4711,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Interactive installation with iMac, LCD monitor, Quickcam and numerical keypad",
+        "title": "Mirror Mirror",
+        "url": "https://www.moma.org/collection/works/105813",
+        "id": "105813"
+      }
+    ]
   },
   {
     "id": 201,
@@ -2613,6 +4739,15 @@ window.ART_TERMS = [
       "음향 설치",
       "사운드설치",
       "음향설치"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sound installation",
+        "title": "I am sitting in a room",
+        "url": "https://www.moma.org/collection/works/181782",
+        "id": "181782"
+      }
     ]
   },
   {
@@ -2704,7 +4839,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video (black and white, silent; 6 hrs.), CRT monitor, aluminum and glass table, glass bowl, and water",
+        "title": "Time and Countertime",
+        "url": "https://www.moma.org/collection/works/150053",
+        "id": "150053"
+      }
+    ]
   },
   {
     "id": 209,
@@ -2716,7 +4860,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Twenty-one LCD screens, computer",
+        "title": "33 Questions Per Minute",
+        "url": "https://www.moma.org/collection/works/102431",
+        "id": "102431"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Artist-modified LCD television with digital video, garments, dried vegetation, and epoxy resin",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/817635",
+        "id": "817635"
+      }
+    ]
   },
   {
     "id": 210,
@@ -2728,7 +4888,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Porcelain and LED lightbulb",
+        "title": "Yes!",
+        "url": "https://www.moma.org/collection/works/409624",
+        "id": "409624"
+      },
+      {
+        "museum": "The Met",
+        "medium": "polyester, LED",
+        "title": "Jockstrap",
+        "url": "https://www.metmuseum.org/art/collection/search/923432",
+        "id": "923432"
+      }
+    ]
   },
   {
     "id": 211,
@@ -2740,7 +4916,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Injection-molded plastic, berylium copper, and fiber optic bundles",
+        "title": "Opthalmoscope",
+        "url": "https://www.moma.org/collection/works/4580",
+        "id": "4580"
+      }
+    ]
   },
   {
     "id": 212,
@@ -2764,7 +4949,16 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hanging mobile: painted aluminum and iron wire",
+        "title": "Four Directions",
+        "url": "https://www.metmuseum.org/art/collection/search/490231",
+        "id": "490231"
+      }
+    ]
   },
   {
     "id": 214,
@@ -3088,7 +5282,23 @@ window.ART_TERMS = [
     "related": [],
     "antonyms": [],
     "source": "추가 실무 용어 초안 · MoMA 개별 대조 전",
-    "aliases": []
+    "aliases": [],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Multimedia video",
+        "title": "Information Landscapes",
+        "url": "https://www.moma.org/collection/works/199050",
+        "id": "199050"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Multimedia installation, including two-channel video, color, sound, 1 min., 30 sec.; video projectors; wood; stainless steel; acrylic; inkjet prints, ceramic, tape, and paper",
+        "title": "Slice",
+        "url": "https://www.metmuseum.org/art/collection/search/911446",
+        "id": "911446"
+      }
+    ]
   },
   {
     "id": 241,
@@ -3270,6 +5480,15 @@ window.ART_TERMS = [
       "레이오그래프",
       "Rayograph",
       "레이오그램"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print after rayograph",
+        "title": "Untitled (plate 1) from the album Champs Délicieux",
+        "url": "https://www.moma.org/collection/works/49566",
+        "id": "49566"
+      }
     ]
   },
   {
@@ -3295,6 +5514,22 @@ window.ART_TERMS = [
       "다이 트랜스퍼",
       "다이 트랜스퍼 프린트",
       "다이트랜스퍼"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dye transfer print",
+        "title": "Ireland",
+        "url": "https://www.moma.org/collection/works/43869",
+        "id": "43869"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Dye transfer print",
+        "title": "Huntsville, Alabama",
+        "url": "https://www.metmuseum.org/art/collection/search/266553",
+        "id": "266553"
+      }
     ]
   },
   {
@@ -3588,7 +5823,16 @@ window.ART_TERMS = [
       "다채널비디오",
       "Multichannel Video"
     ],
-    "practice": "채널별 재생시간이 다르면 국현은 쉼표, 시립은 세미콜론을 이용하는 예시를 제시한다."
+    "practice": "채널별 재생시간이 다르면 국현은 쉼표, 시립은 세미콜론을 이용하는 예시를 제시한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Multi-channel video (color, sound)",
+        "title": "Cash from Chaos/Unicorns and Rainbows",
+        "url": "https://www.moma.org/collection/works/190985",
+        "id": "190985"
+      }
+    ]
   },
   {
     "id": 270,
@@ -3732,6 +5976,15 @@ window.ART_TERMS = [
       "AR",
       "증강현실",
       "Augmented Reality"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Three-channel video (color, sound; 69 min.), color window film, wall painting, Augmented Reality (AR) app, steel benches, and twelve archival pigment prints on found posters",
+        "title": "Incense Sweaters & Ice",
+        "url": "https://www.moma.org/collection/works/274813",
+        "id": "274813"
+      }
     ]
   },
   {
@@ -3816,6 +6069,15 @@ window.ART_TERMS = [
     "aliases": [
       "레이저 커팅",
       "Laser Cutting"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Laser cutting and laser engraving with inlay",
+        "title": "Closed Circuit",
+        "url": "https://www.moma.org/collection/works/87786",
+        "id": "87786"
+      }
     ]
   },
   {
@@ -3873,6 +6135,22 @@ window.ART_TERMS = [
     "aliases": [
       "아크릴 수지",
       "Acrylic Resin"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic resin",
+        "title": "Saishunkan Seiyaku Women's Dormitory, Kumamoto City, Japan (Scale model 1:100)",
+        "url": "https://www.moma.org/collection/works/1059",
+        "id": "1059"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silkscreen on acrylic resin",
+        "title": "Lumière",
+        "url": "https://www.metmuseum.org/art/collection/search/266859",
+        "id": "266859"
+      }
     ]
   },
   {
@@ -3889,6 +6167,22 @@ window.ART_TERMS = [
       "마케트",
       "모형",
       "Maquette"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Maquette for an illustrated book with acrylic and collage additions",
+        "title": "Book (Maquette)",
+        "url": "https://www.moma.org/collection/works/32374",
+        "id": "32374"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silkscreen with collage maquette",
+        "title": "Mitered Square",
+        "url": "https://www.metmuseum.org/art/collection/search/373665",
+        "id": "373665"
+      }
     ]
   },
   {
@@ -4341,6 +6635,22 @@ window.ART_TERMS = [
     "aliases": [
       "에페메라",
       "Ephemera"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printed ephemera",
+        "title": "Archive of MINUCODE",
+        "url": "https://www.moma.org/collection/works/449624",
+        "id": "449624"
+      },
+      {
+        "museum": "The Met",
+        "medium": "An artist book of collaged ephemera",
+        "title": "B-Right-On",
+        "url": "https://www.metmuseum.org/art/collection/search/343811",
+        "id": "343811"
+      }
     ]
   },
   {
@@ -4539,6 +6849,22 @@ window.ART_TERMS = [
       "포토몽타주",
       "사진몽타주",
       "Photomontage"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photomontage",
+        "title": "House for Venice Biennale project, Venice, Italy (Title board: aerial view of model)",
+        "url": "https://www.moma.org/collection/works/449",
+        "id": "449"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver print, photomontage",
+        "title": "Lincoln Zephyr",
+        "url": "https://www.metmuseum.org/art/collection/search/286047",
+        "id": "286047"
+      }
     ]
   },
   {
@@ -4643,6 +6969,15 @@ window.ART_TERMS = [
     "aliases": [
       "셰이프드 캔버스",
       "Shaped Canvas"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on shaped canvas",
+        "title": "Mouth, 7",
+        "url": "https://www.moma.org/collection/works/80212",
+        "id": "80212"
+      }
     ]
   },
   {
@@ -4703,6 +7038,22 @@ window.ART_TERMS = [
     "aliases": [
       "프라이머",
       "Primer"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic, styrene and acrylic primer",
+        "title": "Tour Bois-le-Prêtre, Paris, France (Model before transformation)",
+        "url": "https://www.moma.org/collection/works/132821",
+        "id": "132821"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bin primer, epoxy, and shellac on wood",
+        "title": "Large-small, thick-thin, light reflecting, light absorbing 19",
+        "url": "https://www.metmuseum.org/art/collection/search/935656",
+        "id": "935656"
+      }
     ]
   },
   {
@@ -4719,6 +7070,22 @@ window.ART_TERMS = [
       "텍스타일",
       "직물",
       "Textile"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Textile",
+        "title": "Traffic Lights",
+        "url": "https://www.moma.org/collection/works/196745",
+        "id": "196745"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Textile",
+        "title": "Banner (Hata)",
+        "url": "https://www.metmuseum.org/art/collection/search/22170",
+        "id": "22170"
+      }
     ]
   },
   {
@@ -4754,6 +7121,15 @@ window.ART_TERMS = [
     "aliases": [
       "타이벡",
       "Tyvek"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Tyvek",
+        "title": "Coat",
+        "url": "https://www.metmuseum.org/art/collection/search/82181",
+        "id": "82181"
+      }
     ]
   },
   {
@@ -4770,6 +7146,22 @@ window.ART_TERMS = [
       "마일러",
       "Mylar",
       "폴리에스터 필름"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mylar",
+        "title": "3-in-1 Inflatable Kite / Splint / Body Warmer",
+        "url": "https://www.moma.org/collection/works/94593",
+        "id": "94593"
+      },
+      {
+        "museum": "The Met",
+        "medium": "silk, mylar",
+        "title": "Turban",
+        "url": "https://www.metmuseum.org/art/collection/search/116303",
+        "id": "116303"
+      }
     ]
   },
   {
@@ -4788,6 +7180,22 @@ window.ART_TERMS = [
       "트레이싱 페이퍼",
       "트레이싱지",
       "Tracing Paper"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on tracing paper",
+        "title": "The Manhattan Transcripts Project, New York, New York, Episode 3: The Tower (The Fall)",
+        "url": "https://www.moma.org/collection/works/41",
+        "id": "41"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite on tracing paper",
+        "title": "Angel Sealing the Servants of God (Study for the Anna, Margaret Sherman and Gertrude Van Dalfsen Memorial Window, Trinity Church, Buffalo, N.Y.)",
+        "url": "https://www.metmuseum.org/art/collection/search/11368",
+        "id": "11368"
+      }
     ]
   },
   {
@@ -4804,6 +7212,15 @@ window.ART_TERMS = [
       "카본카피",
       "카본 복사",
       "Carbon Copy"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carbon copy",
+        "title": "Objects and Events (to be arranged by G. Brecht)",
+        "url": "https://www.moma.org/collection/works/127315",
+        "id": "127315"
+      }
     ]
   },
   {
@@ -4839,6 +7256,22 @@ window.ART_TERMS = [
       "터펜타인",
       "테레빈유",
       "Turpentine"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Watercolor, crayon, ink, gilt paint, and turpentine wash on paper",
+        "title": "Entretien avec M. Clot",
+        "url": "https://www.moma.org/collection/works/37870",
+        "id": "37870"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil colors freely mixed with turpentine on canvas",
+        "title": "Young Woman with Her Hand over Her Mouth",
+        "url": "https://www.metmuseum.org/art/collection/search/782304",
+        "id": "782304"
+      }
     ]
   },
   {
@@ -4856,6 +7289,15 @@ window.ART_TERMS = [
     "aliases": [
       "해칭",
       "Hatching"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Etching (by Hollar), hatching and small burin touches (by Faithorne)",
+        "title": "Marriage at Cana (from Jeremy Taylor, \"The great Exemplar of Sanctity and Holy life according to the Christian institution,\" London, 1653)",
+        "url": "https://www.metmuseum.org/art/collection/search/360878",
+        "id": "360878"
+      }
     ]
   },
   {
@@ -4891,6 +7333,15 @@ window.ART_TERMS = [
       "스티플링",
       "점묘",
       "Stippling"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Etching and stippling",
+        "title": "A Seated Chinese Man and a Woman Carrying a Fish",
+        "url": "https://www.metmuseum.org/art/collection/search/394226",
+        "id": "394226"
+      }
     ]
   },
   {
@@ -5896,6 +8347,22 @@ window.ART_TERMS = [
     "aliases": [
       "공판",
       "stencil print"
+    ],
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stencil print",
+        "title": "Lament (Mother of God) [Beweinung (Mutter Gottes)]",
+        "url": "https://www.moma.org/collection/works/60850",
+        "id": "60850"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stencil print",
+        "title": "Compound",
+        "url": "https://www.metmuseum.org/art/collection/search/481929",
+        "id": "481929"
+      }
     ]
   },
   {
@@ -5917,7 +8384,16 @@ window.ART_TERMS = [
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "회화·서예 재료",
-    "practice": "시립 2026은 회화 I의 한지·화선지·장지·순지 등을 영문 캡션에서 Korean traditional paper로 통일해 기술한다. 국문 상세 재료명은 확인된 정보에 따라 구분한다."
+    "practice": "시립 2026은 회화 I의 한지·화선지·장지·순지 등을 영문 캡션에서 Korean traditional paper로 통일해 기술한다. 국문 상세 재료명은 확인된 정보에 따라 구분한다.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Burnt and torn Korean papers (Hanji) on Hanji",
+        "title": "Story",
+        "url": "https://www.metmuseum.org/art/collection/search/896600",
+        "id": "896600"
+      }
+    ]
   },
   {
     "id": 408,
@@ -6015,7 +8491,23 @@ window.ART_TERMS = [
       "비단"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk",
+        "title": "Scarf",
+        "url": "https://www.moma.org/collection/works/2176",
+        "id": "2176"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk",
+        "title": "Quilt, Tumbling Blocks with Signatures pattern",
+        "url": "https://www.metmuseum.org/art/collection/search/15391",
+        "id": "15391"
+      }
+    ]
   },
   {
     "id": 413,
@@ -6036,7 +8528,23 @@ window.ART_TERMS = [
       "면"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cotton",
+        "title": "Weaving",
+        "url": "https://www.moma.org/collection/works/1394",
+        "id": "1394"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton",
+        "title": "Ensemble",
+        "url": "https://www.metmuseum.org/art/collection/search/854546",
+        "id": "854546"
+      }
+    ]
   },
   {
     "id": 414,
@@ -6056,7 +8564,16 @@ window.ART_TERMS = [
       "광목"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Oil on unbleached cotton muslin",
+        "title": "Untitled (Remnant from 18 Happenings in 6 Parts)",
+        "url": "https://www.metmuseum.org/art/collection/search/637222",
+        "id": "637222"
+      }
+    ]
   },
   {
     "id": 415,
@@ -6076,7 +8593,23 @@ window.ART_TERMS = [
       "리넨"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Linen",
+        "title": "Rain Drapery Fabric",
+        "url": "https://www.moma.org/collection/works/1438",
+        "id": "1438"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Linen",
+        "title": "\"Les Travaux de la Manufacture\"",
+        "url": "https://www.metmuseum.org/art/collection/search/221839",
+        "id": "221839"
+      }
+    ]
   },
   {
     "id": 416,
@@ -6097,7 +8630,16 @@ window.ART_TERMS = [
       "마·삼베"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Linen and silk on hemp cloth",
+        "title": "\"Fisherman Design\" Tea Cloth",
+        "url": "https://www.metmuseum.org/art/collection/search/488240",
+        "id": "488240"
+      }
+    ]
   },
   {
     "id": 417,
@@ -6117,7 +8659,23 @@ window.ART_TERMS = [
       "마대"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on burlap",
+        "title": "Landscape with Yellow Nudes",
+        "url": "https://www.moma.org/collection/works/78479",
+        "id": "78479"
+      },
+      {
+        "museum": "The Met",
+        "medium": "burlap, rope",
+        "title": "Shoes",
+        "url": "https://www.metmuseum.org/art/collection/search/80102",
+        "id": "80102"
+      }
+    ]
   },
   {
     "id": 418,
@@ -6138,7 +8696,23 @@ window.ART_TERMS = [
       "카드보드"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cardboard",
+        "title": "Sher-e-Bangla Nagar, Capital of Bangladesh, Dhaka, Bangladesh (Dhaka roof study)",
+        "url": "https://www.moma.org/collection/works/82360",
+        "id": "82360"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cardboard",
+        "title": "Hat Box",
+        "url": "https://www.metmuseum.org/art/collection/search/20299",
+        "id": "20299"
+      }
+    ]
   },
   {
     "id": 419,
@@ -6158,7 +8732,23 @@ window.ART_TERMS = [
       "하드보드"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on hardboard",
+        "title": "Cry for Freedom",
+        "url": "https://www.moma.org/collection/works/420289",
+        "id": "420289"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Egg tempera on hardboard",
+        "title": "We crossed the River at McKonkey's Ferry 9 miles above Trenton ... the night was excessively severe ... which the men bore without the least murmur...-Tench Tilghman, 27 December 1776/Struggle Series - No. 10: Washington Crossing the Delaware",
+        "url": "https://www.metmuseum.org/art/collection/search/493552",
+        "id": "493552"
+      }
+    ]
   },
   {
     "id": 420,
@@ -6178,7 +8768,23 @@ window.ART_TERMS = [
       "모눈종이"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pencil on graph paper",
+        "title": "Study for Perpetuum Mobile",
+        "url": "https://www.moma.org/collection/works/33229",
+        "id": "33229"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite on graph paper",
+        "title": "Drawing for \"Graceland Mansion\"",
+        "url": "https://www.metmuseum.org/art/collection/search/481740",
+        "id": "481740"
+      }
+    ]
   },
   {
     "id": 421,
@@ -6198,7 +8804,23 @@ window.ART_TERMS = [
       "연필"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pencil",
+        "title": "Untitled (Study for Eight in Bed)",
+        "url": "https://www.moma.org/collection/works/136133",
+        "id": "136133"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pencil",
+        "title": "Studies for the title page and vignettes for Blumen vom Pöhlberg-Hang by Anna Wechsler",
+        "url": "https://www.metmuseum.org/art/collection/search/335779",
+        "id": "335779"
+      }
+    ]
   },
   {
     "id": 422,
@@ -6217,7 +8839,23 @@ window.ART_TERMS = [
       "colour pencil"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Colored pencil on paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/20059",
+        "id": "20059"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Colored pencil",
+        "title": "Two Reclining Nudes",
+        "url": "https://www.metmuseum.org/art/collection/search/334899",
+        "id": "334899"
+      }
+    ]
   },
   {
     "id": 423,
@@ -6238,7 +8876,23 @@ window.ART_TERMS = [
       "콩테"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Conté crayon on paper",
+        "title": "The Grove",
+        "url": "https://www.moma.org/collection/works/33414",
+        "id": "33414"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Conté crayon",
+        "title": "Embroidery; The Artist's Mother",
+        "url": "https://www.metmuseum.org/art/collection/search/334652",
+        "id": "334652"
+      }
+    ]
   },
   {
     "id": 424,
@@ -6258,7 +8912,23 @@ window.ART_TERMS = [
       "마커"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Marker on paper",
+        "title": "Holly Folly (two towers)",
+        "url": "https://www.moma.org/collection/works/294207",
+        "id": "294207"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Purple marker",
+        "title": "Uomo e Donna Container (Variation of two-and-three-unit systems)",
+        "url": "https://www.metmuseum.org/art/collection/search/344705",
+        "id": "344705"
+      }
+    ]
   },
   {
     "id": 425,
@@ -6278,7 +8948,23 @@ window.ART_TERMS = [
       "펜"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ballpoint pen",
+        "title": "Untitled (Woman with Spray Can)",
+        "url": "https://www.moma.org/collection/works/36315",
+        "id": "36315"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pen",
+        "title": "Design for a Doorway with Cartouche and Cross Above; Two Designs for Windows (verso)",
+        "url": "https://www.metmuseum.org/art/collection/search/346373",
+        "id": "346373"
+      }
+    ]
   },
   {
     "id": 426,
@@ -6319,7 +9005,23 @@ window.ART_TERMS = [
       "오일 스틱"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oilstick on paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/34633",
+        "id": "34633"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oilstick on paper",
+        "title": "Eclipse at Sea",
+        "url": "https://www.metmuseum.org/art/collection/search/282617",
+        "id": "282617"
+      }
+    ]
   },
   {
     "id": 428,
@@ -6339,7 +9041,23 @@ window.ART_TERMS = [
       "포스터 물감"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Poster paint on paper",
+        "title": "Imagine",
+        "url": "https://www.moma.org/collection/works/82513",
+        "id": "82513"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Poster paint",
+        "title": "Donald Duck, Huey Dewey and Louie, Pluto, Uncle Scrooge, Goofy, Mickey and Minnie Mouse on Amusement Ride",
+        "url": "https://www.metmuseum.org/art/collection/search/406113",
+        "id": "406113"
+      }
+    ]
   },
   {
     "id": 429,
@@ -6359,7 +9077,16 @@ window.ART_TERMS = [
       "광물성 안료"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cotton, mineral pigments",
+        "title": "Bògòlanfini (mud-cloth)",
+        "url": "https://www.metmuseum.org/art/collection/search/904740",
+        "id": "904740"
+      }
+    ]
   },
   {
     "id": 430,
@@ -6379,7 +9106,16 @@ window.ART_TERMS = [
       "분채"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Oil and acrylic with powdered pigments on canvas",
+        "title": "No. 13 (White, Red on Yellow)",
+        "url": "https://www.metmuseum.org/art/collection/search/484362",
+        "id": "484362"
+      }
+    ]
   },
   {
     "id": 431,
@@ -6399,7 +9135,16 @@ window.ART_TERMS = [
       "호분"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hanging scroll; ink and gofun (shell white) on paper",
+        "title": "須田剋太筆　「十方世界是一顆明珠　逐物為己逐己為物」|Phrases from Treasury of the True Dharma Eye",
+        "url": "https://www.metmuseum.org/art/collection/search/916635",
+        "id": "916635"
+      }
+    ]
   },
   {
     "id": 432,
@@ -6418,7 +9163,16 @@ window.ART_TERMS = [
       "농채"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Opaque color on paper",
+        "title": "A Pair of Mynas",
+        "url": "https://www.metmuseum.org/art/collection/search/825595",
+        "id": "825595"
+      }
+    ]
   },
   {
     "id": 433,
@@ -6439,7 +9193,16 @@ window.ART_TERMS = [
       "아교"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "silk; metal; linen; animal glue (?); paper;",
+        "title": "Book with Needlework Cover with Figures of Justice and Prudence",
+        "url": "https://www.metmuseum.org/art/collection/search/460836",
+        "id": "460836"
+      }
+    ]
   },
   {
     "id": 434,
@@ -6459,7 +9222,23 @@ window.ART_TERMS = [
       "금박"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold leaf on bronze",
+        "title": "Ghost Dance/Pedmarks",
+        "url": "https://www.moma.org/collection/works/81826",
+        "id": "81826"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold leaf",
+        "title": "Fragment of funerary mask",
+        "url": "https://www.metmuseum.org/art/collection/search/546344",
+        "id": "546344"
+      }
+    ]
   },
   {
     "id": 435,
@@ -6478,7 +9257,23 @@ window.ART_TERMS = [
       "은박"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lithograph with silver foil additions",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/75433",
+        "id": "75433"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood, silver leaf, mirror",
+        "title": "Vanity",
+        "url": "https://www.metmuseum.org/art/collection/search/489727",
+        "id": "489727"
+      }
+    ]
   },
   {
     "id": 436,
@@ -6497,7 +9292,16 @@ window.ART_TERMS = [
       "금분"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·서예 재료"
+    "topic": "회화·서예 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Lacquer on wood with powdered gold",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/55971",
+        "id": "55971"
+      }
+    ]
   },
   {
     "id": 437,
@@ -6514,11 +9318,28 @@ window.ART_TERMS = [
     "aliases": [
       "수묵화",
       "ink wash painting",
-      "수묵"
+      "수묵",
+      "ink wash drawing"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "회화·드로잉·서예 형식",
-    "practice": "시립 2026의 재료 표기에서는 먹의 농담 중심인 수묵과 비농담의 먹 사용을 구분한다. 국현 2022는 먹·색의 비중을 고려한 표기를 권장한다."
+    "practice": "시립 2026의 재료 표기에서는 먹의 농담 중심인 수묵과 비농담의 먹 사용을 구분한다. 국현 2022는 먹·색의 비중을 고려한 표기를 권장한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink wash on paper",
+        "title": "Casket, Cup and Apple",
+        "url": "https://www.moma.org/collection/works/37795",
+        "id": "37795"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ink wash",
+        "title": "Three Chicks",
+        "url": "https://www.metmuseum.org/art/collection/search/403371",
+        "id": "403371"
+      }
+    ]
   },
   {
     "id": 438,
@@ -6538,7 +9359,16 @@ window.ART_TERMS = [
       "수묵담채"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Handscroll; ink and pale color on silk",
+        "title": "元/明　佚名　舊傳 燕文貴　秋山蕭寺圖　軸|Buddhist Temples amid Autumn Mountains",
+        "url": "https://www.metmuseum.org/art/collection/search/40106",
+        "id": "40106"
+      }
+    ]
   },
   {
     "id": 439,
@@ -6558,7 +9388,23 @@ window.ART_TERMS = [
       "수묵채색"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink and color pencil on paper",
+        "title": "Joint Core System, project, Shinjuku, Tokyo, Japan (Elevation)",
+        "url": "https://www.moma.org/collection/works/815",
+        "id": "815"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ink and color on paper",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37982",
+        "id": "37982"
+      }
+    ]
   },
   {
     "id": 440,
@@ -6578,7 +9424,23 @@ window.ART_TERMS = [
       "채색"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink and metallic color on paper",
+        "title": "Sunset, Earthquake, Loneliness",
+        "url": "https://www.moma.org/collection/works/34650",
+        "id": "34650"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Color on paper",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37819",
+        "id": "37819"
+      }
+    ]
   },
   {
     "id": 441,
@@ -6598,7 +9460,23 @@ window.ART_TERMS = [
       "드로잉"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Drawing",
+        "title": "Architect’s House, Caracas, Venezuela,",
+        "url": "https://www.moma.org/collection/works/176739",
+        "id": "176739"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Drawing",
+        "title": "[Ornamental cast-iron pipe fittings]",
+        "url": "https://www.metmuseum.org/art/collection/search/350299",
+        "id": "350299"
+      }
+    ]
   },
   {
     "id": 442,
@@ -6618,7 +9496,23 @@ window.ART_TERMS = [
       "스케치"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on notebook paper and pencil sketch on verso",
+        "title": "Untitled study for Untitled (Club Scene)",
+        "url": "https://www.moma.org/collection/works/289758",
+        "id": "289758"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Limestone with ink sketch",
+        "title": "Artist's Sketch",
+        "url": "https://www.metmuseum.org/art/collection/search/474471",
+        "id": "474471"
+      }
+    ]
   },
   {
     "id": 443,
@@ -6738,7 +9632,16 @@ window.ART_TERMS = [
       "배접"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Straw on cardboard; paper lining",
+        "title": "Box",
+        "url": "https://www.metmuseum.org/art/collection/search/187266",
+        "id": "187266"
+      }
+    ]
   },
   {
     "id": 449,
@@ -6798,7 +9701,23 @@ window.ART_TERMS = [
       "음각"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Incised leaf",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/105850",
+        "id": "105850"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Limestone; incised",
+        "title": "Inscribed Stele",
+        "url": "https://www.metmuseum.org/art/collection/search/446118",
+        "id": "446118"
+      }
+    ]
   },
   {
     "id": 452,
@@ -6817,7 +9736,16 @@ window.ART_TERMS = [
       "양각"
     ],
     "source": "참고 영역: 국현 2022 pp.37–43, 66; 시립 2026 pp.24–29, 38. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "회화·드로잉·서예 형식"
+    "topic": "회화·드로잉·서예 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Limestone; carved in relief",
+        "title": "Arch with Running Vines, Leaves, and Fruit",
+        "url": "https://www.metmuseum.org/art/collection/search/448226",
+        "id": "448226"
+      }
+    ]
   },
   {
     "id": 453,
@@ -6837,7 +9765,23 @@ window.ART_TERMS = [
       "폭병풍"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on paper on folding screen",
+        "title": "Delight of Peaceful Life",
+        "url": "https://www.moma.org/collection/works/35908",
+        "id": "35908"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Two-panel folding screen",
+        "title": "日根対山筆　「林塘秋暇」|“At leisure in a lakeside grove in autumn”",
+        "url": "https://www.metmuseum.org/art/collection/search/748259",
+        "id": "748259"
+      }
+    ]
   },
   {
     "id": 454,
@@ -6857,7 +9801,16 @@ window.ART_TERMS = [
       "족자"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hanging scroll",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/40424",
+        "id": "40424"
+      }
+    ]
   },
   {
     "id": 455,
@@ -6877,7 +9830,16 @@ window.ART_TERMS = [
       "두루마리"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Handscroll; silk",
+        "title": "清  佚名  楷書英連成父母  誥命  卷|Scroll of Commission",
+        "url": "https://www.metmuseum.org/art/collection/search/51765",
+        "id": "51765"
+      }
+    ]
   },
   {
     "id": 456,
@@ -6897,7 +9859,23 @@ window.ART_TERMS = [
       "화첩"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on album page",
+        "title": "Cardboard Landscapes",
+        "url": "https://www.moma.org/collection/works/298930",
+        "id": "298930"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Album",
+        "title": "Les Désastres de Paris: 1871",
+        "url": "https://www.metmuseum.org/art/collection/search/282689",
+        "id": "282689"
+      }
+    ]
   },
   {
     "id": 457,
@@ -6918,7 +9896,16 @@ window.ART_TERMS = [
       "접선·부채"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Folding fan; ink on paper",
+        "title": "近代  吳琴木  梅花  扇面|Plum",
+        "url": "https://www.metmuseum.org/art/collection/search/36292",
+        "id": "36292"
+      }
+    ]
   },
   {
     "id": 458,
@@ -6958,7 +9945,16 @@ window.ART_TERMS = [
       "인장·낙관"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Embossed seal print",
+        "title": "St Dionysius, St Emmeram, and St Wolfgang",
+        "url": "https://www.metmuseum.org/art/collection/search/338292",
+        "id": "338292"
+      }
+    ]
   },
   {
     "id": 460,
@@ -6979,7 +9975,23 @@ window.ART_TERMS = [
       "패널"
     ],
     "source": "참고 영역: 국현 2022 pp.37, 66, 72; 시립 2026 pp.25–26, 38, 40. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "전통 작품 형식"
+    "topic": "전통 작품 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on panel",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/174937",
+        "id": "174937"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Panel",
+        "title": "Portrait of Benjamin Franklin",
+        "url": "https://www.metmuseum.org/art/collection/search/472",
+        "id": "472"
+      }
+    ]
   },
   {
     "id": 461,
@@ -7019,7 +10031,23 @@ window.ART_TERMS = [
       "포토 에칭"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photo-etching",
+        "title": "Viaduct II",
+        "url": "https://www.moma.org/collection/works/59715",
+        "id": "59715"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photo-etching",
+        "title": "A Day in Times Square",
+        "url": "https://www.metmuseum.org/art/collection/search/390880",
+        "id": "390880"
+      }
+    ]
   },
   {
     "id": 463,
@@ -7036,10 +10064,27 @@ window.ART_TERMS = [
     "aliases": [
       "탁",
       "rubbings",
-      "탁본"
+      "탁본",
+      "ink rubbing"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rubbing and stencil",
+        "title": "Whitney Murders",
+        "url": "https://www.moma.org/collection/works/69460",
+        "id": "69460"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite rubbing",
+        "title": "Hinge",
+        "url": "https://www.metmuseum.org/art/collection/search/386693",
+        "id": "386693"
+      }
+    ]
   },
   {
     "id": 464,
@@ -7101,7 +10146,16 @@ window.ART_TERMS = [
       "판자국"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Etching, trial proof, trimmed to plate mark",
+        "title": "The Battery",
+        "url": "https://www.metmuseum.org/art/collection/search/380975",
+        "id": "380975"
+      }
+    ]
   },
   {
     "id": 467,
@@ -7143,7 +10197,23 @@ window.ART_TERMS = [
       "인쇄본·쇄"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Engraving (inkless surface impression)",
+        "title": "Untitled (11), state I of II",
+        "url": "https://www.moma.org/collection/works/64149",
+        "id": "64149"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Etching (posthumous impression)",
+        "title": "Evening (Evening at Dordrecht)",
+        "url": "https://www.metmuseum.org/art/collection/search/339433",
+        "id": "339433"
+      }
+    ]
   },
   {
     "id": 469,
@@ -7163,7 +10233,16 @@ window.ART_TERMS = [
       "판색조"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Etching with plate tone",
+        "title": "Old Lace, Cos Cob",
+        "url": "https://www.metmuseum.org/art/collection/search/340571",
+        "id": "340571"
+      }
+    ]
   },
   {
     "id": 470,
@@ -7183,7 +10262,16 @@ window.ART_TERMS = [
       "버니싱"
     ],
     "source": "참고 영역: 국현 2022 pp.44–45; 시립 2026 pp.29–30. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "판화·인쇄"
+    "topic": "판화·인쇄",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Earthenware with burnishing",
+        "title": "灰陶蒙古男俑|Figure of Mongol",
+        "url": "https://www.metmuseum.org/art/collection/search/74174",
+        "id": "74174"
+      }
+    ]
   },
   {
     "id": 471,
@@ -7222,11 +10310,21 @@ window.ART_TERMS = [
       "안료 잉크젯 프린트",
       "디지털 잉크젯 피그먼트 프린트",
       "digital pigment print",
-      "디지털 피그먼트 프린트"
+      "디지털 피그먼트 프린트",
+      "pigment inkjet print"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "사진·출력·마운팅",
-    "practice": "국현 2022: 디지털잉크젯프린트라는 공정명으로 통일. 시립 2026: 안료 잉크가 확인되면 피그먼트를 포함하여 기술할 수 있다."
+    "practice": "국현 2022: 디지털잉크젯프린트라는 공정명으로 통일. 시립 2026: 안료 잉크가 확인되면 피그먼트를 포함하여 기술할 수 있다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pigment Inkjet print",
+        "title": "Simón's Lines from the portfolio The Met 150",
+        "url": "https://www.moma.org/collection/works/430817",
+        "id": "430817"
+      }
+    ]
   },
   {
     "id": 473,
@@ -7266,7 +10364,16 @@ window.ART_TERMS = [
       "반다이크 브라운 프린트"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Van Dyke brown print, on four sheets",
+        "title": "Reframing the Past",
+        "url": "https://www.moma.org/collection/works/69409",
+        "id": "69409"
+      }
+    ]
   },
   {
     "id": 475,
@@ -7284,10 +10391,28 @@ window.ART_TERMS = [
       "검프린트",
       "gum dichromate",
       "고무 중크롬산 인화",
-      "검 바이크로메이트 프린트"
+      "검 바이크로메이트 프린트",
+      "gum bichromate",
+      "gum print"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gum bichromate print",
+        "title": "Girl by Four Highways",
+        "url": "https://www.moma.org/collection/works/45662",
+        "id": "45662"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gum bichromate print",
+        "title": "The Ring Toss",
+        "url": "https://www.metmuseum.org/art/collection/search/267717",
+        "id": "267717"
+      }
+    ]
   },
   {
     "id": 476,
@@ -7308,7 +10433,23 @@ window.ART_TERMS = [
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "사진·출력·마운팅",
-    "practice": "국현 2022는 시바크롬/일포크롬 명칭을 제시한다. 시립 2026은 실버 다이 블리치라는 공정명을 우선하고 필요한 경우 상표를 병기한다."
+    "practice": "국현 2022는 시바크롬/일포크롬 명칭을 제시한다. 시립 2026은 실버 다이 블리치라는 공정명을 우선하고 필요한 경우 상표를 병기한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver dye bleach print",
+        "title": "Woman Twirling",
+        "url": "https://www.moma.org/collection/works/43871",
+        "id": "43871"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver dye bleach print",
+        "title": "Individuals",
+        "url": "https://www.metmuseum.org/art/collection/search/282774",
+        "id": "282774"
+      }
+    ]
   },
   {
     "id": 477,
@@ -7329,7 +10470,23 @@ window.ART_TERMS = [
       "시바크롬"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cibachrome prints pasted on paper",
+        "title": "The afternoon almost evening",
+        "url": "https://www.moma.org/collection/works/205972",
+        "id": "205972"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stained glass, Cibachrome transparency and Fresnel lens",
+        "title": "The Persistence of Vision",
+        "url": "https://www.metmuseum.org/art/collection/search/482422",
+        "id": "482422"
+      }
+    ]
   },
   {
     "id": 478,
@@ -7349,7 +10506,23 @@ window.ART_TERMS = [
       "디퓨전 트랜스퍼 프린트"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Five black and white dye-diffusion transfer prints",
+        "title": "Black Forest",
+        "url": "https://www.moma.org/collection/works/52429",
+        "id": "52429"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Instant diffusion transfer print (Polaroid)",
+        "title": "[No Title]",
+        "url": "https://www.metmuseum.org/art/collection/search/282221",
+        "id": "282221"
+      }
+    ]
   },
   {
     "id": 479,
@@ -7372,7 +10545,16 @@ window.ART_TERMS = [
       "즉석사진"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Color instant print",
+        "title": "Photo-Transformation",
+        "url": "https://www.moma.org/collection/works/45409",
+        "id": "45409"
+      }
+    ]
   },
   {
     "id": 480,
@@ -7392,7 +10574,23 @@ window.ART_TERMS = [
       "프레송 프린트"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fresson color print",
+        "title": "Alison, Bathing Suit",
+        "url": "https://www.moma.org/collection/works/52872",
+        "id": "52872"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Fresson print",
+        "title": "Odalisque",
+        "url": "https://www.metmuseum.org/art/collection/search/263560",
+        "id": "263560"
+      }
+    ]
   },
   {
     "id": 481,
@@ -7433,7 +10631,23 @@ window.ART_TERMS = [
       "사진 유제"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ten canvas panels with photographic emulsion",
+        "title": "Figure Horizon #1",
+        "url": "https://www.moma.org/collection/works/52862",
+        "id": "52862"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photographic emulsion, acrylic on canvas, wood",
+        "title": "Promontory",
+        "url": "https://www.metmuseum.org/art/collection/search/905764",
+        "id": "905764"
+      }
+    ]
   },
   {
     "id": 483,
@@ -7454,7 +10668,23 @@ window.ART_TERMS = [
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
     "topic": "사진·출력·마운팅",
-    "practice": "국현 2022는 일반 지지체도 인화 방식과 함께 표기하는 예시를 제공한다. 시립 2026은 일반 인화지는 생략할 수 있고 특수 지지체는 명시한다."
+    "practice": "국현 2022는 일반 지지체도 인화 방식과 함께 표기하는 예시를 제공한다. 시립 2026은 일반 인화지는 생략할 수 있고 특수 지지체는 명시한다.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chromogenic photographic paper",
+        "title": "Three Color Curl (CMY: Irvine, California, August 19th 2008, Fuji Crystal Archive Type C)",
+        "url": "https://www.moma.org/collection/works/128442",
+        "id": "128442"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Contact print and red marker on photographic paper",
+        "title": "Design for Chess Pieces",
+        "url": "https://www.metmuseum.org/art/collection/search/491817",
+        "id": "491817"
+      }
+    ]
   },
   {
     "id": 484,
@@ -7494,7 +10724,16 @@ window.ART_TERMS = [
       "RC 인화지"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print (resin-coated)",
+        "title": "Dionysus-Hera",
+        "url": "https://www.moma.org/collection/works/45599",
+        "id": "45599"
+      }
+    ]
   },
   {
     "id": 486,
@@ -7678,7 +10917,23 @@ window.ART_TERMS = [
       "매트·매트보드"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mat board",
+        "title": "Sher-e-Bangla Nagar, Capital of Bangladesh, Dhaka, Bangladesh (Study for Prayer Hall)",
+        "url": "https://www.moma.org/collection/works/82368",
+        "id": "82368"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on mat board",
+        "title": "Fay Chandler",
+        "url": "https://www.metmuseum.org/art/collection/search/484371",
+        "id": "484371"
+      }
+    ]
   },
   {
     "id": 495,
@@ -7698,7 +10953,16 @@ window.ART_TERMS = [
       "배면판"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Printed card with backing board",
+        "title": "[Announcement for \"Where Is The Nearest Camera?\", Spruth Magers, London]",
+        "url": "https://www.metmuseum.org/art/collection/search/659500",
+        "id": "659500"
+      }
+    ]
   },
   {
     "id": 496,
@@ -7718,7 +10982,16 @@ window.ART_TERMS = [
       "사진 조색"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·출력·마운팅"
+    "topic": "사진·출력·마운팅",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver selenium toned print",
+        "title": "Shah Hamadan Dargah, Srinagar, Kashmir 1990",
+        "url": "https://www.metmuseum.org/art/collection/search/898049",
+        "id": "898049"
+      }
+    ]
   },
   {
     "id": 497,
@@ -7738,7 +11011,16 @@ window.ART_TERMS = [
       "안료 잉크"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pigment ink print",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/76992",
+        "id": "76992"
+      }
+    ]
   },
   {
     "id": 498,
@@ -7758,7 +11040,16 @@ window.ART_TERMS = [
       "염료 잉크"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Portfolio of ten screenprints with synthetic dye-based ink additions",
+        "title": "Flowers (Hand-Colored)",
+        "url": "https://www.moma.org/collection/works/73458",
+        "id": "73458"
+      }
+    ]
   },
   {
     "id": 499,
@@ -7778,7 +11069,23 @@ window.ART_TERMS = [
       "검 아라비아"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gum arabic and pencil on paper",
+        "title": "Rocks",
+        "url": "https://www.moma.org/collection/works/97249",
+        "id": "97249"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lithograph with gum arabic",
+        "title": "Design for Cabriolet Carriage",
+        "url": "https://www.metmuseum.org/art/collection/search/379427",
+        "id": "379427"
+      }
+    ]
   },
   {
     "id": 500,
@@ -7798,7 +11105,16 @@ window.ART_TERMS = [
       "바리타"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photograph on Baryta paper",
+        "title": "Double Happiness (Photograph of the installation at the Shenzhen-Hong Kong Bi-City Biennale of Urbanism and Architecture)",
+        "url": "https://www.moma.org/collection/works/159014",
+        "id": "159014"
+      }
+    ]
   },
   {
     "id": 501,
@@ -7819,7 +11135,23 @@ window.ART_TERMS = [
       "면섬유지"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stenciled cotton rag pulp on paper",
+        "title": "Fragments and Shadows",
+        "url": "https://www.moma.org/collection/works/82626",
+        "id": "82626"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stenciled cotton rag pulp on paper",
+        "title": "Agua y Acero",
+        "url": "https://www.metmuseum.org/art/collection/search/491995",
+        "id": "491995"
+      }
+    ]
   },
   {
     "id": 502,
@@ -7839,7 +11171,16 @@ window.ART_TERMS = [
       "판화지"
     ],
     "source": "참고 영역: 국현 2022 pp.52–55; 시립 2026 pp.30–33. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "사진·새 재료"
+    "topic": "사진·새 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Printing ink on Arches printing paper",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/705239",
+        "id": "705239"
+      }
+    ]
   },
   {
     "id": 503,
@@ -7859,7 +11200,23 @@ window.ART_TERMS = [
       "나무·목재"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood",
+        "title": "Bridge of Houses Project, Melbourne, Australia (Scale model 1/16\" = 1'0\")",
+        "url": "https://www.moma.org/collection/works/968",
+        "id": "968"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood",
+        "title": "Ceremonial Board (Malu)",
+        "url": "https://www.metmuseum.org/art/collection/search/311159",
+        "id": "311159"
+      }
+    ]
   },
   {
     "id": 504,
@@ -7879,7 +11236,23 @@ window.ART_TERMS = [
       "소나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pine",
+        "title": "A200 AJUT",
+        "url": "https://www.moma.org/collection/works/81985",
+        "id": "81985"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pine",
+        "title": "Bench",
+        "url": "https://www.metmuseum.org/art/collection/search/458",
+        "id": "458"
+      }
+    ]
   },
   {
     "id": 505,
@@ -7899,7 +11272,23 @@ window.ART_TERMS = [
       "참나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oak",
+        "title": "Chair",
+        "url": "https://www.moma.org/collection/works/1403",
+        "id": "1403"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oak",
+        "title": "Side Chair",
+        "url": "https://www.metmuseum.org/art/collection/search/1694",
+        "id": "1694"
+      }
+    ]
   },
   {
     "id": 506,
@@ -7919,7 +11308,23 @@ window.ART_TERMS = [
       "호두나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Walnut",
+        "title": "Man with a Dead Bird",
+        "url": "https://www.moma.org/collection/works/80854",
+        "id": "80854"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Walnut",
+        "title": "Saint Anthony Abbot",
+        "url": "https://www.metmuseum.org/art/collection/search/469913",
+        "id": "469913"
+      }
+    ]
   },
   {
     "id": 507,
@@ -7939,7 +11344,23 @@ window.ART_TERMS = [
       "벚나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cherry wood",
+        "title": "Salt and Pepper Dish and Shaker",
+        "url": "https://www.moma.org/collection/works/4410",
+        "id": "4410"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cherry wood",
+        "title": "Music Stand",
+        "url": "https://www.metmuseum.org/art/collection/search/481986",
+        "id": "481986"
+      }
+    ]
   },
   {
     "id": 508,
@@ -7958,7 +11379,23 @@ window.ART_TERMS = [
       "느티나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Turned zelkova wood, rice paper, lacquer, and gold",
+        "title": "Weeping Willow Tea Caddy",
+        "url": "https://www.moma.org/collection/works/4441",
+        "id": "4441"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Zelkova wood, lacquered lid",
+        "title": "欅水指|Zelkova Freshwater Container (Mizusashi)",
+        "url": "https://www.metmuseum.org/art/collection/search/893962",
+        "id": "893962"
+      }
+    ]
   },
   {
     "id": 509,
@@ -7977,7 +11414,23 @@ window.ART_TERMS = [
       "흑단"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ebony",
+        "title": "Torso",
+        "url": "https://www.moma.org/collection/works/80829",
+        "id": "80829"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ebony",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/59656",
+        "id": "59656"
+      }
+    ]
   },
   {
     "id": 510,
@@ -7997,7 +11450,23 @@ window.ART_TERMS = [
       "장미나무·로즈우드"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rosewood",
+        "title": "Letter Opener",
+        "url": "https://www.moma.org/collection/works/2743",
+        "id": "2743"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Rosewood",
+        "title": "Armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/234",
+        "id": "234"
+      }
+    ]
   },
   {
     "id": 511,
@@ -8017,7 +11486,23 @@ window.ART_TERMS = [
       "너도밤나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Beech",
+        "title": "Jason Chair",
+        "url": "https://www.moma.org/collection/works/1663",
+        "id": "1663"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Beech",
+        "title": "Cane armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/171",
+        "id": "171"
+      }
+    ]
   },
   {
     "id": 512,
@@ -8036,7 +11521,16 @@ window.ART_TERMS = [
       "오동나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Paulownia wood, metal strings",
+        "title": "Hawk-shaped Koto",
+        "url": "https://www.metmuseum.org/art/collection/search/502124",
+        "id": "502124"
+      }
+    ]
   },
   {
     "id": 513,
@@ -8056,7 +11550,23 @@ window.ART_TERMS = [
       "자작나무"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Birch",
+        "title": "Stacking Stools (model 60)",
+        "url": "https://www.moma.org/collection/works/1881",
+        "id": "1881"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Birch",
+        "title": "Armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/255",
+        "id": "255"
+      }
+    ]
   },
   {
     "id": 514,
@@ -8076,7 +11586,23 @@ window.ART_TERMS = [
       "합판"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plywood",
+        "title": "Platter",
+        "url": "https://www.moma.org/collection/works/2977",
+        "id": "2977"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plywood",
+        "title": "Side Chair",
+        "url": "https://www.metmuseum.org/art/collection/search/1698",
+        "id": "1698"
+      }
+    ]
   },
   {
     "id": 515,
@@ -8096,7 +11622,23 @@ window.ART_TERMS = [
       "중밀도섬유판"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Maple and MDF",
+        "title": "Table Chair",
+        "url": "https://www.moma.org/collection/works/113408",
+        "id": "113408"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Medium-density fiberboard, paint, casters",
+        "title": "Basic Screen",
+        "url": "https://www.metmuseum.org/art/collection/search/925989",
+        "id": "925989"
+      }
+    ]
   },
   {
     "id": 516,
@@ -8117,7 +11659,16 @@ window.ART_TERMS = [
       "괴목"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Burl wood (possibly nanmu), bone, textile",
+        "title": "Gunpowder Flask (清  火藥壺)",
+        "url": "https://www.metmuseum.org/art/collection/search/30423",
+        "id": "30423"
+      }
+    ]
   },
   {
     "id": 517,
@@ -8137,7 +11688,23 @@ window.ART_TERMS = [
       "돌·석재"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stone",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/80923",
+        "id": "80923"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stone",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38159",
+        "id": "38159"
+      }
+    ]
   },
   {
     "id": 518,
@@ -8157,7 +11724,23 @@ window.ART_TERMS = [
       "화강암·화강석"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Granite",
+        "title": "Seated Woman",
+        "url": "https://www.moma.org/collection/works/81024",
+        "id": "81024"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Granite",
+        "title": "Funerary Figure of Akhenaten",
+        "url": "https://www.metmuseum.org/art/collection/search/544686",
+        "id": "544686"
+      }
+    ]
   },
   {
     "id": 519,
@@ -8176,7 +11759,23 @@ window.ART_TERMS = [
       "현무암"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sand-cast basalt",
+        "title": "Vulcania, St. Ours-les-Roches, Auvergne, France (Scale model, 1:1000)",
+        "url": "https://www.moma.org/collection/works/1032",
+        "id": "1032"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Basalt",
+        "title": "Orthostat relief: lion-hunt scene",
+        "url": "https://www.metmuseum.org/art/collection/search/324008",
+        "id": "324008"
+      }
+    ]
   },
   {
     "id": 520,
@@ -8195,7 +11794,23 @@ window.ART_TERMS = [
       "석회암·석회석"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Limestone",
+        "title": "Temptation of St. Anthony",
+        "url": "https://www.moma.org/collection/works/80980",
+        "id": "80980"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Limestone",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38239",
+        "id": "38239"
+      }
+    ]
   },
   {
     "id": 521,
@@ -8214,7 +11829,16 @@ window.ART_TERMS = [
       "안산암"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Andesite",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38267",
+        "id": "38267"
+      }
+    ]
   },
   {
     "id": 522,
@@ -8235,7 +11859,16 @@ window.ART_TERMS = [
       "오석"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Black stone",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38124",
+        "id": "38124"
+      }
+    ]
   },
   {
     "id": 523,
@@ -8255,7 +11888,16 @@ window.ART_TERMS = [
       "흑요석"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Obsidian",
+        "title": "Amulet with a Lamashtu demon",
+        "url": "https://www.metmuseum.org/art/collection/search/326961",
+        "id": "326961"
+      }
+    ]
   },
   {
     "id": 524,
@@ -8294,7 +11936,23 @@ window.ART_TERMS = [
       "철"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Iron",
+        "title": "High Night, II",
+        "url": "https://www.moma.org/collection/works/80781",
+        "id": "80781"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Iron",
+        "title": "Staff: Female Figure",
+        "url": "https://www.metmuseum.org/art/collection/search/312423",
+        "id": "312423"
+      }
+    ]
   },
   {
     "id": 526,
@@ -8314,7 +11972,23 @@ window.ART_TERMS = [
       "강철"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Steel",
+        "title": "Padlock",
+        "url": "https://www.moma.org/collection/works/2443",
+        "id": "2443"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Steel",
+        "title": "Blade for a Dagger (Tantō)",
+        "url": "https://www.metmuseum.org/art/collection/search/24948",
+        "id": "24948"
+      }
+    ]
   },
   {
     "id": 527,
@@ -8334,7 +12008,23 @@ window.ART_TERMS = [
       "주철·무쇠"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cast iron",
+        "title": "Balcony Railing",
+        "url": "https://www.moma.org/collection/works/2233",
+        "id": "2233"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cast iron",
+        "title": "Armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/206",
+        "id": "206"
+      }
+    ]
   },
   {
     "id": 528,
@@ -8354,7 +12044,23 @@ window.ART_TERMS = [
       "연철"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wrought iron",
+        "title": "Grille from the Casa Milá (La Pedrera), Barcelona, Spain",
+        "url": "https://www.moma.org/collection/works/3844",
+        "id": "3844"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wrought iron",
+        "title": "Hinge",
+        "url": "https://www.metmuseum.org/art/collection/search/4323",
+        "id": "4323"
+      }
+    ]
   },
   {
     "id": 529,
@@ -8375,7 +12081,23 @@ window.ART_TERMS = [
       "구리·동"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Copper",
+        "title": "Plates",
+        "url": "https://www.moma.org/collection/works/2690",
+        "id": "2690"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Copper",
+        "title": "Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/9580",
+        "id": "9580"
+      }
+    ]
   },
   {
     "id": 530,
@@ -8396,7 +12118,16 @@ window.ART_TERMS = [
       "동합금"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Copper alloy",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38945",
+        "id": "38945"
+      }
+    ]
   },
   {
     "id": 531,
@@ -8416,7 +12147,16 @@ window.ART_TERMS = [
       "백동"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Copper-nickel alloy",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/65012",
+        "id": "65012"
+      }
+    ]
   },
   {
     "id": 532,
@@ -8437,7 +12177,23 @@ window.ART_TERMS = [
       "양백·양은"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polished nickel silver",
+        "title": "Maldive Tray",
+        "url": "https://www.moma.org/collection/works/4050",
+        "id": "4050"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Nickel silver",
+        "title": "Pendant with Crescent and Fish",
+        "url": "https://www.metmuseum.org/art/collection/search/316213",
+        "id": "316213"
+      }
+    ]
   },
   {
     "id": 533,
@@ -8457,7 +12213,23 @@ window.ART_TERMS = [
       "아연"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Zinc etching",
+        "title": "Harper's July",
+        "url": "https://www.moma.org/collection/works/8178",
+        "id": "8178"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass, zinc",
+        "title": "Window",
+        "url": "https://www.metmuseum.org/art/collection/search/9821",
+        "id": "9821"
+      }
+    ]
   },
   {
     "id": 534,
@@ -8477,7 +12249,23 @@ window.ART_TERMS = [
       "납"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lead",
+        "title": "Jackson Pollock",
+        "url": "https://www.moma.org/collection/works/80879",
+        "id": "80879"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lead",
+        "title": "Lead votive plaque",
+        "url": "https://www.metmuseum.org/art/collection/search/251147",
+        "id": "251147"
+      }
+    ]
   },
   {
     "id": 535,
@@ -8497,7 +12285,23 @@ window.ART_TERMS = [
       "크롬"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chromium",
+        "title": "Flush Valve",
+        "url": "https://www.moma.org/collection/works/2704",
+        "id": "2704"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tin bronze, leaded with a trace of chromium",
+        "title": "Bell",
+        "url": "https://www.metmuseum.org/art/collection/search/502333",
+        "id": "502333"
+      }
+    ]
   },
   {
     "id": 536,
@@ -8517,7 +12321,23 @@ window.ART_TERMS = [
       "금"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold",
+        "title": "Wallet Corner",
+        "url": "https://www.moma.org/collection/works/3932",
+        "id": "3932"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold",
+        "title": "Pair of gold armbands",
+        "url": "https://www.metmuseum.org/art/collection/search/254842",
+        "id": "254842"
+      }
+    ]
   },
   {
     "id": 537,
@@ -8537,7 +12357,23 @@ window.ART_TERMS = [
       "은"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver",
+        "title": "Maldive Tray",
+        "url": "https://www.moma.org/collection/works/1166",
+        "id": "1166"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver",
+        "title": "Basket",
+        "url": "https://www.metmuseum.org/art/collection/search/364",
+        "id": "364"
+      }
+    ]
   },
   {
     "id": 538,
@@ -8557,7 +12393,23 @@ window.ART_TERMS = [
       "정은"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sterling silver",
+        "title": "Forks and Spoons",
+        "url": "https://www.moma.org/collection/works/2074",
+        "id": "2074"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sterling silver",
+        "title": "Necklace",
+        "url": "https://www.metmuseum.org/art/collection/search/83298",
+        "id": "83298"
+      }
+    ]
   },
   {
     "id": 539,
@@ -8578,7 +12430,23 @@ window.ART_TERMS = [
       "금속판"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted sheet metal",
+        "title": "Lambda Chair",
+        "url": "https://www.moma.org/collection/works/1288",
+        "id": "1288"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sheet-metal",
+        "title": "Wall panel (four narrow panels)",
+        "url": "https://www.metmuseum.org/art/collection/search/495571",
+        "id": "495571"
+      }
+    ]
   },
   {
     "id": 540,
@@ -8599,7 +12467,23 @@ window.ART_TERMS = [
       "철사·금속선"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wire",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/136966",
+        "id": "136966"
+      },
+      {
+        "museum": "The Met",
+        "medium": "wire",
+        "title": "Cage crinoline",
+        "url": "https://www.metmuseum.org/art/collection/search/114257",
+        "id": "114257"
+      }
+    ]
   },
   {
     "id": 541,
@@ -8618,7 +12502,23 @@ window.ART_TERMS = [
       "시멘트"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cement with burlap",
+        "title": "Larkin Company Administration Building, Buffalo, NY",
+        "url": "https://www.moma.org/collection/works/161766",
+        "id": "161766"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cement",
+        "title": "Abacus",
+        "url": "https://www.metmuseum.org/art/collection/search/472184",
+        "id": "472184"
+      }
+    ]
   },
   {
     "id": 542,
@@ -8637,7 +12537,23 @@ window.ART_TERMS = [
       "콘크리트"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Concrete",
+        "title": "Dentil frieze from the Bogk House, Milwaukee, WI",
+        "url": "https://www.moma.org/collection/works/161787",
+        "id": "161787"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cast concrete",
+        "title": "Corbels from entrance of Tiffany home",
+        "url": "https://www.metmuseum.org/art/collection/search/812049",
+        "id": "812049"
+      }
+    ]
   },
   {
     "id": 543,
@@ -8658,7 +12574,23 @@ window.ART_TERMS = [
       "합성수지"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Synthetic resin and ceramic",
+        "title": "Kom BV Vases",
+        "url": "https://www.moma.org/collection/works/3560",
+        "id": "3560"
+      },
+      {
+        "museum": "The Met",
+        "medium": "18K gold and synthetic resin",
+        "title": "\"Anello da Mignolo\" (Ring for Little Finger)",
+        "url": "https://www.metmuseum.org/art/collection/search/495331",
+        "id": "495331"
+      }
+    ]
   },
   {
     "id": 544,
@@ -8678,7 +12610,23 @@ window.ART_TERMS = [
       "섬유강화플라스틱"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "FRP RTM fiberglass and steel",
+        "title": "The Multilingual Chair",
+        "url": "https://www.moma.org/collection/works/3895",
+        "id": "3895"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Aluminum, fiber reinforced plastic, PA12 nylon, stainless Steel, powder coating, cementitious grout, bronze, polyurethane paint",
+        "title": "As Long as the Sun Lasts (commissioned for The Met's Iris and B. Gerald Cantor Roof Garden, 2021)",
+        "url": "https://www.metmuseum.org/art/collection/search/848735",
+        "id": "848735"
+      }
+    ]
   },
   {
     "id": 545,
@@ -8698,7 +12646,23 @@ window.ART_TERMS = [
       "폴리우레탄"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyurethane",
+        "title": "Soft Vase",
+        "url": "https://www.moma.org/collection/works/437124",
+        "id": "437124"
+      },
+      {
+        "museum": "The Met",
+        "medium": "polyurethane",
+        "title": "\"Silicon Body\"",
+        "url": "https://www.metmuseum.org/art/collection/search/934628",
+        "id": "934628"
+      }
+    ]
   },
   {
     "id": 546,
@@ -8719,7 +12683,23 @@ window.ART_TERMS = [
       "폴리스티렌"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polystyrene",
+        "title": "Boxes",
+        "url": "https://www.moma.org/collection/works/3027",
+        "id": "3027"
+      },
+      {
+        "museum": "The Met",
+        "medium": "nylon, viscose, polystyrene",
+        "title": "Stockings",
+        "url": "https://www.metmuseum.org/art/collection/search/918906",
+        "id": "918906"
+      }
+    ]
   },
   {
     "id": 547,
@@ -8739,7 +12719,16 @@ window.ART_TERMS = [
       "우레아 수지"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Painted steel, poly(methyl methacrylate) (PMMA), mirrored glass, and urea-formaldehyde resin (UF)",
+        "title": "\"Lanterne Japonaise\" Lamp",
+        "url": "https://www.metmuseum.org/art/collection/search/483857",
+        "id": "483857"
+      }
+    ]
   },
   {
     "id": 548,
@@ -8759,10 +12748,27 @@ window.ART_TERMS = [
       "플렉시글라스",
       "Plexiglas",
       "Plexiglass",
-      "아크릴판"
+      "아크릴판",
+      "acrylic plastic"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic plastic",
+        "title": "Boxes",
+        "url": "https://www.moma.org/collection/works/4390",
+        "id": "4390"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Poly(methyl methacrylate) (PMMA), glass",
+        "title": "\"Flower Vase #3\"",
+        "url": "https://www.metmuseum.org/art/collection/search/491723",
+        "id": "491723"
+      }
+    ]
   },
   {
     "id": 549,
@@ -8782,7 +12788,23 @@ window.ART_TERMS = [
       "폴리염화비닐"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "PVC",
+        "title": "Soft Lamps Hanging Lamp",
+        "url": "https://www.moma.org/collection/works/3553",
+        "id": "3553"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic (polyvinyl chloride)",
+        "title": "Suit",
+        "url": "https://www.metmuseum.org/art/collection/search/79053",
+        "id": "79053"
+      }
+    ]
   },
   {
     "id": 550,
@@ -8802,7 +12824,23 @@ window.ART_TERMS = [
       "폴리락트산"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyactic acid (PLA)",
+        "title": "UCCA Dune Art Museum, Aranya, Hebei, China (Spatial model, scale 1:50)",
+        "url": "https://www.moma.org/collection/works/416126",
+        "id": "416126"
+      },
+      {
+        "museum": "The Met",
+        "medium": "PLA (polylactic acid) resin",
+        "title": "\"Out of Body, In Dress\"",
+        "url": "https://www.metmuseum.org/art/collection/search/934631",
+        "id": "934631"
+      }
+    ]
   },
   {
     "id": 551,
@@ -8823,7 +12861,23 @@ window.ART_TERMS = [
       "발포체"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyurethane foam",
+        "title": "Zwirl Football",
+        "url": "https://www.moma.org/collection/works/92885",
+        "id": "92885"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic (foam)",
+        "title": "Helmet",
+        "url": "https://www.metmuseum.org/art/collection/search/175156",
+        "id": "175156"
+      }
+    ]
   },
   {
     "id": 552,
@@ -8843,7 +12897,23 @@ window.ART_TERMS = [
       "플라스틱 필름"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on plastic sheet",
+        "title": "Snail Pyramid – Study for Self-Contained, Self-Supporting City Dwelling – A Future Habitat",
+        "url": "https://www.moma.org/collection/works/82196",
+        "id": "82196"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic film",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/97995",
+        "id": "97995"
+      }
+    ]
   },
   {
     "id": 553,
@@ -8863,7 +12933,23 @@ window.ART_TERMS = [
       "가죽"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Leather",
+        "title": "Cigarette Box and Stamp Box",
+        "url": "https://www.moma.org/collection/works/4039",
+        "id": "4039"
+      },
+      {
+        "museum": "The Met",
+        "medium": "leather",
+        "title": "Gloves",
+        "url": "https://www.metmuseum.org/art/collection/search/81100",
+        "id": "81100"
+      }
+    ]
   },
   {
     "id": 554,
@@ -8882,7 +12968,23 @@ window.ART_TERMS = [
       "유리"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Glass",
+        "title": "Tray",
+        "url": "https://www.moma.org/collection/works/1100",
+        "id": "1100"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass",
+        "title": "Glass garland bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/245787",
+        "id": "245787"
+      }
+    ]
   },
   {
     "id": 555,
@@ -8902,7 +13004,23 @@ window.ART_TERMS = [
       "점토"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Clay",
+        "title": "Scorifiers",
+        "url": "https://www.moma.org/collection/works/2947",
+        "id": "2947"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Clay",
+        "title": "Proto-Cuneiform tablet with seal impressions: administrative account of barley distribution with cylinder seal impression of a male figure, hunting dogs, and boars",
+        "url": "https://www.metmuseum.org/art/collection/search/329081",
+        "id": "329081"
+      }
+    ]
   },
   {
     "id": 556,
@@ -8942,7 +13060,16 @@ window.ART_TERMS = [
       "폴리머 점토"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "linen, polymer clay",
+        "title": "Jacket",
+        "url": "https://www.metmuseum.org/art/collection/search/913704",
+        "id": "913704"
+      }
+    ]
   },
   {
     "id": 558,
@@ -8963,7 +13090,16 @@ window.ART_TERMS = [
       "도자 소지"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Ceramic body covered in lacquer, gold foil and covered in lacquer again",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/47405",
+        "id": "47405"
+      }
+    ]
   },
   {
     "id": 559,
@@ -8983,7 +13119,16 @@ window.ART_TERMS = [
       "백자토"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porcelain body covered in black lacquer, gold foil, and additional pigments",
+        "title": "小川破笠作　文殊菩薩像|Monjū, the Bodhisattva of Wisdom, on a Lion",
+        "url": "https://www.metmuseum.org/art/collection/search/47413",
+        "id": "47413"
+      }
+    ]
   },
   {
     "id": 560,
@@ -9043,7 +13188,16 @@ window.ART_TERMS = [
       "샤모트"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Shigaraki stoneware with colored clay chamotte",
+        "title": "岸英子作　砕石象嵌器　KE-5|KE-5 (Recollected Vistas in Clay)",
+        "url": "https://www.metmuseum.org/art/collection/search/689728",
+        "id": "689728"
+      }
+    ]
   },
   {
     "id": 563,
@@ -9063,7 +13217,23 @@ window.ART_TERMS = [
       "유약"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pottery with white glaze",
+        "title": "Pitcher",
+        "url": "https://www.moma.org/collection/works/2059",
+        "id": "2059"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ceramic, glaze",
+        "title": "Spout in the form of a man's head",
+        "url": "https://www.metmuseum.org/art/collection/search/324492",
+        "id": "324492"
+      }
+    ]
   },
   {
     "id": 564,
@@ -9083,7 +13253,23 @@ window.ART_TERMS = [
       "재유"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Porcelain (stoneware reduction, ash glaze)",
+        "title": "Vase",
+        "url": "https://www.moma.org/collection/works/3694",
+        "id": "3694"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stoneware with natural ash glaze",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/49266",
+        "id": "49266"
+      }
+    ]
   },
   {
     "id": 565,
@@ -9103,7 +13289,16 @@ window.ART_TERMS = [
       "색유"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Earthenware with colored glaze",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/46039",
+        "id": "46039"
+      }
+    ]
   },
   {
     "id": 566,
@@ -9122,7 +13317,16 @@ window.ART_TERMS = [
       "흑유"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Faience, black glaze",
+        "title": "Eye inlay from coffin",
+        "url": "https://www.metmuseum.org/art/collection/search/552484",
+        "id": "552484"
+      }
+    ]
   },
   {
     "id": 567,
@@ -9140,10 +13344,27 @@ window.ART_TERMS = [
       "urushi",
       "옻",
       "lacquer coating",
-      "옻칠"
+      "옻칠",
+      "lacquered"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lacquered wood",
+        "title": "Ottawa Storage Cube",
+        "url": "https://www.moma.org/collection/works/3306",
+        "id": "3306"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lacquer",
+        "title": "Lacquer Samples",
+        "url": "https://www.metmuseum.org/art/collection/search/22861",
+        "id": "22861"
+      }
+    ]
   },
   {
     "id": 568,
@@ -9164,7 +13385,23 @@ window.ART_TERMS = [
       "자개"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mother-of-pearl and ebony",
+        "title": "Stamp Box",
+        "url": "https://www.moma.org/collection/works/2776",
+        "id": "2776"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mother-of-pearl",
+        "title": "唐 螺鈿梳背|Comb top",
+        "url": "https://www.metmuseum.org/art/collection/search/44616",
+        "id": "44616"
+      }
+    ]
   },
   {
     "id": 569,
@@ -9185,7 +13422,23 @@ window.ART_TERMS = [
       "모사"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bògòlanfini fabric, wool yarn, leather, paint, and cowry shells",
+        "title": "Homage to the Hunters of Mandé",
+        "url": "https://www.moma.org/collection/works/436068",
+        "id": "436068"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wool yarn, plant fiber",
+        "title": "Charm Bag",
+        "url": "https://www.metmuseum.org/art/collection/search/319103",
+        "id": "319103"
+      }
+    ]
   },
   {
     "id": 570,
@@ -9206,7 +13459,23 @@ window.ART_TERMS = [
       "화학섬유"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Para-aramid synthetic fiber (K29 Kevlar) with cotton-thread embroidery",
+        "title": "K29 Keffiyeh 002",
+        "url": "https://www.moma.org/collection/works/217303",
+        "id": "217303"
+      },
+      {
+        "museum": "The Met",
+        "medium": "synthetic fiber",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/79995",
+        "id": "79995"
+      }
+    ]
   },
   {
     "id": 571,
@@ -9226,7 +13495,23 @@ window.ART_TERMS = [
       "실"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "조각·공예·디자인 재료"
+    "topic": "조각·공예·디자인 재료",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Harness maker's thread",
+        "title": "Fabric Sample",
+        "url": "https://www.moma.org/collection/works/3804",
+        "id": "3804"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Thread",
+        "title": "Scribe's ball of thread",
+        "url": "https://www.metmuseum.org/art/collection/search/547560",
+        "id": "547560"
+      }
+    ]
   },
   {
     "id": 572,
@@ -9267,7 +13552,23 @@ window.ART_TERMS = [
       "상감"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Laser cutting and laser engraving with inlay",
+        "title": "Closed Circuit",
+        "url": "https://www.moma.org/collection/works/87786",
+        "id": "87786"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ivory inlaid",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/59832",
+        "id": "59832"
+      }
+    ]
   },
   {
     "id": 574,
@@ -9288,7 +13589,23 @@ window.ART_TERMS = [
       "칠보"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Enameled steel",
+        "title": "Cabinet",
+        "url": "https://www.moma.org/collection/works/2287",
+        "id": "2287"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Enamel",
+        "title": "Plaque Portrait of Benjamin Franklin",
+        "url": "https://www.metmuseum.org/art/collection/search/467",
+        "id": "467"
+      }
+    ]
   },
   {
     "id": 575,
@@ -9309,7 +13626,23 @@ window.ART_TERMS = [
       "금박 입히기"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gilded bronze",
+        "title": "Double Picture Frame",
+        "url": "https://www.moma.org/collection/works/3275",
+        "id": "3275"
+      },
+      {
+        "museum": "The Met",
+        "medium": "gilt",
+        "title": "Purse",
+        "url": "https://www.metmuseum.org/art/collection/search/117238",
+        "id": "117238"
+      }
+    ]
   },
   {
     "id": 576,
@@ -9329,7 +13662,23 @@ window.ART_TERMS = [
       "도금"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chrome plating over unidentified substrate",
+        "title": "Chromed Toothbrush",
+        "url": "https://www.moma.org/collection/works/128147",
+        "id": "128147"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver, gold plating",
+        "title": "Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/487327",
+        "id": "487327"
+      }
+    ]
   },
   {
     "id": 577,
@@ -9369,7 +13718,16 @@ window.ART_TERMS = [
       "분체도장"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silver, powder coating, gold, and paint",
+        "title": "\"Hey True Blue\" Brooch",
+        "url": "https://www.metmuseum.org/art/collection/search/623834",
+        "id": "623834"
+      }
+    ]
   },
   {
     "id": 579,
@@ -9390,7 +13748,23 @@ window.ART_TERMS = [
       "코팅·도장"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carton and plastic coating",
+        "title": "Tetra Classic",
+        "url": "https://www.moma.org/collection/works/90125",
+        "id": "90125"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Terracotta, applied coating",
+        "title": "Hornblower attendant figure",
+        "url": "https://www.metmuseum.org/art/collection/search/310829",
+        "id": "310829"
+      }
+    ]
   },
   {
     "id": 580,
@@ -9410,7 +13784,23 @@ window.ART_TERMS = [
       "연마"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Multiple of cast aluminum and polishing wax",
+        "title": "Maintainers (for Parkett, no. 100/101)",
+        "url": "https://www.moma.org/collection/works/273220",
+        "id": "273220"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Polishing medium",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/62111",
+        "id": "62111"
+      }
+    ]
   },
   {
     "id": 581,
@@ -9430,7 +13820,16 @@ window.ART_TERMS = [
       "건칠"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Dry lacquer",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37667",
+        "id": "37667"
+      }
+    ]
   },
   {
     "id": 582,
@@ -9472,7 +13871,16 @@ window.ART_TERMS = [
       "납방염·납염"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Batik",
+        "title": "Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/480944",
+        "id": "480944"
+      }
+    ]
   },
   {
     "id": 584,
@@ -9492,7 +13900,16 @@ window.ART_TERMS = [
       "방염"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk gauze; paste-resist dyeing",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/76987",
+        "id": "76987"
+      }
+    ]
   },
   {
     "id": 585,
@@ -9511,7 +13928,23 @@ window.ART_TERMS = [
       "염색"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dyed hemp",
+        "title": "Yakshi",
+        "url": "https://www.moma.org/collection/works/215656",
+        "id": "215656"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Dyed rivercane",
+        "title": "Lidded Trunk",
+        "url": "https://www.metmuseum.org/art/collection/search/319137",
+        "id": "319137"
+      }
+    ]
   },
   {
     "id": 586,
@@ -9551,7 +13984,23 @@ window.ART_TERMS = [
       "패치워크"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Patchwork collage",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/109643",
+        "id": "109643"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk brocade patchwork",
+        "title": "清 戯衣袈裟|Theatrical robe for a Buddhist priest",
+        "url": "https://www.metmuseum.org/art/collection/search/69007",
+        "id": "69007"
+      }
+    ]
   },
   {
     "id": 588,
@@ -9572,7 +14021,16 @@ window.ART_TERMS = [
       "퀼팅·누비"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Screenprint, quilting cotton with hand-painted elements",
+        "title": "\"When Called Upon / Gathering in the Wake,\" from \"Lore: What We Were Told / What We Saw / What We Tell Ourselves\"",
+        "url": "https://www.metmuseum.org/art/collection/search/914829",
+        "id": "914829"
+      }
+    ]
   },
   {
     "id": 589,
@@ -9634,7 +14092,16 @@ window.ART_TERMS = [
       "유리 라미네이팅"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Laminated glass",
+        "title": "Armchair",
+        "url": "https://www.moma.org/collection/works/155077",
+        "id": "155077"
+      }
+    ]
   },
   {
     "id": 592,
@@ -9654,7 +14121,16 @@ window.ART_TERMS = [
       "소성"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stoneware, raku firing",
+        "title": "Vessel",
+        "url": "https://www.metmuseum.org/art/collection/search/828185",
+        "id": "828185"
+      }
+    ]
   },
   {
     "id": 593,
@@ -9711,10 +14187,21 @@ window.ART_TERMS = [
     "aliases": [
       "유약 아래 채색",
       "underglaze",
-      "하회채색"
+      "하회채색",
+      "underglaze painted",
+      "underglaze decoration"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stonepaste; underglaze painted",
+        "title": "Hexagonal Tile",
+        "url": "https://www.metmuseum.org/art/collection/search/451903",
+        "id": "451903"
+      }
+    ]
   },
   {
     "id": 596,
@@ -9731,10 +14218,28 @@ window.ART_TERMS = [
     "aliases": [
       "overglaze enamel",
       "유약 위 채색",
-      "상회채색"
+      "상회채색",
+      "overglaze painted",
+      "overglaze decoration"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Porcelain with overglaze painted decoration",
+        "title": "Teapot",
+        "url": "https://www.moma.org/collection/works/1509",
+        "id": "1509"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stonepaste; overglaze painted (mina'i)",
+        "title": "Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/446899",
+        "id": "446899"
+      }
+    ]
   },
   {
     "id": 597,
@@ -9751,10 +14256,20 @@ window.ART_TERMS = [
     "aliases": [
       "물레질",
       "potter's wheel",
-      "물레 성형"
+      "물레 성형",
+      "wheel thrown"
     ],
     "source": "참고 영역: 국현 2022 pp.47–51, 58–62; 시립 2026 pp.33–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "공예·조각 제작"
+    "topic": "공예·조각 제작",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Red earthenware; wheel thrown with cobalt blue sponged decoration",
+        "title": "Pitche",
+        "url": "https://www.metmuseum.org/art/collection/search/668761",
+        "id": "668761"
+      }
+    ]
   },
   {
     "id": 598,
@@ -9775,7 +14290,23 @@ window.ART_TERMS = [
       "도자기"
     ],
     "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "도자·공예 형식"
+    "topic": "도자·공예 형식",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ceramic",
+        "title": "Scissors",
+        "url": "https://www.moma.org/collection/works/1383",
+        "id": "1383"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ceramic",
+        "title": "Stirrup-spout bottle with seated figure",
+        "url": "https://www.metmuseum.org/art/collection/search/307474",
+        "id": "307474"
+      }
+    ]
   },
   {
     "id": 599,
@@ -9815,7 +14346,16 @@ window.ART_TERMS = [
       "청자"
     ],
     "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "도자·공예 형식"
+    "topic": "도자·공예 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Celadon",
+        "title": "Ceramic Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/451566",
+        "id": "451566"
+      }
+    ]
   },
   {
     "id": 601,
@@ -9835,7 +14375,16 @@ window.ART_TERMS = [
       "청화백자"
     ],
     "source": "참고 영역: 국현 2022 pp.58–59; 시립 2026 pp.36–37. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "도자·공예 형식"
+    "topic": "도자·공예 형식",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Blue-and-white porcelain bead",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/74238",
+        "id": "74238"
+      }
+    ]
   },
   {
     "id": 602,
@@ -9877,7 +14426,16 @@ window.ART_TERMS = [
       "라이트 설치"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Light installation",
+        "title": "Mute",
+        "url": "https://www.moma.org/collection/works/220344",
+        "id": "220344"
+      }
+    ]
   },
   {
     "id": 604,
@@ -9918,7 +14476,16 @@ window.ART_TERMS = [
       "퍼포먼스 비디오"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Performance, video, costumes, props",
+        "title": "Dressing Up for Civil Rights (MoMA version)",
+        "url": "https://www.moma.org/collection/works/292283",
+        "id": "292283"
+      }
+    ]
   },
   {
     "id": 606,
@@ -9960,7 +14527,16 @@ window.ART_TERMS = [
       "스테레오 사운드"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Four-channel video (color, three channels of stereo sound; 6:30 min.), two chromogenic prints, Speed Rail® structural support system, aluminum trim, one wall painted Chroma Key Blue, and one wall painted red",
+        "title": "PM Magazine",
+        "url": "https://www.moma.org/collection/works/181789",
+        "id": "181789"
+      }
+    ]
   },
   {
     "id": 608,
@@ -10023,7 +14599,16 @@ window.ART_TERMS = [
       "단채널 음향"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Enamel on canvas with single-channel audio, 25 flags",
+        "title": "Two-Alphabet Monograms",
+        "url": "https://www.moma.org/collection/works/154462",
+        "id": "154462"
+      }
+    ]
   },
   {
     "id": 611,
@@ -10065,7 +14650,23 @@ window.ART_TERMS = [
       "무음 영상"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video (color, silent)",
+        "title": "MoMA on Wheels",
+        "url": "https://www.moma.org/collection/works/102866",
+        "id": "102866"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, color, silent, 51 min.",
+        "title": "Not Human",
+        "url": "https://www.metmuseum.org/art/collection/search/307140",
+        "id": "307140"
+      }
+    ]
   },
   {
     "id": 613,
@@ -10085,7 +14686,23 @@ window.ART_TERMS = [
       "컬러 영상"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video (color, sound)",
+        "title": "Violent Incident–Man-Woman, Segment (for Parkett no. 10)",
+        "url": "https://www.moma.org/collection/works/61739",
+        "id": "61739"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel video, color, sound, 6 min.",
+        "title": "Little Frank and His Carp",
+        "url": "https://www.metmuseum.org/art/collection/search/626861",
+        "id": "626861"
+      }
+    ]
   },
   {
     "id": 614,
@@ -10105,7 +14722,23 @@ window.ART_TERMS = [
       "흑백 영상"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video (black and white, sound)",
+        "title": "Semiotics of the Kitchen",
+        "url": "https://www.moma.org/collection/works/88937",
+        "id": "88937"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, black-and-white, sound, 8 min., 21 sec.",
+        "title": "2026",
+        "url": "https://www.metmuseum.org/art/collection/search/749501",
+        "id": "749501"
+      }
+    ]
   },
   {
     "id": 615,
@@ -10148,7 +14781,16 @@ window.ART_TERMS = [
       "재생 장치"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "One video monitor, one media player",
+        "title": "Moluccan Cockatoo Molly #1",
+        "url": "https://www.metmuseum.org/art/collection/search/852409",
+        "id": "852409"
+      }
+    ]
   },
   {
     "id": 617,
@@ -10211,7 +14853,23 @@ window.ART_TERMS = [
       "16mm 필름"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "16mm film (color, silent)",
+        "title": "Louverdrape",
+        "url": "https://www.moma.org/collection/works/109564",
+        "id": "109564"
+      },
+      {
+        "museum": "The Met",
+        "medium": "16mm film, color, silent",
+        "title": "At the hour of tea",
+        "url": "https://www.metmuseum.org/art/collection/search/750834",
+        "id": "750834"
+      }
+    ]
   },
   {
     "id": 620,
@@ -10231,7 +14889,23 @@ window.ART_TERMS = [
       "35mm 필름"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "35mm film (color, sound)",
+        "title": "Bantar Gebang",
+        "url": "https://www.moma.org/collection/works/126644",
+        "id": "126644"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, transferred from 35mm film, color, silent, 19 sec.",
+        "title": "When I Grow Up I Want to Be a Cooker",
+        "url": "https://www.metmuseum.org/art/collection/search/285169",
+        "id": "285169"
+      }
+    ]
   },
   {
     "id": 621,
@@ -10272,7 +14946,16 @@ window.ART_TERMS = [
       "플래시 애니메이션"
     ],
     "source": "참고 영역: 국현 2022 pp.56–57, 75; 시립 2026 pp.34–36, 40–41. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "뉴미디어·영상 음향"
+    "topic": "뉴미디어·영상 음향",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Interactive Flash animation, LCD screen, computer, motion sensor, powder-coated steel casing",
+        "title": "Signs of Life",
+        "url": "https://www.moma.org/collection/works/131041",
+        "id": "131041"
+      }
+    ]
   },
   {
     "id": 623,
@@ -10493,7 +15176,23 @@ window.ART_TERMS = [
       "타이포그래피"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photolithograph, offset printed and engraved typography",
+        "title": "Untitled (Printed Matter Matters)",
+        "url": "https://www.moma.org/collection/works/59826",
+        "id": "59826"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Typography",
+        "title": "Title page Monument du Costume",
+        "url": "https://www.metmuseum.org/art/collection/search/900836",
+        "id": "900836"
+      }
+    ]
   },
   {
     "id": 634,
@@ -10513,7 +15212,23 @@ window.ART_TERMS = [
       "포스터"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Poster",
+        "title": "Remember Belgium",
+        "url": "https://www.moma.org/collection/works/5207",
+        "id": "5207"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Poster",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/334606",
+        "id": "334606"
+      }
+    ]
   },
   {
     "id": 635,
@@ -10575,7 +15290,16 @@ window.ART_TERMS = [
       "프로토타입·시제품"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Metal prototype",
+        "title": "New Public Hydrant: Hydrants for All",
+        "url": "https://www.moma.org/collection/works/438851",
+        "id": "438851"
+      }
+    ]
   },
   {
     "id": 638,
@@ -10596,7 +15320,16 @@ window.ART_TERMS = [
       "건축 도면"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Architectural drawing",
+        "title": "Mrs. Avery Coonley Kindergarten, perspective view",
+        "url": "https://www.metmuseum.org/art/collection/search/380721",
+        "id": "380721"
+      }
+    ]
   },
   {
     "id": 639,
@@ -10677,7 +15410,16 @@ window.ART_TERMS = [
       "건축 모형"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Scale model: painted wood, cloth, twine, and polyethylene",
+        "title": "The Museum of Modern Art Packaged",
+        "url": "https://www.moma.org/collection/works/81909",
+        "id": "81909"
+      }
+    ]
   },
   {
     "id": 643,
@@ -10697,7 +15439,23 @@ window.ART_TERMS = [
       "청사진 도면"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Blueprint",
+        "title": "Coca Cola Plan",
+        "url": "https://www.moma.org/collection/works/60384",
+        "id": "60384"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Blueprint",
+        "title": "Design of Little House being constructed of Board and Batten, East Elevation, North Elevation, West Elevation and South Elevation",
+        "url": "https://www.metmuseum.org/art/collection/search/785540",
+        "id": "785540"
+      }
+    ]
   },
   {
     "id": 644,
@@ -10715,10 +15473,28 @@ window.ART_TERMS = [
       "diazo print",
       "오잘리드",
       "청도 복사",
-      "디아조타이프"
+      "디아조타이프",
+      "ozalid",
+      "오잘리드 프린트"
     ],
     "source": "참고 영역: 국현 2022 pp.62–65; 시립 2026 p.39. 직접 언급된 용어 및 관련 확장 개념을 바탕으로 정의·가상 예시를 별도 작성.",
-    "topic": "디자인·건축"
+    "topic": "디자인·건축",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Diazotype",
+        "title": "Endless Theater Project, Section",
+        "url": "https://www.moma.org/collection/works/399",
+        "id": "399"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Diazotype",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/271954",
+        "id": "271954"
+      }
+    ]
   },
   {
     "id": 645,
@@ -19947,5 +24723,14459 @@ window.ART_TERMS = [
     ],
     "topic": "근현대 건축 양식",
     "source": "참고 범위: 미술사 교재 공개 목차·핵심용어 자료 (곰브리치·가드너·스톡스타드·Smarthistory). 정의와 사례는 독자 편집; 개별 서적 색인과 일대일 대조한 것은 아님."
+  },
+  {
+    "id": 1114,
+    "term": "Collotype",
+    "ko": "콜로타이프",
+    "category": "기법",
+    "definition": "감광성 젤라틴판의 미세한 망상 구조를 이용해 연속적인 명암을 재현하는 평판 인쇄법. 석판화 및 일반 망점 인쇄와 구분된다.",
+    "example": "Collotype",
+    "related": [
+      "Lithography",
+      "Photogravure"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "콜로타입",
+      "콜로타이프 인쇄",
+      "광교화 인쇄",
+      "phototype"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collotype",
+        "title": "The Black and White Gallery, Louis Meyer",
+        "url": "https://www.moma.org/collection/works/5775",
+        "id": "5775"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Collotype",
+        "title": "A Trail Herd, Powder River, Montana",
+        "url": "https://www.metmuseum.org/art/collection/search/261779",
+        "id": "261779"
+      }
+    ]
+  },
+  {
+    "id": 1115,
+    "term": "Woodburytype",
+    "ko": "우드버리타이프",
+    "category": "기법",
+    "definition": "사진의 농담을 젤라틴 부조로 바꿔 만든 금속 주형에 안료를 함유한 젤라틴을 눌러 인화하는 역사적 사진 인쇄법. 일반 목판화와 무관하다.",
+    "example": "Woodburytype",
+    "related": [
+      "Carbon print",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "우드베리타입",
+      "우드버리 인쇄"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woodburytype",
+        "title": "Charles Baudelaire",
+        "url": "https://www.moma.org/collection/works/44270",
+        "id": "44270"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Woodburytype",
+        "title": "Charles Baudelaire",
+        "url": "https://www.metmuseum.org/art/collection/search/270956",
+        "id": "270956"
+      }
+    ]
+  },
+  {
+    "id": 1116,
+    "term": "Calotype",
+    "ko": "칼로타이프",
+    "category": "기법",
+    "definition": "감광 처리한 종이에 음화를 만든 뒤 양화 인화본을 얻는 19세기 사진 공정. 종이 음화의 섬유가 이미지의 질감에 영향을 준다.",
+    "example": "Calotype",
+    "related": [
+      "Paper negative",
+      "Salt print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캘러타이프",
+      "탈보타이프",
+      "Talbotype"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Calotype",
+        "title": "Mount Sion, Jerusalem",
+        "url": "https://www.moma.org/collection/works/45542",
+        "id": "45542"
+      }
+    ]
+  },
+  {
+    "id": 1117,
+    "term": "Photomechanical print",
+    "ko": "포토메커니컬 프린트",
+    "category": "기법",
+    "definition": "사진 이미지를 제판에 이용하여 잉크로 복제하는 여러 인쇄법의 통칭. 은염 인화나 현대 디지털 출력과 동일한 공정으로 해석하지 않는다.",
+    "example": "Photomechanical reproduction and glass jar",
+    "related": [
+      "Collotype",
+      "Photogravure",
+      "Halftone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사진제판 인쇄",
+      "사진기계적 인쇄",
+      "photomechanical reproduction"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photomechanical reproduction and glass jar",
+        "title": "Mouth in a Preserve Jar",
+        "url": "https://www.moma.org/collection/works/146898",
+        "id": "146898"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photomechanical print",
+        "title": "Four Roses Whiskey: Worth Reaching For",
+        "url": "https://www.metmuseum.org/art/collection/search/265507",
+        "id": "265507"
+      }
+    ]
+  },
+  {
+    "id": 1118,
+    "term": "Halftone",
+    "ko": "하프톤",
+    "category": "기법",
+    "definition": "연속적 농담을 크기나 분포가 다른 점으로 변환해 인쇄하는 제판·이미지 표현 방식. 사용한 판식과 인쇄 방식은 별도로 확인한다.",
+    "example": "Relief halftone",
+    "related": [
+      "Photomechanical print",
+      "Relief halftone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "망점 인쇄",
+      "망판 인쇄",
+      "halftone reproduction"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Relief halftone",
+        "title": "Greetings: Laughing Monster",
+        "url": "https://www.moma.org/collection/works/61553",
+        "id": "61553"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Halftone",
+        "title": "Luitpold u. Albrecht, Kgl. Prinzen v. Bayern",
+        "url": "https://www.metmuseum.org/art/collection/search/260188",
+        "id": "260188"
+      }
+    ]
+  },
+  {
+    "id": 1119,
+    "term": "Relief halftone",
+    "ko": "볼록판 하프톤",
+    "category": "기법",
+    "definition": "사진의 농담을 망점으로 변환하고 볼록한 인쇄면에서 잉크를 전사하는 복제 인쇄 방식.",
+    "example": "Relief halftone",
+    "related": [
+      "Halftone",
+      "Relief Printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "볼록판 망판",
+      "relief halftone illustration"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Relief halftone",
+        "title": "Greetings: Laughing Monster",
+        "url": "https://www.moma.org/collection/works/61553",
+        "id": "61553"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Etching, aquatint, drypoint, photogravure and relief halftone",
+        "title": "International Anthology of Contemporary Engraving: The International Avant-Garde, Vol. 5:  American Discovered",
+        "url": "https://www.metmuseum.org/art/collection/search/352045",
+        "id": "352045"
+      }
+    ]
+  },
+  {
+    "id": 1120,
+    "term": "Line block",
+    "ko": "라인 블록",
+    "category": "기법",
+    "definition": "선화나 명확한 흑백 도형을 망점 분해 없이 사진제판으로 복제하는 볼록판 인쇄의 한 유형.",
+    "example": "Line block",
+    "related": [
+      "Relief Printing",
+      "Halftone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "선화 제판",
+      "선화 볼록판",
+      "line block reproduction"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Line block",
+        "title": "Normandy Landing",
+        "url": "https://www.moma.org/collection/works/65033",
+        "id": "65033"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Line block; proof",
+        "title": "Young Girl (Junges Mädchen), from The Man of Fifty Years",
+        "url": "https://www.metmuseum.org/art/collection/search/811229",
+        "id": "811229"
+      }
+    ]
+  },
+  {
+    "id": 1121,
+    "term": "Carbro print",
+    "ko": "카브로 프린트",
+    "category": "기법",
+    "definition": "탄소 안료 조직을 브로마이드 은염 인화와 접촉시켜 경화하고 전사해 만드는 역사적 안료 인화법. 흑백 및 삼색 컬러의 사례가 있다.",
+    "example": "Tri-color carbro print",
+    "related": [
+      "Carbon print",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카브로 인화",
+      "카브로 사진"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Tri-color carbro print",
+        "title": "Avocado Pears",
+        "url": "https://www.moma.org/collection/works/47350",
+        "id": "47350"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Carbro print",
+        "title": "[Woman with Cigarette]",
+        "url": "https://www.metmuseum.org/art/collection/search/261132",
+        "id": "261132"
+      }
+    ]
+  },
+  {
+    "id": 1122,
+    "term": "Bromoil print",
+    "ko": "브로모일 프린트",
+    "category": "기법",
+    "definition": "은염 인화의 젤라틴층을 변형한 뒤 기름성 잉크를 받아들이는 차이로 이미지를 만드는 사진 인화법. 브로모일 전사본은 별도 지지체로 옮긴 것이다.",
+    "example": "Bromoil print",
+    "related": [
+      "Oil print",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브로모일 인화",
+      "브로모일",
+      "bromoil"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bromoil print",
+        "title": "Rothenberg, Germany",
+        "url": "https://www.moma.org/collection/works/45246",
+        "id": "45246"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bromoil print",
+        "title": "Fiaker",
+        "url": "https://www.metmuseum.org/art/collection/search/261572",
+        "id": "261572"
+      }
+    ]
+  },
+  {
+    "id": 1123,
+    "term": "Oil print",
+    "ko": "오일 프린트",
+    "category": "기법",
+    "definition": "감광된 젤라틴층에 생기는 수분 흡수 차이를 이용해 유성 안료 잉크로 이미지를 만드는 역사적 사진 공정. 일반 유화 및 오일 잉크 판화와 구분한다.",
+    "example": "Oil pigment print",
+    "related": [
+      "Bromoil print",
+      "Pigment print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유성 안료 인화",
+      "오일 인화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil pigment print",
+        "title": "Oskar Kokoschka",
+        "url": "https://www.moma.org/collection/works/45242",
+        "id": "45242"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil print",
+        "title": "[The Water's Edge]",
+        "url": "https://www.metmuseum.org/art/collection/search/267699",
+        "id": "267699"
+      }
+    ]
+  },
+  {
+    "id": 1124,
+    "term": "Pigment print",
+    "ko": "피그먼트 프린트",
+    "category": "기법",
+    "definition": "안료가 이미지를 형성하는 사진 또는 인쇄 공정의 포괄적 명칭. 역사적 카본·검 인화와 현대 안료 잉크젯을 포함하므로 명칭만으로 출력 방식을 단정하지 않는다.",
+    "example": "Pigment print",
+    "related": [
+      "Carbon print",
+      "Digital inkjet pigment print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "안료 인화",
+      "pigment photograph"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pigment print",
+        "title": "Figure with Iris",
+        "url": "https://www.moma.org/collection/works/44055",
+        "id": "44055"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pigment print",
+        "title": "Wilhelm Furtwangler",
+        "url": "https://www.metmuseum.org/art/collection/search/286217",
+        "id": "286217"
+      }
+    ]
+  },
+  {
+    "id": 1125,
+    "term": "Printing-out paper",
+    "ko": "프린팅아웃 페이퍼",
+    "category": "기법",
+    "definition": "노광에 의해 감광지에서 이미지가 가시적으로 나타나는 인화지 및 인화법. 현상으로 이미지를 드러내는 DOP와 구분하며 알부민지와 젤라틴계 인화지 등이 해당한다.",
+    "example": "Printing-out-paper print",
+    "related": [
+      "Albumen print",
+      "Developing-out paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인화지 직접 발색",
+      "POP",
+      "printing out paper print"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printing-out-paper print",
+        "title": "Bandstand, Annapolis",
+        "url": "https://www.moma.org/collection/works/50716",
+        "id": "50716"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Watercolor, gouache, and graphite on silver-based photograph, collaged, on printing-out-paper, off-white wove paper and warm grey mat board secondary support",
+        "title": "Christ blessing children, Brown memorial window, Westminster Moriah Olivet Presbyterian Church, Utica, New York",
+        "url": "https://www.metmuseum.org/art/collection/search/17218",
+        "id": "17218"
+      }
+    ]
+  },
+  {
+    "id": 1126,
+    "term": "Developing-out paper",
+    "ko": "디벨로핑아웃 페이퍼",
+    "category": "기법",
+    "definition": "노광으로 생긴 잠상을 현상 과정에서 가시적인 이미지로 드러내는 방식의 인화지. 근현대 젤라틴 실버 인화에서 널리 사용된다.",
+    "example": "Developing-out-paper print (gold-toned), printed 1981 by Chicago Albumen Works",
+    "related": [
+      "Printing-out paper",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "현상 인화지",
+      "DOP",
+      "developing out paper print"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Developing-out-paper print (gold-toned), printed 1981 by Chicago Albumen Works",
+        "title": "La Cité",
+        "url": "https://www.moma.org/collection/works/44484",
+        "id": "44484"
+      }
+    ]
+  },
+  {
+    "id": 1127,
+    "term": "Matte albumen silver print",
+    "ko": "무광 알부민 실버 프린트",
+    "category": "기법",
+    "definition": "알부민을 결합재로 하는 은염 사진 중 표면 광택을 낮춘 유형. 무광 표면의 처리와 제조 방식은 작품마다 확인한다.",
+    "example": "Matte albumen silver print",
+    "related": [
+      "Albumen print",
+      "Printing-out paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매트 알부민 프린트",
+      "무광 알부민 인화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Matte albumen silver print",
+        "title": "Versailles, vase par Ballin",
+        "url": "https://www.moma.org/collection/works/38881",
+        "id": "38881"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Matte albumen silver print from glass negative",
+        "title": "Café, Avenue de la Grande-Armée",
+        "url": "https://www.metmuseum.org/art/collection/search/283265",
+        "id": "283265"
+      }
+    ]
+  },
+  {
+    "id": 1128,
+    "term": "Gelatin silver printing-out-paper print",
+    "ko": "젤라틴 실버 POP 인화",
+    "category": "기법",
+    "definition": "젤라틴을 결합재로 하는 은염 인화지에서 직접 노광으로 이미지가 드러나는 공정. 통상적인 현상형 젤라틴 실버 인화와 구분할 수 있다.",
+    "example": "Gelatin silver printing-out-paper print",
+    "related": [
+      "Gelatin silver print",
+      "Printing-out paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "젤라틴 실버 프린팅아웃 프린트",
+      "젤라틴 은염 직접 발색 인화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver printing-out-paper print",
+        "title": "Facteur",
+        "url": "https://www.moma.org/collection/works/38882",
+        "id": "38882"
+      }
+    ]
+  },
+  {
+    "id": 1129,
+    "term": "Platinum-palladium print",
+    "ko": "플래티넘·팔라듐 프린트",
+    "category": "기법",
+    "definition": "백금과 팔라듐 금속을 함께 사용하여 이미지를 형성하는 사진 인화. 혼합 여부는 원기록과 분석으로 확인한다.",
+    "example": "Platinum/Palladium print",
+    "related": [
+      "Platinum print",
+      "Palladium print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "백금 팔라듐 인화",
+      "플래티넘 팔라디움 프린트"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Platinum/Palladium print",
+        "title": "5th Street between Avenue C and D",
+        "url": "https://www.moma.org/collection/works/98249",
+        "id": "98249"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Platinum-palladium print",
+        "title": "Cornloader, Fairborn, Ohio",
+        "url": "https://www.metmuseum.org/art/collection/search/262945",
+        "id": "262945"
+      }
+    ]
+  },
+  {
+    "id": 1130,
+    "term": "Selenium toning",
+    "ko": "셀레늄 조색",
+    "category": "기법",
+    "definition": "은염 사진의 이미지 색과 화학적 특성을 변화시키는 셀레늄 계열 조색 처리. 독립 인화 공정이 아니라 인화 후 처리로 기록하는 경우가 많다.",
+    "example": "Gelatin silver print (selenium-toned)",
+    "related": [
+      "Photographic toning",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "셀레늄 토닝",
+      "셀레늄 조색 인화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print (selenium-toned)",
+        "title": "Saquaro National Monument",
+        "url": "https://www.moma.org/collection/works/44857",
+        "id": "44857"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver selenium toned print",
+        "title": "Shah Hamadan Dargah, Srinagar, Kashmir 1990",
+        "url": "https://www.metmuseum.org/art/collection/search/898049",
+        "id": "898049"
+      }
+    ]
+  },
+  {
+    "id": 1131,
+    "term": "Gold toning",
+    "ko": "금 조색",
+    "category": "기법",
+    "definition": "사진의 이미지층에 금을 도입하여 색조와 물리화학적 성질을 바꾸는 조색 처리. 실제 조색법에 따라 효과가 달라진다.",
+    "example": "Albumen silver print (gold-toned)",
+    "related": [
+      "Photographic toning",
+      "Albumen print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "골드 토닝",
+      "금조색 인화",
+      "gold-toned print"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver print (gold-toned)",
+        "title": "Damascus, Syria, Tomb of Muhammad's Daughter",
+        "url": "https://www.moma.org/collection/works/44677",
+        "id": "44677"
+      }
+    ]
+  },
+  {
+    "id": 1132,
+    "term": "Sepia toning",
+    "ko": "세피아 조색",
+    "category": "기법",
+    "definition": "사진 이미지에 갈색 계열 색조를 부여하는 조색 처리. 갈색으로 보이는 모든 인화가 세피아 조색된 것은 아니다.",
+    "example": "Gelatin silver print (sepia-toned)",
+    "related": [
+      "Photographic toning",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "세피아 토닝",
+      "세피아 조색 인화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print (sepia-toned)",
+        "title": "Two Women at K-Mart",
+        "url": "https://www.moma.org/collection/works/52343",
+        "id": "52343"
+      }
+    ]
+  },
+  {
+    "id": 1133,
+    "term": "Solarization",
+    "ko": "솔라리제이션",
+    "category": "기법",
+    "definition": "사진에서 과다 노광이나 현상 중 추가 노광 등에 의해 농담이 부분적으로 반전되거나 윤곽 효과가 나타나는 현상 또는 표현. 사바티에 효과와 용어가 혼용된다.",
+    "example": "Chromogenic print (solarized)",
+    "related": [
+      "Gelatin silver print",
+      "Negative"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "솔라리제이션 사진",
+      "솔라리제이션 인화",
+      "사바티에 효과"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Chromogenic print (solarized)",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/404604",
+        "id": "404604"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin silver print (solarized)",
+        "title": "[Solarized Fashion Study]",
+        "url": "https://www.metmuseum.org/art/collection/search/933658",
+        "id": "933658"
+      }
+    ]
+  },
+  {
+    "id": 1134,
+    "term": "Paper negative",
+    "ko": "종이 음화",
+    "category": "재료",
+    "definition": "감광 성분이 입혀진 종이를 지지체로 사용하는 사진 음화. 투명도와 종이 결이 인화 결과에 영향을 줄 수 있다.",
+    "example": "Paper negative",
+    "related": [
+      "Calotype",
+      "Negative"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페이퍼 네거티브",
+      "종이 네거티브"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Paper negative",
+        "title": "My Beasts",
+        "url": "https://www.moma.org/collection/works/88166",
+        "id": "88166"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Paper negative",
+        "title": "[The Oriel Window, South Gallery, Lacock Abbey]",
+        "url": "https://www.metmuseum.org/art/collection/search/282004",
+        "id": "282004"
+      }
+    ]
+  },
+  {
+    "id": 1135,
+    "term": "Waxed paper negative",
+    "ko": "왁스 처리 종이 음화",
+    "category": "재료",
+    "definition": "투명도를 높이기 위해 왁스 처리한 종이를 지지체로 사용하는 역사적 사진 음화. 처리 시점과 공정은 방식마다 다르다.",
+    "example": "Waxed-paper negative",
+    "related": [
+      "Paper negative",
+      "Calotype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "왁스드 페이퍼 네거티브",
+      "납처리 종이 음화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Waxed-paper negative",
+        "title": "Versailles",
+        "url": "https://www.moma.org/collection/works/45015",
+        "id": "45015"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Waxed paper negative",
+        "title": "Jacques-Joseph Ebelman on his Deathbed",
+        "url": "https://www.metmuseum.org/art/collection/search/283727",
+        "id": "283727"
+      }
+    ]
+  },
+  {
+    "id": 1136,
+    "term": "Glass negative",
+    "ko": "유리판 음화",
+    "category": "재료",
+    "definition": "감광층을 유리판에 형성해 만든 사진 음화. 습판과 건판 등 서로 다른 공정의 지지체가 될 수 있다.",
+    "example": "Albumen silver print from a glass negative",
+    "related": [
+      "Wet collodion",
+      "Dry plate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유리 네거티브",
+      "글라스 네거티브",
+      "유리건판 음화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver print from a glass negative",
+        "title": "Erechteheion, the Acropolis, Athens",
+        "url": "https://www.moma.org/collection/works/44830",
+        "id": "44830"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass negative",
+        "title": "[Nude Man Walking]",
+        "url": "https://www.metmuseum.org/art/collection/search/271899",
+        "id": "271899"
+      }
+    ]
+  },
+  {
+    "id": 1137,
+    "term": "Wet collodion",
+    "ko": "습식 콜로디온",
+    "category": "기법",
+    "definition": "콜로디온 감광층을 유리판 등 지지체에 입혀 젖은 상태에서 노광·현상하는 역사적 사진 공정. 유리 음화와 일부 양화에 사용된다.",
+    "example": "Albumen silver print from wet-collodion glass negative",
+    "related": [
+      "Glass negative",
+      "Ambrotype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "습판 사진",
+      "콜로디온 습판",
+      "wet-plate collodion"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver print from wet-collodion glass negative",
+        "title": "Mrs. Duckworth",
+        "url": "https://www.moma.org/collection/works/99020",
+        "id": "99020"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Collodion glass negative",
+        "title": "[Portrait of a Woman]",
+        "url": "https://www.metmuseum.org/art/collection/search/284491",
+        "id": "284491"
+      }
+    ]
+  },
+  {
+    "id": 1138,
+    "term": "Dry plate",
+    "ko": "사진 건판",
+    "category": "기법",
+    "definition": "미리 준비하여 건조한 감광층을 지닌 사진판을 이용하는 공정 또는 그 원판. 주로 젤라틴 은염 유리 건판이 역사적 사례다.",
+    "example": "Gelatin silver print, printed 1940 from dry plate by Berenice Abbott",
+    "related": [
+      "Glass negative",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "젤라틴 건판",
+      "유리 건판",
+      "gelatin dry plate"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print, printed 1940 from dry plate by Berenice Abbott",
+        "title": "Cabriolet, Paris",
+        "url": "https://www.moma.org/collection/works/43902",
+        "id": "43902"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gelatin dry-plate lantern slide",
+        "title": "The Terminus",
+        "url": "https://www.metmuseum.org/art/collection/search/767531",
+        "id": "767531"
+      }
+    ]
+  },
+  {
+    "id": 1139,
+    "term": "Glass positive",
+    "ko": "유리판 양화",
+    "category": "매체",
+    "definition": "유리를 지지체로 하는 양화 사진. 투과광으로 보거나 투사하는 자료도 있으며 사진 공정은 별도로 확인한다.",
+    "example": "Glass positive",
+    "related": [
+      "Positive",
+      "Lantern slide"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유리 포지티브",
+      "glass transparency"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Glass positive",
+        "title": "Boxing, Open Hand",
+        "url": "https://www.metmuseum.org/art/collection/search/268636",
+        "id": "268636"
+      }
+    ]
+  },
+  {
+    "id": 1140,
+    "term": "Lantern slide",
+    "ko": "환등 슬라이드",
+    "category": "매체",
+    "definition": "환등기에서 빛을 투과시켜 확대 투사하도록 만든 이미지 매체. 유리판 사진·채색 그림 등이 사용되었다.",
+    "example": "Collodion lantern slide",
+    "related": [
+      "Glass positive",
+      "Transparency"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "환등판",
+      "매직 랜턴 슬라이드"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collodion lantern slide",
+        "title": "Acrobat",
+        "url": "https://www.moma.org/collection/works/127274",
+        "id": "127274"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lantern slide",
+        "title": "[Social Documentary Lantern Slide of New York]",
+        "url": "https://www.metmuseum.org/art/collection/search/650235",
+        "id": "650235"
+      }
+    ]
+  },
+  {
+    "id": 1141,
+    "term": "Transparency",
+    "ko": "사진 투명 양화",
+    "category": "매체",
+    "definition": "투명 지지체에 형성되어 빛을 투과시켜 감상하거나 투사할 수 있는 사진·이미지. 필름 및 유리 양화가 포함된다.",
+    "example": "Color film transparency",
+    "related": [
+      "Positive",
+      "Color reversal film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "트랜스페어런시",
+      "투명 사진 양화",
+      "투과 양화"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Color film transparency",
+        "title": "Preparatory Study for the cover of Pepsi-Cola Annual Report, 1959",
+        "url": "https://www.moma.org/collection/works/155380",
+        "id": "155380"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Transparency",
+        "title": "Alice Hahn Goodman",
+        "url": "https://www.metmuseum.org/art/collection/search/261751",
+        "id": "261751"
+      }
+    ]
+  },
+  {
+    "id": 1142,
+    "term": "Stereo slide",
+    "ko": "입체사진 슬라이드",
+    "category": "매체",
+    "definition": "양안의 시차를 재현하는 짝 이미지로 입체감을 제공하는 슬라이드 또는 스테레오 사진. 한 장의 3차원 조각과 구분한다.",
+    "example": "Stereo slide",
+    "related": [
+      "Transparency",
+      "Photography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스테레오 슬라이드",
+      "스테레오 사진",
+      "stereoscopic slide"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stereo slide",
+        "title": "New York, New York",
+        "url": "https://www.moma.org/collection/works/217310",
+        "id": "217310"
+      }
+    ]
+  },
+  {
+    "id": 1143,
+    "term": "Autochrome",
+    "ko": "오토크롬",
+    "category": "기법",
+    "definition": "염색한 전분 입자를 색 필터층으로 사용한 초기 컬러 사진 공정. 보통 유리판 투명 양화로 감상한다.",
+    "example": "Autochrome",
+    "related": [
+      "Glass positive",
+      "Color reversal film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오토크롬 컬러 사진",
+      "오토크롬 뤼미에르"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Autochrome",
+        "title": "Portrait of the Misses Sawyer",
+        "url": "https://www.moma.org/collection/works/47388",
+        "id": "47388"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Autochrome",
+        "title": "Rodin - The Eve",
+        "url": "https://www.metmuseum.org/art/collection/search/269812",
+        "id": "269812"
+      }
+    ]
+  },
+  {
+    "id": 1144,
+    "term": "Photochrom",
+    "ko": "포토크롬",
+    "category": "기법",
+    "definition": "흑백 사진 음화에서 유래한 이미지를 여러 색의 석판 인쇄로 구현하는 역사적 컬러 복제 방식. 컬러 사진의 직접 인화와 구분한다.",
+    "example": "Photochrom",
+    "related": [
+      "Chromolithograph",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포토크롬 인쇄",
+      "photochrome",
+      "photochrom print"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Photochrom",
+        "title": "[View of Nice]",
+        "url": "https://www.metmuseum.org/art/collection/search/285704",
+        "id": "285704"
+      }
+    ]
+  },
+  {
+    "id": 1145,
+    "term": "Autotype",
+    "ko": "오토타이프",
+    "category": "기법",
+    "definition": "역사적 사진 복제·사진 인화에 사용된 명칭. 카본 인화 등 특정 상용 공정과 관련되나 다양한 용례가 있어 원자료를 확인한다.",
+    "example": "Autotype",
+    "related": [
+      "Carbon print",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오토타이프 인쇄"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Autotype",
+        "title": "View of the Acropolis from Museum Hill",
+        "url": "https://www.moma.org/collection/works/51097",
+        "id": "51097"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Autotype",
+        "title": "One Hundred Examples of Engravings by Francesco Bartolozzi, R. A. [Parts I-IV]",
+        "url": "https://www.metmuseum.org/art/collection/search/345599",
+        "id": "345599"
+      }
+    ]
+  },
+  {
+    "id": 1146,
+    "term": "Photostat",
+    "ko": "포토스태트",
+    "category": "기법",
+    "definition": "문서나 도안을 감광지에 직접 촬영·복제하는 역사적 사진 복사 방식 및 그 복제물의 명칭. 제로그래피와 공정이 다르다.",
+    "example": "Photostat",
+    "related": [
+      "Photomechanical print",
+      "Xerography"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포토스타트",
+      "사진 복사",
+      "photostatic print"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photostat",
+        "title": "Bitter Campari",
+        "url": "https://www.moma.org/collection/works/5620",
+        "id": "5620"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photostat",
+        "title": "Proposal for a Monument at Antarctica",
+        "url": "https://www.metmuseum.org/art/collection/search/284565",
+        "id": "284565"
+      }
+    ]
+  },
+  {
+    "id": 1147,
+    "term": "Photocopy",
+    "ko": "복사물",
+    "category": "기법",
+    "definition": "기존 문서나 이미지를 복사한 결과물 또는 방식의 일반 명칭. 제로그래피인지 다른 복사 공정인지는 기록을 통해 구별한다.",
+    "example": "Photocopy",
+    "related": [
+      "Xerography",
+      "Photostat"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포토카피",
+      "복사본",
+      "photocopies",
+      "xerox copy"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photocopy",
+        "title": "Ten Xerox Sheets from S.M.S. No. 6",
+        "url": "https://www.moma.org/collection/works/69533",
+        "id": "69533"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photocopy",
+        "title": "Self-Portrait",
+        "url": "https://www.metmuseum.org/art/collection/search/261631",
+        "id": "261631"
+      }
+    ]
+  },
+  {
+    "id": 1148,
+    "term": "Carte-de-visite",
+    "ko": "카르트 드 비지트",
+    "category": "조형",
+    "definition": "작은 사진을 표준적 카드 크기의 받침에 붙여 유통한 19세기 사진 형식. 인화 공정 자체를 나타내지는 않는다.",
+    "example": "Albumen silver print (carte-de-visite)",
+    "related": [
+      "Albumen print",
+      "Cabinet card"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "명함판 사진"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver print (carte-de-visite)",
+        "title": "Jules Verne (1828-1905)",
+        "url": "https://www.moma.org/collection/works/47577",
+        "id": "47577"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tintype (in carte de visite format)",
+        "title": "Tintype Photograph of Gustave Young (1827–1895)",
+        "url": "https://www.metmuseum.org/art/collection/search/26898",
+        "id": "26898"
+      }
+    ]
+  },
+  {
+    "id": 1149,
+    "term": "Cabinet card",
+    "ko": "캐비닛 카드",
+    "category": "조형",
+    "definition": "카르트 드 비지트보다 큰 카드에 사진을 마운트한 역사적 초상 사진 형식. 지지체와 인화 공정은 별도 표기한다.",
+    "example": "Albumen silver print (cabinet card)",
+    "related": [
+      "Carte-de-visite",
+      "Mounting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캐비닛판 사진",
+      "cabinet photograph"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver print (cabinet card)",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/421646",
+        "id": "421646"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cabinet card",
+        "title": "[Jules Joseph Lefebvre]",
+        "url": "https://www.metmuseum.org/art/collection/search/685843",
+        "id": "685843"
+      }
+    ]
+  },
+  {
+    "id": 1150,
+    "term": "Stereograph",
+    "ko": "스테레오그래프",
+    "category": "조형",
+    "definition": "서로 다른 두 시점의 사진을 나란히 배치해 입체경 등으로 감상하는 형식. 슬라이드나 종이 인화로 제작할 수 있다.",
+    "example": "Albumen silver prints (stereograph)",
+    "related": [
+      "Stereo slide",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "입체사진 카드",
+      "스테레오카드",
+      "stereoscopic photograph"
+    ],
+    "topic": "사진·인화",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Albumen silver prints (stereograph)",
+        "title": "Rounding Cape Horn. Road to Iowa Hill from the River, in the Distance",
+        "url": "https://www.moma.org/collection/works/44382",
+        "id": "44382"
+      }
+    ]
+  },
+  {
+    "id": 1151,
+    "term": "Chromolithograph",
+    "ko": "크로모리토그래프",
+    "category": "기법",
+    "definition": "여러 색의 석판 또는 평판을 순차 인쇄해 다색 이미지를 형성하는 방식. 일반적인 단색 석판화에 수채 등으로 후채색한 것과 구별한다.",
+    "example": "Collage on gelatin silver print (photogravure, lithograph, chromolithograph and gelatin silver print)",
+    "related": [
+      "Lithography",
+      "Hand coloring"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "크로모리소그래프",
+      "다색 석판화",
+      "chromolithography"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collage on gelatin silver print (photogravure, lithograph, chromolithograph and gelatin silver print)",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/48400",
+        "id": "48400"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Chromolithograph",
+        "title": "Does the Camera Lie?",
+        "url": "https://www.metmuseum.org/art/collection/search/294012",
+        "id": "294012"
+      }
+    ]
+  },
+  {
+    "id": 1152,
+    "term": "Tint stone",
+    "ko": "틴트 스톤",
+    "category": "기법",
+    "definition": "석판화에서 선판과 별도로 바탕색이나 중간 농담을 부여하는 인쇄판. 여러 판을 사용한 다색 석판화의 표기에 나타난다.",
+    "example": "Lithograph, tint stone",
+    "related": [
+      "Lithography",
+      "Chromolithograph"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색조판",
+      "석판화 색조판",
+      "tint stone lithograph"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Lithograph, tint stone",
+        "title": "Ash–at Greta Bridge, Yorkshire",
+        "url": "https://www.metmuseum.org/art/collection/search/714872",
+        "id": "714872"
+      }
+    ]
+  },
+  {
+    "id": 1153,
+    "term": "Stipple engraving",
+    "ko": "스티플 인그레이빙",
+    "category": "기법",
+    "definition": "점이나 짧은 흔적으로 농담을 만드는 오목판 인쇄 기법. 드로잉에서 점을 찍는 일반 스티플링과 구별한다.",
+    "example": "Stipple engraving",
+    "related": [
+      "Engraving",
+      "Stippling"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "점각 판화",
+      "점각 동판화",
+      "stipple engraved"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stipple engraving",
+        "title": "Garrick Speaking the Jubilee Ode",
+        "url": "https://www.metmuseum.org/art/collection/search/431235",
+        "id": "431235"
+      }
+    ]
+  },
+  {
+    "id": 1154,
+    "term": "Crayon manner",
+    "ko": "크레용 매너",
+    "category": "기법",
+    "definition": "분필이나 크레용 드로잉의 입자감과 선을 모방하도록 만든 동판 인쇄 기법. 실제 크레용으로 후채색한 인쇄와 구분한다.",
+    "example": "Crayon manner",
+    "related": [
+      "Stipple engraving",
+      "Etching"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "크레용 매너 판화",
+      "crayon-manner engraving",
+      "crayon manner etching"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Crayon manner",
+        "title": "Count Savorniano",
+        "url": "https://www.metmuseum.org/art/collection/search/400280",
+        "id": "400280"
+      }
+    ]
+  },
+  {
+    "id": 1155,
+    "term": "Steel engraving",
+    "ko": "강철판 인그레이빙",
+    "category": "기법",
+    "definition": "강철판에 선을 새겨 인쇄하는 오목판 기법. 강철의 내구성을 이용한 역사적 복제 판화·삽화 등에 사용되었다.",
+    "example": "Steel engraving",
+    "related": [
+      "Engraving",
+      "Intaglio"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "강판 인그레이빙",
+      "스틸 인그레이빙"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Steel engraving",
+        "title": "The Poetical Works of Lord Byron",
+        "url": "https://www.metmuseum.org/art/collection/search/346947",
+        "id": "346947"
+      }
+    ]
+  },
+  {
+    "id": 1156,
+    "term": "Copper engraving",
+    "ko": "동판 인그레이빙",
+    "category": "기법",
+    "definition": "구리판을 새겨 선에 잉크가 머물게 하고 종이에 전사하는 오목판 인쇄. 산으로 부식하는 에칭과 구분한다.",
+    "example": "Copper engraving",
+    "related": [
+      "Engraving",
+      "Etching"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동판 조각",
+      "동판 직접 새김",
+      "copperplate engraving"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Copper engraving",
+        "title": "\"Integer Vitae...\", from \"Vom Tode Zweiter Teil\"",
+        "url": "https://www.metmuseum.org/art/collection/search/384480",
+        "id": "384480"
+      }
+    ]
+  },
+  {
+    "id": 1157,
+    "term": "Roulette",
+    "ko": "룰렛 판화 기법",
+    "category": "기법",
+    "definition": "작은 톱니 또는 점 모양이 달린 회전 도구로 판에 질감과 농담을 만드는 기법 및 도구. 오목판 등의 여러 방식에 쓰인다.",
+    "example": "Etching and roulette",
+    "related": [
+      "Stipple engraving",
+      "Intaglio"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "룰레트",
+      "룰렛 인그레이빙",
+      "roulette work"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Etching and roulette",
+        "title": "20 Lansdowne Crescent #1",
+        "url": "https://www.moma.org/collection/works/62491",
+        "id": "62491"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Engraving, roulette",
+        "title": "Ganz neue Erfindungen unterschiedlicher Arten von Servicen, denen der Goldschmids-Kunst Zugethanen zu beonderem nuzen",
+        "url": "https://www.metmuseum.org/art/collection/search/343683",
+        "id": "343683"
+      }
+    ]
+  },
+  {
+    "id": 1158,
+    "term": "Lift-ground aquatint",
+    "ko": "리프트 그라운드 애쿼틴트",
+    "category": "기법",
+    "definition": "제판 과정에서 특정 부분의 방어층을 들어내거나 제거해 애쿼틴트 표현부를 만드는 방식. 슈거 리프트는 이 계열의 대표 방법이다.",
+    "example": "Lift ground aquatint",
+    "related": [
+      "Aquatint",
+      "Sugar lift"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "리프트 그라운드 아쿼틴트"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lift ground aquatint",
+        "title": "Plate (folio 11) from Parcours",
+        "url": "https://www.moma.org/collection/works/32667",
+        "id": "32667"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lift ground aquatint",
+        "title": "Ass, from ¦Picasso: Original Etchings for the Texts of Buffon¦",
+        "url": "https://www.metmuseum.org/art/collection/search/486899",
+        "id": "486899"
+      }
+    ]
+  },
+  {
+    "id": 1159,
+    "term": "Open bite",
+    "ko": "오픈 바이트",
+    "category": "기법",
+    "definition": "애쿼틴트의 입자층 없이 넓은 노출 부분을 부식해 판의 표면을 낮추는 오목판 제작 방식. 압력·잉크 처리에 따라 특유의 화면 효과가 나타난다.",
+    "example": "Aquatint and open bite etching",
+    "related": [
+      "Etching",
+      "Aquatint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오픈바이트 에칭",
+      "open-bite etching"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Aquatint and open bite etching",
+        "title": "White Power",
+        "url": "https://www.moma.org/collection/works/68839",
+        "id": "68839"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Open bite etching",
+        "title": "Constellations",
+        "url": "https://www.metmuseum.org/art/collection/search/700409",
+        "id": "700409"
+      }
+    ]
+  },
+  {
+    "id": 1160,
+    "term": "Hand coloring",
+    "ko": "손채색·후채색",
+    "category": "기법",
+    "definition": "판화나 사진 등의 완성 이미지 위에 손으로 색을 더하는 과정. 색판을 통해 인쇄된 색과 구분해 기술한다.",
+    "example": "Hand-colored pochoir",
+    "related": [
+      "Chromolithograph",
+      "Gouache"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "손채색",
+      "수작업 채색",
+      "핸드 컬러링",
+      "hand-colored"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Hand-colored pochoir",
+        "title": "19",
+        "url": "https://www.moma.org/collection/works/60449",
+        "id": "60449"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Hand-colored etching",
+        "title": "Visitors to the Salon Exhibition, Admiring the Ceiling (Les Amateurs de plafonds au Salon)",
+        "url": "https://www.metmuseum.org/art/collection/search/343341",
+        "id": "343341"
+      }
+    ]
+  },
+  {
+    "id": 1161,
+    "term": "Hand additions",
+    "ko": "수작업 추가 표현",
+    "category": "기법",
+    "definition": "인쇄 또는 출력 후 작가가 선, 색, 콜라주 등의 요소를 직접 추가한 상태를 설명하는 표기. 구체적 재료가 확인되면 함께 기재한다.",
+    "example": "Drypoint, with hand additions",
+    "related": [
+      "Hand coloring",
+      "Monoprint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "핸드 어디션",
+      "수작업 가필",
+      "hand added"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Drypoint, with hand additions",
+        "title": "Stamp of Memories I",
+        "url": "https://www.moma.org/collection/works/59480",
+        "id": "59480"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lithograph with hand additions in metalic paint",
+        "title": "The Critic Smiles",
+        "url": "https://www.metmuseum.org/art/collection/search/342025",
+        "id": "342025"
+      }
+    ]
+  },
+  {
+    "id": 1162,
+    "term": "Color woodcut",
+    "ko": "다색 목판화",
+    "category": "기법",
+    "definition": "색을 목판으로 인쇄하여 형성한 목판화. 한 판 또는 여러 판을 사용하는 등 제작 방식이 다양하며 후채색 목판화와 구분한다.",
+    "example": "Woodcut, printed in color",
+    "related": [
+      "Woodcut",
+      "Registration"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "채색 목판화",
+      "color woodblock print",
+      "polychrome woodblock print"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woodcut, printed in color",
+        "title": "Old City",
+        "url": "https://www.moma.org/collection/works/69352",
+        "id": "69352"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Color woodcut",
+        "title": "\"A Descent into the Maelstrom\" by Edgar Allan Poe",
+        "url": "https://www.metmuseum.org/art/collection/search/337941",
+        "id": "337941"
+      }
+    ]
+  },
+  {
+    "id": 1163,
+    "term": "Color etching",
+    "ko": "다색 에칭",
+    "category": "기법",
+    "definition": "오목판 에칭의 인쇄 과정에서 색잉크를 사용해 제작한 판화. 인쇄 후 손채색한 경우와는 구분하여 기술한다.",
+    "example": "Etching, printed in color",
+    "related": [
+      "Etching",
+      "Hand coloring"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컬러 에칭",
+      "etching printed in color"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Etching, printed in color",
+        "title": "\"you hoo--little boy\"",
+        "url": "https://www.moma.org/collection/works/60599",
+        "id": "60599"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Color etching",
+        "title": "Nose",
+        "url": "https://www.metmuseum.org/art/collection/search/334633",
+        "id": "334633"
+      }
+    ]
+  },
+  {
+    "id": 1164,
+    "term": "Color screenprint",
+    "ko": "다색 스크린프린트",
+    "category": "기법",
+    "definition": "하나 이상의 유색 잉크를 사용하여 스크린을 통해 인쇄한 판화. 사용 색수와 스크린 수는 동일하지 않을 수 있다.",
+    "example": "Screenprint, printed in color",
+    "related": [
+      "Screen Printing",
+      "Registration"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컬러 실크스크린",
+      "컬러 스크린프린트"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint, printed in color",
+        "title": "Phases of Time (The Present) (Fases del Tiempo (el Presente))",
+        "url": "https://www.moma.org/collection/works/70152",
+        "id": "70152"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Color screenprint",
+        "title": "Vegetarian Vegetable, from \"Campbell's Soup II\"",
+        "url": "https://www.metmuseum.org/art/collection/search/365093",
+        "id": "365093"
+      }
+    ]
+  },
+  {
+    "id": 1165,
+    "term": "Photoscreenprint",
+    "ko": "포토스크린프린트",
+    "category": "기법",
+    "definition": "사진 이미지 또는 감광성 제판법을 사용해 만든 스크린으로 인쇄하는 방식. 일반 스텐실 인쇄와 제판 방법이 다를 수 있다.",
+    "example": "Photoscreenprint with oil stick and thread additions",
+    "related": [
+      "Screen Printing",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사진 실크스크린",
+      "photosilkscreen"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photoscreenprint with oil stick and thread additions",
+        "title": "Standing Man (#14)",
+        "url": "https://www.moma.org/collection/works/61801",
+        "id": "61801"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photo silkscreen",
+        "title": "The Astor Place Luncheonette with the Judgement of Paris by Rubens",
+        "url": "https://www.metmuseum.org/art/collection/search/260049",
+        "id": "260049"
+      }
+    ]
+  },
+  {
+    "id": 1166,
+    "term": "Rotogravure",
+    "ko": "로토그라비어",
+    "category": "기법",
+    "definition": "회전 원통의 오목한 셀에 잉크를 담아 인쇄하는 그라비어 방식. 역사적으로 잡지 등의 대량 사진 인쇄에 쓰였다.",
+    "example": "Rotogravure",
+    "related": [
+      "Photogravure",
+      "Intaglio"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "윤전 그라비어",
+      "로토그라뷰어",
+      "rotary gravure"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rotogravure",
+        "title": "Het Boek van PTT",
+        "url": "https://www.moma.org/collection/works/7794",
+        "id": "7794"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Rotogravure",
+        "title": "Der Sinn Des Hitlergrusses:  Kleiner Mann bittet um grosse Gaben.  Motto:  Millonen Stehen Hinter Mir!",
+        "url": "https://www.metmuseum.org/art/collection/search/265672",
+        "id": "265672"
+      }
+    ]
+  },
+  {
+    "id": 1167,
+    "term": "Gravure",
+    "ko": "그라비어",
+    "category": "기법",
+    "definition": "잉크가 들어간 오목한 판면을 이용하는 인쇄 방식의 명칭. 사진제판의 포토그라비어와 윤전 그라비어 등 구체적인 공정을 확인한다.",
+    "example": "Gravure",
+    "related": [
+      "Intaglio",
+      "Rotogravure",
+      "Photogravure"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그라뷰어",
+      "오목 제판 인쇄",
+      "gravure printing"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gravure",
+        "title": "The Development of Transportation, The Five-Year Plan",
+        "url": "https://www.moma.org/collection/works/5254",
+        "id": "5254"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Color direct gravure",
+        "title": "Mirror Plane",
+        "url": "https://www.metmuseum.org/art/collection/search/426799",
+        "id": "426799"
+      }
+    ]
+  },
+  {
+    "id": 1168,
+    "term": "Transfer lithograph",
+    "ko": "전사 석판화",
+    "category": "기법",
+    "definition": "전사지 위에 만든 유성 이미지 등을 석판 또는 평판으로 옮겨 인쇄하는 석판화 제작 방식.",
+    "example": "Portfolio of fourteen lithographs, a duplicate transfer lithograph, and song",
+    "related": [
+      "Lithography",
+      "Transfer paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "트랜스퍼 리토그래프",
+      "transfer lithography"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Portfolio of fourteen lithographs, a duplicate transfer lithograph, and song",
+        "title": "Quatorze lithographies originales (Mélodies de Désiré Dihau)",
+        "url": "https://www.moma.org/collection/works/31191",
+        "id": "31191"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Transfer lithograph",
+        "title": "Leaves (Feuilles)",
+        "url": "https://www.metmuseum.org/art/collection/search/352347",
+        "id": "352347"
+      }
+    ]
+  },
+  {
+    "id": 1169,
+    "term": "Offset printing",
+    "ko": "오프셋 인쇄",
+    "category": "기법",
+    "definition": "판에 형성된 잉크 이미지를 중간 전사체를 거쳐 지지체에 옮기는 인쇄 방식. 대다수 상업 오프셋은 평판식이나 구체적 제판법은 확인한다.",
+    "example": "Offset card",
+    "related": [
+      "Offset lithography",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "간접 인쇄",
+      "offset printed",
+      "offset print"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Offset card",
+        "title": "Blue / Water's / Bark",
+        "url": "https://www.moma.org/collection/works/120853",
+        "id": "120853"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Offset printing",
+        "title": "Zehn Scherenschnitte",
+        "url": "https://www.metmuseum.org/art/collection/search/343720",
+        "id": "343720"
+      }
+    ]
+  },
+  {
+    "id": 1170,
+    "term": "Solvent transfer",
+    "ko": "용제 전사",
+    "category": "기법",
+    "definition": "기존 인쇄 이미지의 일부 성분을 용제로 이동시켜 다른 바탕재에 이미지를 옮기는 제작 방식. 용제의 종류와 지지체를 별도 기록한다.",
+    "example": "Screenprint and solvent transfer",
+    "related": [
+      "Photocopy",
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "솔벤트 트랜스퍼",
+      "용매 전사"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint and solvent transfer",
+        "title": "Peanuts from Crops Suite",
+        "url": "https://www.moma.org/collection/works/65734",
+        "id": "65734"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Solvent transfer from broken stone embossment",
+        "title": "No Name (elephant) from Portfolio for Meyer Shapiro",
+        "url": "https://www.metmuseum.org/art/collection/search/346997",
+        "id": "346997"
+      }
+    ]
+  },
+  {
+    "id": 1171,
+    "term": "Rubber stamp",
+    "ko": "고무 스탬프 인쇄",
+    "category": "기법",
+    "definition": "고무 등 탄성 재료의 돌출된 도형이나 문자를 이용해 잉크를 찍는 방식 또는 도구. 고무판화와 용도가 구분될 수 있다.",
+    "example": "Rubber stamp",
+    "related": [
+      "Relief Printing",
+      "Seal"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고무 도장",
+      "러버 스탬프",
+      "rubber-stamp print"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rubber stamp",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/64609",
+        "id": "64609"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Rubber stamp",
+        "title": "Untitled, from the \"Rubber Stamp Portfolio\"",
+        "url": "https://www.metmuseum.org/art/collection/search/334553",
+        "id": "334553"
+      }
+    ]
+  },
+  {
+    "id": 1172,
+    "term": "Stamped ink",
+    "ko": "스탬프 잉크 표기",
+    "category": "기법",
+    "definition": "잉크가 묻은 도장·스탬프 등으로 문양이나 문자를 표면에 찍은 상태를 나타내는 표기. 도장의 재료가 반드시 고무인 것은 아니다.",
+    "example": "Stamped ink on postcard",
+    "related": [
+      "Rubber stamp",
+      "Relief Printing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "잉크 찍기",
+      "스탬핑 잉크",
+      "ink stamp"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Stamped ink on postcard",
+        "title": "I Got Up...",
+        "url": "https://www.moma.org/collection/works/186395",
+        "id": "186395"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Colored paper with printing and ink stamp",
+        "title": "Envelope for Sun Pictures Photo Kits (W626)",
+        "url": "https://www.metmuseum.org/art/collection/search/825806",
+        "id": "825806"
+      }
+    ]
+  },
+  {
+    "id": 1173,
+    "term": "Blind stamp",
+    "ko": "블라인드 스탬프",
+    "category": "기법",
+    "definition": "잉크 없이 압력을 가해 표면에 문자나 문양을 남긴 압인. 판화의 엠보싱과 제본 장식에 쓰인다.",
+    "example": "Leather, blind stamped, embossed, molded and incised; on later wooden mount",
+    "related": [
+      "Blind embossing",
+      "Embossing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "무잉크 압인",
+      "블라인드 압인"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Leather, blind stamped, embossed, molded and incised; on later wooden mount",
+        "title": "Allegory of Music",
+        "url": "https://www.metmuseum.org/art/collection/search/231781",
+        "id": "231781"
+      }
+    ]
+  },
+  {
+    "id": 1174,
+    "term": "Cut-paper silhouette",
+    "ko": "종이 오려낸 실루엣",
+    "category": "기법",
+    "definition": "종이를 인물이나 사물의 윤곽을 따라 오려 낸 이미지 형식. 종이 자체 또는 다른 바탕에 부착된 형태로 나타난다.",
+    "example": "Cut paper silhouette",
+    "related": [
+      "Collage",
+      "Paper cutout"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 실루엣",
+      "컷 페이퍼 실루엣"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cut paper silhouette",
+        "title": "Violinist and Little Girl",
+        "url": "https://www.metmuseum.org/art/collection/search/365309",
+        "id": "365309"
+      }
+    ]
+  },
+  {
+    "id": 1175,
+    "term": "Paper cutout",
+    "ko": "종이 오리기",
+    "category": "기법",
+    "definition": "종이를 가위나 다른 도구로 오려 장식적 문양이나 이미지를 형성하는 종이 조형 방식. 자른 종이를 붙이는 콜라주와 구별한다.",
+    "example": "Paper cutout",
+    "related": [
+      "Cut-paper silhouette",
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오려낸 종이",
+      "페이퍼 컷아웃",
+      "paper cutting"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Paper cutout",
+        "title": "A Fully Cut Fairy Tale",
+        "url": "https://www.metmuseum.org/art/collection/search/406971",
+        "id": "406971"
+      }
+    ]
+  },
+  {
+    "id": 1176,
+    "term": "Cut-and-pasted paper",
+    "ko": "오려 붙인 종이",
+    "category": "기법",
+    "definition": "종이 등 이미 존재하거나 새로 만든 부분을 잘라 다른 표면에 부착한 물리적 제작 상태를 나타내는 표기. 구체적인 종이 종류와 색채를 함께 기록한다.",
+    "example": "Cut-and-pasted paper",
+    "related": [
+      "Collage",
+      "Papier collé"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컷 앤 페이스트",
+      "오려 붙인 인쇄 종이",
+      "cut and pasted papers"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cut-and-pasted paper",
+        "title": "Americans Abroad; Biggar, Lanarkshire (frontispiece) from the portfolio Mahler Becomes Politics, Beisbol",
+        "url": "https://www.moma.org/collection/works/32840",
+        "id": "32840"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cut and pasted printed papers",
+        "title": "Collage",
+        "url": "https://www.metmuseum.org/art/collection/search/679660",
+        "id": "679660"
+      }
+    ]
+  },
+  {
+    "id": 1177,
+    "term": "Printed paper",
+    "ko": "인쇄된 종이",
+    "category": "재료",
+    "definition": "이미 문자나 이미지가 인쇄된 종이 재료. 콜라주 등에 사용된 부재료일 수 있으며 해당 작품 자체의 인쇄 공정을 의미하지는 않는다.",
+    "example": "Printed paper",
+    "related": [
+      "Paper",
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인쇄지",
+      "프린티드 페이퍼",
+      "printed papers"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printed paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/97000",
+        "id": "97000"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Printed paper",
+        "title": "Baigneuses (Bathing Women) Wallpaper (No. 1617)",
+        "url": "https://www.metmuseum.org/art/collection/search/370783",
+        "id": "370783"
+      }
+    ]
+  },
+  {
+    "id": 1178,
+    "term": "Painted paper",
+    "ko": "채색 종이",
+    "category": "재료",
+    "definition": "표면에 물감 등이 칠해진 종이 재료. 오려 붙이거나 조립하여 쓰는 경우도 있으므로 전체 작품 제작 방식과 구분한다.",
+    "example": "Painted paper bag",
+    "related": [
+      "Paper",
+      "Collage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그려진 종이",
+      "painted papers"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted paper bag",
+        "title": "Sky Paper Bag",
+        "url": "https://www.moma.org/collection/works/131958",
+        "id": "131958"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Painted paper on canvas",
+        "title": "Set of six wall panels",
+        "url": "https://www.metmuseum.org/art/collection/search/204095",
+        "id": "204095"
+      }
+    ]
+  },
+  {
+    "id": 1179,
+    "term": "Colored paper",
+    "ko": "색지",
+    "category": "재료",
+    "definition": "색을 띠는 종이 지지체 또는 조립 재료. 종이 자체에 색이 들어 있는지 표면에 도포한 것인지는 확인한다.",
+    "example": "Torn colored paper",
+    "related": [
+      "Paper",
+      "Painted paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색종이",
+      "컬러 페이퍼",
+      "coloured paper"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Torn colored paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/109622",
+        "id": "109622"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Woodcut on colored paper",
+        "title": "Newcastle",
+        "url": "https://www.metmuseum.org/art/collection/search/835659",
+        "id": "835659"
+      }
+    ]
+  },
+  {
+    "id": 1180,
+    "term": "Newsprint",
+    "ko": "신문용지",
+    "category": "재료",
+    "definition": "신문 인쇄에 사용되는 비교적 저렴한 종이 지지체. 신문 인쇄물 자체를 사용한 경우 신문 조각 등으로 구체화할 수 있다.",
+    "example": "Newsprint",
+    "related": [
+      "Paper",
+      "Printed paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "신문지",
+      "뉴스프린트",
+      "newspaper paper"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Newsprint",
+        "title": "Advertisement for Meridian Books",
+        "url": "https://www.moma.org/collection/works/289896",
+        "id": "289896"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Newsprint",
+        "title": "Metropolitan Fashions. Vol. XXXII no. 6",
+        "url": "https://www.metmuseum.org/art/collection/search/353976",
+        "id": "353976"
+      }
+    ]
+  },
+  {
+    "id": 1181,
+    "term": "Illustrated book",
+    "ko": "삽화본",
+    "category": "조형",
+    "definition": "책의 내용에 삽화가 결합된 발행·제본 형식. 판화가 삽화로 포함되는 경우 개별 인쇄 기법 및 전체 책의 구성과 구별한다.",
+    "example": "Illustrated book",
+    "related": [
+      "Artist’s Book / Bookwork",
+      "Portfolio"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "삽화책",
+      "일러스트레이티드 북",
+      "illustrated volume"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Illustrated book",
+        "title": "Itogi pervoi piatiletki - vypolnen v chetyre (Fulfill the First Five-Year Plan in Four Years)",
+        "url": "https://www.moma.org/collection/works/13934",
+        "id": "13934"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Illustrated book",
+        "title": "\"Alberti Dvreri pictoris et architecti praestantissimi De vrbibvs...\"",
+        "url": "https://www.metmuseum.org/art/collection/search/591824",
+        "id": "591824"
+      }
+    ]
+  },
+  {
+    "id": 1182,
+    "term": "Portfolio",
+    "ko": "포트폴리오·판화집",
+    "category": "조형",
+    "definition": "복수 작품이나 판화를 모아 발행하거나 보관하는 형식. 낱장 작품인지 전체 작품군인지와 수록 수·용기를 구분한다.",
+    "example": "Portfolio of ten lithographs",
+    "related": [
+      "Printmaking",
+      "Suite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "판화 포트폴리오",
+      "작품 모음집"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Portfolio of ten lithographs",
+        "title": "The Negative Way",
+        "url": "https://www.moma.org/collection/works/32276",
+        "id": "32276"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Portfolio of prints",
+        "title": "Manual on Classical Art",
+        "url": "https://www.metmuseum.org/art/collection/search/676654",
+        "id": "676654"
+      }
+    ]
+  },
+  {
+    "id": 1183,
+    "term": "Suite",
+    "ko": "연작 판화 세트",
+    "category": "조형",
+    "definition": "하나의 기획이나 주제로 묶인 복수 판화 또는 이미지의 집합. 단일 인쇄본과 작품군의 단위를 분리해 기록한다.",
+    "example": "Suite of five etchings",
+    "related": [
+      "Portfolio",
+      "Edition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스위트",
+      "판화 연작",
+      "suite of prints"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Suite of five etchings",
+        "title": "Cremaster Field Suite",
+        "url": "https://www.moma.org/collection/works/86808",
+        "id": "86808"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Suite of 13 etchings",
+        "title": "The Miracles of Our Lord Jesus Christ (Les Miracles de notre Seigneur Jésus-Christ)",
+        "url": "https://www.metmuseum.org/art/collection/search/399633",
+        "id": "399633"
+      }
+    ]
+  },
+  {
+    "id": 1184,
+    "term": "Sketchbook",
+    "ko": "스케치북",
+    "category": "조형",
+    "definition": "스케치와 드로잉을 수록한 제본 또는 묶음 형식. 페이지 수와 실제 사용 장면, 낱장인지 책 전체인지 확인한다.",
+    "example": "Sketchbook, rubber stamp on graph paper",
+    "related": [
+      "Sketch",
+      "Album"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소묘첩",
+      "스케치첩"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sketchbook, rubber stamp on graph paper",
+        "title": "Two Lines, Six Sections",
+        "url": "https://www.moma.org/collection/works/147030",
+        "id": "147030"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sketchbook of graphite on paper",
+        "title": "Sketchbook",
+        "url": "https://www.metmuseum.org/art/collection/search/484920",
+        "id": "484920"
+      }
+    ]
+  },
+  {
+    "id": 1185,
+    "term": "Album leaf",
+    "ko": "화첩 낱장",
+    "category": "조형",
+    "definition": "화첩이나 앨범에 속한 한 장의 지지체 또는 이미지. 원래 묶음 전체와 낱장 작품의 등록 구분이 필요하다.",
+    "example": "Ink on album page",
+    "related": [
+      "Album",
+      "Handscroll"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "첩장",
+      "화첩의 한 장",
+      "album page"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on album page",
+        "title": "Cardboard Landscapes",
+        "url": "https://www.moma.org/collection/works/298930",
+        "id": "298930"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Album leaf; silk",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/54738",
+        "id": "54738"
+      }
+    ]
+  },
+  {
+    "id": 1186,
+    "term": "Colophon",
+    "ko": "콜로폰·간기",
+    "category": "작품기술",
+    "definition": "책 또는 판화집의 제작자·발행자·인쇄 및 에디션 정보를 기록한 부분. 작품의 재료·기법 자체와 구별하며 발행 정보의 근거로 활용한다.",
+    "example": "Portfolio of five lithographs and colophon page",
+    "related": [
+      "Illustrated book",
+      "Edition"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "콜로폰",
+      "판권·발행 기록",
+      "판화집 간기"
+    ],
+    "topic": "판화·인쇄",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Portfolio of five lithographs and colophon page",
+        "title": "Arles/Miami",
+        "url": "https://www.moma.org/collection/works/70565",
+        "id": "70565"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Stamped in black ink, colophon",
+        "title": "Pastario ovvero atlante delle paste alimentari italiane, Crusinallo",
+        "url": "https://www.metmuseum.org/art/collection/search/341981",
+        "id": "341981"
+      }
+    ]
+  },
+  {
+    "id": 1187,
+    "term": "Synthetic polymer paint",
+    "ko": "합성수지계 물감",
+    "category": "재료",
+    "definition": "합성 고분자를 결합재로 사용하는 물감의 포괄적인 표기. 아크릴계가 대표적이나 모든 합성수지계 물감이 아크릴 물감인 것은 아니다.",
+    "example": "Synthetic polymer paint on paper",
+    "related": [
+      "Acrylic Paint",
+      "Binder"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "합성 폴리머 페인트",
+      "신세틱 폴리머 페인트"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Synthetic polymer paint on paper",
+        "title": "Variations and Interferences of 3 Non-Homogenous Grids in a 32 x 32 cm Square",
+        "url": "https://www.moma.org/collection/works/871",
+        "id": "871"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Synthetic polymer paint on canvas",
+        "title": "Women’s Ceremonies at Watanuma",
+        "url": "https://www.metmuseum.org/art/collection/search/823228",
+        "id": "823228"
+      }
+    ]
+  },
+  {
+    "id": 1188,
+    "term": "Magna paint",
+    "ko": "마그나 물감",
+    "category": "재료",
+    "definition": "용제에 녹는 아크릴 수지를 사용한 역사적 상용 물감의 명칭. 수성 아크릴 에멀션 물감과 결합재·용매 특성이 다르다.",
+    "example": "Oil and magna on canvas",
+    "related": [
+      "Acrylic Paint",
+      "Acrylic Resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마그나",
+      "Magna acrylic",
+      "용제형 아크릴 물감"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil and magna on canvas",
+        "title": "Interior with Mobile",
+        "url": "https://www.moma.org/collection/works/79031",
+        "id": "79031"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Magna on canvas",
+        "title": "Alpha-Pi",
+        "url": "https://www.metmuseum.org/art/collection/search/489653",
+        "id": "489653"
+      }
+    ]
+  },
+  {
+    "id": 1189,
+    "term": "Alkyd paint",
+    "ko": "알키드 물감",
+    "category": "재료",
+    "definition": "알키드 수지 계열을 결합재에 포함하는 도료. 일반 유채 물감과 건조·도막 특성이 다를 수 있다.",
+    "example": "Alkyd on board",
+    "related": [
+      "Oil paint",
+      "Synthetic polymer paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "알키드 페인트",
+      "알키드 유채",
+      "alkyd resin paint"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Alkyd on board",
+        "title": "Construction 8",
+        "url": "https://www.moma.org/collection/works/205922",
+        "id": "205922"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Alkyd on canvas",
+        "title": "An American Painting - For Rose Paul",
+        "url": "https://www.metmuseum.org/art/collection/search/482214",
+        "id": "482214"
+      }
+    ]
+  },
+  {
+    "id": 1190,
+    "term": "Vinyl paint",
+    "ko": "비닐계 물감",
+    "category": "재료",
+    "definition": "비닐계 합성수지를 결합재로 사용한 도료. 제품에 따라 수성 에멀션이나 용제 기반 등 조성이 다를 수 있다.",
+    "example": "Vinyl paint on canvas",
+    "related": [
+      "Synthetic polymer paint",
+      "Polyvinyl acetate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비닐 에멀션 페인트",
+      "vinyl emulsion paint",
+      "PVA paint"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Vinyl paint on canvas",
+        "title": "Abode V (with Stairs and Numerous Rooms)",
+        "url": "https://www.moma.org/collection/works/80118",
+        "id": "80118"
+      }
+    ]
+  },
+  {
+    "id": 1191,
+    "term": "Latex paint",
+    "ko": "라텍스 페인트",
+    "category": "재료",
+    "definition": "고분자 분산액을 기반으로 하는 물감 또는 도료의 상용 명칭. 천연고무 라텍스와 같은 성분이라 단정하지 않는다.",
+    "example": "Plaster, ink, and latex paint",
+    "related": [
+      "Synthetic polymer paint",
+      "Paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수성 라텍스 도료",
+      "라텍스 물감"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plaster, ink, and latex paint",
+        "title": "Cat Litter",
+        "url": "https://www.moma.org/collection/works/81486",
+        "id": "81486"
+      }
+    ]
+  },
+  {
+    "id": 1192,
+    "term": "House paint",
+    "ko": "건축용 페인트",
+    "category": "재료",
+    "definition": "건축물의 벽·가구 등에 사용하도록 제조된 도료. 작품에 사용된 경우 상업용 제품의 결합재 및 바탕을 확인해 기술한다.",
+    "example": "Polished wall paint",
+    "related": [
+      "Alkyd paint",
+      "Latex paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "가정용 도료",
+      "하우스 페인트",
+      "wall paint"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polished wall paint",
+        "title": "Wallpiece 24 x 18\"",
+        "url": "https://www.moma.org/collection/works/79406",
+        "id": "79406"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil based house paint and earth on canvas",
+        "title": "Klu",
+        "url": "https://www.metmuseum.org/art/collection/search/912470",
+        "id": "912470"
+      }
+    ]
+  },
+  {
+    "id": 1193,
+    "term": "Enamel paint",
+    "ko": "에나멜 페인트",
+    "category": "재료",
+    "definition": "경화 후 비교적 매끄럽고 견고한 도막을 형성하는 도료를 가리키는 상업적 명칭. 열로 유리질을 융착하는 칠보와 다르게 구분한다.",
+    "example": "Enamel on board",
+    "related": [
+      "Enamel",
+      "Alkyd paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "에나멜 도료",
+      "에나멜 물감",
+      "enamel paints"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Enamel on board",
+        "title": "Hands",
+        "url": "https://www.moma.org/collection/works/78778",
+        "id": "78778"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Enamel on canvas",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/490195",
+        "id": "490195"
+      }
+    ]
+  },
+  {
+    "id": 1194,
+    "term": "Duco",
+    "ko": "듀코 도료",
+    "category": "재료",
+    "definition": "역사적으로 자동차 등에 쓰인 상용 래커 도료의 브랜드명. 초기 제품에는 니트로셀룰로스계가 포함되며 개별 제품의 조성을 확인한다.",
+    "example": "Duco enamel on plywood",
+    "related": [
+      "Nitrocellulose lacquer",
+      "Enamel paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "듀코",
+      "두코",
+      "Duco lacquer"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Duco enamel on plywood",
+        "title": "Bull",
+        "url": "https://www.moma.org/collection/works/79414",
+        "id": "79414"
+      }
+    ]
+  },
+  {
+    "id": 1195,
+    "term": "Nitrocellulose lacquer",
+    "ko": "니트로셀룰로스 래커",
+    "category": "재료",
+    "definition": "질산셀룰로스를 이용한 용제형 도료. 표면 도장·산업용 도료로 활용되었으며 가연성과 노화 특성 등 보존상 고려가 필요하다.",
+    "example": "Acrylic and cellulose nitrate lacquer on aluminum and light",
+    "related": [
+      "Cellulose nitrate",
+      "Duco"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "질산셀룰로스 도료",
+      "셀룰로스 나이트레이트 래커"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic and cellulose nitrate lacquer on aluminum and light",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/79227",
+        "id": "79227"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Steel, wood with cellulose nitrate lacquer, modern upholstery",
+        "title": "Armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/481846",
+        "id": "481846"
+      }
+    ]
+  },
+  {
+    "id": 1196,
+    "term": "Distemper",
+    "ko": "디스템퍼",
+    "category": "재료",
+    "definition": "안료를 아교 등 수용성 결합재와 섞어 만든 전통적 물감 계열의 명칭. 결합재의 구체적인 성분과 제작 전통은 작품별로 다를 수 있다.",
+    "example": "Distemper on paper",
+    "related": [
+      "Animal glue",
+      "Tempera"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디스템퍼 물감",
+      "아교 채색",
+      "distemper paint"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Distemper on paper",
+        "title": "Pollination of Palm Trees (Fécondation des palmiers)",
+        "url": "https://www.moma.org/collection/works/38569",
+        "id": "38569"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Distemper on cloth",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37801",
+        "id": "37801"
+      }
+    ]
+  },
+  {
+    "id": 1197,
+    "term": "Metallic paint",
+    "ko": "금속성 물감",
+    "category": "재료",
+    "definition": "금속을 포함하거나 금속성 광택을 나타내도록 만든 물감의 일반 표기. 실제 금속 입자와 모조 광택 안료를 구분할 필요가 있다.",
+    "example": "Oil and metallic paint on canvas",
+    "related": [
+      "Pigment",
+      "Gold paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "메탈릭 페인트",
+      "금속 광택 물감"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil and metallic paint on canvas",
+        "title": "Radiance",
+        "url": "https://www.moma.org/collection/works/79773",
+        "id": "79773"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gouache and metallic paint",
+        "title": "Le Décolleté d'Aujourd'hui",
+        "url": "https://www.metmuseum.org/art/collection/search/341608",
+        "id": "341608"
+      }
+    ]
+  },
+  {
+    "id": 1198,
+    "term": "Gold paint",
+    "ko": "금색 물감",
+    "category": "재료",
+    "definition": "금색을 나타내는 도료나 안료 혼합물. 금분을 사용한 금니인지 모조 금색 안료인지 확인 없이 금으로 단정하지 않는다.",
+    "example": "Gold paint on book page",
+    "related": [
+      "Gold powder",
+      "Metallic paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금니",
+      "골드 페인트",
+      "gold pigment"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold paint on book page",
+        "title": "Study for Amerika XIII",
+        "url": "https://www.moma.org/collection/works/121688",
+        "id": "121688"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Engraving, gold paint",
+        "title": "Plate 3: Beati quorum, from \"Septem Psalmi Davidici\" (Seven Psalms of David)",
+        "url": "https://www.metmuseum.org/art/collection/search/631724",
+        "id": "631724"
+      }
+    ]
+  },
+  {
+    "id": 1199,
+    "term": "Silver paint",
+    "ko": "은색 물감",
+    "category": "재료",
+    "definition": "은색을 나타내는 물감. 은분이나 다른 금속성·광택성 안료가 사용될 수 있어 실제 은 함유 여부를 구별한다.",
+    "example": "Graphite, gold and silver paint",
+    "related": [
+      "Metallic paint",
+      "Silver"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "은니",
+      "실버 페인트"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Graphite, gold and silver paint",
+        "title": "Design for a Textile Pattern, possibly for Costumes in the Ballet 'Le Dieu Bleu' (1912)",
+        "url": "https://www.metmuseum.org/art/collection/search/698635",
+        "id": "698635"
+      }
+    ]
+  },
+  {
+    "id": 1200,
+    "term": "Wax",
+    "ko": "왁스",
+    "category": "재료",
+    "definition": "상온에서 고체 또는 반고체로 존재하는 왁스계 물질의 포괄적인 명칭. 천연 밀랍, 파라핀, 합성 왁스 등을 구별한다.",
+    "example": "Wax pastel",
+    "related": [
+      "Beeswax",
+      "Encaustic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "밀랍과 왁스",
+      "wax medium"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wax pastel",
+        "title": "Memory",
+        "url": "https://www.moma.org/collection/works/33014",
+        "id": "33014"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wax",
+        "title": "George Washington",
+        "url": "https://www.metmuseum.org/art/collection/search/3924",
+        "id": "3924"
+      }
+    ]
+  },
+  {
+    "id": 1201,
+    "term": "Beeswax",
+    "ko": "밀랍",
+    "category": "재료",
+    "definition": "꿀벌이 생산하는 천연 왁스로 엔코스틱 물감, 모형 제작, 표면 처리 등에서 활용된다.",
+    "example": "Beeswax",
+    "related": [
+      "Wax",
+      "Lost-wax casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "벌밀랍",
+      "비즈왁스",
+      "bee wax"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Beeswax",
+        "title": "The Honeycomb Vase \"Made by Bees\" (Prototype)",
+        "url": "https://www.moma.org/collection/works/110254",
+        "id": "110254"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Beeswax",
+        "title": "Tower of Silence",
+        "url": "https://www.metmuseum.org/art/collection/search/931795",
+        "id": "931795"
+      }
+    ]
+  },
+  {
+    "id": 1202,
+    "term": "Paraffin wax",
+    "ko": "파라핀 왁스",
+    "category": "재료",
+    "definition": "석유 정제 등에서 얻는 탄화수소계 왁스. 밀랍이나 합성 왁스와 조성·물성이 다르다.",
+    "example": "Sycomore wood, stucco, paint, paraffin",
+    "related": [
+      "Wax",
+      "Beeswax"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파라핀",
+      "paraffin"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sycomore wood, stucco, paint, paraffin",
+        "title": "Coffin of Ahmose",
+        "url": "https://www.metmuseum.org/art/collection/search/552355",
+        "id": "552355"
+      }
+    ]
+  },
+  {
+    "id": 1203,
+    "term": "Shellac",
+    "ko": "셸락",
+    "category": "재료",
+    "definition": "락깍지진디 분비물에서 얻는 천연 수지. 목재 마감, 바탕 처리, 물감 결합재 등에 사용된 사례가 있다.",
+    "example": "Shellac on moiré rayon",
+    "related": [
+      "Varnish",
+      "Resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쉘락",
+      "셸락 수지",
+      "락 수지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Shellac on moiré rayon",
+        "title": "Now Then, As I Was About to Say...",
+        "url": "https://www.moma.org/collection/works/84191",
+        "id": "84191"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Shellac",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/62086",
+        "id": "62086"
+      }
+    ]
+  },
+  {
+    "id": 1204,
+    "term": "Damar resin",
+    "ko": "다마르 수지",
+    "category": "재료",
+    "definition": "일부 열대 식물에서 얻는 천연 수지로 회화용 바니시나 매체에 사용된다. 노화에 따른 황변 등의 성질이 있다.",
+    "example": "Purified and pigmented beeswax, damar resin, and gesso on masonite",
+    "related": [
+      "Resin",
+      "Varnish"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "다마르",
+      "dammar resin",
+      "damar varnish"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Purified and pigmented beeswax, damar resin, and gesso on masonite",
+        "title": "Embryo II",
+        "url": "https://www.moma.org/collection/works/105739",
+        "id": "105739"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bamboo, rattan, steel wire, burlap, beeswax, damar resin, earth pigment, charcoal, plastic twine, oil paint",
+        "title": "Ratanakiri Valley Drip",
+        "url": "https://www.metmuseum.org/art/collection/search/629418",
+        "id": "629418"
+      }
+    ]
+  },
+  {
+    "id": 1205,
+    "term": "Mastic resin",
+    "ko": "매스틱 수지",
+    "category": "재료",
+    "definition": "매스틱 나무의 천연 수지로 역사적 회화 바니시 및 일부 회화 매체에 사용되었다.",
+    "example": "Gold with the remains of a core of lac (resin) or mastic",
+    "related": [
+      "Resin",
+      "Varnish"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마스틱 수지",
+      "mastic varnish"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gold with the remains of a core of lac (resin) or mastic",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/39322",
+        "id": "39322"
+      }
+    ]
+  },
+  {
+    "id": 1206,
+    "term": "Opaque watercolor",
+    "ko": "불투명 수채",
+    "category": "재료",
+    "definition": "불투명성을 띠는 수용성 채색 재료를 설명하는 표기. 구아슈와 겹치는 용례가 있으나 반드시 현대 상용 구아슈라는 뜻은 아니다.",
+    "example": "Ink and opaque watercolor on paper",
+    "related": [
+      "Gouache",
+      "Watercolor"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "불투명 수채 물감",
+      "오페이크 워터컬러"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink and opaque watercolor on paper",
+        "title": "On the Quay",
+        "url": "https://www.moma.org/collection/works/35832",
+        "id": "35832"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Opaque watercolor on paper",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37788",
+        "id": "37788"
+      }
+    ]
+  },
+  {
+    "id": 1207,
+    "term": "Crayon",
+    "ko": "크레용",
+    "category": "재료",
+    "definition": "안료 등을 막대 형태로 성형한 드로잉 재료의 넓은 명칭. 왁스 크레용, 콩테, 파스텔 등은 결합재와 질감이 다르다.",
+    "example": "Crayon on paper",
+    "related": [
+      "Conté crayon",
+      "Pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "크레용 막대",
+      "drawing crayon"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Crayon on paper",
+        "title": "Tokyo International Forum, Tokyo, Japan (Exterior perspective)",
+        "url": "https://www.moma.org/collection/works/346",
+        "id": "346"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Crayon",
+        "title": "Bauhaus Archive",
+        "url": "https://www.metmuseum.org/art/collection/search/483941",
+        "id": "483941"
+      }
+    ]
+  },
+  {
+    "id": 1208,
+    "term": "Wax crayon",
+    "ko": "왁스 크레용",
+    "category": "재료",
+    "definition": "왁스계 성분을 결합재로 하는 채색 막대. 파스텔과 오일 파스텔은 별도의 결합재 특성을 가진다.",
+    "example": "Oil crayon and wax crayon on paper",
+    "related": [
+      "Crayon",
+      "Oil pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "밀랍 크레용",
+      "왁스 크레파스",
+      "wax crayons"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil crayon and wax crayon on paper",
+        "title": "The Blessing",
+        "url": "https://www.moma.org/collection/works/34714",
+        "id": "34714"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wax crayon, paper",
+        "title": "Rubbing from a Brass Monument to Sir Dallingridge and His Wife, ca. 1380",
+        "url": "https://www.metmuseum.org/art/collection/search/25614",
+        "id": "25614"
+      }
+    ]
+  },
+  {
+    "id": 1209,
+    "term": "Black chalk",
+    "ko": "흑색 초크",
+    "category": "재료",
+    "definition": "흑색의 자연 광물질 또는 인공 성형 드로잉 초크를 가리키는 말. 목탄 및 흑연과 구별하며 제조 방식은 기록을 확인한다.",
+    "example": "Black chalk on colored paper",
+    "related": [
+      "Crayon",
+      "Charcoal"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "블랙 초크",
+      "검정 분필",
+      "흑색 분필"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Black chalk on colored paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/34004",
+        "id": "34004"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Black chalk",
+        "title": "Flying Figure Holding a Crown, Reclining River God",
+        "url": "https://www.metmuseum.org/art/collection/search/334246",
+        "id": "334246"
+      }
+    ]
+  },
+  {
+    "id": 1210,
+    "term": "White chalk",
+    "ko": "백색 초크",
+    "category": "재료",
+    "definition": "밝은 색의 분필형 드로잉 재료. 착색 종이 위에 하이라이트 등을 표현하는 데 사용되었다.",
+    "example": "Pencil and white chalk on paper",
+    "related": [
+      "Black chalk",
+      "Pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "화이트 초크",
+      "백묵",
+      "흰 분필"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pencil and white chalk on paper",
+        "title": "Study for Dutch Interior (I)",
+        "url": "https://www.moma.org/collection/works/34228",
+        "id": "34228"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite, white chalk",
+        "title": "Study of a Woman Walking to the Right",
+        "url": "https://www.metmuseum.org/art/collection/search/383934",
+        "id": "383934"
+      }
+    ]
+  },
+  {
+    "id": 1211,
+    "term": "Fabricated chalk",
+    "ko": "인조 초크",
+    "category": "재료",
+    "definition": "천연 덩어리 형태의 초크와 구분하여 안료 및 결합재를 섞어 성형한 인조 드로잉 초크를 나타내는 표기.",
+    "example": "Fabricated chalk on paper",
+    "related": [
+      "Black chalk",
+      "Crayon"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "패브리케이티드 초크",
+      "manufactured chalk"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Fabricated chalk on paper",
+        "title": "Kneeling Nude",
+        "url": "https://www.metmuseum.org/art/collection/search/483415",
+        "id": "483415"
+      }
+    ]
+  },
+  {
+    "id": 1212,
+    "term": "Ballpoint pen",
+    "ko": "볼펜",
+    "category": "재료",
+    "definition": "작은 회전 구슬을 통해 잉크를 전달하는 필기구. 펜의 잉크 종류에 따라 변색과 번짐 등 물성이 다르다.",
+    "example": "Ballpoint pen",
+    "related": [
+      "Pen",
+      "Drawing ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "볼포인트 펜",
+      "유성 볼펜"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ballpoint pen",
+        "title": "Untitled (Woman with Spray Can)",
+        "url": "https://www.moma.org/collection/works/36315",
+        "id": "36315"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ballpoint pen",
+        "title": "Study for Interior w/cup, spoon, & window",
+        "url": "https://www.metmuseum.org/art/collection/search/742913",
+        "id": "742913"
+      }
+    ]
+  },
+  {
+    "id": 1213,
+    "term": "Felt-tip pen",
+    "ko": "펠트펜",
+    "category": "재료",
+    "definition": "섬유나 다공성 펜촉을 통해 잉크를 전달하는 필기·드로잉 재료. 마커의 세부 종류, 잉크 성분은 추가 확인한다.",
+    "example": "Felt-tip pen on paper",
+    "related": [
+      "Marker",
+      "Pen"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "펠트팁 펜",
+      "사인펜",
+      "felt tipped pen"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Felt-tip pen on paper",
+        "title": "Forest Building, Richmond, Virginia (Perspective)",
+        "url": "https://www.moma.org/collection/works/706",
+        "id": "706"
+      }
+    ]
+  },
+  {
+    "id": 1214,
+    "term": "Fountain pen",
+    "ko": "만년필",
+    "category": "재료",
+    "definition": "저장된 잉크가 펜촉을 통해 흐르는 필기구. 인디아 잉크나 볼펜 잉크 등과 임의로 동일시하지 않는다.",
+    "example": "Black and blue fountain pen and graphite pencil on paper",
+    "related": [
+      "Pen",
+      "Drawing ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파운틴 펜",
+      "fountain-pen ink"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Black and blue fountain pen and graphite pencil on paper",
+        "title": "The Great Mtn Range near Canberra Australia",
+        "url": "https://www.moma.org/collection/works/396074",
+        "id": "396074"
+      }
+    ]
+  },
+  {
+    "id": 1215,
+    "term": "Reed pen",
+    "ko": "갈대펜",
+    "category": "재료",
+    "definition": "갈대류 식물의 줄기를 가공하여 잉크로 선을 그리는 도구. 폭과 펜촉 가공에 따라 독특한 선의 형태가 나타난다.",
+    "example": "Reed pen and brown ink",
+    "related": [
+      "Pen",
+      "Calligraphy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "리드 펜"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Reed pen and brown ink",
+        "title": "Shipyard, Greenwich",
+        "url": "https://www.metmuseum.org/art/collection/search/364041",
+        "id": "364041"
+      }
+    ]
+  },
+  {
+    "id": 1216,
+    "term": "Iron gall ink",
+    "ko": "철몰식자 잉크",
+    "category": "재료",
+    "definition": "탄닌계 식물 성분과 철염 등을 이용한 역사적 잉크. 검게 보이다 갈변할 수 있으며 일부 종이에서 산화·열화 문제를 발생시킨다.",
+    "example": "Pen and iron gall ink",
+    "related": [
+      "Drawing ink",
+      "Bistre"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "철담즙 잉크",
+      "철몰식자",
+      "아이언 갤 잉크"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pen and iron gall ink",
+        "title": "Goetz van Berlichingen's Horse",
+        "url": "https://www.metmuseum.org/art/collection/search/336580",
+        "id": "336580"
+      }
+    ]
+  },
+  {
+    "id": 1217,
+    "term": "Bistre",
+    "ko": "비스트르",
+    "category": "재료",
+    "definition": "나무 등 연소 과정에서 생긴 그을음으로 만든 갈색 드로잉 재료 또는 잉크의 역사적 명칭. 철몰식자 및 세피아와 구별한다.",
+    "example": "Pen and bistre",
+    "related": [
+      "Drawing ink",
+      "Sepia ink"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비스트레",
+      "비스터",
+      "갈색 그을음 잉크"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pen and bistre",
+        "title": "A Drummer",
+        "url": "https://www.metmuseum.org/art/collection/search/336426",
+        "id": "336426"
+      }
+    ]
+  },
+  {
+    "id": 1218,
+    "term": "Sepia ink",
+    "ko": "세피아 잉크",
+    "category": "재료",
+    "definition": "전통적으로 두족류 먹물에서 얻은 갈색 재료 및 그 색조를 모방한 상용 잉크. 세피아 사진 조색과 다른 개념이다.",
+    "example": "Sepia ink on paper",
+    "related": [
+      "Drawing ink",
+      "Bistre"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "세피아 먹",
+      "세피아 갈색 잉크"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sepia ink on paper",
+        "title": "Hobo",
+        "url": "https://www.moma.org/collection/works/82248",
+        "id": "82248"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pen and sepia ink.",
+        "title": "The Hangman's Tree",
+        "url": "https://www.metmuseum.org/art/collection/search/459356",
+        "id": "459356"
+      }
+    ]
+  },
+  {
+    "id": 1219,
+    "term": "Spray paint",
+    "ko": "스프레이 페인트",
+    "category": "재료",
+    "definition": "분무 형태로 적용하는 도료. 분사 도구와 결합재의 구성을 구별하며 에어브러시와 스프레이 캔은 동일한 도구가 아니다.",
+    "example": "Spray paint on paper",
+    "related": [
+      "Airbrush",
+      "House paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분사 도료",
+      "분무 페인트",
+      "에어로졸 페인트"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Spray paint on paper",
+        "title": "Untitled (Plane)",
+        "url": "https://www.moma.org/collection/works/97551",
+        "id": "97551"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bicycle parts, spray paint, and brazing",
+        "title": "Next Kent tji wara",
+        "url": "https://www.metmuseum.org/art/collection/search/495573",
+        "id": "495573"
+      }
+    ]
+  },
+  {
+    "id": 1220,
+    "term": "Sand",
+    "ko": "모래",
+    "category": "재료",
+    "definition": "모래 크기의 광물 입자 집합. 회화 물감에 섞거나 표면에 부착하여 입자감·질감을 만드는 데 쓰인다.",
+    "example": "Fused sand",
+    "related": [
+      "Pigment",
+      "Impasto"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "샌드",
+      "모래 입자"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fused sand",
+        "title": "Solar-sintered Bowl",
+        "url": "https://www.moma.org/collection/works/163891",
+        "id": "163891"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pottery, sand",
+        "title": "Bowl of Sand",
+        "url": "https://www.metmuseum.org/art/collection/search/585542",
+        "id": "585542"
+      }
+    ]
+  },
+  {
+    "id": 1221,
+    "term": "Marble dust",
+    "ko": "대리석 분말",
+    "category": "재료",
+    "definition": "대리석을 분쇄해 얻는 가루. 회화의 표면 질감, 바탕재 및 복합 조각 재료 등에 첨가한다.",
+    "example": "Latex paint with marble dust on canvas",
+    "related": [
+      "Marble",
+      "Ground"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대리석 가루",
+      "마블 더스트",
+      "marble powder"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Latex paint with marble dust on canvas",
+        "title": "Gray Relief on Black",
+        "url": "https://www.moma.org/collection/works/78435",
+        "id": "78435"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Acrylic and marble dust on paper, mounted on canvas",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/494848",
+        "id": "494848"
+      }
+    ]
+  },
+  {
+    "id": 1222,
+    "term": "Pumice",
+    "ko": "경석·부석",
+    "category": "재료",
+    "definition": "기포를 포함한 다공성 화산암. 도료와 조각 재료에 질감을 부여하거나 연마재로 쓰일 수 있다.",
+    "example": "Oil, oil with pumice, ink, charcoal, and pencil on canvas",
+    "related": [
+      "Stone",
+      "Polishing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "부석 가루",
+      "퍼미스",
+      "pumice powder"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil, oil with pumice, ink, charcoal, and pencil on canvas",
+        "title": "Cienfuegos",
+        "url": "https://www.moma.org/collection/works/78838",
+        "id": "78838"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Probably fine pumice stone",
+        "title": "Game Piece in the Form of an Enthroned King",
+        "url": "https://www.metmuseum.org/art/collection/search/466043",
+        "id": "466043"
+      }
+    ]
+  },
+  {
+    "id": 1223,
+    "term": "Kaolin",
+    "ko": "고령토",
+    "category": "재료",
+    "definition": "카올리나이트가 주성분인 백색 계열 점토. 도자기 소지, 채색재 및 종이 충전재 등에 사용된다.",
+    "example": "Kaolin on canvas",
+    "related": [
+      "Clay",
+      "Porcelain clay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카올린",
+      "고령토 분말",
+      "china clay"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Kaolin on canvas",
+        "title": "Achrome",
+        "url": "https://www.moma.org/collection/works/78364",
+        "id": "78364"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood, kaolin",
+        "title": "Seated ruler with sword",
+        "url": "https://www.metmuseum.org/art/collection/search/314225",
+        "id": "314225"
+      }
+    ]
+  },
+  {
+    "id": 1224,
+    "term": "Chalk",
+    "ko": "백악·초크",
+    "category": "재료",
+    "definition": "일반적으로 탄산칼슘계의 백색 연질 재료를 뜻하거나 초크형 드로잉 재료를 통칭한다. 드로잉 초크의 조성은 서로 다를 수 있다.",
+    "example": "Pencil and white chalk on paper",
+    "related": [
+      "White chalk",
+      "Gesso"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "초크 가루",
+      "백악질 분말"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pencil and white chalk on paper",
+        "title": "Study for Dutch Interior (I)",
+        "url": "https://www.moma.org/collection/works/34228",
+        "id": "34228"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Chalk",
+        "title": "Ornament",
+        "url": "https://www.metmuseum.org/art/collection/search/10029",
+        "id": "10029"
+      }
+    ]
+  },
+  {
+    "id": 1225,
+    "term": "Calcium carbonate",
+    "ko": "탄산칼슘",
+    "category": "재료",
+    "definition": "천연 석회석과 백악 등의 주요 성분. 미술 바탕칠, 충전재와 안료, 도자기 등에서 활용된다.",
+    "example": "Marble (calcium carbonate) (?)",
+    "related": [
+      "Chalk",
+      "Gesso"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "탄산석회",
+      "칼슘 카보네이트"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Marble (calcium carbonate) (?)",
+        "title": "Bead",
+        "url": "https://www.metmuseum.org/art/collection/search/326087",
+        "id": "326087"
+      }
+    ]
+  },
+  {
+    "id": 1226,
+    "term": "Parchment",
+    "ko": "양피지",
+    "category": "재료",
+    "definition": "동물 가죽을 펴고 가공해 글과 그림의 지지체로 만든 전통 재료. 현대 종이 제품의 parchment 명칭과 실제 동물성 재료를 구별한다.",
+    "example": "Wood and parchment",
+    "related": [
+      "Vellum",
+      "Illuminated manuscript"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "퍼치먼트",
+      "동물 가죽 필사지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood and parchment",
+        "title": "Chess Table",
+        "url": "https://www.moma.org/collection/works/89898",
+        "id": "89898"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Parchment",
+        "title": "Manuscript",
+        "url": "https://www.metmuseum.org/art/collection/search/4938",
+        "id": "4938"
+      }
+    ]
+  },
+  {
+    "id": 1227,
+    "term": "Vellum",
+    "ko": "벨럼",
+    "category": "재료",
+    "definition": "전통적으로 곱게 가공한 동물 가죽 필사지의 명칭이며 현대 건축 드로잉 용례에서는 반투명 제도용 종이도 가리킨다. 작품의 실제 지지체를 확인한다.",
+    "example": "Ink on vellum",
+    "related": [
+      "Parchment",
+      "Tracing Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "송아지 가죽지",
+      "벨럼지",
+      "벨룸"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on vellum",
+        "title": "Antigone: La Place du Nombre d'Or, Montpellier, France, Elevation",
+        "url": "https://www.moma.org/collection/works/490",
+        "id": "490"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Vellum",
+        "title": "Portrait of a Woman",
+        "url": "https://www.metmuseum.org/art/collection/search/436650",
+        "id": "436650"
+      }
+    ]
+  },
+  {
+    "id": 1228,
+    "term": "Papyrus",
+    "ko": "파피루스",
+    "category": "재료",
+    "definition": "파피루스 줄기 조직을 배열·접합하여 만든 역사적 필사 재료. 현대의 펄프 종이와 제조 구조가 다르다.",
+    "example": "Papyrus",
+    "related": [
+      "Paper",
+      "Parchment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파피러스",
+      "파피루스지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Papyrus",
+        "title": "Papyrus fragment with lines from Homer's Odyssey",
+        "url": "https://www.metmuseum.org/art/collection/search/248134",
+        "id": "248134"
+      }
+    ]
+  },
+  {
+    "id": 1229,
+    "term": "Palm leaf",
+    "ko": "종려나무 잎",
+    "category": "재료",
+    "definition": "야자류 잎을 가공하여 필사본이나 그림 등의 지지체로 사용한 재료. 남아시아와 동남아시아에 오랜 사용 전통이 있다.",
+    "example": "Palm leaf",
+    "related": [
+      "Manuscript",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "야자잎",
+      "패엽",
+      "패다라"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Palm leaf",
+        "title": "Bonnet",
+        "url": "https://www.metmuseum.org/art/collection/search/552",
+        "id": "552"
+      }
+    ]
+  },
+  {
+    "id": 1230,
+    "term": "Laid paper",
+    "ko": "발무늬 종이",
+    "category": "재료",
+    "definition": "제지 발의 구조에서 유래한 평행한 발선과 더 넓은 간격의 체인라인이 보이는 종이. 촘촘한 균질 표면의 우브지와 구별된다.",
+    "example": "16 etchings (some with drypoint); and etching (not included in published book), printed in black on cream, smooth, laid paper",
+    "related": [
+      "Wove paper",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "레이드 페이퍼",
+      "레이지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "16 etchings (some with drypoint); and etching (not included in published book), printed in black on cream, smooth, laid paper",
+        "title": "THÉOGONIE",
+        "url": "https://www.moma.org/collection/works/22091",
+        "id": "22091"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Laid paper",
+        "title": "Sheet of laid paper from the estate of Eugène Delacroix with the watermark: D&C Blauw and HP in a shield",
+        "url": "https://www.metmuseum.org/art/collection/search/354625",
+        "id": "354625"
+      }
+    ]
+  },
+  {
+    "id": 1231,
+    "term": "Wove paper",
+    "ko": "우브지",
+    "category": "재료",
+    "definition": "촘촘하게 짠 제지 망에서 만들어져 일반적으로 레이드지의 뚜렷한 발선이 없는 종이. 섬유 원료는 별도 정보다.",
+    "example": "Graphite on ivory wove paper",
+    "related": [
+      "Laid paper",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "워브 페이퍼",
+      "무발선 종이",
+      "웨이브 페이퍼"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Graphite on ivory wove paper",
+        "title": "Woman with Outstretched Arm",
+        "url": "https://www.moma.org/collection/works/98520",
+        "id": "98520"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lined wove paper",
+        "title": "Letters of Mr. and Mrs. Thomas Moran",
+        "url": "https://www.metmuseum.org/art/collection/search/19751",
+        "id": "19751"
+      }
+    ]
+  },
+  {
+    "id": 1232,
+    "term": "Japan paper",
+    "ko": "일본지·화지",
+    "category": "재료",
+    "definition": "일본의 전통적인 종이 또는 그 계열 제품을 가리키는 표기. 닥류·삼지닥·안피 등 원료와 가공 방식은 다양하다.",
+    "example": "Japanese paper",
+    "related": [
+      "Hanji",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "일본 종이",
+      "와시",
+      "Japanese paper",
+      "washi"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Japanese paper",
+        "title": "Untitled from the series Droguinhas (Little Nothings)",
+        "url": "https://www.moma.org/collection/works/94991",
+        "id": "94991"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Japanese paper, ink",
+        "title": "折形手本|Models of Paper Folding (Origata tehon)",
+        "url": "https://www.metmuseum.org/art/collection/search/78428",
+        "id": "78428"
+      }
+    ]
+  },
+  {
+    "id": 1233,
+    "term": "Tissue paper",
+    "ko": "박엽지",
+    "category": "재료",
+    "definition": "얇고 가벼운 종이의 포괄적 명칭. 콜라주용, 보호용, 전사지 등 용도와 섬유 성분은 구분한다.",
+    "example": "Pencil on tissue paper",
+    "related": [
+      "Paper",
+      "Chine-collé"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "티슈 페이퍼",
+      "얇은 종이",
+      "박지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pencil on tissue paper",
+        "title": "Mountain House Project, no intended site known (possibly Merano, South Tyrol, Italy)",
+        "url": "https://www.moma.org/collection/works/87633",
+        "id": "87633"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ink on tissue paper",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/399804",
+        "id": "399804"
+      }
+    ]
+  },
+  {
+    "id": 1234,
+    "term": "Rice paper",
+    "ko": "라이스 페이퍼",
+    "category": "재료",
+    "definition": "아시아계 얇은 종이나 통초지 등을 지칭하는 서구권의 모호한 명칭. 쌀 섬유로 제조되었다고 단정하지 말고 실제 재료를 확인한다.",
+    "example": "Ink on rice paper",
+    "related": [
+      "Paper",
+      "Pith paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쌀종이"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on rice paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/33139",
+        "id": "33139"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Rice paper",
+        "title": "Wallpaper",
+        "url": "https://www.metmuseum.org/art/collection/search/15985",
+        "id": "15985"
+      }
+    ]
+  },
+  {
+    "id": 1235,
+    "term": "Pith paper",
+    "ko": "통초지",
+    "category": "재료",
+    "definition": "통탈목 등의 줄기 속 수질을 얇게 잘라 만든 그림 지지체. 섬유를 풀어 떠 만든 일반 종이와 다르다.",
+    "example": "Album of twelve leaves; color on pith paper",
+    "related": [
+      "Rice paper",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "통초 종이",
+      "통탈목 수질 박편",
+      "피스 페이퍼"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Album of twelve leaves; color on pith paper",
+        "title": "清　佚名　飛禽圖　冊|Album Containing Twelve Paintings of Birds",
+        "url": "https://www.metmuseum.org/art/collection/search/51838",
+        "id": "51838"
+      }
+    ]
+  },
+  {
+    "id": 1236,
+    "term": "Alum paper",
+    "ko": "명반 처리 종이",
+    "category": "재료",
+    "definition": "명반 등으로 표면 또는 섬유가 처리된 종이. 동아시아 회화에서는 번짐 조절을 위한 가공 지지체를 설명할 때 나타나는 표기다.",
+    "example": "Folding fan; ink on alum paper",
+    "related": [
+      "Sizing",
+      "Paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "명반지",
+      "알럼 페이퍼"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Folding fan; ink on alum paper",
+        "title": "清/現代　繆谷瑛　香清三徑圖　摺扇\t|Fragrance Permeating Three Paths",
+        "url": "https://www.metmuseum.org/art/collection/search/36233",
+        "id": "36233"
+      }
+    ]
+  },
+  {
+    "id": 1237,
+    "term": "Sizing",
+    "ko": "사이징·포수",
+    "category": "기법",
+    "definition": "종이나 직물의 흡수성을 조절하도록 표면이나 내부에 처리제를 적용하는 과정. 바탕칠 이전 처리와 재료를 구별한다.",
+    "example": "Artist's book with ink, dry pigment, and sizing on paper; bound",
+    "related": [
+      "Ground",
+      "Animal glue"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 사이징",
+      "포수 처리",
+      "sized paper"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Artist's book with ink, dry pigment, and sizing on paper; bound",
+        "title": "Book of Pages",
+        "url": "https://www.moma.org/collection/works/490386",
+        "id": "490386"
+      }
+    ]
+  },
+  {
+    "id": 1238,
+    "term": "Transfer paper",
+    "ko": "전사지",
+    "category": "재료",
+    "definition": "다른 지지체 또는 인쇄판으로 이미지를 옮기기 위해 사용하는 종이. 공정마다 표면 처리와 작동 방식이 다르다.",
+    "example": "Lithographic crayon on transfer paper",
+    "related": [
+      "Transfer lithograph",
+      "Solvent transfer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "트랜스퍼 페이퍼",
+      "전사 종이"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Lithographic crayon on transfer paper",
+        "title": "On the Backdrop of Our Nights",
+        "url": "https://www.moma.org/collection/works/35801",
+        "id": "35801"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite on Transfer Paper",
+        "title": "Wall Elevation with a Monumental Mirror (shop interior?)",
+        "url": "https://www.metmuseum.org/art/collection/search/362853",
+        "id": "362853"
+      }
+    ]
+  },
+  {
+    "id": 1239,
+    "term": "Paperboard",
+    "ko": "판지",
+    "category": "재료",
+    "definition": "종이 섬유로 만든 두껍고 비교적 뻣뻣한 판재. 목질 하드보드 및 다른 구조용 보드와 구별한다.",
+    "example": "Paper board",
+    "related": [
+      "Cardboard",
+      "Hardboard"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페이퍼보드",
+      "보드지",
+      "종이판"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Paper board",
+        "title": "España Library, Medellín, Columbia (Scale model, 1:125)",
+        "url": "https://www.moma.org/collection/works/146715",
+        "id": "146715"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on paperboard",
+        "title": "Edison Mazda",
+        "url": "https://www.metmuseum.org/art/collection/search/482413",
+        "id": "482413"
+      }
+    ]
+  },
+  {
+    "id": 1240,
+    "term": "Illustration board",
+    "ko": "일러스트레이션 보드",
+    "category": "재료",
+    "definition": "드로잉·채색 제작에 쓰이는 표면지와 단단한 판 바탕을 갖춘 상용 지지체. 제품에 따라 종이와 코어 구성이 다르다.",
+    "example": "Ink on illustration board",
+    "related": [
+      "Paperboard",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "일러스트 보드",
+      "제도용 보드"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on illustration board",
+        "title": "IIT Library and Administration Building, Chicago, IL, (Vertical and horizontal sections)",
+        "url": "https://www.moma.org/collection/works/764",
+        "id": "764"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Watercolor on illustration board",
+        "title": "Design for \"Wild vine\" bookcase",
+        "url": "https://www.metmuseum.org/art/collection/search/17812",
+        "id": "17812"
+      }
+    ]
+  },
+  {
+    "id": 1241,
+    "term": "Canvas board",
+    "ko": "캔버스 보드",
+    "category": "재료",
+    "definition": "천으로 된 캔버스를 판재에 부착한 회화 지지체. 틀에 팽팽히 당긴 일반 캔버스와 구조가 다르다.",
+    "example": "Oil on canvasboard",
+    "related": [
+      "Canvas",
+      "Mounting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캔버스판",
+      "캔버스 부착 보드"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on canvasboard",
+        "title": "Painting",
+        "url": "https://www.moma.org/collection/works/79605",
+        "id": "79605"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on canvas board",
+        "title": "Spanish Music Hall",
+        "url": "https://www.metmuseum.org/art/collection/search/19339",
+        "id": "19339"
+      }
+    ]
+  },
+  {
+    "id": 1242,
+    "term": "Academy board",
+    "ko": "아카데미 보드",
+    "category": "재료",
+    "definition": "역사적으로 습작용 회화 등에 사용된 준비 처리된 판지형 지지체의 명칭. 실제 섬유 구성 및 바탕층은 확인한다.",
+    "example": "Oil on academy board",
+    "related": [
+      "Paperboard",
+      "Canvas board"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아카데미판",
+      "회화용 판지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Oil on academy board",
+        "title": "The New Bonnet",
+        "url": "https://www.metmuseum.org/art/collection/search/11265",
+        "id": "11265"
+      }
+    ]
+  },
+  {
+    "id": 1243,
+    "term": "Millboard",
+    "ko": "밀보드",
+    "category": "재료",
+    "definition": "종이 펄프를 두껍게 압축하여 만든 견고한 판지. 제본 및 회화 지지체 등에 활용된다.",
+    "example": "Oil on millboard",
+    "related": [
+      "Paperboard",
+      "Hardboard"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "밀보드지",
+      "압축 판지"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Oil on millboard",
+        "title": "The Three Graces",
+        "url": "https://www.metmuseum.org/art/collection/search/436279",
+        "id": "436279"
+      }
+    ]
+  },
+  {
+    "id": 1244,
+    "term": "Masonite",
+    "ko": "메이소나이트",
+    "category": "재료",
+    "definition": "목질 섬유를 압축 성형한 하드보드의 역사적 상용 브랜드명. 종이 판지와 다르며 일반 하드보드의 성분을 추정할 때는 제품 확인이 필요하다.",
+    "example": "Oil on masonite",
+    "related": [
+      "Hardboard",
+      "Wood Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매소나이트",
+      "메이슨나이트",
+      "masonite board"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on masonite",
+        "title": "Help Research Close the Circle",
+        "url": "https://www.moma.org/collection/works/4935",
+        "id": "4935"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on Masonite",
+        "title": "Let My People Go",
+        "url": "https://www.metmuseum.org/art/collection/search/676458",
+        "id": "676458"
+      }
+    ]
+  },
+  {
+    "id": 1245,
+    "term": "Beaverboard",
+    "ko": "비버보드",
+    "category": "재료",
+    "definition": "목질 섬유계 건축용 판재의 역사적 상품명. 일부 작가가 회화 지지체로 사용했으며 구체적 제조 시기에 따른 물성을 확인한다.",
+    "example": "Oil on beaver board",
+    "related": [
+      "Hardboard",
+      "Masonite"
+    ],
+    "antonyms": [],
+    "aliases": [],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Oil on beaver board",
+        "title": "Oil Study of Hindu Iconography",
+        "url": "https://www.metmuseum.org/art/collection/search/17508",
+        "id": "17508"
+      }
+    ]
+  },
+  {
+    "id": 1246,
+    "term": "Unstretched canvas",
+    "ko": "틀 없는 캔버스",
+    "category": "조형",
+    "definition": "나무틀에 당겨 고정하지 않은 캔버스 작품의 구조를 나타내는 표기. 전시 때 다른 방식으로 벽면 등에 설치할 수 있다.",
+    "example": "Oil on unstretched canvas",
+    "related": [
+      "Canvas",
+      "Support"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미장착 캔버스",
+      "언스트레치드 캔버스"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on unstretched canvas",
+        "title": "Memorial for an Art World Body (Nevermore)",
+        "url": "https://www.moma.org/collection/works/290434",
+        "id": "290434"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil on unstretched canvas",
+        "title": "The War Comes Home",
+        "url": "https://www.metmuseum.org/art/collection/search/919316",
+        "id": "919316"
+      }
+    ]
+  },
+  {
+    "id": 1247,
+    "term": "Stretched canvas",
+    "ko": "스트레칭된 캔버스",
+    "category": "조형",
+    "definition": "캔버스 천을 틀이나 다른 구조체 위에 팽팽하게 당겨 고정한 상태. 천 종류와 지지 구조를 별도 기술할 수 있다.",
+    "example": "Acrylic on stretched canvas",
+    "related": [
+      "Canvas",
+      "Stretcher"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "틀에 당긴 캔버스",
+      "stretched on canvas"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic on stretched canvas",
+        "title": "Antigone",
+        "url": "https://www.moma.org/collection/works/215651",
+        "id": "215651"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold leaf and bronze paint on canvas, stretched over plywood",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/486658",
+        "id": "486658"
+      }
+    ]
+  },
+  {
+    "id": 1248,
+    "term": "Stretcher",
+    "ko": "캔버스 틀",
+    "category": "조형",
+    "definition": "캔버스를 당겨 고정하는 지지용 내부 틀. 전시용 외부 액자와 구별하며 모서리 장력 조절이 가능한 구조 등이 있다.",
+    "example": "Woven twill tape on wood stretcher",
+    "related": [
+      "Canvas",
+      "Frame"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스트레처",
+      "왁구",
+      "스트레칭 프레임"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woven twill tape on wood stretcher",
+        "title": "Bitmap Gradient Ray III",
+        "url": "https://www.moma.org/collection/works/221855",
+        "id": "221855"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil and alkyd on paperboard mounted to stretcher",
+        "title": "Frontier No. 10",
+        "url": "https://www.metmuseum.org/art/collection/search/904844",
+        "id": "904844"
+      }
+    ]
+  },
+  {
+    "id": 1249,
+    "term": "Mounted on panel",
+    "ko": "패널에 부착",
+    "category": "기법",
+    "definition": "종이나 캔버스 등의 작품 지지체를 단단한 판에 부착한 구조를 나타내는 표현. 구체적 접착제·장착 공정은 기록을 확인한다.",
+    "example": "Print mounted on board",
+    "related": [
+      "Mounting",
+      "Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "패널 마운팅",
+      "판에 마운트",
+      "mounted on board"
+    ],
+    "topic": "회화·드로잉·지지체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Print mounted on board",
+        "title": "Endless Theatre Project, Plan",
+        "url": "https://www.moma.org/collection/works/393",
+        "id": "393"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photograph mounted on board",
+        "title": "Photograph of a medal",
+        "url": "https://www.metmuseum.org/art/collection/search/17249",
+        "id": "17249"
+      }
+    ]
+  },
+  {
+    "id": 1250,
+    "term": "Plastic",
+    "ko": "플라스틱",
+    "category": "재료",
+    "definition": "가공·성형할 수 있는 고분자 재료를 통칭한다. 개별 작품에서는 아크릴, 폴리에틸렌 등 확인된 수지 종류를 구분한다.",
+    "example": "Plastic",
+    "related": [
+      "Synthetic resin",
+      "Acrylic Resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "합성 플라스틱",
+      "plastic material"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plastic",
+        "title": "Offices for Willis Faber & Dumas Ltd., Ipswich, England (Scale model, 1:200)",
+        "url": "https://www.moma.org/collection/works/978",
+        "id": "978"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic",
+        "title": "Ensemble",
+        "url": "https://www.metmuseum.org/art/collection/search/79384",
+        "id": "79384"
+      }
+    ]
+  },
+  {
+    "id": 1251,
+    "term": "Polyethylene",
+    "ko": "폴리에틸렌",
+    "category": "재료",
+    "definition": "에틸렌을 중합해 만든 열가소성 수지. 필름, 성형물, 포장 및 조형 재료로 사용되며 밀도와 등급에 따라 물성이 다르다.",
+    "example": "Polyethylene",
+    "related": [
+      "Plastic",
+      "Plastic film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PE",
+      "폴리에틸렌 수지"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyethylene",
+        "title": "Tumblers",
+        "url": "https://www.moma.org/collection/works/1168",
+        "id": "1168"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Dynel, polyethylene",
+        "title": "Textile length",
+        "url": "https://www.metmuseum.org/art/collection/search/480907",
+        "id": "480907"
+      }
+    ]
+  },
+  {
+    "id": 1252,
+    "term": "Polypropylene",
+    "ko": "폴리프로필렌",
+    "category": "재료",
+    "definition": "프로필렌을 중합하여 얻는 열가소성 수지. 직물·성형품·필름 등 형태가 다양하다.",
+    "example": "Polypropylene",
+    "related": [
+      "Plastic",
+      "Polyethylene"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PP",
+      "폴리프로필렌 수지"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polypropylene",
+        "title": "Pyramat Erosion Mat",
+        "url": "https://www.moma.org/collection/works/1543",
+        "id": "1543"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Polypropylene (PP)",
+        "title": "\"Slick Slick\" Stackable Chair",
+        "url": "https://www.metmuseum.org/art/collection/search/491848",
+        "id": "491848"
+      }
+    ]
+  },
+  {
+    "id": 1253,
+    "term": "Polyester",
+    "ko": "폴리에스터",
+    "category": "재료",
+    "definition": "에스터 결합을 갖는 고분자 계열. 섬유·필름·수지 등이 포함되며 경화형 폴리에스터 수지와 개별 플라스틱 필름을 구분한다.",
+    "example": "Polyester",
+    "related": [
+      "Polyester Resin",
+      "Synthetic fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "폴리에스테르",
+      "폴리에스터 섬유"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyester",
+        "title": "Jelly Fish Fabric",
+        "url": "https://www.moma.org/collection/works/2206",
+        "id": "2206"
+      },
+      {
+        "museum": "The Met",
+        "medium": "polyester",
+        "title": "Ensemble",
+        "url": "https://www.metmuseum.org/art/collection/search/82981",
+        "id": "82981"
+      }
+    ]
+  },
+  {
+    "id": 1254,
+    "term": "Polyethylene terephthalate",
+    "ko": "폴리에틸렌 테레프탈레이트",
+    "category": "재료",
+    "definition": "폴리에스터 계열의 열가소성 수지. 투명 필름, 섬유, 용기 등에 쓰이며 마일러는 PET계 필름의 상품명 중 하나다.",
+    "example": "Polyethylene terephthalate and paper",
+    "related": [
+      "Polyester",
+      "Mylar"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PET",
+      "페트 수지",
+      "페트 필름"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyethylene terephthalate and paper",
+        "title": "Target ClearRx Prescription System",
+        "url": "https://www.moma.org/collection/works/94534",
+        "id": "94534"
+      }
+    ]
+  },
+  {
+    "id": 1255,
+    "term": "Polycarbonate",
+    "ko": "폴리카보네이트",
+    "category": "재료",
+    "definition": "투명하고 충격 저항성이 높은 열가소성 수지 계열. 판재와 성형품 등으로 제작에 사용된다.",
+    "example": "Polycarbonate",
+    "related": [
+      "Plastic",
+      "Acrylic sheet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PC",
+      "폴리카보네이트 판"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polycarbonate",
+        "title": "La Marie Chair",
+        "url": "https://www.moma.org/collection/works/1839",
+        "id": "1839"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Metal, polycarbonate",
+        "title": "Olympus: u [Mju:] -1 LIMITED Camera",
+        "url": "https://www.metmuseum.org/art/collection/search/491636",
+        "id": "491636"
+      }
+    ]
+  },
+  {
+    "id": 1256,
+    "term": "ABS plastic",
+    "ko": "ABS 플라스틱",
+    "category": "재료",
+    "definition": "아크릴로니트릴·부타디엔·스티렌 성분을 기반으로 한 열가소성 플라스틱. 디자인 제품 및 성형 조형물에 쓰인다.",
+    "example": "ABS plastic",
+    "related": [
+      "Plastic",
+      "Polystyrene"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "ABS 수지",
+      "아크릴로니트릴 부타디엔 스티렌"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "ABS plastic",
+        "title": "Telephone (model F78)",
+        "url": "https://www.moma.org/collection/works/1308",
+        "id": "1308"
+      },
+      {
+        "museum": "The Met",
+        "medium": "ABS plastic (acrylonitrile-butadiene-styrene polymer",
+        "title": "\"Pago Pago\" Vase (Model No. 3087)",
+        "url": "https://www.metmuseum.org/art/collection/search/484982",
+        "id": "484982"
+      }
+    ]
+  },
+  {
+    "id": 1257,
+    "term": "Bakelite",
+    "ko": "베이클라이트",
+    "category": "재료",
+    "definition": "페놀과 포름알데히드를 기초로 하는 초기 열경화성 플라스틱의 대표 상품명. 전기 부품과 디자인 오브제에 많이 쓰였다.",
+    "example": "Bakelite",
+    "related": [
+      "Synthetic resin",
+      "Plastic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베이클라이트 수지",
+      "페놀 포름알데히드",
+      "phenol formaldehyde"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bakelite",
+        "title": "Joe Cactus Ashtray",
+        "url": "https://www.moma.org/collection/works/1813",
+        "id": "1813"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bakelite",
+        "title": "Electro Vibrola Spanish Electric Guitar",
+        "url": "https://www.metmuseum.org/art/collection/search/718415",
+        "id": "718415"
+      }
+    ]
+  },
+  {
+    "id": 1258,
+    "term": "Melamine resin",
+    "ko": "멜라민 수지",
+    "category": "재료",
+    "definition": "멜라민과 포름알데히드 계열 열경화성 수지. 성형 식기나 표면 마감재에 쓰이며 다양한 첨가제가 포함될 수 있다.",
+    "example": "Melamine resin",
+    "related": [
+      "Synthetic resin",
+      "Urea resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "멜라민 플라스틱",
+      "melamine"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Melamine resin",
+        "title": "Letter Opener",
+        "url": "https://www.moma.org/collection/works/2142",
+        "id": "2142"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Melamine plastic",
+        "title": "VI-21 Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/489190",
+        "id": "489190"
+      }
+    ]
+  },
+  {
+    "id": 1259,
+    "term": "Formica",
+    "ko": "포마이카",
+    "category": "재료",
+    "definition": "장식용 라미네이트 제품의 상용 브랜드명. 여러 층의 수지 처리 종이 등으로 만든 판재에 주로 사용된다.",
+    "example": "Painted formica and wood",
+    "related": [
+      "Lamination",
+      "Melamine resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포르미카",
+      "라미네이트 판재"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted formica and wood",
+        "title": "Tower",
+        "url": "https://www.moma.org/collection/works/81770",
+        "id": "81770"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Engraving on formica",
+        "title": "Transformation of a Scheme No. 8",
+        "url": "https://www.metmuseum.org/art/collection/search/481024",
+        "id": "481024"
+      }
+    ]
+  },
+  {
+    "id": 1260,
+    "term": "Cellulose acetate",
+    "ko": "셀룰로스 아세테이트",
+    "category": "재료",
+    "definition": "셀룰로스의 아세틸화로 얻는 고분자 재료. 투명 도면 지지체, 필름 및 성형품에 사용되며 노화 특성에 주의한다.",
+    "example": "Acetate film",
+    "related": [
+      "Plastic film",
+      "Cellulose nitrate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아세테이트",
+      "초산셀룰로오스",
+      "아세테이트 필름"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acetate film",
+        "title": "Mechanical for Flux Year Box 2",
+        "url": "https://www.moma.org/collection/works/127970",
+        "id": "127970"
+      },
+      {
+        "museum": "The Met",
+        "medium": "cellulose acetate",
+        "title": "Evening dress",
+        "url": "https://www.metmuseum.org/art/collection/search/81101",
+        "id": "81101"
+      }
+    ]
+  },
+  {
+    "id": 1261,
+    "term": "Cellulose nitrate",
+    "ko": "셀룰로스 나이트레이트",
+    "category": "재료",
+    "definition": "질산셀룰로스계 재료. 초기 플라스틱과 영화 필름, 래커 등에 사용되었다. 노화·가연성 특성이 있어 정확한 재료 식별이 중요하다.",
+    "example": "Celluloid",
+    "related": [
+      "Celluloid",
+      "Nitrocellulose lacquer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "질산셀룰로스",
+      "니트로셀룰로스",
+      "nitrate film"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Celluloid",
+        "title": "Bait Box",
+        "url": "https://www.moma.org/collection/works/1909",
+        "id": "1909"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Celluloid",
+        "title": "The Evil Witch",
+        "url": "https://www.metmuseum.org/art/collection/search/843671",
+        "id": "843671"
+      }
+    ]
+  },
+  {
+    "id": 1262,
+    "term": "Celluloid",
+    "ko": "셀룰로이드",
+    "category": "재료",
+    "definition": "질산셀룰로스와 가소제 등을 사용한 초기 성형 플라스틱의 역사적 명칭. 질산셀룰로스계 필름과 용어가 혼용될 수 있다.",
+    "example": "Celluloid",
+    "related": [
+      "Cellulose nitrate",
+      "Plastic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "셀룰로이드 플라스틱",
+      "celluloid film"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Celluloid",
+        "title": "Bait Box",
+        "url": "https://www.moma.org/collection/works/1909",
+        "id": "1909"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Celluloid",
+        "title": "The Evil Witch",
+        "url": "https://www.metmuseum.org/art/collection/search/843671",
+        "id": "843671"
+      }
+    ]
+  },
+  {
+    "id": 1263,
+    "term": "Polyvinyl acetate",
+    "ko": "폴리비닐 아세테이트",
+    "category": "재료",
+    "definition": "아세트산 비닐의 중합체로 접착제·도료 결합재 등에 사용된다. 폴리비닐 알코올과 혼동되지 않게 약어의 실제 성분을 확인한다.",
+    "example": "Polyvinyl acetate paint on canvas",
+    "related": [
+      "Vinyl paint",
+      "Adhesive"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PVAc",
+      "초산비닐수지",
+      "폴리초산비닐"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyvinyl acetate paint on canvas",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/186465",
+        "id": "186465"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic (cellulose acetate, polyvinyl acetate)",
+        "title": "Sunglasses",
+        "url": "https://www.metmuseum.org/art/collection/search/105171",
+        "id": "105171"
+      }
+    ]
+  },
+  {
+    "id": 1264,
+    "term": "Rubber",
+    "ko": "고무",
+    "category": "재료",
+    "definition": "탄성체로 사용되는 천연 또는 합성 고분자 재료의 통칭. 경질 고무도 있으며 종류에 따라 노화와 물성이 다르다.",
+    "example": "Rubber",
+    "related": [
+      "Latex",
+      "Silicone rubber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "합성고무",
+      "러버"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rubber",
+        "title": "Kadokeshi Plastic Eraser",
+        "url": "https://www.moma.org/collection/works/90107",
+        "id": "90107"
+      },
+      {
+        "museum": "The Met",
+        "medium": "rubber",
+        "title": "Boots",
+        "url": "https://www.metmuseum.org/art/collection/search/79652",
+        "id": "79652"
+      }
+    ]
+  },
+  {
+    "id": 1265,
+    "term": "Latex",
+    "ko": "라텍스",
+    "category": "재료",
+    "definition": "고무 또는 다른 고분자 입자가 액체에 분산된 상태를 나타내는 재료 명칭. 천연고무와 합성 라텍스의 조성을 구별한다.",
+    "example": "Latex",
+    "related": [
+      "Rubber",
+      "Latex paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고무 라텍스",
+      "천연 라텍스"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Latex",
+        "title": "Portrait",
+        "url": "https://www.moma.org/collection/works/81415",
+        "id": "81415"
+      },
+      {
+        "museum": "The Met",
+        "medium": "wool, latex",
+        "title": "Ensemble",
+        "url": "https://www.metmuseum.org/art/collection/search/97583",
+        "id": "97583"
+      }
+    ]
+  },
+  {
+    "id": 1266,
+    "term": "Silicone rubber",
+    "ko": "실리콘 고무",
+    "category": "재료",
+    "definition": "실록산계 고분자를 기반으로 한 탄성 재료. 주형, 접착 및 유연한 조형 재료 등으로 활용된다.",
+    "example": "Silicone rubber",
+    "related": [
+      "Rubber",
+      "Molding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "실리콘 러버",
+      "실리콘 탄성체",
+      "silicone"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silicone rubber",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/486627",
+        "id": "486627"
+      }
+    ]
+  },
+  {
+    "id": 1267,
+    "term": "Neoprene",
+    "ko": "네오프렌",
+    "category": "재료",
+    "definition": "클로로프렌 고무의 상용 명칭. 탄성과 내후성 등을 활용하여 직물이나 발포 재료, 조립 구조에 사용된다.",
+    "example": "Neoprene",
+    "related": [
+      "Rubber",
+      "Foam"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "클로로프렌 고무",
+      "polychloroprene"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Neoprene",
+        "title": "Ashtray and Lighter",
+        "url": "https://www.moma.org/collection/works/4425",
+        "id": "4425"
+      },
+      {
+        "museum": "The Met",
+        "medium": "(a) viscose, nylon, synthetic leather; (b, c) silver; (d, e) neoprene, calf leather, silicone, metal",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/934336",
+        "id": "934336"
+      }
+    ]
+  },
+  {
+    "id": 1268,
+    "term": "Expanded polystyrene",
+    "ko": "발포 폴리스티렌",
+    "category": "재료",
+    "definition": "폴리스티렌을 발포시킨 경량재. EPS와 압출 발포 폴리스티렌(XPS)은 제조 구조가 다르므로 스티로폼이라는 관용명만으로 단정하지 않는다.",
+    "example": "Fiberglass and expanded polystyrene foam",
+    "related": [
+      "Polystyrene",
+      "Foam"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "EPS",
+      "스티로폼",
+      "발포 PS"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fiberglass and expanded polystyrene foam",
+        "title": "Motocross Helmet (model MX-Pro)",
+        "url": "https://www.moma.org/collection/works/1212",
+        "id": "1212"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Epoxy coating and red lacquer over Styrofoam",
+        "title": "\"Heart\" Brooch",
+        "url": "https://www.metmuseum.org/art/collection/search/495384",
+        "id": "495384"
+      }
+    ]
+  },
+  {
+    "id": 1269,
+    "term": "Polyurethane foam",
+    "ko": "폴리우레탄 폼",
+    "category": "재료",
+    "definition": "폴리우레탄계 수지를 발포한 재료. 밀도와 탄성에 따라 조각, 가구, 완충재에 쓰인다.",
+    "example": "Polyurethane foam",
+    "related": [
+      "Polyurethane",
+      "Foam"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "우레탄 폼",
+      "PU 폼",
+      "발포 폴리우레탄"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyurethane foam",
+        "title": "Zwirl Football",
+        "url": "https://www.moma.org/collection/works/92885",
+        "id": "92885"
+      },
+      {
+        "museum": "The Met",
+        "medium": "viscoelastic-polyurethane foam",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/934335",
+        "id": "934335"
+      }
+    ]
+  },
+  {
+    "id": 1270,
+    "term": "Plexiglas",
+    "ko": "플렉시글라스",
+    "category": "재료",
+    "definition": "투명 아크릴(PMMA) 판재 등과 관련된 상용 브랜드명. 일반 유리와 화학적 성분 및 표면 특성이 다르다.",
+    "example": "Plexiglass",
+    "related": [
+      "Acrylic sheet",
+      "Acrylic Resin"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "플렉시글래스",
+      "Perspex",
+      "퍼스펙스",
+      "아크릴 유리"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plexiglass",
+        "title": "Residence for Herbert Green, Cherry Ridge, Pennsylvania (Scale model, 1/4\" = 1')",
+        "url": "https://www.moma.org/collection/works/973",
+        "id": "973"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plexiglas",
+        "title": "Table",
+        "url": "https://www.metmuseum.org/art/collection/search/484898",
+        "id": "484898"
+      }
+    ]
+  },
+  {
+    "id": 1271,
+    "term": "Vinyl",
+    "ko": "비닐",
+    "category": "재료",
+    "definition": "비닐계 수지를 가리키는 관용명. PVC 기반 시트나 레코드의 사례도 있지만 실제 고분자 종류와 형태는 확인해야 한다.",
+    "example": "Vinyl",
+    "related": [
+      "PVC",
+      "Plastic film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바이닐",
+      "vinyl plastic"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Vinyl",
+        "title": "Mao Dunny",
+        "url": "https://www.moma.org/collection/works/109268",
+        "id": "109268"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic (vinyl)",
+        "title": "Boots",
+        "url": "https://www.metmuseum.org/art/collection/search/79415",
+        "id": "79415"
+      }
+    ]
+  },
+  {
+    "id": 1272,
+    "term": "Adhesive",
+    "ko": "접착제",
+    "category": "재료",
+    "definition": "물리적으로 두 재료를 붙이는 물질의 총칭. 천연 아교, 수지계 접착제, 테이프 등을 구별한다.",
+    "example": "Adhesive-backed paper",
+    "related": [
+      "Animal glue",
+      "Polyvinyl acetate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "접착재",
+      "어드히시브",
+      "glue"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Adhesive-backed paper",
+        "title": "Italian postage stamps commemorating the 100th birthday of Marinetti's birth",
+        "url": "https://www.moma.org/collection/works/201736",
+        "id": "201736"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ivory, leather, adhesive",
+        "title": "Archer's Ring",
+        "url": "https://www.metmuseum.org/art/collection/search/30132",
+        "id": "30132"
+      }
+    ]
+  },
+  {
+    "id": 1273,
+    "term": "Adhesive tape",
+    "ko": "접착 테이프",
+    "category": "재료",
+    "definition": "지지 필름이나 천, 종이 등에 접착층을 형성한 테이프. 접착제 및 뒷면 재료의 종류가 보존 특성에 영향을 준다.",
+    "example": "Video (color, silent; 5 min.) and adhesive tape",
+    "related": [
+      "Adhesive",
+      "Masking tape"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "테이프",
+      "tape"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video (color, silent; 5 min.) and adhesive tape",
+        "title": "Tape Wall Project",
+        "url": "https://www.moma.org/collection/works/198804",
+        "id": "198804"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Fiberglass/resin composite, metal, cotton and synthetic fibers, adhesive tape, plastic, acrylic paint, printed paper, metal foil, mirrored glass, preserved animals",
+        "title": "Schauspieler II, 13",
+        "url": "https://www.metmuseum.org/art/collection/search/898380",
+        "id": "898380"
+      }
+    ]
+  },
+  {
+    "id": 1274,
+    "term": "Masking tape",
+    "ko": "마스킹 테이프",
+    "category": "재료",
+    "definition": "특정 부분의 임시 가림이나 표면 보호를 위해 쓰는 접착 테이프. 작품에 남아 있는 경우 테이프 자체가 구성 재료일 수 있다.",
+    "example": "Masking tape and pencil on board",
+    "related": [
+      "Adhesive tape",
+      "Masking"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 마스킹 테이프"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Masking tape and pencil on board",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/90689",
+        "id": "90689"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oil and masking tape on canvas",
+        "title": "Concord",
+        "url": "https://www.metmuseum.org/art/collection/search/489700",
+        "id": "489700"
+      }
+    ]
+  },
+  {
+    "id": 1275,
+    "term": "Pressure-sensitive tape",
+    "ko": "감압 접착 테이프",
+    "category": "재료",
+    "definition": "압력을 받으면 표면에 부착되는 접착층을 갖는 테이프. 접착제 층과 바탕 필름의 노화 및 잔류물에 유의한다.",
+    "example": "Pressure-sensitive tape on transparentized paper",
+    "related": [
+      "Adhesive tape",
+      "Adhesive"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "감압테이프",
+      "압력감응 테이프",
+      "PSA tape"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pressure-sensitive tape on transparentized paper",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/289411",
+        "id": "289411"
+      }
+    ]
+  },
+  {
+    "id": 1276,
+    "term": "Cellophane",
+    "ko": "셀로판",
+    "category": "재료",
+    "definition": "재생 셀룰로스로 제조한 투명 필름. 종이 또는 석유계 플라스틱 필름과 성분과 성질이 다르다.",
+    "example": "Cellophane",
+    "related": [
+      "Plastic film",
+      "Cellulose acetate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "셀로판지",
+      "셀로판 필름"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cellophane",
+        "title": "Wall-Covering Fabric Sample",
+        "url": "https://www.moma.org/collection/works/3798",
+        "id": "3798"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Linen, cellophane",
+        "title": "Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/480850",
+        "id": "480850"
+      }
+    ]
+  },
+  {
+    "id": 1277,
+    "term": "Foamboard",
+    "ko": "폼보드",
+    "category": "재료",
+    "definition": "발포재 코어 양면에 종이 또는 다른 면재를 붙인 경량 판재. 판면과 코어 재료의 성분을 구별한다.",
+    "example": "Foamcore and paper",
+    "related": [
+      "Foam",
+      "Paperboard"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "폼코어",
+      "폼 코어 보드",
+      "foamcore"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Foamcore and paper",
+        "title": "Fun House, San Fernando Valley, CA",
+        "url": "https://www.moma.org/collection/works/199156",
+        "id": "199156"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Foam core, acrylic, and balsa wood",
+        "title": "Model for Autogrill S.p.A., Milan",
+        "url": "https://www.metmuseum.org/art/collection/search/645979",
+        "id": "645979"
+      }
+    ]
+  },
+  {
+    "id": 1278,
+    "term": "Wire mesh",
+    "ko": "철망·금속망",
+    "category": "재료",
+    "definition": "금속선을 교차하거나 용접·직조해 만든 망 구조 재료. 망의 금속 성분과 제작법을 확인한다.",
+    "example": "Wire mesh and hemp",
+    "related": [
+      "Wire",
+      "Metal sheet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "와이어 메시",
+      "메쉬 금속망",
+      "wire netting"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wire mesh and hemp",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/155735",
+        "id": "155735"
+      },
+      {
+        "museum": "The Met",
+        "medium": "metal mesh",
+        "title": "Evening dress",
+        "url": "https://www.metmuseum.org/art/collection/search/81147",
+        "id": "81147"
+      }
+    ]
+  },
+  {
+    "id": 1279,
+    "term": "Expanded metal",
+    "ko": "익스팬디드 메탈",
+    "category": "재료",
+    "definition": "금속판을 절개하고 늘려 망 형태로 만든 재료. 개별 금속선을 엮은 와이어 메시와 구조가 다르다.",
+    "example": "Powder coated expanded metal mesh",
+    "related": [
+      "Wire mesh",
+      "Metal sheet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "확장 금속망",
+      "익스팬디드 메탈 라스"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Powder coated expanded metal mesh",
+        "title": "Mesh Chair",
+        "url": "https://www.moma.org/collection/works/133651",
+        "id": "133651"
+      }
+    ]
+  },
+  {
+    "id": 1280,
+    "term": "Nails",
+    "ko": "못",
+    "category": "재료",
+    "definition": "재료를 결합하거나 표면에 박는 고정용 부품. 입체 작품에서는 단순 고정재 또는 표현의 주요 요소로 쓰이기도 한다.",
+    "example": "Wood, cement and nails",
+    "related": [
+      "Wire",
+      "Assemblage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "네일",
+      "금속 못",
+      "nail"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood, cement and nails",
+        "title": "Her Sides of Me",
+        "url": "https://www.moma.org/collection/works/100354",
+        "id": "100354"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood, nails",
+        "title": "Backrest",
+        "url": "https://www.metmuseum.org/art/collection/search/310978",
+        "id": "310978"
+      }
+    ]
+  },
+  {
+    "id": 1281,
+    "term": "Screws",
+    "ko": "나사",
+    "category": "재료",
+    "definition": "나선형 나사산을 가진 체결 부품. 작품의 구성 요소인지 보조 고정재인지 구별하고 재질을 확인한다.",
+    "example": "Wood and screws",
+    "related": [
+      "Nails",
+      "Assemblage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스크루",
+      "피스",
+      "screw"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood and screws",
+        "title": "Instructor",
+        "url": "https://www.moma.org/collection/works/158800",
+        "id": "158800"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Clear glass; metal screw top",
+        "title": "Bottle",
+        "url": "https://www.metmuseum.org/art/collection/search/194547",
+        "id": "194547"
+      }
+    ]
+  },
+  {
+    "id": 1282,
+    "term": "Mirror",
+    "ko": "거울",
+    "category": "재료",
+    "definition": "반사층을 갖춘 유리 등 광학적 반사 재료. 유리 지지체와 반사 코팅의 성분을 구별한다.",
+    "example": "Mirrors and coral",
+    "related": [
+      "Glass",
+      "Installation art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미러",
+      "거울 유리",
+      "mirror glass"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mirrors and coral",
+        "title": "Corner Mirror with Coral",
+        "url": "https://www.moma.org/collection/works/80925",
+        "id": "80925"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mirrors",
+        "title": "Mirrored Ziggurat",
+        "url": "https://www.metmuseum.org/art/collection/search/632945",
+        "id": "632945"
+      }
+    ]
+  },
+  {
+    "id": 1283,
+    "term": "Fluorescent light",
+    "ko": "형광등",
+    "category": "매체",
+    "definition": "형광체를 통해 가시광을 방출하는 조명. 작품에서 광원 및 전기 설비가 구성 요소일 수 있다.",
+    "example": "Fluorescent light and metal fixtures",
+    "related": [
+      "Light art",
+      "Neon light"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "형광 조명",
+      "플루오레슨트 라이트",
+      "fluorescent tube"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Fluorescent light and metal fixtures",
+        "title": "untitled (to the \"innovator\" of Wheeling Peachblow)",
+        "url": "https://www.moma.org/collection/works/80758",
+        "id": "80758"
+      }
+    ]
+  },
+  {
+    "id": 1284,
+    "term": "Incandescent bulb",
+    "ko": "백열전구",
+    "category": "재료",
+    "definition": "필라멘트를 가열해 빛을 내는 전구. 형광등과 LED는 다른 발광 원리를 갖는다.",
+    "example": "Cardboard and incandescent light bulbs",
+    "related": [
+      "Light installation",
+      "Fluorescent light"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "백열등",
+      "인캔디센트 램프",
+      "incandescent lamp"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cardboard and incandescent light bulbs",
+        "title": "Flashcard",
+        "url": "https://www.moma.org/collection/works/82160",
+        "id": "82160"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Concrete and pumice construction block, fresno lens system, wood, leather, metal, resin, transister radio and incandescent bulb",
+        "title": "The Block Head",
+        "url": "https://www.metmuseum.org/art/collection/search/835044",
+        "id": "835044"
+      }
+    ]
+  },
+  {
+    "id": 1285,
+    "term": "Cast stone",
+    "ko": "인조 주조석",
+    "category": "재료",
+    "definition": "분쇄 광물·골재와 결합재 등을 주형에 넣어 석재와 유사한 형태를 얻은 재료를 지칭한다. 구체적 결합재는 작품마다 다르다.",
+    "example": "Cast stone",
+    "related": [
+      "Concrete",
+      "Casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캐스트 스톤",
+      "캐스팅 스톤"
+    ],
+    "topic": "산업재료·현대조각",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cast stone",
+        "title": "Standing Youth",
+        "url": "https://www.moma.org/collection/works/80893",
+        "id": "80893"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cast stone",
+        "title": "Dancer Looking at the Sole of her Right Foot (Fourth State)",
+        "url": "https://www.metmuseum.org/art/collection/search/208973",
+        "id": "208973"
+      }
+    ]
+  },
+  {
+    "id": 1286,
+    "term": "Sandstone",
+    "ko": "사암",
+    "category": "재료",
+    "definition": "모래 크기 입자가 고결되어 형성된 퇴적암. 석조·건축 부재의 재료로 쓰이며 색과 입자 크기가 다양하다.",
+    "example": "Sandstone",
+    "related": [
+      "Stone",
+      "Limestone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "샌드스톤",
+      "사암 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sandstone",
+        "title": "Forte Rosso Bench",
+        "url": "https://www.moma.org/collection/works/2109",
+        "id": "2109"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sandstone",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38146",
+        "id": "38146"
+      }
+    ]
+  },
+  {
+    "id": 1287,
+    "term": "Schist",
+    "ko": "편암",
+    "category": "재료",
+    "definition": "광물 입자가 방향성을 갖는 변성암. 간다라 등의 조각에서 사용된 사례가 있다.",
+    "example": "Schist",
+    "related": [
+      "Stone",
+      "Gandhara art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쉬스트",
+      "결정편암"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Schist",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38648",
+        "id": "38648"
+      }
+    ]
+  },
+  {
+    "id": 1288,
+    "term": "Slate",
+    "ko": "점판암",
+    "category": "재료",
+    "definition": "점토질 퇴적암이 낮은 정도의 변성으로 변한 암석. 얇은 판으로 쪼개지는 성질을 이용한다.",
+    "example": "Marble and slate",
+    "related": [
+      "Stone",
+      "Schist"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "슬레이트",
+      "판상 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Marble and slate",
+        "title": "Peanuts Dish",
+        "url": "https://www.moma.org/collection/works/3818",
+        "id": "3818"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Slate",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/38142",
+        "id": "38142"
+      }
+    ]
+  },
+  {
+    "id": 1289,
+    "term": "Quartzite",
+    "ko": "규암",
+    "category": "재료",
+    "definition": "석영이 주성분인 변성암. 사암 등이 변성을 받아 형성되며 단단한 석조 재료로 사용된다.",
+    "example": "Quartzite",
+    "related": [
+      "Sandstone",
+      "Quartz"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "석영암",
+      "쿼차이트"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Quartzite",
+        "title": "To Be Titled",
+        "url": "https://www.moma.org/collection/works/173232",
+        "id": "173232"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Quartzite",
+        "title": "Lion Cub",
+        "url": "https://www.metmuseum.org/art/collection/search/544077",
+        "id": "544077"
+      }
+    ]
+  },
+  {
+    "id": 1290,
+    "term": "Travertine",
+    "ko": "트래버틴",
+    "category": "재료",
+    "definition": "탄산칼슘이 침전되어 형성된 석회질 암석. 구멍이 발달한 종류도 있으며 고대 이집트의 일부 석재 기록에서 alabaster 명칭과 함께 나타난다.",
+    "example": "Travertine",
+    "related": [
+      "Limestone",
+      "Alabaster"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "트라버틴",
+      "석회화",
+      "석회질 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Travertine",
+        "title": "Travertine cinerary urn",
+        "url": "https://www.metmuseum.org/art/collection/search/246268",
+        "id": "246268"
+      }
+    ]
+  },
+  {
+    "id": 1291,
+    "term": "Soapstone",
+    "ko": "동석·활석암",
+    "category": "재료",
+    "definition": "활석이 많은 비교적 부드러운 암석. 조각과 공예에 쓰이며 유약 처리된 고대 유물 사례도 있다.",
+    "example": "Soapstone",
+    "related": [
+      "Stone",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "솝스톤",
+      "steatite",
+      "스테아타이트",
+      "스테아타이트 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Soapstone",
+        "title": "Bullet Mold",
+        "url": "https://www.metmuseum.org/art/collection/search/33353",
+        "id": "33353"
+      }
+    ]
+  },
+  {
+    "id": 1292,
+    "term": "Serpentine",
+    "ko": "사문석",
+    "category": "재료",
+    "definition": "사문석 광물 및 이를 주성분으로 하는 암석을 가리키는 소장품 표기. 녹색 등 다양한 색과 무늬를 띠며 광물과 암석의 구분이 필요하다.",
+    "example": "Serpentine",
+    "related": [
+      "Stone",
+      "Jade"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "서펀틴",
+      "serpentinite",
+      "사문암"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Serpentine",
+        "title": "Figure seated on a bench",
+        "url": "https://www.metmuseum.org/art/collection/search/313138",
+        "id": "313138"
+      }
+    ]
+  },
+  {
+    "id": 1293,
+    "term": "Diorite",
+    "ko": "섬록암",
+    "category": "재료",
+    "definition": "사장석과 유색 광물 등을 포함하는 심성암. 단단한 석조 재료로 고대 기념 조각 등에 사용되었다.",
+    "example": "Diorite",
+    "related": [
+      "Granite",
+      "Stone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디오라이트",
+      "다이오라이트"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Diorite",
+        "title": "Statue of Gudea, named “Gudea, the man who built the temple, may his life be long”",
+        "url": "https://www.metmuseum.org/art/collection/search/329072",
+        "id": "329072"
+      }
+    ]
+  },
+  {
+    "id": 1294,
+    "term": "Gabbro",
+    "ko": "반려암",
+    "category": "재료",
+    "definition": "어두운 광물을 많이 포함하는 심성암. 단단하고 어두운 색의 석조 재료로 사용된다.",
+    "example": "Gabbro",
+    "related": [
+      "Basalt",
+      "Diorite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "개브로",
+      "가브로"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gabbro",
+        "title": "Block Statue of a Prophet of Montu and Scribe Djedkhonsuefankh, son of Khonsumes and Taat",
+        "url": "https://www.metmuseum.org/art/collection/search/547694",
+        "id": "547694"
+      }
+    ]
+  },
+  {
+    "id": 1295,
+    "term": "Granodiorite",
+    "ko": "화강섬록암",
+    "category": "재료",
+    "definition": "석영과 장석을 포함하는 심성암으로 화강암과 섬록암 사이의 광물 조성적 특성을 가진다.",
+    "example": "Granodiorite",
+    "related": [
+      "Granite",
+      "Diorite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "그래노디오라이트"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Granodiorite",
+        "title": "Head of the god Amun",
+        "url": "https://www.metmuseum.org/art/collection/search/544691",
+        "id": "544691"
+      }
+    ]
+  },
+  {
+    "id": 1296,
+    "term": "Porphyry",
+    "ko": "반암",
+    "category": "재료",
+    "definition": "큰 결정이 미세한 바탕에 박힌 반상 조직을 가진 암석을 지칭한다. 역사적 미술에서는 특히 자색 석재 명칭으로 쓰였다.",
+    "example": "Porphyry",
+    "related": [
+      "Stone",
+      "Granite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포르피리",
+      "포피리",
+      "자색 반암"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porphyry",
+        "title": "Porphyry support for a water basin",
+        "url": "https://www.metmuseum.org/art/collection/search/256126",
+        "id": "256126"
+      }
+    ]
+  },
+  {
+    "id": 1297,
+    "term": "Greywacke",
+    "ko": "그레이와케",
+    "category": "재료",
+    "definition": "다양한 광물과 암편 및 미세한 바탕을 포함하는 사암 계열의 암석. 고대 이집트 석조 등에서 재료로 기록된다.",
+    "example": "Greywacke",
+    "related": [
+      "Sandstone",
+      "Stone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "잡사암",
+      "회색 잡사암",
+      "graywacke"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Greywacke",
+        "title": "Face attributed to Ptolemy II Philadelphos or a contemporary",
+        "url": "https://www.metmuseum.org/art/collection/search/548230",
+        "id": "548230"
+      }
+    ]
+  },
+  {
+    "id": 1298,
+    "term": "Flint",
+    "ko": "부싯돌·수석",
+    "category": "재료",
+    "definition": "미세 결정질 실리카로 이루어진 단단한 돌의 명칭. 쪼갬 특성을 이용해 고대 도구 등을 제작했다.",
+    "example": "Flint",
+    "related": [
+      "Chert",
+      "Stone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "플린트",
+      "부싯돌 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Flint",
+        "title": "Pulque Beaker",
+        "url": "https://www.metmuseum.org/art/collection/search/372",
+        "id": "372"
+      }
+    ]
+  },
+  {
+    "id": 1299,
+    "term": "Chert",
+    "ko": "처트",
+    "category": "재료",
+    "definition": "미세 결정질 석영 등으로 구성된 규질 퇴적암. 플린트와 관련된 재료군이며 단단한 석재로 쓰인다.",
+    "example": "Chert",
+    "related": [
+      "Flint",
+      "Quartz"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미정질 석영암",
+      "규질암"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Chert",
+        "title": "Cylinder seal and modern impression: hunting scene",
+        "url": "https://www.metmuseum.org/art/collection/search/329090",
+        "id": "329090"
+      }
+    ]
+  },
+  {
+    "id": 1300,
+    "term": "Quartz",
+    "ko": "석영",
+    "category": "재료",
+    "definition": "이산화규소를 주요 성분으로 하는 광물. 투명한 수정부터 불투명하거나 착색된 여러 변종까지 다양하다.",
+    "example": "Floral foam, bees' wax, encaustic, pigment, quartz, studs, tape, foam, charcoal on paper, metal, wood, glass, and dry wall",
+    "related": [
+      "Rock crystal",
+      "Quartzite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쿼츠",
+      "수정의 광물"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Floral foam, bees' wax, encaustic, pigment, quartz, studs, tape, foam, charcoal on paper, metal, wood, glass, and dry wall",
+        "title": "Twilight of the Idiots",
+        "url": "https://www.moma.org/collection/works/143371",
+        "id": "143371"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Quartz",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/41065",
+        "id": "41065"
+      }
+    ]
+  },
+  {
+    "id": 1301,
+    "term": "Rock crystal",
+    "ko": "수정",
+    "category": "재료",
+    "definition": "투명한 석영의 한 종류. 연마·조각을 통해 공예품, 보석, 소형 용기 등으로 사용된다.",
+    "example": "Rock crystal",
+    "related": [
+      "Quartz",
+      "Glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "투명 수정",
+      "락 크리스털"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Rock crystal",
+        "title": "清中期 煙晶坐佛|Seated Buddha",
+        "url": "https://www.metmuseum.org/art/collection/search/44105",
+        "id": "44105"
+      }
+    ]
+  },
+  {
+    "id": 1302,
+    "term": "Chalcedony",
+    "ko": "옥수",
+    "category": "재료",
+    "definition": "미세 석영 결정의 집합체를 가리키는 광물 재료. 마노와 홍옥수 등이 관련된 변종이다.",
+    "example": "Chalcedony",
+    "related": [
+      "Agate",
+      "Carnelian"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "칼세도니",
+      "칼세도니석"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Chalcedony",
+        "title": "Chalcedony scaraboid",
+        "url": "https://www.metmuseum.org/art/collection/search/253343",
+        "id": "253343"
+      }
+    ]
+  },
+  {
+    "id": 1303,
+    "term": "Agate",
+    "ko": "마노",
+    "category": "재료",
+    "definition": "주로 띠 모양의 층이 발달한 옥수의 종류. 장신구와 소형 조각에 사용되며 무늬와 색이 다양하다.",
+    "example": "Gold, agate, pearls, and moonstones",
+    "related": [
+      "Chalcedony",
+      "Onyx"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아게이트",
+      "줄무늬 마노"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold, agate, pearls, and moonstones",
+        "title": "Brooch",
+        "url": "https://www.moma.org/collection/works/3906",
+        "id": "3906"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Agate",
+        "title": "Agate Lentoid",
+        "url": "https://www.metmuseum.org/art/collection/search/248876",
+        "id": "248876"
+      }
+    ]
+  },
+  {
+    "id": 1304,
+    "term": "Carnelian",
+    "ko": "홍옥수",
+    "category": "재료",
+    "definition": "철 성분 등에 의해 주황색 또는 붉은빛을 띠는 옥수의 종류. 인장과 장신구에 널리 쓰였다.",
+    "example": "Carnelian",
+    "related": [
+      "Chalcedony",
+      "Agate"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카넬리언",
+      "커닐리언",
+      "홍마노"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Carnelian",
+        "title": "Strand of Beads",
+        "url": "https://www.metmuseum.org/art/collection/search/450818",
+        "id": "450818"
+      }
+    ]
+  },
+  {
+    "id": 1305,
+    "term": "Sard",
+    "ko": "사드·갈색 옥수",
+    "category": "재료",
+    "definition": "붉거나 갈색을 띠는 옥수의 역사적 보석 재료 명칭. 카넬리언과 경계가 명확하지 않은 경우가 있다.",
+    "example": "Sard",
+    "related": [
+      "Carnelian",
+      "Chalcedony"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사르드",
+      "적갈색 옥수"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sard",
+        "title": "Sard ring stone",
+        "url": "https://www.metmuseum.org/art/collection/search/243648",
+        "id": "243648"
+      }
+    ]
+  },
+  {
+    "id": 1306,
+    "term": "Sardonyx",
+    "ko": "사도닉스",
+    "category": "재료",
+    "definition": "적갈색 계열 층과 다른 색의 층이 나타나는 오닉스의 종류. 층별 색 차이를 이용한 카메오 조각에 쓰인다.",
+    "example": "Sardonyx",
+    "related": [
+      "Onyx",
+      "Cameo"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사르도닉스",
+      "갈색 줄무늬 오닉스"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sardonyx",
+        "title": "Sardonyx cameo portrait of the Emperor Augustus",
+        "url": "https://www.metmuseum.org/art/collection/search/254473",
+        "id": "254473"
+      }
+    ]
+  },
+  {
+    "id": 1307,
+    "term": "Onyx",
+    "ko": "오닉스",
+    "category": "재료",
+    "definition": "평행한 색 띠가 특징인 옥수 계열의 재료. 역사적 장식석 용례에서 onyx marble 등은 다른 탄산염계 석재를 가리킬 수 있다.",
+    "example": "Onyx marble, steel, and fluorescent lights",
+    "related": [
+      "Agate",
+      "Sardonyx"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑마노",
+      "줄무늬 옥수"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Onyx marble, steel, and fluorescent lights",
+        "title": "Onyx Table",
+        "url": "https://www.moma.org/collection/works/82031",
+        "id": "82031"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Onyx",
+        "title": "Thalia",
+        "url": "https://www.metmuseum.org/art/collection/search/198619",
+        "id": "198619"
+      }
+    ]
+  },
+  {
+    "id": 1308,
+    "term": "Jasper",
+    "ko": "벽옥",
+    "category": "재료",
+    "definition": "불순물로 인해 불투명한 색을 띠는 미세 결정질 석영 계열 재료. 붉은색·녹색 등 여러 종류가 있다.",
+    "example": "Jasper",
+    "related": [
+      "Quartz",
+      "Chalcedony"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "재스퍼",
+      "벽옥 석재"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Jasper",
+        "title": "Cylinder seal",
+        "url": "https://www.metmuseum.org/art/collection/search/327207",
+        "id": "327207"
+      }
+    ]
+  },
+  {
+    "id": 1309,
+    "term": "Lapis lazuli",
+    "ko": "청금석",
+    "category": "재료",
+    "definition": "청색의 라주라이트 등 여러 광물을 포함한 암석. 장신구·조각 및 천연 울트라마린 안료 원료로 사용된다.",
+    "example": "Silver and lapis lazuli",
+    "related": [
+      "Ultramarine",
+      "Stone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라피스 라줄리"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver and lapis lazuli",
+        "title": "Silver Loop-Handled Dish",
+        "url": "https://www.moma.org/collection/works/3245",
+        "id": "3245"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lapis lazuli",
+        "title": "Cult Image of the God Ptah",
+        "url": "https://www.metmuseum.org/art/collection/search/549169",
+        "id": "549169"
+      }
+    ]
+  },
+  {
+    "id": 1310,
+    "term": "Jade",
+    "ko": "옥",
+    "category": "재료",
+    "definition": "연옥·경옥으로 대표되는 조각용 보석 재료의 관용적 명칭. 녹색의 모든 돌을 옥으로 단정하지 않는다.",
+    "example": "Austrian jade",
+    "related": [
+      "Nephrite",
+      "Jadeite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제이드",
+      "옥석"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Austrian jade",
+        "title": "Cigarette Cup",
+        "url": "https://www.moma.org/collection/works/3930",
+        "id": "3930"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Jade",
+        "title": "Dizi",
+        "url": "https://www.metmuseum.org/art/collection/search/503050",
+        "id": "503050"
+      }
+    ]
+  },
+  {
+    "id": 1311,
+    "term": "Nephrite",
+    "ko": "연옥",
+    "category": "재료",
+    "definition": "각섬석 계열 광물의 치밀한 섬유질 집합체인 옥 재료. 인성과 조각 특성이 경옥과 다르다.",
+    "example": "Nephrite",
+    "related": [
+      "Jade",
+      "Jadeite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "네프라이트",
+      "연옥 옥"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Nephrite",
+        "title": "Archer's Ring",
+        "url": "https://www.metmuseum.org/art/collection/search/30200",
+        "id": "30200"
+      }
+    ]
+  },
+  {
+    "id": 1312,
+    "term": "Jadeite",
+    "ko": "경옥",
+    "category": "재료",
+    "definition": "휘석 계열의 광물로 옥 재료의 한 종류. 연옥과 다른 광물 조성을 가지며 색도 다양하다.",
+    "example": "Jadeite",
+    "related": [
+      "Jade",
+      "Nephrite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제이다이트",
+      "비취"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Jadeite",
+        "title": "Face",
+        "url": "https://www.metmuseum.org/art/collection/search/310279",
+        "id": "310279"
+      }
+    ]
+  },
+  {
+    "id": 1313,
+    "term": "Malachite",
+    "ko": "공작석",
+    "category": "재료",
+    "definition": "녹색의 구리 탄산염계 광물. 조각·장식석 및 녹색 안료 원료로 사용되었다.",
+    "example": "Malachite",
+    "related": [
+      "Azurite",
+      "Mineral pigments"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "말라카이트",
+      "공작석 안료"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Malachite",
+        "title": "清中期    孔雀石葉廣羅漢山子|Seated luohan with a servant",
+        "url": "https://www.metmuseum.org/art/collection/search/39632",
+        "id": "39632"
+      }
+    ]
+  },
+  {
+    "id": 1314,
+    "term": "Azurite",
+    "ko": "남동석",
+    "category": "재료",
+    "definition": "청색의 구리 탄산염계 광물. 역사적 청색 안료로 사용되었으며 울트라마린과 조성이 다르다.",
+    "example": "Azurite",
+    "related": [
+      "Malachite",
+      "Mineral pigments"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아주라이트",
+      "석청",
+      "남동석 안료"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Azurite",
+        "title": "Stamp seal",
+        "url": "https://www.metmuseum.org/art/collection/search/327298",
+        "id": "327298"
+      }
+    ]
+  },
+  {
+    "id": 1315,
+    "term": "Hematite",
+    "ko": "적철석",
+    "category": "재료",
+    "definition": "산화철을 주성분으로 하는 광물. 안료 원료 및 연마·장식 재료로 쓰인다.",
+    "example": "Hematite",
+    "related": [
+      "Iron",
+      "Ochre"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "헤마타이트",
+      "적철광"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hematite",
+        "title": "Cylinder seal",
+        "url": "https://www.metmuseum.org/art/collection/search/327242",
+        "id": "327242"
+      }
+    ]
+  },
+  {
+    "id": 1316,
+    "term": "Amethyst",
+    "ko": "자수정",
+    "category": "재료",
+    "definition": "보라색을 띠는 석영의 변종. 장신구 및 장식 조각 재료로 사용된다.",
+    "example": "Amethyst",
+    "related": [
+      "Quartz",
+      "Rock crystal"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "애머시스트",
+      "보라색 수정"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Amethyst",
+        "title": "清 紫晶花鳥紋瓶|Vase with bird and flowers",
+        "url": "https://www.metmuseum.org/art/collection/search/61974",
+        "id": "61974"
+      }
+    ]
+  },
+  {
+    "id": 1317,
+    "term": "Garnet",
+    "ko": "석류석",
+    "category": "재료",
+    "definition": "다양한 조성의 규산염 광물군. 붉은색 등 여러 색의 보석 및 장식 재료로 사용된다.",
+    "example": "Garnet",
+    "related": [
+      "Stone",
+      "Amethyst"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "가넷",
+      "가닛"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Garnet",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/62105",
+        "id": "62105"
+      }
+    ]
+  },
+  {
+    "id": 1318,
+    "term": "Beryl",
+    "ko": "녹주석",
+    "category": "재료",
+    "definition": "베릴륨을 포함한 규산염 광물. 에메랄드, 아쿠아마린 등 색에 따른 여러 변종이 있다.",
+    "example": "Beryl",
+    "related": [
+      "Garnet",
+      "Quartz"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베릴",
+      "베릴 광물"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Beryl",
+        "title": "Beryl intaglio with portrait of Julia Domna",
+        "url": "https://www.metmuseum.org/art/collection/search/251870",
+        "id": "251870"
+      }
+    ]
+  },
+  {
+    "id": 1319,
+    "term": "Turquoise",
+    "ko": "터키석",
+    "category": "재료",
+    "definition": "구리와 알루미늄을 포함하는 청록색 인산염 광물. 장신구 및 상감 장식 등에 사용된다.",
+    "example": "Silver, mother-of-pearl, turquoise, and enamel",
+    "related": [
+      "Inlay",
+      "Jade"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "터쿼이즈",
+      "터키옥"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver, mother-of-pearl, turquoise, and enamel",
+        "title": "Jewel Box",
+        "url": "https://www.moma.org/collection/works/3301",
+        "id": "3301"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Turquoise",
+        "title": "Ring with Uninscribed Scarab",
+        "url": "https://www.metmuseum.org/art/collection/search/557137",
+        "id": "557137"
+      }
+    ]
+  },
+  {
+    "id": 1320,
+    "term": "Feldspar",
+    "ko": "장석",
+    "category": "재료",
+    "definition": "규산염 광물군으로 암석의 주요 구성 성분이며 도자기의 융제 및 장식 재료 등으로 쓰인다.",
+    "example": "Feldspar",
+    "related": [
+      "Granite",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "펠드스파",
+      "장석 광물"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Feldspar",
+        "title": "Hippopotamus-head amulet",
+        "url": "https://www.metmuseum.org/art/collection/search/548224",
+        "id": "548224"
+      }
+    ]
+  },
+  {
+    "id": 1321,
+    "term": "Calcite",
+    "ko": "방해석",
+    "category": "재료",
+    "definition": "탄산칼슘을 성분으로 하는 광물. 투명한 결정과 다결정질 장식석이 있으며 일부 역사적 알라바스터의 재료다.",
+    "example": "Calcite",
+    "related": [
+      "Calcium carbonate",
+      "Alabaster"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "칼사이트",
+      "칼시트"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Calcite",
+        "title": "Footed Vessel",
+        "url": "https://www.metmuseum.org/art/collection/search/315730",
+        "id": "315730"
+      }
+    ]
+  },
+  {
+    "id": 1322,
+    "term": "Amber",
+    "ko": "호박",
+    "category": "재료",
+    "definition": "오래된 식물 수지가 화석화되어 형성된 유기성 재료. 장신구와 소형 조각에 사용되며 광물성 보석과 구별한다.",
+    "example": "Amber",
+    "related": [
+      "Resin",
+      "Jet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "앰버",
+      "호박석"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Amber",
+        "title": "Carved amber bow of a fibula (safety pin)",
+        "url": "https://www.metmuseum.org/art/collection/search/249223",
+        "id": "249223"
+      }
+    ]
+  },
+  {
+    "id": 1323,
+    "term": "Jet",
+    "ko": "흑옥·제트",
+    "category": "재료",
+    "definition": "식물질이 변성되어 형성된 검은 유기성 장식 재료. 검은색 광물 및 유리 모조품과 구별한다.",
+    "example": "Jet",
+    "related": [
+      "Amber",
+      "Obsidian"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "제트석",
+      "흑색 유기 보석"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Jet",
+        "title": "Jet Archer's Ring",
+        "url": "https://www.metmuseum.org/art/collection/search/30222",
+        "id": "30222"
+      }
+    ]
+  },
+  {
+    "id": 1324,
+    "term": "Ivory",
+    "ko": "상아",
+    "category": "재료",
+    "definition": "코끼리 등 동물의 엄니 또는 치아에서 얻는 치질 재료의 전통적 표기. 동물종에 따라 별도 구분되며 현대 취급에는 관련 보존·윤리·법적 기준 확인이 필요하다.",
+    "example": "Silver and ivory",
+    "related": [
+      "Bone",
+      "Walrus ivory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아이보리",
+      "코끼리 상아"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver and ivory",
+        "title": "Pitcher",
+        "url": "https://www.moma.org/collection/works/2401",
+        "id": "2401"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Ivory",
+        "title": "Hercules and Achelous",
+        "url": "https://www.metmuseum.org/art/collection/search/207032",
+        "id": "207032"
+      }
+    ]
+  },
+  {
+    "id": 1325,
+    "term": "Walrus ivory",
+    "ko": "바다코끼리 상아",
+    "category": "재료",
+    "definition": "바다코끼리 엄니의 치질 재료. 코끼리 상아와 다른 종에서 유래하며 기록에 종이 명시된 경우 구별한다.",
+    "example": "Walrus ivory",
+    "related": [
+      "Ivory",
+      "Bone"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "월러스 아이보리",
+      "바다코끼리 엄니"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Walrus ivory",
+        "title": "The Cloisters Cross",
+        "url": "https://www.metmuseum.org/art/collection/search/470305",
+        "id": "470305"
+      }
+    ]
+  },
+  {
+    "id": 1326,
+    "term": "Bone",
+    "ko": "뼈",
+    "category": "재료",
+    "definition": "동물 뼈를 가공한 조각·장식 재료. 치아나 엄니로 만든 상아와 구분한다.",
+    "example": "Wood, fabric, and bones",
+    "related": [
+      "Ivory",
+      "Horn"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "골각",
+      "동물 뼈",
+      "골질"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wood, fabric, and bones",
+        "title": "Widowed House IV",
+        "url": "https://www.moma.org/collection/works/134302",
+        "id": "134302"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bone",
+        "title": "燕方銛頭|Toggle harpoon head",
+        "url": "https://www.metmuseum.org/art/collection/search/62314",
+        "id": "62314"
+      }
+    ]
+  },
+  {
+    "id": 1327,
+    "term": "Horn",
+    "ko": "뿔",
+    "category": "재료",
+    "definition": "동물의 뿔 등에서 얻은 각질성 가공재료를 가리키는 소장품 표기. 종과 해부학적 성질은 자료를 통해 구별한다.",
+    "example": "Horn",
+    "related": [
+      "Bone",
+      "Ivory"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "각질",
+      "동물 뿔",
+      "horn material"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Horn",
+        "title": "Dish",
+        "url": "https://www.moma.org/collection/works/3485",
+        "id": "3485"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Horn",
+        "title": "Powder Horn",
+        "url": "https://www.metmuseum.org/art/collection/search/27499",
+        "id": "27499"
+      }
+    ]
+  },
+  {
+    "id": 1328,
+    "term": "Antler",
+    "ko": "사슴뿔",
+    "category": "재료",
+    "definition": "사슴류에서 자라는 골질 뿔을 이용한 조각·도구 재료. 일반 각질 뿔과 구조가 다르다.",
+    "example": "Moose skull with antler, metal pipe, wood, and paint",
+    "related": [
+      "Bone",
+      "Horn"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "녹각",
+      "앤틀러"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Moose skull with antler, metal pipe, wood, and paint",
+        "title": "The Cathedral of St. John the Divine in Manhattan is the World’s Largest Gothic Cathedral. Except, of course, that it is a fake; first by the simple fact of being built in Manhattan, at the turn of the century. But the stone work is re-inforced with steel which is expanding with rust. Someday it will destroy the stone. The Cathedral is in Morningside Heights overlooking a panoramic view of Harlem which is separated by a high fence.",
+        "url": "https://www.moma.org/collection/works/166075",
+        "id": "166075"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Antler",
+        "title": "Powder Flask of Jacques de Silly (1513–1571)",
+        "url": "https://www.metmuseum.org/art/collection/search/33819",
+        "id": "33819"
+      }
+    ]
+  },
+  {
+    "id": 1329,
+    "term": "Tortoiseshell",
+    "ko": "대모갑",
+    "category": "재료",
+    "definition": "역사적으로 바다거북의 등갑 판에서 얻어 장식이나 상감에 사용한 각질 재료. 현대에는 모조품도 있어 재료와 취급 기준을 확인한다.",
+    "example": "Tortoise shell, copper, mother-of-pearl, and colored glass paste",
+    "related": [
+      "Inlay",
+      "Horn"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대모",
+      "거북 등갑",
+      "토터스셸"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Tortoise shell, copper, mother-of-pearl, and colored glass paste",
+        "title": "Set of Three Decorative Combs",
+        "url": "https://www.moma.org/collection/works/2155",
+        "id": "2155"
+      },
+      {
+        "museum": "The Met",
+        "medium": "tortoiseshell",
+        "title": "Comb",
+        "url": "https://www.metmuseum.org/art/collection/search/78940",
+        "id": "78940"
+      }
+    ]
+  },
+  {
+    "id": 1330,
+    "term": "Shell",
+    "ko": "조개껍질",
+    "category": "재료",
+    "definition": "연체동물 등의 석회질 껍데기를 사용한 조형·공예 재료. 자개, 특정 패각 및 모조재를 구분한다.",
+    "example": "Shell mould cast aluminum, polished",
+    "related": [
+      "Mother-of-pearl",
+      "Cowrie shell"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "패각",
+      "조개",
+      "셸"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Shell mould cast aluminum, polished",
+        "title": "Mimi Bayou Handle",
+        "url": "https://www.moma.org/collection/works/1871",
+        "id": "1871"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Shell",
+        "title": "Pendant with Serpent Design",
+        "url": "https://www.metmuseum.org/art/collection/search/312661",
+        "id": "312661"
+      }
+    ]
+  },
+  {
+    "id": 1331,
+    "term": "Cowrie shell",
+    "ko": "개오지 조개껍질",
+    "category": "재료",
+    "definition": "개오지과 조개껍질을 가리키는 재료 명칭. 장식물, 의례용 물품, 교환 수단 등의 역사적 용례가 있다.",
+    "example": "Cowrie shell",
+    "related": [
+      "Shell",
+      "Beadwork"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고둥 껍데기",
+      "카우리 셸"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cowrie shell",
+        "title": "String of cowrie shells",
+        "url": "https://www.metmuseum.org/art/collection/search/552516",
+        "id": "552516"
+      }
+    ]
+  },
+  {
+    "id": 1332,
+    "term": "Coral",
+    "ko": "산호",
+    "category": "재료",
+    "definition": "산호 생물이 형성한 골격 등의 역사적 장식 재료. 색과 종류가 다양하고 모조 재료와 구별한다.",
+    "example": "Mirrors and coral",
+    "related": [
+      "Shell",
+      "Pearl"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코럴",
+      "산호 장식"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mirrors and coral",
+        "title": "Corner Mirror with Coral",
+        "url": "https://www.moma.org/collection/works/80925",
+        "id": "80925"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Coral",
+        "title": "清   珊瑚女仙童子|Fairy and immortal boy",
+        "url": "https://www.metmuseum.org/art/collection/search/43373",
+        "id": "43373"
+      }
+    ]
+  },
+  {
+    "id": 1333,
+    "term": "Pearl",
+    "ko": "진주",
+    "category": "재료",
+    "definition": "연체동물에서 형성되는 유기·무기 복합 재료. 장신구와 장식에 쓰이며 천연·양식·모조 진주 차이는 기록으로 확인한다.",
+    "example": "Gold, pearl, and diamond",
+    "related": [
+      "Mother-of-pearl",
+      "Shell"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "펄",
+      "진주 장식"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold, pearl, and diamond",
+        "title": "Ring",
+        "url": "https://www.moma.org/collection/works/3920",
+        "id": "3920"
+      },
+      {
+        "museum": "The Met",
+        "medium": "pearl",
+        "title": "Necklace",
+        "url": "https://www.metmuseum.org/art/collection/search/102508",
+        "id": "102508"
+      }
+    ]
+  },
+  {
+    "id": 1334,
+    "term": "Feather",
+    "ko": "깃털",
+    "category": "재료",
+    "definition": "새의 깃털을 이용한 조형·직물·장식 재료. 종류와 결합 방식 및 역사적 맥락을 별도로 기록한다.",
+    "example": "Silk with feathers",
+    "related": [
+      "Textile",
+      "Appliqué"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "조류 깃털",
+      "페더"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk with feathers",
+        "title": "Feather Flurries Fabric (no. 9-166A)",
+        "url": "https://www.moma.org/collection/works/3014",
+        "id": "3014"
+      },
+      {
+        "museum": "The Met",
+        "medium": "feather",
+        "title": "Boa",
+        "url": "https://www.metmuseum.org/art/collection/search/88006",
+        "id": "88006"
+      }
+    ]
+  },
+  {
+    "id": 1335,
+    "term": "Barkcloth",
+    "ko": "수피천",
+    "category": "재료",
+    "definition": "나무의 내피를 두드리고 펼쳐 만든 천과 유사한 재료. 섬유를 엮어서 만드는 직물과 제작 구조가 다르다.",
+    "example": "Oil on Lubugo bark cloth",
+    "related": [
+      "Textile",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "나무껍질 천",
+      "수피포",
+      "타파",
+      "tapa cloth"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on Lubugo bark cloth",
+        "title": "Curfew (Likoni March 27 2020)",
+        "url": "https://www.moma.org/collection/works/441077",
+        "id": "441077"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Barkcloth",
+        "title": "Printed tapa cloth",
+        "url": "https://www.metmuseum.org/art/collection/search/82619",
+        "id": "82619"
+      }
+    ]
+  },
+  {
+    "id": 1336,
+    "term": "Bamboo",
+    "ko": "대나무",
+    "category": "재료",
+    "definition": "속이 빈 마디 구조의 대나무류 줄기. 조각, 바구니, 건축 및 설치의 재료로 사용된다.",
+    "example": "Bamboo",
+    "related": [
+      "Wood",
+      "Basketry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "죽재",
+      "뱀부"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bamboo",
+        "title": "Chasen",
+        "url": "https://www.moma.org/collection/works/1088",
+        "id": "1088"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bamboo",
+        "title": "晚明　張希黃　留青竹刻　《醉翁亭記》　詩意圖筆筒|Brush holder with scene of “Ode to the Pavilion of the Inebriated Old Man” ",
+        "url": "https://www.metmuseum.org/art/collection/search/39625",
+        "id": "39625"
+      }
+    ]
+  },
+  {
+    "id": 1337,
+    "term": "Rattan",
+    "ko": "등나무",
+    "category": "재료",
+    "definition": "덩굴성 야자류의 줄기를 가공해 사용하는 재료. 가구·바구니에 엮거나 결합하는 형태가 많다.",
+    "example": "Ash and rattan",
+    "related": [
+      "Cane",
+      "Basketry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라탄",
+      "등재",
+      "rattan cane"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ash and rattan",
+        "title": "Superleggera Chair (model 699)",
+        "url": "https://www.moma.org/collection/works/509252",
+        "id": "509252"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Rattan",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/62203",
+        "id": "62203"
+      }
+    ]
+  },
+  {
+    "id": 1338,
+    "term": "Cane",
+    "ko": "케인·식물 줄기",
+    "category": "재료",
+    "definition": "가공 가능한 식물 줄기를 뜻하는 포괄적 표기. 등나무, 대나무 및 다른 식물의 줄기 구분은 전체 기록을 확인한다.",
+    "example": "Beechwood and cane",
+    "related": [
+      "Rattan",
+      "Bamboo"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "케인 재료",
+      "등줄기"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Beechwood and cane",
+        "title": "Chair No. 14",
+        "url": "https://www.moma.org/collection/works/110615",
+        "id": "110615"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cane",
+        "title": "Lidded Basket",
+        "url": "https://www.metmuseum.org/art/collection/search/310768",
+        "id": "310768"
+      }
+    ]
+  },
+  {
+    "id": 1339,
+    "term": "Reed",
+    "ko": "갈대",
+    "category": "재료",
+    "definition": "갈대류 식물의 줄기를 이용한 엮기·필사 도구·조형 재료. 구체적인 식물종은 별도 확인한다.",
+    "example": "Woven reed",
+    "related": [
+      "Reed pen",
+      "Basketry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "리드",
+      "갈대 줄기"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Woven reed",
+        "title": "Basket",
+        "url": "https://www.moma.org/collection/works/2683",
+        "id": "2683"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Reed",
+        "title": "Pen",
+        "url": "https://www.metmuseum.org/art/collection/search/474921",
+        "id": "474921"
+      }
+    ]
+  },
+  {
+    "id": 1340,
+    "term": "Raffia",
+    "ko": "라피아",
+    "category": "재료",
+    "definition": "라피아야자 잎 등에서 얻는 섬유 재료. 직조와 바구니, 조형·의례용 장식에 활용된다.",
+    "example": "Raffia",
+    "related": [
+      "Fiber",
+      "Basketry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라피아 섬유",
+      "라피아 야자",
+      "raffia palm fiber"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Raffia",
+        "title": "Raffia Lace Basket",
+        "url": "https://www.moma.org/collection/works/2162",
+        "id": "2162"
+      },
+      {
+        "museum": "The Met",
+        "medium": "raffia",
+        "title": "Sweater",
+        "url": "https://www.metmuseum.org/art/collection/search/94967",
+        "id": "94967"
+      }
+    ]
+  },
+  {
+    "id": 1341,
+    "term": "Sago palm",
+    "ko": "사고야자",
+    "category": "재료",
+    "definition": "사고야자류의 잎, 잎자루, 포 등 여러 부분을 사용하는 조형 재료의 표기. 부위에 따른 성질과 제작 방식을 구별한다.",
+    "example": "Sago palm spathe, paint",
+    "related": [
+      "Barkcloth",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사고 팜",
+      "사고야자 잎",
+      "sago palm spathe"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sago palm spathe, paint",
+        "title": "Painting from a Ceremonial House Ceiling",
+        "url": "https://www.metmuseum.org/art/collection/search/309472",
+        "id": "309472"
+      }
+    ]
+  },
+  {
+    "id": 1342,
+    "term": "Coconut shell",
+    "ko": "코코넛 껍질",
+    "category": "재료",
+    "definition": "코코넛 열매의 단단한 내과피를 이용한 공예·조각 재료. 섬유질 외피는 코이어와 구분한다.",
+    "example": "Coconut shell",
+    "related": [
+      "Coir",
+      "Shell"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "야자 열매 껍질",
+      "코코넛 셸"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Coconut shell",
+        "title": "Disk from a Top",
+        "url": "https://www.metmuseum.org/art/collection/search/311343",
+        "id": "311343"
+      }
+    ]
+  },
+  {
+    "id": 1343,
+    "term": "Coir",
+    "ko": "코이어",
+    "category": "재료",
+    "definition": "코코넛 열매의 섬유질 외피에서 얻는 거친 섬유. 밧줄, 매트, 직물 및 설치 재료로 활용된다.",
+    "example": "Coconut fiber",
+    "related": [
+      "Fiber",
+      "Coconut shell"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코코넛 섬유",
+      "야자 섬유"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Coconut fiber",
+        "title": "Rain Cape",
+        "url": "https://www.metmuseum.org/art/collection/search/88256",
+        "id": "88256"
+      }
+    ]
+  },
+  {
+    "id": 1344,
+    "term": "Straw",
+    "ko": "짚",
+    "category": "재료",
+    "definition": "곡류 줄기의 건조 재료. 편조, 바구니 및 섬유 조형 등에서 사용되며 식물종을 추정하지 않는다.",
+    "example": "Etching, collagraph and straw collage",
+    "related": [
+      "Basketry",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "볏짚",
+      "밀짚",
+      "스트로"
+    ],
+    "topic": "석재·광물·유기물",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Etching, collagraph and straw collage",
+        "title": "Horsehair (Le crin)",
+        "url": "https://www.moma.org/collection/works/69578",
+        "id": "69578"
+      },
+      {
+        "museum": "The Met",
+        "medium": "straw",
+        "title": "Hat",
+        "url": "https://www.metmuseum.org/art/collection/search/79781",
+        "id": "79781"
+      }
+    ]
+  },
+  {
+    "id": 1345,
+    "term": "Cedar",
+    "ko": "삼나무·시더",
+    "category": "재료",
+    "definition": "시더라고 불리는 여러 침엽수계 목재의 역사적·상업적 총칭. 수종과 산지가 작품마다 다를 수 있다.",
+    "example": "Cedar",
+    "related": [
+      "Wood",
+      "Pine"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시더우드",
+      "cedar wood"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cedar",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/81562",
+        "id": "81562"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cedar",
+        "title": "Trinket Box",
+        "url": "https://www.metmuseum.org/art/collection/search/918",
+        "id": "918"
+      }
+    ]
+  },
+  {
+    "id": 1346,
+    "term": "Mahogany",
+    "ko": "마호가니",
+    "category": "재료",
+    "definition": "적갈색 계열 목재의 상업적·역사적 명칭. 가구, 조각, 회화 패널에 사용되며 실제 수종을 구분한다.",
+    "example": "Mahogany",
+    "related": [
+      "Wood",
+      "Wood Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마호가니 목재",
+      "마호가니 나무"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mahogany",
+        "title": "Construction of Volume Relations",
+        "url": "https://www.moma.org/collection/works/81525",
+        "id": "81525"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mahogany",
+        "title": "Armchair",
+        "url": "https://www.metmuseum.org/art/collection/search/233",
+        "id": "233"
+      }
+    ]
+  },
+  {
+    "id": 1347,
+    "term": "Boxwood",
+    "ko": "회양목",
+    "category": "재료",
+    "definition": "조밀하고 비교적 결이 고운 목재로 소형 조각, 정밀 판화 원판 및 공예 등에 사용되었다.",
+    "example": "Boxwood",
+    "related": [
+      "Wood",
+      "Wood engraving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "박스우드",
+      "회양목 목재"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Boxwood",
+        "title": "Carchesius",
+        "url": "https://www.metmuseum.org/art/collection/search/193504",
+        "id": "193504"
+      }
+    ]
+  },
+  {
+    "id": 1348,
+    "term": "Teak",
+    "ko": "티크",
+    "category": "재료",
+    "definition": "티크 나무의 목재. 내구성을 이용하여 가구와 실내외 건축, 조형 작업에 활용된다.",
+    "example": "Teak",
+    "related": [
+      "Wood",
+      "Mahogany"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "티크 목재",
+      "티크우드"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Teak",
+        "title": "Side Chair",
+        "url": "https://www.moma.org/collection/works/2526",
+        "id": "2526"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Teak",
+        "title": "Hanging Cabinet",
+        "url": "https://www.metmuseum.org/art/collection/search/482301",
+        "id": "482301"
+      }
+    ]
+  },
+  {
+    "id": 1349,
+    "term": "Poplar",
+    "ko": "포플러",
+    "category": "재료",
+    "definition": "포플러류 나무 목재의 통칭. 역사적 회화 패널 및 경량 목제품에 사용된다.",
+    "example": "Poplar",
+    "related": [
+      "Wood Panel",
+      "Wood"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미루나무",
+      "포플러 패널"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Poplar",
+        "title": "Bowl (no. 19)",
+        "url": "https://www.moma.org/collection/works/4166",
+        "id": "4166"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Poplar",
+        "title": "Trinket Box",
+        "url": "https://www.metmuseum.org/art/collection/search/917",
+        "id": "917"
+      }
+    ]
+  },
+  {
+    "id": 1350,
+    "term": "Limewood",
+    "ko": "피나무 목재",
+    "category": "재료",
+    "definition": "피나무속 계열의 비교적 고운 결의 목재. 유럽 목조각과 패널의 재료로 사용되었다.",
+    "example": "Limewood",
+    "related": [
+      "Wood",
+      "Carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라임우드",
+      "린든우드",
+      "linden wood"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Limewood",
+        "title": "Saints Christopher, Eustace, and Erasmus (Three Helper Saints)",
+        "url": "https://www.metmuseum.org/art/collection/search/470273",
+        "id": "470273"
+      }
+    ]
+  },
+  {
+    "id": 1351,
+    "term": "Maple",
+    "ko": "단풍나무",
+    "category": "재료",
+    "definition": "단풍나무속 목재. 가구, 악기, 조각, 판재 등에서 사용되며 수종에 따른 성질이 다르다.",
+    "example": "Maple",
+    "related": [
+      "Wood",
+      "Wood Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "메이플",
+      "단풍나무 목재"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Maple",
+        "title": "Bowl",
+        "url": "https://www.moma.org/collection/works/3392",
+        "id": "3392"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Maple",
+        "title": "Banister-back chair",
+        "url": "https://www.metmuseum.org/art/collection/search/1731",
+        "id": "1731"
+      }
+    ]
+  },
+  {
+    "id": 1352,
+    "term": "Ash wood",
+    "ko": "물푸레나무 목재",
+    "category": "재료",
+    "definition": "물푸레나무속 계열 목재. 탄성과 결 등의 성질을 활용한 공예·가구 재료이며 재(ash)와 구분한다.",
+    "example": "Aluminum and ash wood",
+    "related": [
+      "Wood",
+      "Wood Panel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "애시우드",
+      "애쉬 목재"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Aluminum and ash wood",
+        "title": "Lounge Chair",
+        "url": "https://www.moma.org/collection/works/2134",
+        "id": "2134"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood; Ash",
+        "title": "Basket",
+        "url": "https://www.metmuseum.org/art/collection/search/361",
+        "id": "361"
+      }
+    ]
+  },
+  {
+    "id": 1353,
+    "term": "Balsa",
+    "ko": "발사나무",
+    "category": "재료",
+    "definition": "매우 가벼운 목재로 모형, 건축 모형, 경량 조형 등에서 사용된다.",
+    "example": "Painted balsa wood",
+    "related": [
+      "Wood",
+      "Architectural model"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "발사우드",
+      "발사 목재"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted balsa wood",
+        "title": "Sleeping Figure",
+        "url": "https://www.moma.org/collection/works/80752",
+        "id": "80752"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Painted balsa wood",
+        "title": "13/3",
+        "url": "https://www.metmuseum.org/art/collection/search/482523",
+        "id": "482523"
+      }
+    ]
+  },
+  {
+    "id": 1354,
+    "term": "Cork",
+    "ko": "코르크",
+    "category": "재료",
+    "definition": "코르크참나무 등에서 얻는 가볍고 탄성 있는 수피 재료. 판재, 마개, 조형 및 설치 재료에 활용된다.",
+    "example": "Glass and cork",
+    "related": [
+      "Wood",
+      "Barkcloth"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코르크재",
+      "코르크 껍질"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Glass and cork",
+        "title": "Sample Oil Bottles",
+        "url": "https://www.moma.org/collection/works/3044",
+        "id": "3044"
+      },
+      {
+        "museum": "The Met",
+        "medium": "cork",
+        "title": "\"Chinese Garden\"",
+        "url": "https://www.metmuseum.org/art/collection/search/128828",
+        "id": "128828"
+      }
+    ]
+  },
+  {
+    "id": 1355,
+    "term": "Veneer",
+    "ko": "무늬목",
+    "category": "재료",
+    "definition": "목재 등을 얇게 절삭한 표면 재료. 합판의 층이나 가구 표면 장식에 사용하며 구조용 전체 판재와 구별한다.",
+    "example": "Foam-injected ash veneer",
+    "related": [
+      "Wood Panel",
+      "Marquetry"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베니어",
+      "목재 박판",
+      "veneer wood"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Foam-injected ash veneer",
+        "title": "TWB - Tailored Wood Stool",
+        "url": "https://www.moma.org/collection/works/163888",
+        "id": "163888"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Oak, veneered",
+        "title": "Dressing table",
+        "url": "https://www.metmuseum.org/art/collection/search/202096",
+        "id": "202096"
+      }
+    ]
+  },
+  {
+    "id": 1356,
+    "term": "Laminated wood",
+    "ko": "적층 목재",
+    "category": "재료",
+    "definition": "여러 목재 층을 접착해 결합한 목재의 표기. 합판, 집성재 등 구체적 적층 방향과 구조를 따로 확인한다.",
+    "example": "Laminated wood",
+    "related": [
+      "Plywood",
+      "Lamination"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "집성목",
+      "라미네이티드 우드",
+      "laminated timber"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Laminated wood",
+        "title": "Ventura Y",
+        "url": "https://www.moma.org/collection/works/80887",
+        "id": "80887"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Laminated wood, rubber welt",
+        "title": "Side chair",
+        "url": "https://www.metmuseum.org/art/collection/search/481975",
+        "id": "481975"
+      }
+    ]
+  },
+  {
+    "id": 1357,
+    "term": "Ochre",
+    "ko": "오커·황토 안료",
+    "category": "재료",
+    "definition": "철 산화물이나 수산화물 등을 포함하는 지구색 안료의 계열. 황색·적색 등 다양한 색조가 있으며 천연토와 합성 안료를 구별한다.",
+    "example": "Bamboo, ocher",
+    "related": [
+      "Mineral pigments",
+      "Hematite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오크르",
+      "황토색 안료",
+      "yellow ochre",
+      "red ochre"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Bamboo, ocher",
+        "title": "Tube of Ocher Pigment",
+        "url": "https://www.metmuseum.org/art/collection/search/311907",
+        "id": "311907"
+      }
+    ]
+  },
+  {
+    "id": 1358,
+    "term": "Ultramarine",
+    "ko": "울트라마린",
+    "category": "재료",
+    "definition": "황을 포함한 청색의 안료 계열. 천연 청금석 유래 안료와 합성 울트라마린의 재료 및 역사가 다르다.",
+    "example": "Open-back cast brass (central figure), solid cast brass (top and bottom figures), forged iron nails, brass, copper, wood, ultramarine pigment",
+    "related": [
+      "Lapis lazuli",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "울트라마린 블루",
+      "군청 안료"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Open-back cast brass (central figure), solid cast brass (top and bottom figures), forged iron nails, brass, copper, wood, ultramarine pigment",
+        "title": "Triple Crucifix",
+        "url": "https://www.metmuseum.org/art/collection/search/318331",
+        "id": "318331"
+      }
+    ]
+  },
+  {
+    "id": 1359,
+    "term": "Egyptian blue",
+    "ko": "이집션 블루",
+    "category": "재료",
+    "definition": "고대 이집트 등에서 사용된 규산염계 인공 청색 안료. 청금석이나 남동석 안료와 화학 조성이 다르다.",
+    "example": "Egyptian Blue",
+    "related": [
+      "Mineral pigments",
+      "Azurite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이집트 청색 안료",
+      "이집트 블루"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Egyptian Blue",
+        "title": "Cylinder seal with geometric design",
+        "url": "https://www.metmuseum.org/art/collection/search/325021",
+        "id": "325021"
+      }
+    ]
+  },
+  {
+    "id": 1360,
+    "term": "Verdigris",
+    "ko": "버디그리스",
+    "category": "재료",
+    "definition": "구리의 부식 또는 관련 제조 과정을 통해 얻어지는 녹색 색재의 역사적 명칭. 여러 염류 조성이 포함될 수 있다.",
+    "example": "Bronze, brown patina, slightly verdigris, traces of gilding",
+    "related": [
+      "Copper",
+      "Patina"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동록",
+      "녹청 안료",
+      "베르디그리"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Bronze, brown patina, slightly verdigris, traces of gilding",
+        "title": "Madonna and Child",
+        "url": "https://www.metmuseum.org/art/collection/search/191181",
+        "id": "191181"
+      }
+    ]
+  },
+  {
+    "id": 1361,
+    "term": "Vermilion",
+    "ko": "버밀리언",
+    "category": "재료",
+    "definition": "황화수은계의 붉은 안료. 천연 진사와 합성 재료가 있으며 원래의 안료명과 현대 색명은 구분한다.",
+    "example": "Acrylic ink, acrylic gouache, handmade mica and cinnabar-based acrylic paints, trace e-waste on paper",
+    "related": [
+      "Mineral pigments",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "주사색",
+      "은주",
+      "버밀리온",
+      "cinnabar"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic ink, acrylic gouache, handmade mica and cinnabar-based acrylic paints, trace e-waste on paper",
+        "title": "Survey Says: Sometimes I Get Headaches",
+        "url": "https://www.moma.org/collection/works/509372",
+        "id": "509372"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cinnabar lacquer",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/41584",
+        "id": "41584"
+      }
+    ]
+  },
+  {
+    "id": 1362,
+    "term": "Indigo",
+    "ko": "인디고",
+    "category": "재료",
+    "definition": "식물 또는 합성 경로로 얻은 청색 염료 및 안료 재료의 명칭. 직물 염색과 회화 채색 등에 사용되어 왔다.",
+    "example": "Indigo; cotton",
+    "related": [
+      "Dye",
+      "Natural dye"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쪽 염료",
+      "쪽빛",
+      "인디고 염료"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Indigo; cotton",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/65660",
+        "id": "65660"
+      }
+    ]
+  },
+  {
+    "id": 1363,
+    "term": "Cochineal",
+    "ko": "코치닐",
+    "category": "재료",
+    "definition": "코치닐 곤충에서 얻는 적색 색소의 역사적 재료. 염료 또는 레이크 안료의 원료로 활용된다.",
+    "example": "Armenian cochineal ink and Turkish red on two sheets of painted paper",
+    "related": [
+      "Carmine",
+      "Natural dye"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "연지충 염료",
+      "코치닐 레드",
+      "carmine from cochineal"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Armenian cochineal ink and Turkish red on two sheets of painted paper",
+        "title": "Red / Red (Untitled) Diptych 1",
+        "url": "https://www.moma.org/collection/works/203419",
+        "id": "203419"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Handspun undyed and indigo-dyed Churro fleece and cochineal-dyed raveled bayeta",
+        "title": "Women's Acoma Cape or Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/717562",
+        "id": "717562"
+      }
+    ]
+  },
+  {
+    "id": 1364,
+    "term": "Carmine",
+    "ko": "카민",
+    "category": "재료",
+    "definition": "코치닐 계열 색소 등을 이용한 적색 색재의 관용명. 실제 조성과 염료·안료의 형태는 확인한다.",
+    "example": "Graphite and carmine pencil",
+    "related": [
+      "Cochineal"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카르민",
+      "카민 레드",
+      "연지색"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Graphite and carmine pencil",
+        "title": "Sketch of a Young Skunk",
+        "url": "https://www.metmuseum.org/art/collection/search/366608",
+        "id": "366608"
+      }
+    ]
+  },
+  {
+    "id": 1365,
+    "term": "Madder",
+    "ko": "꼭두서니 염료",
+    "category": "재료",
+    "definition": "꼭두서니류 식물 뿌리에서 얻는 적색 계열 염료. 직물 염색과 레이크 안료 제조에 사용되어 왔다.",
+    "example": "Leather (cattle hide), dye (red madder)",
+    "related": [
+      "Natural dye"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매더",
+      "매더 레이크",
+      "꼭두서니"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Leather (cattle hide), dye (red madder)",
+        "title": "Fragment of a quiver (?)",
+        "url": "https://www.metmuseum.org/art/collection/search/545110",
+        "id": "545110"
+      }
+    ]
+  },
+  {
+    "id": 1366,
+    "term": "Prussian blue",
+    "ko": "프러시안 블루",
+    "category": "재료",
+    "definition": "철 시안화물 착화합물 계열의 합성 청색 안료. 역사적 회화 및 판화에서 사용되며 철염 사진 공정과 관련되지만 동일한 표기는 아니다.",
+    "example": "Faience, Prussian blue",
+    "related": [
+      "Pigment",
+      "Cyanotype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "프로이센 블루",
+      "베를린 청색",
+      "베를린 블루"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Faience, Prussian blue",
+        "title": "Cowroid Seal with Maat inscription",
+        "url": "https://www.metmuseum.org/art/collection/search/551221",
+        "id": "551221"
+      }
+    ]
+  },
+  {
+    "id": 1367,
+    "term": "Cobalt blue",
+    "ko": "코발트 블루",
+    "category": "재료",
+    "definition": "코발트 성분을 이용한 청색 색재 명칭. 회화용 코발트 블루와 도자 하회채색용 코발트계 안료의 형태와 조성은 구별한다.",
+    "example": "Stoneware with cobalt blue underglaze",
+    "related": [
+      "Mineral pigments",
+      "Blue-and-white porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "코발트 청색 안료",
+      "코발트 블루 안료"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stoneware with cobalt blue underglaze",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/37573",
+        "id": "37573"
+      }
+    ]
+  },
+  {
+    "id": 1368,
+    "term": "Natural dye",
+    "ko": "천연 염료",
+    "category": "재료",
+    "definition": "식물·동물 등 자연 원료에서 유래한 염료의 통칭. 원료와 매염 처리, 염색 공정에 따라 결과가 달라진다.",
+    "example": "Cotton, natural dyes",
+    "related": [
+      "Dye",
+      "Indigo"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "자연 염료",
+      "천연색소",
+      "natural dyes"
+    ],
+    "topic": "목재 및 천연 안료",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cotton, natural dyes",
+        "title": "Ceremonial banner",
+        "url": "https://www.metmuseum.org/art/collection/search/855786",
+        "id": "855786"
+      }
+    ]
+  },
+  {
+    "id": 1369,
+    "term": "Hard-paste porcelain",
+    "ko": "경질자기",
+    "category": "재료",
+    "definition": "고령토 등의 소지를 높은 온도에서 소성하여 유리질화한 자기 계열. 유럽 도자기 연구에서 연질자기와 구분하는 역사적 분류다.",
+    "example": "Hard-paste porcelain",
+    "related": [
+      "Porcelain",
+      "Soft-paste porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "하드 페이스트 포슬린"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hard-paste porcelain",
+        "title": "Plate",
+        "url": "https://www.metmuseum.org/art/collection/search/204533",
+        "id": "204533"
+      }
+    ]
+  },
+  {
+    "id": 1370,
+    "term": "Soft-paste porcelain",
+    "ko": "연질자기",
+    "category": "재료",
+    "definition": "동아시아 자기를 모방하는 등 여러 역사적 맥락에서 개발된 비교적 낮은 소성 온도의 자기 계열. 유리질 프릿을 포함하는 사례가 있다.",
+    "example": "Soft-paste porcelain",
+    "related": [
+      "Hard-paste porcelain",
+      "Porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "소프트 페이스트 포슬린"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Soft-paste porcelain",
+        "title": "Pickle Stand",
+        "url": "https://www.metmuseum.org/art/collection/search/13370",
+        "id": "13370"
+      }
+    ]
+  },
+  {
+    "id": 1371,
+    "term": "Bone china",
+    "ko": "본차이나",
+    "category": "재료",
+    "definition": "골회 성분을 소지에 포함하는 자기 계열. 일반 경질자기와 소지의 구성과 소성 특성이 다르다.",
+    "example": "Bone china",
+    "related": [
+      "Porcelain",
+      "Hard-paste porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "골회 자기"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Bone china",
+        "title": "Bowl",
+        "url": "https://www.moma.org/collection/works/2933",
+        "id": "2933"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bone china",
+        "title": "Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/208137",
+        "id": "208137"
+      }
+    ]
+  },
+  {
+    "id": 1372,
+    "term": "Stonepaste",
+    "ko": "스톤페이스트",
+    "category": "재료",
+    "definition": "석영질 성분, 유리질 프릿 및 점토질 성분 등을 혼합한 도자 소지의 유형. 특히 이슬람 도자기에서 중요한 재료다.",
+    "example": "Stonepaste",
+    "related": [
+      "Ceramic body",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "석영질 소지",
+      "프릿웨어",
+      "fritware"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stonepaste",
+        "title": "Cup",
+        "url": "https://www.metmuseum.org/art/collection/search/444452",
+        "id": "444452"
+      }
+    ]
+  },
+  {
+    "id": 1373,
+    "term": "Egyptian faience",
+    "ko": "이집트 파이앙스",
+    "category": "재료",
+    "definition": "고대 이집트 등에서 사용된 실리카 중심의 소지에 유리질 표면을 형성한 재료. 유럽에서 주석유 도기를 뜻하는 faience와 구분한다.",
+    "example": "Faience",
+    "related": [
+      "Stonepaste",
+      "Faience"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이집션 파이앙스",
+      "고대 파이앙스"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Faience",
+        "title": "Hippopotamus (\"William\")",
+        "url": "https://www.metmuseum.org/art/collection/search/544227",
+        "id": "544227"
+      }
+    ]
+  },
+  {
+    "id": 1374,
+    "term": "Faience",
+    "ko": "파이앙스",
+    "category": "재료",
+    "definition": "유럽 공예사에서는 불투명한 주석유를 사용한 도기를 가리키는 명칭. 고대 이집트의 실리카 기반 파이앙스와 재료가 다르다.",
+    "example": "Faience (tin-glazed earthenware)",
+    "related": [
+      "Tin-glazed earthenware",
+      "Egyptian faience"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파이앙스 도기",
+      "유럽 파이앙스",
+      "tin-glazed faience"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Faience (tin-glazed earthenware)",
+        "title": "Stove",
+        "url": "https://www.metmuseum.org/art/collection/search/191259",
+        "id": "191259"
+      }
+    ]
+  },
+  {
+    "id": 1375,
+    "term": "Tin-glazed earthenware",
+    "ko": "주석유 도기",
+    "category": "기법",
+    "definition": "주석 산화물 등을 통해 불투명 백색을 띠는 유약을 적용한 도기. 백색 바탕에 채색 장식이 나타나는 여러 지역 전통이 있다.",
+    "example": "Ceramic plate, tin-glazed earthenware",
+    "related": [
+      "Faience",
+      "Maiolica",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "틴 글레이즈 도기",
+      "주석 유약 도기"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ceramic plate, tin-glazed earthenware",
+        "title": "Untitled (Female Nude)",
+        "url": "https://www.moma.org/collection/works/82212",
+        "id": "82212"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tin-glazed earthenware",
+        "title": "Basin",
+        "url": "https://www.metmuseum.org/art/collection/search/674",
+        "id": "674"
+      }
+    ]
+  },
+  {
+    "id": 1376,
+    "term": "Lead-glazed earthenware",
+    "ko": "납유 도기",
+    "category": "기법",
+    "definition": "납 성분을 융제로 포함하는 유약을 입힌 도기. 전통 도자기의 표기에서 나타나며 취급 특성은 작품별로 확인한다.",
+    "example": "Lead-glazed earthenware",
+    "related": [
+      "Earthenware",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "납 유약 도기",
+      "리드 글레이즈 도기"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Lead-glazed earthenware",
+        "title": "Platter",
+        "url": "https://www.metmuseum.org/art/collection/search/201633",
+        "id": "201633"
+      }
+    ]
+  },
+  {
+    "id": 1377,
+    "term": "Salt-glazed stoneware",
+    "ko": "소금유 석기",
+    "category": "기법",
+    "definition": "소성 과정에서 염분 성분이 소지와 반응하여 표면 유약층을 형성한 석기. 유약을 미리 칠하는 방식과 구분한다.",
+    "example": "Salt-glazed stoneware",
+    "related": [
+      "Stoneware",
+      "Glazing ceramics"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "염유 석기",
+      "솔트 글레이즈 스톤웨어"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Salt-glazed stoneware",
+        "title": "Beardman or Bellarmine jug",
+        "url": "https://www.metmuseum.org/art/collection/search/190647",
+        "id": "190647"
+      }
+    ]
+  },
+  {
+    "id": 1378,
+    "term": "Maiolica",
+    "ko": "마욜리카",
+    "category": "재료",
+    "definition": "이탈리아의 역사적 주석유 도자기 전통을 가리키는 명칭. majolica는 후대의 다른 유약 도기에도 쓰여 원자료의 문맥을 구분한다.",
+    "example": "Maiolica (tin-glazed earthenware)",
+    "related": [
+      "Tin-glazed earthenware",
+      "Faience"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마이올리카",
+      "마졸리카",
+      "maiolica ware"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Maiolica (tin-glazed earthenware)",
+        "title": "Bowl with The Virgin and the Unicorn and arms of Matthias Corvinus and Beatrice of Aragon",
+        "url": "https://www.metmuseum.org/art/collection/search/199737",
+        "id": "199737"
+      }
+    ]
+  },
+  {
+    "id": 1379,
+    "term": "Delftware",
+    "ko": "델프트웨어",
+    "category": "재료",
+    "definition": "네덜란드 델프트 등을 중심으로 발전한 주석유 도기 전통. 청색 장식이 대표적이나 중국 청화백자와 소지 및 제작법이 다르다.",
+    "example": "Delftware",
+    "related": [
+      "Tin-glazed earthenware",
+      "Blue-and-white porcelain"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "델프트 도기",
+      "델프트 파이앙스"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Delftware",
+        "title": "Dish",
+        "url": "https://www.metmuseum.org/art/collection/search/199809",
+        "id": "199809"
+      }
+    ]
+  },
+  {
+    "id": 1380,
+    "term": "Jasperware",
+    "ko": "재스퍼웨어",
+    "category": "재료",
+    "definition": "웨지우드가 발전시킨 착색 가능하고 치밀한 무유 석기 계열 재료. 대비색의 부조 장식을 결합한 작품이 알려져 있다.",
+    "example": "Jasperware",
+    "related": [
+      "Stoneware",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "웨지우드 재스퍼웨어"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Jasperware",
+        "title": "Antislavery Medallion",
+        "url": "https://www.metmuseum.org/art/collection/search/191076",
+        "id": "191076"
+      }
+    ]
+  },
+  {
+    "id": 1381,
+    "term": "Lustreware",
+    "ko": "러스터웨어",
+    "category": "기법",
+    "definition": "도자 유약 표면 등에 금속성 광택을 내는 장식을 적용한 전통. 이슬람 및 유럽 도자기에서 확인된다.",
+    "example": "Lustreware",
+    "related": [
+      "Glaze",
+      "Overglaze painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "루스터웨어",
+      "라스터웨어",
+      "금속광택 도자기",
+      "lusterware"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Lustreware",
+        "title": "Jug",
+        "url": "https://www.metmuseum.org/art/collection/search/194635",
+        "id": "194635"
+      }
+    ]
+  },
+  {
+    "id": 1382,
+    "term": "Slip painting",
+    "ko": "화장토 채색",
+    "category": "기법",
+    "definition": "유동성 있는 점토 현탁액을 이용해 도자 표면에 문양을 형성하는 방식. 안료만 사용한 하회채색과 구분한다.",
+    "example": "Earthenware, slip decoration",
+    "related": [
+      "Slip",
+      "Underglaze painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "슬립 페인팅",
+      "화장토 문양",
+      "slip-painted"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Earthenware, slip decoration",
+        "title": "Bottle",
+        "url": "https://www.metmuseum.org/art/collection/search/584",
+        "id": "584"
+      }
+    ]
+  },
+  {
+    "id": 1383,
+    "term": "Slip covering",
+    "ko": "화장토 입히기",
+    "category": "기법",
+    "definition": "도자 표면에 다른 색이나 성질의 점토 현탁액을 덧입히는 처리. 한국 분청사기의 분장도 관련 전통이다.",
+    "example": "Pottery, white slip",
+    "related": [
+      "Slip",
+      "Buncheong ware"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "분장",
+      "화장토 도포",
+      "white slip",
+      "slip-coated"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pottery, white slip",
+        "title": "Jar",
+        "url": "https://www.metmuseum.org/art/collection/search/552450",
+        "id": "552450"
+      }
+    ]
+  },
+  {
+    "id": 1384,
+    "term": "Mold-made ceramic",
+    "ko": "틀 성형 도자기",
+    "category": "기법",
+    "definition": "틀의 형태를 이용해 도자기나 테라코타 형태를 성형하는 일반적인 방식. 액체 소지를 붓는 슬립 캐스팅과 구분하여 기록한다.",
+    "example": "Terracotta, mold-made",
+    "related": [
+      "Molding",
+      "Slip casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "주형 성형 도자",
+      "몰드 성형",
+      "압형"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Terracotta, mold-made",
+        "title": "Terracotta oil lamp",
+        "url": "https://www.metmuseum.org/art/collection/search/241756",
+        "id": "241756"
+      }
+    ]
+  },
+  {
+    "id": 1385,
+    "term": "Unglazed ceramic",
+    "ko": "무유 도자기",
+    "category": "기법",
+    "definition": "유약층을 입히지 않은 소성 도자기. 표면에 화장토나 안료 등 다른 처리가 있을 수 있다.",
+    "example": "Unglazed porcelain",
+    "related": [
+      "Ceramic",
+      "Glazing ceramics"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "무유",
+      "유약 없는 도자",
+      "unglazed earthenware"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Unglazed porcelain",
+        "title": "Mortar",
+        "url": "https://www.moma.org/collection/works/2656",
+        "id": "2656"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Earthenware; unglazed",
+        "title": "Pilgrim Flask with Saint Menas",
+        "url": "https://www.metmuseum.org/art/collection/search/442902",
+        "id": "442902"
+      }
+    ]
+  },
+  {
+    "id": 1386,
+    "term": "Unfired clay",
+    "ko": "미소성 점토",
+    "category": "재료",
+    "definition": "가마 등에서 소성하지 않은 점토. 건조된 점토와 소성된 도자 소지의 물리적 성질이 다르다.",
+    "example": "Unfired clay, stained",
+    "related": [
+      "Clay",
+      "Firing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미소성 흙",
+      "굽지 않은 점토",
+      "unfired"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Unfired clay, stained",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/81245",
+        "id": "81245"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Unfired clay",
+        "title": "Sealing naming Nesisti, a priest in the cult of Arsinoe II and her sister Philotera",
+        "url": "https://www.metmuseum.org/art/collection/search/551298",
+        "id": "551298"
+      }
+    ]
+  },
+  {
+    "id": 1387,
+    "term": "Crackle glaze",
+    "ko": "빙렬유",
+    "category": "기법",
+    "definition": "유약층에 미세한 균열망이 형성된 도자 표면. 의도된 장식 효과와 제작 후 손상을 구분하도록 한다.",
+    "example": "Porcelain with crackled glaze",
+    "related": [
+      "Glaze",
+      "Craquelure"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "균열 유약",
+      "크래클 글레이즈",
+      "크랙 유약"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porcelain with crackled glaze",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/47374",
+        "id": "47374"
+      }
+    ]
+  },
+  {
+    "id": 1388,
+    "term": "Copper red glaze",
+    "ko": "동홍유",
+    "category": "재료",
+    "definition": "구리 성분 등을 통해 적색의 효과를 얻는 도자 유약 계열. 동화(구리계 붉은 안료 채색)와 유약 처리의 구체적 방식은 확인한다.",
+    "example": "Porcelain with copper red glaze (Jingdezhen ware)",
+    "related": [
+      "Glaze",
+      "Copper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "동적유",
+      "구리 적색 유약",
+      "커퍼 레드 글레이즈"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porcelain with copper red glaze (Jingdezhen ware)",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/46022",
+        "id": "46022"
+      }
+    ]
+  },
+  {
+    "id": 1389,
+    "term": "Peachbloom glaze",
+    "ko": "도화홍유",
+    "category": "재료",
+    "definition": "중국 청대 도자기 등에서 보이는 복숭아빛 분홍·적색 계열의 구리 기반 유약을 가리키는 역사적 명칭. 발색은 작품마다 다양하다.",
+    "example": "Porcelain with peach-bloom glaze",
+    "related": [
+      "Copper red glaze",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "복숭아꽃 유약",
+      "피치블룸 글레이즈"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Porcelain with peach-bloom glaze",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/50925",
+        "id": "50925"
+      }
+    ]
+  },
+  {
+    "id": 1390,
+    "term": "Celadon glaze",
+    "ko": "청자유",
+    "category": "재료",
+    "definition": "청자의 색을 형성하는 철 성분을 포함한 유약 계열. 환원 조건 등에 의해 녹색·청록색이 나타나며 개별 소지와 소성 조건은 다르다.",
+    "example": "Stoneware with celadon glaze",
+    "related": [
+      "Celadon",
+      "Glaze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "청자 유약",
+      "셀라돈 글레이즈"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stoneware with celadon glaze",
+        "title": "西晉 青瓷虎子|Vessel in shape of a crouching tiger",
+        "url": "https://www.metmuseum.org/art/collection/search/42357",
+        "id": "42357"
+      }
+    ]
+  },
+  {
+    "id": 1391,
+    "term": "Crystalline glaze",
+    "ko": "결정유",
+    "category": "재료",
+    "definition": "유약층에 결정이 성장해 문양과 질감을 형성한 도자 유약. 결정의 종류와 색, 형성 조건은 재료 조성에 따라 달라진다.",
+    "example": "Earthenware, gold crystalline glaze",
+    "related": [
+      "Glaze",
+      "Firing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "결정 유약",
+      "크리스털 글레이즈"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Earthenware, gold crystalline glaze",
+        "title": "Gyrolith on Inverted Conical Base (X477)",
+        "url": "https://www.metmuseum.org/art/collection/search/828172",
+        "id": "828172"
+      }
+    ]
+  },
+  {
+    "id": 1392,
+    "term": "Mina'i ware",
+    "ko": "미나이 도기",
+    "category": "기법",
+    "definition": "중세 이란 등에서 발전한 다색 상회채색 스톤페이스트 도자기 전통. 유약과 상회 장식을 함께 기록한다.",
+    "example": "Stonepaste; overglaze painted (mina'i)",
+    "related": [
+      "Stonepaste",
+      "Overglaze painting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "미나이웨어",
+      "미나이 채색",
+      "mina'i"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stonepaste; overglaze painted (mina'i)",
+        "title": "Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/446899",
+        "id": "446899"
+      }
+    ]
+  },
+  {
+    "id": 1393,
+    "term": "Kintsugi",
+    "ko": "긴츠기·금수리",
+    "category": "기법",
+    "definition": "파손된 도자기 등을 옻 등의 접착 재료로 접합하고 금속 분말 등으로 이음 흔적을 장식하는 역사적 수리 전통. 장식 수리와 구조적 보존 처리를 구별한다.",
+    "example": "Stoneware with splashed blue glaze (Jun ware), Japanese gold lacquer repair",
+    "related": [
+      "Lacquer",
+      "Restoration"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금붙임 수리",
+      "금칠 접합",
+      "금계"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Stoneware with splashed blue glaze (Jun ware), Japanese gold lacquer repair",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/52668",
+        "id": "52668"
+      }
+    ]
+  },
+  {
+    "id": 1394,
+    "term": "Cloisonné enamel",
+    "ko": "유선칠보",
+    "category": "기법",
+    "definition": "금속선을 세워 구획을 만들고 구획에 유리질 칠보 재료를 채워 장식하는 기법. 조각으로 패인 구획을 쓰는 샹르베와 구별한다.",
+    "example": "Cloisonné",
+    "related": [
+      "Enamel",
+      "Champlevé enamel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "클루아조네",
+      "클로이조네",
+      "유선법",
+      "cloisonne"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cloisonné",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/40742",
+        "id": "40742"
+      }
+    ]
+  },
+  {
+    "id": 1395,
+    "term": "Champlevé enamel",
+    "ko": "샹르베 칠보",
+    "category": "기법",
+    "definition": "금속 바탕의 패인 부분에 유리질 칠보를 채워 융착하는 장식 방식. 금속선으로 독립 구획을 만드는 유선칠보와 구별한다.",
+    "example": "Champlevé enamel, copper",
+    "related": [
+      "Enamel",
+      "Cloisonné enamel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "샹르베",
+      "조각칠보",
+      "음각칠보",
+      "champleve"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Champlevé enamel, copper",
+        "title": "Plaque",
+        "url": "https://www.metmuseum.org/art/collection/search/464676",
+        "id": "464676"
+      }
+    ]
+  },
+  {
+    "id": 1396,
+    "term": "Painted enamel",
+    "ko": "채화칠보",
+    "category": "기법",
+    "definition": "금속 등 준비된 표면에 유리질 색재를 회화적으로 적용하여 제작하는 칠보 장식. 캔버스용 에나멜 페인트와 다른 재료·공정이다.",
+    "example": "Painted enamel",
+    "related": [
+      "Enamel",
+      "Enamel paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페인티드 에나멜",
+      "회화칠보"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Painted enamel",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/44291",
+        "id": "44291"
+      }
+    ]
+  },
+  {
+    "id": 1397,
+    "term": "Vitreous enamel",
+    "ko": "유리질 법랑",
+    "category": "재료",
+    "definition": "금속 표면 등에 가열 융착된 유리질 코팅. 열경화성 도료나 일반 에나멜 페인트와 구별한다.",
+    "example": "Vitreous enamel on steel",
+    "related": [
+      "Enamel",
+      "Glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비트리어스 에나멜",
+      "법랑 코팅",
+      "porcelain enamel"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Vitreous enamel on steel",
+        "title": "Some",
+        "url": "https://www.moma.org/collection/works/284354",
+        "id": "284354"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver, vitreous enamel",
+        "title": "Bead",
+        "url": "https://www.metmuseum.org/art/collection/search/453033",
+        "id": "453033"
+      }
+    ]
+  },
+  {
+    "id": 1398,
+    "term": "Plique-à-jour",
+    "ko": "플리카주르",
+    "category": "기법",
+    "definition": "칠보 칸을 뒷면의 불투명 금속판으로 막지 않아 빛이 통과하는 방식의 칠보 장식. 유선칠보와 유사한 구획 구조를 사용한다.",
+    "example": "Plique à jour enamel, gold",
+    "related": [
+      "Cloisonné enamel",
+      "Stained glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "투광 칠보",
+      "스테인드글라스 칠보"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Plique à jour enamel, gold",
+        "title": "Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/188927",
+        "id": "188927"
+      }
+    ]
+  },
+  {
+    "id": 1399,
+    "term": "Basse-taille enamel",
+    "ko": "바스타유 칠보",
+    "category": "기법",
+    "definition": "금속 표면에 낮은 부조나 문양을 새기고 투명한 칠보를 덮어 밑의 표면이 보이게 만드는 장식 방식.",
+    "example": "Basse taille enamel, silver",
+    "related": [
+      "Enamel",
+      "Champlevé enamel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바스 타유",
+      "저부조 투명 칠보",
+      "basse taille"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Basse taille enamel, silver",
+        "title": "Diptych with the Annunciation",
+        "url": "https://www.metmuseum.org/art/collection/search/464171",
+        "id": "464171"
+      }
+    ]
+  },
+  {
+    "id": 1400,
+    "term": "Free-blown glass",
+    "ko": "자유 취입 유리",
+    "category": "기법",
+    "definition": "주형의 외벽에 의존하지 않고 불대와 도구를 사용해 녹은 유리의 형태를 자유롭게 성형하는 방식.",
+    "example": "Free-blown",
+    "related": [
+      "Glassblowing",
+      "Mold-blown glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "자유 불기 유리",
+      "프리 블로운 글라스",
+      "free blown"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Free-blown",
+        "title": "Glass perfume bottle",
+        "url": "https://www.metmuseum.org/art/collection/search/253614",
+        "id": "253614"
+      }
+    ]
+  },
+  {
+    "id": 1401,
+    "term": "Mold-blown glass",
+    "ko": "형틀 취입 유리",
+    "category": "기법",
+    "definition": "불어 팽창시키는 유리를 형틀에 접촉시켜 틀의 형태와 문양을 얻는 유리 성형법.",
+    "example": "Mold-blown glass",
+    "related": [
+      "Glassblowing",
+      "Free-blown glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "몰드 블로운 글라스",
+      "틀 불기 유리",
+      "mould blown"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mold-blown glass",
+        "title": "Dish",
+        "url": "https://www.moma.org/collection/works/4218",
+        "id": "4218"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mold-blown glass",
+        "title": "Hexagonal Pilgrim's Jar with Jewish Symbol",
+        "url": "https://www.metmuseum.org/art/collection/search/465957",
+        "id": "465957"
+      }
+    ]
+  },
+  {
+    "id": 1402,
+    "term": "Pressed glass",
+    "ko": "압형 유리",
+    "category": "기법",
+    "definition": "녹은 유리를 틀과 압축 도구를 이용해 성형하는 방식. 유리를 불어 만드는 취입 공정과 구분한다.",
+    "example": "Pressed glass",
+    "related": [
+      "Glass",
+      "Molding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "프레스드 글라스",
+      "압착 유리"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pressed glass",
+        "title": "Prisma Tumblers",
+        "url": "https://www.moma.org/collection/works/1091",
+        "id": "1091"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pressed glass",
+        "title": "Bust of Abraham Lincoln",
+        "url": "https://www.metmuseum.org/art/collection/search/33",
+        "id": "33"
+      }
+    ]
+  },
+  {
+    "id": 1403,
+    "term": "Cut glass",
+    "ko": "커트 글라스",
+    "category": "기법",
+    "definition": "고체 유리의 표면을 절삭·연마해 면과 문양을 형성하는 장식 방식. 단순히 판유리를 재단하는 경우와 구별한다.",
+    "example": "Cut glass",
+    "related": [
+      "Glass",
+      "Polishing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "절삭 유리",
+      "컷 글라스"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cut glass",
+        "title": "Vase",
+        "url": "https://www.moma.org/collection/works/3956",
+        "id": "3956"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cut glass",
+        "title": "Candlestick",
+        "url": "https://www.metmuseum.org/art/collection/search/1212",
+        "id": "1212"
+      }
+    ]
+  },
+  {
+    "id": 1404,
+    "term": "Engraved glass",
+    "ko": "유리 음각",
+    "category": "기법",
+    "definition": "유리 표면을 도구 등으로 새겨 장식하는 방식. 절삭 깊이와 사용 도구에 따라 다양한 표현을 얻는다.",
+    "example": "Engraved glass",
+    "related": [
+      "Glass",
+      "Incised carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인그레이브드 글라스",
+      "유리 조각 장식"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Engraved glass",
+        "title": "Monteith with the Gibbs and Nelthorpe coats of arms",
+        "url": "https://www.metmuseum.org/art/collection/search/209028",
+        "id": "209028"
+      }
+    ]
+  },
+  {
+    "id": 1405,
+    "term": "Mosaic glass",
+    "ko": "모자이크 유리",
+    "category": "기법",
+    "definition": "여러 색 유리 조각이나 단면 문양을 결합한 유리 재료 또는 장식 기술. 유리 테세라 모자이크와 유리 용기 성형의 구체적 용례는 확인한다.",
+    "example": "Glass mosaic tile, mounted in bronze",
+    "related": [
+      "Mosaic",
+      "Glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모자익 글라스",
+      "유리 모자이크 재료"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Glass mosaic tile, mounted in bronze",
+        "title": "Trivet",
+        "url": "https://www.moma.org/collection/works/3216",
+        "id": "3216"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mosaic glass",
+        "title": "Mosaic Bead",
+        "url": "https://www.metmuseum.org/art/collection/search/320971",
+        "id": "320971"
+      }
+    ]
+  },
+  {
+    "id": 1406,
+    "term": "Millefiori",
+    "ko": "밀레피오리",
+    "category": "기법",
+    "definition": "색유리 봉의 단면에 무늬를 만들고 이를 잘라 이어 붙이거나 융합하여 꽃 등 반복 문양을 형성하는 유리 장식 기법.",
+    "example": "Millefiori glass",
+    "related": [
+      "Mosaic glass",
+      "Fusing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "밀레피오리 유리",
+      "천 송이 꽃 유리"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Millefiori glass",
+        "title": "Millefiori Glass Tile Fragments",
+        "url": "https://www.metmuseum.org/art/collection/search/447647",
+        "id": "447647"
+      }
+    ]
+  },
+  {
+    "id": 1407,
+    "term": "Pâte de verre",
+    "ko": "파드베르",
+    "category": "기법",
+    "definition": "잘게 부순 유리 입자를 주형에 배치하고 가열해 결합·성형하는 유리 공예 기법. 일반 유리 불기와 질감 및 제작 구조가 다르다.",
+    "example": "Pâte de verre",
+    "related": [
+      "Fusing",
+      "Molding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파트 드 베르",
+      "파테 드 베르",
+      "유리 반죽 성형"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Pâte de verre",
+        "title": "Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/487214",
+        "id": "487214"
+      }
+    ]
+  },
+  {
+    "id": 1408,
+    "term": "Favrile glass",
+    "ko": "파브릴 유리",
+    "category": "재료",
+    "definition": "루이스 컴포트 티파니와 관련된 상용 미술 유리 명칭. 무지갯빛 효과가 있는 사례가 유명하나 개별 유리의 조성과 효과는 확인한다.",
+    "example": "Favrile glass",
+    "related": [
+      "Glass",
+      "Iridescent glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "패브릴 글라스",
+      "티파니 파브릴 유리"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Favrile glass",
+        "title": "Bowl",
+        "url": "https://www.moma.org/collection/works/2064",
+        "id": "2064"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Favrile glass",
+        "title": "Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/9480",
+        "id": "9480"
+      }
+    ]
+  },
+  {
+    "id": 1409,
+    "term": "Iridescent glass",
+    "ko": "무지갯빛 유리",
+    "category": "재료",
+    "definition": "빛의 방향에 따라 여러 색의 광택이 나타나는 유리 표면 또는 유리 제품. 의도된 장식과 자연 열화에서 생긴 광택을 구별한다.",
+    "example": "Iridescent glass",
+    "related": [
+      "Glass",
+      "Favrile glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이리데슨트 글라스",
+      "오색광 유리"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Iridescent glass",
+        "title": "Vase",
+        "url": "https://www.moma.org/collection/works/3900",
+        "id": "3900"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Iridescent glass",
+        "title": "Jack-in-the-Pulpit Vase",
+        "url": "https://www.metmuseum.org/art/collection/search/17301",
+        "id": "17301"
+      }
+    ]
+  },
+  {
+    "id": 1410,
+    "term": "Glass paste",
+    "ko": "유리 페이스트",
+    "category": "재료",
+    "definition": "유리질 성분을 포함한 성형 재료의 역사적 표기. 유리 장식·상감 및 모조 보석 등에 쓰였으며 파드베르 공정으로 단정하지 않는다.",
+    "example": "Tortoise shell, copper, mother-of-pearl, and colored glass paste",
+    "related": [
+      "Glass",
+      "Pâte de verre"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유리질 반죽",
+      "글라스 페이스트",
+      "glass composition"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Tortoise shell, copper, mother-of-pearl, and colored glass paste",
+        "title": "Set of Three Decorative Combs",
+        "url": "https://www.moma.org/collection/works/2155",
+        "id": "2155"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass paste",
+        "title": "Plaque",
+        "url": "https://www.metmuseum.org/art/collection/search/1106",
+        "id": "1106"
+      }
+    ]
+  },
+  {
+    "id": 1411,
+    "term": "Opaline glass",
+    "ko": "오팔린 유리",
+    "category": "재료",
+    "definition": "유백색 또는 반투명한 외관을 띠도록 만든 유리 계열. 착색 및 장식 처리에 따라 다양한 색과 시각 효과가 있다.",
+    "example": "Clear and white opal glass",
+    "related": [
+      "Glass",
+      "Iridescent glass"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오팔 유리",
+      "유백색 유리",
+      "opal glass"
+    ],
+    "topic": "도자기·유리·칠보",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Clear and white opal glass",
+        "title": "Lansetti I",
+        "url": "https://www.moma.org/collection/works/82729",
+        "id": "82729"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Opal glass",
+        "title": "Covered Jar",
+        "url": "https://www.metmuseum.org/art/collection/search/2293",
+        "id": "2293"
+      }
+    ]
+  },
+  {
+    "id": 1412,
+    "term": "Pewter",
+    "ko": "퓨터·주석합금",
+    "category": "재료",
+    "definition": "주석이 주성분인 금속 합금. 역사적 제품에는 다른 금속이 섞일 수 있으므로 순주석과 구별한다.",
+    "example": "Pewter",
+    "related": [
+      "Tin",
+      "Metal sheet"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "퓨터",
+      "퓨터 금속",
+      "퓨터합금",
+      "주석합금"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pewter",
+        "title": "Teapot",
+        "url": "https://www.moma.org/collection/works/1501",
+        "id": "1501"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Pewter",
+        "title": "Baby's Bottle",
+        "url": "https://www.metmuseum.org/art/collection/search/285",
+        "id": "285"
+      }
+    ]
+  },
+  {
+    "id": 1413,
+    "term": "Tin",
+    "ko": "주석",
+    "category": "재료",
+    "definition": "금속 원소 주석. 청동과 퓨터 합금, 금속 도금, 유약 등의 구성 성분으로 사용된다.",
+    "example": "Printed tin",
+    "related": [
+      "Pewter",
+      "Bronze"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "틴",
+      "주석 금속"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printed tin",
+        "title": "Coffee and Tea Box for the Dutch company Van Nelle",
+        "url": "https://www.moma.org/collection/works/3598",
+        "id": "3598"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Tin",
+        "title": "Candle Mold",
+        "url": "https://www.metmuseum.org/art/collection/search/1154",
+        "id": "1154"
+      }
+    ]
+  },
+  {
+    "id": 1414,
+    "term": "Electrum",
+    "ko": "일렉트럼",
+    "category": "재료",
+    "definition": "금과 은을 주성분으로 하는 천연 또는 인공 합금. 고대 주화·장신구 등의 역사적 재료로 쓰였다.",
+    "example": "Electrum",
+    "related": [
+      "Gold",
+      "Silver"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "호박금",
+      "금은합금",
+      "엘렉트럼"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Electrum",
+        "title": "Beaker with birds on the rim",
+        "url": "https://www.metmuseum.org/art/collection/search/327427",
+        "id": "327427"
+      }
+    ]
+  },
+  {
+    "id": 1415,
+    "term": "Monel",
+    "ko": "모넬 합금",
+    "category": "재료",
+    "definition": "니켈과 구리 등을 주성분으로 하는 상용 합금 계열. 조형 및 디자인 부품에 쓰이며 합금 등급에 따라 조성이 다르다.",
+    "example": "Brazed bronze on monel metal",
+    "related": [
+      "Cupronickel",
+      "Copper alloy"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모넬 메탈",
+      "모넬 니켈 합금"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Brazed bronze on monel metal",
+        "title": "Manuscript",
+        "url": "https://www.moma.org/collection/works/81563",
+        "id": "81563"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Monel metal",
+        "title": "Covered tureen",
+        "url": "https://www.metmuseum.org/art/collection/search/491704",
+        "id": "491704"
+      }
+    ]
+  },
+  {
+    "id": 1416,
+    "term": "Nickel",
+    "ko": "니켈",
+    "category": "재료",
+    "definition": "금속 원소로 합금과 도금의 주요 성분으로 쓰인다. 니켈 합금, 니켈 도금 및 순니켈 부품을 구별한다.",
+    "example": "Nickel",
+    "related": [
+      "Plating",
+      "Nickel silver"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "니켈 금속",
+      "nickel metal"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Nickel",
+        "title": "Crucible",
+        "url": "https://www.moma.org/collection/works/2666",
+        "id": "2666"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Nickel",
+        "title": "Coin, 10 Centavos",
+        "url": "https://www.metmuseum.org/art/collection/search/24",
+        "id": "24"
+      }
+    ]
+  },
+  {
+    "id": 1417,
+    "term": "Gilt bronze",
+    "ko": "금동",
+    "category": "재료",
+    "definition": "청동 표면에 금을 입힌 재료·기법의 결합 표기. 금박, 금도금 등 구체적 처리 방법을 근거 없이 추정하지 않는다.",
+    "example": "Gilded bronze",
+    "related": [
+      "Bronze",
+      "Gilding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금도금 청동",
+      "길트 브론즈",
+      "gilded bronze"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gilded bronze",
+        "title": "Double Picture Frame",
+        "url": "https://www.moma.org/collection/works/3275",
+        "id": "3275"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gilt bronze",
+        "title": "北魏正光五年 鎏金青銅彌勒佛像|Buddha Maitreya (Mile) Altarpiece",
+        "url": "https://www.metmuseum.org/art/collection/search/42162",
+        "id": "42162"
+      }
+    ]
+  },
+  {
+    "id": 1418,
+    "term": "Silver gilt",
+    "ko": "은제 금도금",
+    "category": "재료",
+    "definition": "은을 바탕으로 금을 입힌 장식 재료. 순금으로 제작한 물건 또는 은도금 재료와 구별한다.",
+    "example": "Silver, gilt, steel and leather",
+    "related": [
+      "Silver",
+      "Gilding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금도금 은",
+      "gilded silver"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver, gilt, steel and leather",
+        "title": "Travel Cutlery Set",
+        "url": "https://www.moma.org/collection/works/91967",
+        "id": "91967"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver gilt",
+        "title": "Rosewater ewer",
+        "url": "https://www.metmuseum.org/art/collection/search/206587",
+        "id": "206587"
+      }
+    ]
+  },
+  {
+    "id": 1419,
+    "term": "Parcel gilt",
+    "ko": "부분 금도금",
+    "category": "기법",
+    "definition": "금속 표면의 일부에만 금을 입혀 바탕 금속과 금색 부분의 대비를 나타내는 장식 표기.",
+    "example": "Parcel gilt",
+    "related": [
+      "Gilding",
+      "Silver gilt"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "부분도금",
+      "파셜 길트",
+      "partly gilded"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Parcel gilt",
+        "title": "Pilgrim flask",
+        "url": "https://www.metmuseum.org/art/collection/search/236593",
+        "id": "236593"
+      }
+    ]
+  },
+  {
+    "id": 1420,
+    "term": "Gold plated",
+    "ko": "금도금",
+    "category": "기법",
+    "definition": "금속 등의 표면에 금을 입힌 상태를 나타내는 표기. 전해도금 등 구체적인 적용 방법은 자료로 확인한다.",
+    "example": "Gold-plated body",
+    "related": [
+      "Plating",
+      "Gilding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "골드 플레이트",
+      "금 입힘",
+      "gold plating"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gold-plated body",
+        "title": "Sovereign Calculator",
+        "url": "https://www.moma.org/collection/works/2792",
+        "id": "2792"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold plated",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/60535",
+        "id": "60535"
+      }
+    ]
+  },
+  {
+    "id": 1421,
+    "term": "Silver plated",
+    "ko": "은도금",
+    "category": "기법",
+    "definition": "은을 다른 금속 등의 표면에 입힌 상태. 바탕이 순은 또는 정은인 작품과 구분하며 기판의 재질도 기록한다.",
+    "example": "Silver-plated brass",
+    "related": [
+      "Plating",
+      "Silver"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "실버 플레이트",
+      "은 입힘",
+      "silver plating"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silver-plated brass",
+        "title": "Garland Light",
+        "url": "https://www.moma.org/collection/works/112519",
+        "id": "112519"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silver plated",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/60533",
+        "id": "60533"
+      }
+    ]
+  },
+  {
+    "id": 1422,
+    "term": "Sheffield plate",
+    "ko": "셰필드 플레이트",
+    "category": "재료",
+    "definition": "구리 등의 바탕 금속에 은판을 압착 결합하여 제작한 역사적 금속 재료. 전해 은도금과 구조가 다르다.",
+    "example": "Sheffield plate",
+    "related": [
+      "Silver plated",
+      "Copper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "셰필드 도금",
+      "셰필드 은장"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Sheffield plate",
+        "title": "Tea urn",
+        "url": "https://www.metmuseum.org/art/collection/search/189154",
+        "id": "189154"
+      }
+    ]
+  },
+  {
+    "id": 1423,
+    "term": "Repoussé",
+    "ko": "르푸세",
+    "category": "기법",
+    "definition": "금속판을 뒷면에서 밀거나 두드려 돌출된 문양을 형성하는 금속 공예 기법. 앞면의 세부를 다듬는 체이싱과 함께 사용되기도 한다.",
+    "example": "Gold, repoussé",
+    "related": [
+      "Chasing",
+      "Relief"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "레푸세",
+      "레푸쎄",
+      "타출"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gold, repoussé",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/64268",
+        "id": "64268"
+      }
+    ]
+  },
+  {
+    "id": 1424,
+    "term": "Chasing",
+    "ko": "체이싱",
+    "category": "기법",
+    "definition": "금속 표면을 앞쪽에서 도구로 눌러 두드리며 세부 문양을 형성하는 공예 기법. 금속을 절삭해 제거하는 인그레이빙과 구별한다.",
+    "example": "Brass; chased",
+    "related": [
+      "Repoussé",
+      "Engraving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "추금",
+      "금속 세부 두드림",
+      "chased metal"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Brass; chased",
+        "title": "Cutout",
+        "url": "https://www.metmuseum.org/art/collection/search/659894",
+        "id": "659894"
+      }
+    ]
+  },
+  {
+    "id": 1425,
+    "term": "Hammered metal",
+    "ko": "망치 성형 금속",
+    "category": "기법",
+    "definition": "금속을 두드려 형태나 표면을 만드는 포괄적인 표기. 타출, 단조, 판금 성형 등 구체적 공정을 확인한다.",
+    "example": "Hammered silver",
+    "related": [
+      "Forging",
+      "Repoussé"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "해머링",
+      "망치 두드림",
+      "hammered"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Hammered silver",
+        "title": "Candleholder",
+        "url": "https://www.moma.org/collection/works/4457",
+        "id": "4457"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold (hammered)",
+        "title": "Ornament",
+        "url": "https://www.metmuseum.org/art/collection/search/307792",
+        "id": "307792"
+      }
+    ]
+  },
+  {
+    "id": 1426,
+    "term": "Filigree",
+    "ko": "필리그리",
+    "category": "기법",
+    "definition": "가느다란 금속선을 구부리고 결합해 섬세한 장식 구조를 만드는 방식. 작은 금속 입자를 붙이는 그래뉼레이션과 구별한다.",
+    "example": "Silver filigree",
+    "related": [
+      "Wire",
+      "Granulation"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "세선세공",
+      "금속선 세공",
+      "누금선 장식"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silver filigree",
+        "title": "Necklace",
+        "url": "https://www.metmuseum.org/art/collection/search/189038",
+        "id": "189038"
+      }
+    ]
+  },
+  {
+    "id": 1427,
+    "term": "Granulation",
+    "ko": "그래뉼레이션",
+    "category": "기법",
+    "definition": "미세한 금속 알갱이를 바탕에 결합해 장식하는 금속 공예 기법. 필리그리와 함께 나타나기도 한다.",
+    "example": "Gold; granulation",
+    "related": [
+      "Filigree",
+      "Gold"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "누금",
+      "입금 장식",
+      "금속 알갱이 장식"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Gold; granulation",
+        "title": "Necklace",
+        "url": "https://www.metmuseum.org/art/collection/search/452414",
+        "id": "452414"
+      }
+    ]
+  },
+  {
+    "id": 1428,
+    "term": "Niello",
+    "ko": "니엘로",
+    "category": "기법",
+    "definition": "금속에 새긴 홈 등에 검은 황화물계 재료를 채워 색 대비를 만드는 장식 기법. 칠보와 사용 재료가 다르다.",
+    "example": "Niello",
+    "related": [
+      "Inlay",
+      "Engraving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "니엘로 상감",
+      "검은 금속 상감"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Niello",
+        "title": "Bearded Saint with a Sword",
+        "url": "https://www.metmuseum.org/art/collection/search/382478",
+        "id": "382478"
+      }
+    ]
+  },
+  {
+    "id": 1429,
+    "term": "Damascening",
+    "ko": "다마스케닝",
+    "category": "기법",
+    "definition": "금속 바탕에 다른 금속선이나 금속박을 끼우거나 붙여 문양을 형성하는 장식 방식. 지역과 공정에 따라 세부 방식이 다르다.",
+    "example": "Damascened with gold",
+    "related": [
+      "Inlay",
+      "Filigree"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금은 상감",
+      "다마스킨",
+      "damascened"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Damascened with gold",
+        "title": "Knife and Sheath",
+        "url": "https://www.metmuseum.org/art/collection/search/444816",
+        "id": "444816"
+      }
+    ]
+  },
+  {
+    "id": 1430,
+    "term": "Marquetry",
+    "ko": "마케트리",
+    "category": "기법",
+    "definition": "서로 다른 색·무늬의 얇은 목재 등으로 형상을 조합해 바탕에 붙이는 장식 기법. 홈을 파서 끼우는 일반 상감과는 구조가 다를 수 있다.",
+    "example": "Wood marquetry, ivory",
+    "related": [
+      "Veneer",
+      "Inlay"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마르케트리",
+      "목재 상감",
+      "쪽무늬 장식"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wood marquetry, ivory",
+        "title": "Wood Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/447392",
+        "id": "447392"
+      }
+    ]
+  },
+  {
+    "id": 1431,
+    "term": "Parquetry",
+    "ko": "파케트리",
+    "category": "기법",
+    "definition": "목재 박판이나 조각의 기하학적 반복 배열로 문양을 형성하는 장식 방식. 형상 묘사가 중심인 마케트리와 구분하는 경우가 있다.",
+    "example": "Wood veneered with parquetry of tulipwood and kingwood, gilt bronze, modern silk lining trimmed with metal thread",
+    "related": [
+      "Marquetry",
+      "Veneer"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "기하학 무늬목",
+      "파켓리"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wood veneered with parquetry of tulipwood and kingwood, gilt bronze, modern silk lining trimmed with metal thread",
+        "title": "Box",
+        "url": "https://www.metmuseum.org/art/collection/search/237842",
+        "id": "237842"
+      }
+    ]
+  },
+  {
+    "id": 1432,
+    "term": "Boulle work",
+    "ko": "불 기법",
+    "category": "기법",
+    "definition": "금속판과 대모갑 등의 대비 재료를 조합하는 역사적 가구 마케트리 전통. 재료의 실제 성분과 시대적 맥락을 확인한다.",
+    "example": "Wood veneered with marquetry of tortoiseshell and brass (première partie Boulle work), rosewood; gilt bronze, steel",
+    "related": [
+      "Marquetry",
+      "Tortoiseshell"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "불 세공",
+      "불 마케트리",
+      "boulle marquetry"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wood veneered with marquetry of tortoiseshell and brass (première partie Boulle work), rosewood; gilt bronze, steel",
+        "title": "Toilet casket",
+        "url": "https://www.metmuseum.org/art/collection/search/238447",
+        "id": "238447"
+      }
+    ]
+  },
+  {
+    "id": 1433,
+    "term": "Carved lacquer",
+    "ko": "조칠",
+    "category": "기법",
+    "definition": "여러 층의 옻칠을 쌓아 형성한 두꺼운 칠층을 깎아 문양을 만드는 장식 기법. 나무 바탕을 직접 조각하는 것과 구별한다.",
+    "example": "Carved lacquer",
+    "related": [
+      "Lacquer",
+      "Carving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "조각칠",
+      "조칠기",
+      "carved red lacquer",
+      "조칠공예"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Carved lacquer",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/41238",
+        "id": "41238"
+      }
+    ]
+  },
+  {
+    "id": 1434,
+    "term": "Maki-e",
+    "ko": "마키에",
+    "category": "기법",
+    "definition": "젖은 옻칠 등의 표면에 금은분 등을 뿌려 장식하는 일본 칠공예 전통의 명칭. 분말과 칠층의 처리 방식은 종류마다 다르다.",
+    "example": "Maki-e",
+    "related": [
+      "Lacquer",
+      "Gold powder"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마키에 칠기",
+      "금은분 옻칠 장식"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Maki-e",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/58370",
+        "id": "58370"
+      }
+    ]
+  },
+  {
+    "id": 1435,
+    "term": "Pietra dura",
+    "ko": "피에트라 두라",
+    "category": "기법",
+    "definition": "색과 무늬가 다른 단단한 돌을 정밀하게 맞춰 이미지를 형성하는 장식 기법. 일반 모자이크와 조각의 크기 및 맞춤 방식에서 차이가 나타난다.",
+    "example": "Hardstones, alabaster, and marble (pietra dura); marble frame and walnut stand (replacement)",
+    "related": [
+      "Inlay",
+      "Mosaic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "경석 상감",
+      "피에트레 두레",
+      "pietre dure"
+    ],
+    "topic": "금속 및 나무·표면 장식",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Hardstones, alabaster, and marble (pietra dura); marble frame and walnut stand (replacement)",
+        "title": "Pietra dura table top",
+        "url": "https://www.metmuseum.org/art/collection/search/202713",
+        "id": "202713"
+      }
+    ]
+  },
+  {
+    "id": 1436,
+    "term": "Fiber",
+    "ko": "섬유",
+    "category": "재료",
+    "definition": "길이 방향으로 가늘고 긴 물질의 범주. 식물·동물·인공 고분자·광물 등 기원과 가공 방식이 다양하다.",
+    "example": "Carbon fiber",
+    "related": [
+      "Textile",
+      "Synthetic fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파이버",
+      "fibre",
+      "섬유질"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carbon fiber",
+        "title": "Triaxial Fabric",
+        "url": "https://www.moma.org/collection/works/2030",
+        "id": "2030"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Fiber",
+        "title": "Fragment of frontal garment",
+        "url": "https://www.metmuseum.org/art/collection/search/317901",
+        "id": "317901"
+      }
+    ]
+  },
+  {
+    "id": 1437,
+    "term": "Wool",
+    "ko": "양모",
+    "category": "재료",
+    "definition": "양의 털을 중심으로 한 동물성 섬유 재료의 표기. 실과 천으로 제작되거나 그대로 조형에 쓰인다.",
+    "example": "Wool",
+    "related": [
+      "Wool yarn",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "울",
+      "모섬유",
+      "양털"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wool",
+        "title": "Upholstery Fabric Sample",
+        "url": "https://www.moma.org/collection/works/1725",
+        "id": "1725"
+      },
+      {
+        "museum": "The Met",
+        "medium": "wool",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/83442",
+        "id": "83442"
+      }
+    ]
+  },
+  {
+    "id": 1438,
+    "term": "Camelid hair",
+    "ko": "낙타과 동물 털",
+    "category": "재료",
+    "definition": "라마·알파카 등 낙타과 동물의 털을 가리키는 표기. 안데스 직물에서 흔하며 기록이 종을 명시하지 않으면 특정 동물로 단정하지 않는다.",
+    "example": "Camelid hair",
+    "related": [
+      "Wool",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카멜리드 섬유",
+      "camelid fiber",
+      "camelid wool"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Camelid hair",
+        "title": "Woman's Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/317736",
+        "id": "317736"
+      }
+    ]
+  },
+  {
+    "id": 1439,
+    "term": "Cashmere",
+    "ko": "캐시미어",
+    "category": "재료",
+    "definition": "캐시미어 산양 등의 부드러운 솜털에서 얻는 고급 동물성 섬유. 일반 양모와 구별한다.",
+    "example": "cashmere",
+    "related": [
+      "Wool",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "캐시미어 섬유",
+      "카슈미르 모"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "cashmere",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/78972",
+        "id": "78972"
+      }
+    ]
+  },
+  {
+    "id": 1440,
+    "term": "Mohair",
+    "ko": "모헤어",
+    "category": "재료",
+    "definition": "앙고라 산양의 털을 이용하는 동물성 섬유. 앙고라 토끼 털 및 캐시미어와 구분된다.",
+    "example": "Mohair",
+    "related": [
+      "Wool",
+      "Cashmere"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모헤어 섬유",
+      "앙고라 산양털"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Mohair",
+        "title": "Fabric Sample",
+        "url": "https://www.moma.org/collection/works/4002",
+        "id": "4002"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mohair",
+        "title": "Piece",
+        "url": "https://www.metmuseum.org/art/collection/search/216451",
+        "id": "216451"
+      }
+    ]
+  },
+  {
+    "id": 1441,
+    "term": "Rayon",
+    "ko": "레이온",
+    "category": "재료",
+    "definition": "셀룰로스를 재생하여 제조한 인조 섬유 계열. 천연 비단 및 석유계 합성섬유와 제조 기원이 다르다.",
+    "example": "Rayon",
+    "related": [
+      "Synthetic fiber",
+      "Viscose"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인견",
+      "재생섬유"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Rayon",
+        "title": "Fabric Sample",
+        "url": "https://www.moma.org/collection/works/3803",
+        "id": "3803"
+      },
+      {
+        "museum": "The Met",
+        "medium": "rayon",
+        "title": "Evening dress",
+        "url": "https://www.metmuseum.org/art/collection/search/83259",
+        "id": "83259"
+      }
+    ]
+  },
+  {
+    "id": 1442,
+    "term": "Viscose",
+    "ko": "비스코스",
+    "category": "재료",
+    "definition": "비스코스 공정으로 제조한 재생 셀룰로스 섬유의 명칭. 레이온에는 다른 공정 계열도 있으므로 세부 표기를 유지한다.",
+    "example": "Silk and viscose",
+    "related": [
+      "Rayon",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비스코스 레이온",
+      "비스코스 섬유"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk and viscose",
+        "title": "Upholstery fabric from the Imperial Hotel, Tokyo, Japan",
+        "url": "https://www.moma.org/collection/works/167931",
+        "id": "167931"
+      },
+      {
+        "museum": "The Met",
+        "medium": "viscose",
+        "title": "Shirt",
+        "url": "https://www.metmuseum.org/art/collection/search/781946",
+        "id": "781946"
+      }
+    ]
+  },
+  {
+    "id": 1443,
+    "term": "Nylon",
+    "ko": "나일론",
+    "category": "재료",
+    "definition": "폴리아미드 계열 합성 고분자로 직물, 실 및 성형품에 사용된다. 섬유 가공과 수지 성형 형태를 구별한다.",
+    "example": "Nylon",
+    "related": [
+      "Synthetic fiber",
+      "Plastic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "폴리아미드 섬유",
+      "나일론 수지",
+      "polyamide"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Nylon",
+        "title": "Shutter",
+        "url": "https://www.moma.org/collection/works/2040",
+        "id": "2040"
+      },
+      {
+        "museum": "The Met",
+        "medium": "nylon",
+        "title": "Shirt",
+        "url": "https://www.metmuseum.org/art/collection/search/79019",
+        "id": "79019"
+      }
+    ]
+  },
+  {
+    "id": 1444,
+    "term": "Acrylic fiber",
+    "ko": "아크릴 섬유",
+    "category": "재료",
+    "definition": "아크릴로니트릴계 고분자 등을 기반으로 제조하는 섬유. 아크릴 물감 및 아크릴 판재와 다른 형태·조성을 가진다.",
+    "example": "Acrylic fiber",
+    "related": [
+      "Synthetic fiber",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아크릴사",
+      "아크릴 직물",
+      "acrylic yarn"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic fiber",
+        "title": "Pillar of Inquiry/Supple Column",
+        "url": "https://www.moma.org/collection/works/189088",
+        "id": "189088"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Woven cotton and acrylic yarn",
+        "title": "flying geese",
+        "url": "https://www.metmuseum.org/art/collection/search/851680",
+        "id": "851680"
+      }
+    ]
+  },
+  {
+    "id": 1445,
+    "term": "Lurex",
+    "ko": "루렉스",
+    "category": "재료",
+    "definition": "금속성 광택을 나타내는 장식용 실 제품의 상용 명칭. 금속박과 플라스틱 필름 등 제품별로 다른 구조를 가질 수 있다.",
+    "example": "Cotton, wool, and lurex",
+    "related": [
+      "Metal thread",
+      "Synthetic fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "루렉스사",
+      "금속성 장식사",
+      "lurex thread"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cotton, wool, and lurex",
+        "title": "Textile",
+        "url": "https://www.moma.org/collection/works/155720",
+        "id": "155720"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lurex",
+        "title": "Bathing suit",
+        "url": "https://www.metmuseum.org/art/collection/search/79718",
+        "id": "79718"
+      }
+    ]
+  },
+  {
+    "id": 1446,
+    "term": "Metal thread",
+    "ko": "금속사",
+    "category": "재료",
+    "definition": "금속선·금속박을 감은 실 또는 금속성 장식사를 포괄하는 명칭. 실제 금속·박·코어 섬유 재료는 확인한다.",
+    "example": "Linen and metallic thread",
+    "related": [
+      "Thread",
+      "Lurex"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금속 실",
+      "메탈릭 스레드",
+      "metallic thread",
+      "metal wrapped thread"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Linen and metallic thread",
+        "title": "Fabric Sample",
+        "url": "https://www.moma.org/collection/works/3688",
+        "id": "3688"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Metal thread",
+        "title": "Galloon",
+        "url": "https://www.metmuseum.org/art/collection/search/213224",
+        "id": "213224"
+      }
+    ]
+  },
+  {
+    "id": 1447,
+    "term": "Silk satin",
+    "ko": "견 새틴",
+    "category": "재료",
+    "definition": "비단 실을 새틴 조직으로 짜 광택과 부드러운 촉감을 주는 직물. 새틴은 조직명으로 반드시 비단만을 뜻하지는 않는다.",
+    "example": "Silk with appliqué of silk satin, shantung, and velvet, lined",
+    "related": [
+      "Silk",
+      "Satin weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "실크 새틴",
+      "비단 주자직",
+      "견 주자직"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk with appliqué of silk satin, shantung, and velvet, lined",
+        "title": "Chasuble",
+        "url": "https://www.moma.org/collection/works/79020",
+        "id": "79020"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk satin",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/68843",
+        "id": "68843"
+      }
+    ]
+  },
+  {
+    "id": 1448,
+    "term": "Satin weave",
+    "ko": "주자직",
+    "category": "기법",
+    "definition": "실이 비교적 길게 떠서 표면을 이루는 조직 계열. 매끄럽고 광택 있는 직물이 형성되며 실의 소재와 조직을 구별한다.",
+    "example": "Satin damask",
+    "related": [
+      "Silk satin",
+      "Twill weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수자직",
+      "새틴 조직",
+      "satin"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Satin damask",
+        "title": "Fish",
+        "url": "https://www.moma.org/collection/works/2047",
+        "id": "2047"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Satin",
+        "title": "Ribbon",
+        "url": "https://www.metmuseum.org/art/collection/search/1813",
+        "id": "1813"
+      }
+    ]
+  },
+  {
+    "id": 1449,
+    "term": "Plain weave",
+    "ko": "평직",
+    "category": "기법",
+    "definition": "날실과 씨실이 보통 한 올씩 번갈아 교차하는 기본 직조 조직. 섬유 종류와 밀도에 따라 물성이 달라진다.",
+    "example": "Wool; plain weave",
+    "related": [
+      "Weaving",
+      "Twill weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "평직물",
+      "플레인 위브",
+      "tabby weave"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; plain weave",
+        "title": "Textile Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/443352",
+        "id": "443352"
+      }
+    ]
+  },
+  {
+    "id": 1450,
+    "term": "Twill weave",
+    "ko": "능직",
+    "category": "기법",
+    "definition": "교차점이 사선으로 이어지는 조직 구조를 가진 직조법. 평직 및 주자직과 구분된다.",
+    "example": "Dyed cotton, twill",
+    "related": [
+      "Plain weave",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "사문직",
+      "트윌",
+      "트윌 위브"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dyed cotton, twill",
+        "title": "Roots 1",
+        "url": "https://www.moma.org/collection/works/229412",
+        "id": "229412"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk, twill",
+        "title": "Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/480620",
+        "id": "480620"
+      }
+    ]
+  },
+  {
+    "id": 1451,
+    "term": "Compound weave",
+    "ko": "복합직",
+    "category": "기법",
+    "definition": "여러 실 집단이 서로 다른 역할을 하여 복합적 조직이나 문양을 형성하는 직조의 범주. 구체적인 조직명은 별도 기록한다.",
+    "example": "Silk / Compound weave",
+    "related": [
+      "Weaving",
+      "Lampas"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "중조직",
+      "복합 직조",
+      "컴파운드 위브"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk / Compound weave",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/70970",
+        "id": "70970"
+      }
+    ]
+  },
+  {
+    "id": 1452,
+    "term": "Tapestry weave",
+    "ko": "태피스트리 직조",
+    "category": "기법",
+    "definition": "색 씨실이 필요한 영역에 배치되며 보통 날실을 덮어 문양을 형성하는 직조 방식. 완성 직물이나 장르를 뜻하는 태피스트리와 함께 사용된다.",
+    "example": "Wool; tapestry weave",
+    "related": [
+      "Tapestry",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "태피스트리 위브",
+      "색실 위주 직조"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; tapestry weave",
+        "title": "Woven Tapestry Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/451019",
+        "id": "451019"
+      }
+    ]
+  },
+  {
+    "id": 1453,
+    "term": "Pile weave",
+    "ko": "파일직",
+    "category": "기법",
+    "definition": "바탕 조직 위에 실의 고리 또는 잘린 끝이 돌출된 표면 구조의 직조. 벨벳 등의 여러 직물 유형이 관련된다.",
+    "example": "Wool; symmetrically woven pile",
+    "related": [
+      "Velvet",
+      "Knotted pile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "파일 직조",
+      "기모 조직",
+      "pile fabric"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; symmetrically woven pile",
+        "title": "Carpet",
+        "url": "https://www.metmuseum.org/art/collection/search/452558",
+        "id": "452558"
+      }
+    ]
+  },
+  {
+    "id": 1454,
+    "term": "Knotted pile",
+    "ko": "매듭 파일",
+    "category": "기법",
+    "definition": "날실에 파일 실을 매듭지어 표면을 만드는 카펫 직조 방식. 바탕 직조 및 매듭의 형태를 구분한다.",
+    "example": "Wool; knotted pile",
+    "related": [
+      "Pile weave",
+      "Symmetric knot"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "결매 파일",
+      "매듭직",
+      "knotted carpet"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; knotted pile",
+        "title": "Carpet Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/447717",
+        "id": "447717"
+      }
+    ]
+  },
+  {
+    "id": 1455,
+    "term": "Symmetric knot",
+    "ko": "대칭 매듭",
+    "category": "기법",
+    "definition": "카펫 파일실이 인접한 날실 쌍을 대칭적으로 감싸는 매듭 구조. 지칭되는 지역명이 실제 제작지를 뜻하지는 않는다.",
+    "example": "Wool; symmetrically knotted pile",
+    "related": [
+      "Knotted pile",
+      "Asymmetric knot"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "대칭 결매",
+      "터키식 매듭",
+      "Ghiordes knot"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; symmetrically knotted pile",
+        "title": "Carpet",
+        "url": "https://www.metmuseum.org/art/collection/search/447558",
+        "id": "447558"
+      }
+    ]
+  },
+  {
+    "id": 1456,
+    "term": "Asymmetric knot",
+    "ko": "비대칭 매듭",
+    "category": "기법",
+    "definition": "인접한 날실 쌍 중 한쪽을 더 감싸는 비대칭적 파일 매듭 구조. 역사적 지역 명칭과 실제 제작지는 별도 검토한다.",
+    "example": "Wool; asymmetrically knotted pile",
+    "related": [
+      "Knotted pile",
+      "Symmetric knot"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "비대칭 결매",
+      "페르시아식 매듭",
+      "Senneh knot"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Wool; asymmetrically knotted pile",
+        "title": "Carpet",
+        "url": "https://www.metmuseum.org/art/collection/search/447527",
+        "id": "447527"
+      }
+    ]
+  },
+  {
+    "id": 1457,
+    "term": "Brocade",
+    "ko": "브로케이드",
+    "category": "기법",
+    "definition": "문양을 만들기 위해 보조 씨실 등을 추가로 사용하는 장식적 직물 또는 직조 방식. 재료와 세부 조직을 함께 기술할 수 있다.",
+    "example": "Double warp silk brocade",
+    "related": [
+      "Compound weave",
+      "Lampas"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브로케이드 직조",
+      "문직",
+      "brocaded"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Double warp silk brocade",
+        "title": "Woman",
+        "url": "https://www.moma.org/collection/works/2271",
+        "id": "2271"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk / Brocaded",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/66362",
+        "id": "66362"
+      }
+    ]
+  },
+  {
+    "id": 1458,
+    "term": "Lampas",
+    "ko": "랑파스",
+    "category": "기법",
+    "definition": "문양 조직과 바탕 조직을 별도 실 집단이 형성하는 복합 직조 계열. 역사적 고급 비단 및 금속사 직물에 쓰인다.",
+    "example": "Silk; lampas",
+    "related": [
+      "Brocade",
+      "Compound weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "램퍼스",
+      "람파스",
+      "문양 복합직"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk; lampas",
+        "title": "Textile Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/448232",
+        "id": "448232"
+      }
+    ]
+  },
+  {
+    "id": 1459,
+    "term": "Samite",
+    "ko": "사미트",
+    "category": "기법",
+    "definition": "역사적 비단 직물에서 나타나는 씨실 중심 복합 능직 조직. 문양을 형성하는 여러 씨실 집단을 사용한다.",
+    "example": "Silk; samite",
+    "related": [
+      "Compound weave",
+      "Twill weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "새마이트",
+      "사마이트",
+      "복합 능직"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk; samite",
+        "title": "Textile Fragment with Hunting Scene",
+        "url": "https://www.metmuseum.org/art/collection/search/451043",
+        "id": "451043"
+      }
+    ]
+  },
+  {
+    "id": 1460,
+    "term": "Damask",
+    "ko": "다마스크",
+    "category": "기법",
+    "definition": "표면 조직의 차이를 이용해 바탕과 문양이 대비되는 직물. 역전 가능한 문양 조직이 대표적이며 다양한 섬유로 제작된다.",
+    "example": "Cotton damask",
+    "related": [
+      "Satin weave",
+      "Compound weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "다마스크 직물",
+      "문직물",
+      "damask weave"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cotton damask",
+        "title": "Fabric Sample",
+        "url": "https://www.moma.org/collection/works/2425",
+        "id": "2425"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk / Damask",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/67920",
+        "id": "67920"
+      }
+    ]
+  },
+  {
+    "id": 1461,
+    "term": "Velvet",
+    "ko": "벨벳",
+    "category": "재료",
+    "definition": "표면에 짧고 조밀한 파일이 있는 직물. 비단·면·합성섬유 등 다양한 소재를 사용할 수 있다.",
+    "example": "Cast aluminum and velvet",
+    "related": [
+      "Pile weave",
+      "Silk"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "벨베트",
+      "우단",
+      "융단"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cast aluminum and velvet",
+        "title": "Royalton Bar Stool",
+        "url": "https://www.moma.org/collection/works/1963",
+        "id": "1963"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Velvet",
+        "title": "Velvet panel",
+        "url": "https://www.metmuseum.org/art/collection/search/20449",
+        "id": "20449"
+      }
+    ]
+  },
+  {
+    "id": 1462,
+    "term": "Voile",
+    "ko": "보일",
+    "category": "재료",
+    "definition": "비교적 가볍고 얇으며 비쳐 보이는 직물의 명칭. 면, 비단 또는 다른 섬유로 제작될 수 있다.",
+    "example": "Acrylic, embroidery thread, and plastic tacks on voile",
+    "related": [
+      "Plain weave",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "보일 직물",
+      "얇은 평직물"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic, embroidery thread, and plastic tacks on voile",
+        "title": "34 with Scars",
+        "url": "https://www.moma.org/collection/works/81974",
+        "id": "81974"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton voile",
+        "title": "Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/483659",
+        "id": "483659"
+      }
+    ]
+  },
+  {
+    "id": 1463,
+    "term": "Organza",
+    "ko": "오간자",
+    "category": "재료",
+    "definition": "가볍고 반투명하며 상대적으로 빳빳한 직물. 전통 비단과 합성섬유 제품이 모두 존재한다.",
+    "example": "Merino wool and silk organza",
+    "related": [
+      "Silk",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오르간자",
+      "오간자 직물"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Merino wool and silk organza",
+        "title": "SO 070",
+        "url": "https://www.moma.org/collection/works/82767",
+        "id": "82767"
+      },
+      {
+        "museum": "The Met",
+        "medium": "silk, organza, tulle",
+        "title": "\"Physalia\"",
+        "url": "https://www.metmuseum.org/art/collection/search/905694",
+        "id": "905694"
+      }
+    ]
+  },
+  {
+    "id": 1464,
+    "term": "Taffeta",
+    "ko": "태피터",
+    "category": "재료",
+    "definition": "촘촘한 평직 구조로 비교적 빳빳하고 매끄러운 감촉을 갖는 직물. 비단과 인조섬유 제품이 있다.",
+    "example": "Printed silk taffeta",
+    "related": [
+      "Plain weave",
+      "Silk"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "타프타",
+      "타페타",
+      "태피터 직물"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printed silk taffeta",
+        "title": "Taliesin textile (Design 104)",
+        "url": "https://www.moma.org/collection/works/174047",
+        "id": "174047"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk taffeta",
+        "title": "Textile fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/480605",
+        "id": "480605"
+      }
+    ]
+  },
+  {
+    "id": 1465,
+    "term": "Chiffon",
+    "ko": "시폰",
+    "category": "재료",
+    "definition": "얇고 투명하며 가벼운 직물. 꼬임이 강한 실 등의 특성으로 독특한 표면을 형성한다.",
+    "example": "Printed silk chiffon layered on inkjet print",
+    "related": [
+      "Silk",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "쉬폰",
+      "치폰",
+      "시폰 직물"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Printed silk chiffon layered on inkjet print",
+        "title": "Untitled 01 from \"Constructed Realities\"",
+        "url": "https://www.moma.org/collection/works/435588",
+        "id": "435588"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk, chiffon",
+        "title": "Textile length",
+        "url": "https://www.metmuseum.org/art/collection/search/480903",
+        "id": "480903"
+      }
+    ]
+  },
+  {
+    "id": 1466,
+    "term": "Muslin",
+    "ko": "모슬린",
+    "category": "재료",
+    "definition": "비교적 가볍고 단순한 평직의 면 직물 계열 명칭. 시대와 지역에 따라 직물의 밀도 및 가공성이 다양하다.",
+    "example": "Dyed cotton mounted on muslin",
+    "related": [
+      "Cotton",
+      "Plain weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "머슬린",
+      "무슬린",
+      "면 모슬린"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dyed cotton mounted on muslin",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/78283",
+        "id": "78283"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Muslin",
+        "title": "Cuffs (part of a set)",
+        "url": "https://www.metmuseum.org/art/collection/search/222584",
+        "id": "222584"
+      }
+    ]
+  },
+  {
+    "id": 1467,
+    "term": "Felt",
+    "ko": "펠트",
+    "category": "재료",
+    "definition": "섬유가 얽히거나 결합되어 직조 없이 면을 이루는 재료. 천연 양모 및 합성섬유 펠트 등 제작 방식이 다양하다.",
+    "example": "Felt",
+    "related": [
+      "Felting",
+      "Nonwoven Fabric"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "압착 섬유",
+      "펠트 천"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Felt",
+        "title": "Rug",
+        "url": "https://www.moma.org/collection/works/4152",
+        "id": "4152"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Felt",
+        "title": "Portion of a pocket",
+        "url": "https://www.metmuseum.org/art/collection/search/221505",
+        "id": "221505"
+      }
+    ]
+  },
+  {
+    "id": 1468,
+    "term": "Lace",
+    "ko": "레이스",
+    "category": "재료",
+    "definition": "실이나 망 구조로 개방적인 문양을 형성한 장식 재료. 보빈 레이스, 니들 레이스 및 기계 레이스 등 종류가 다양하다.",
+    "example": "Linen bobbin lace",
+    "related": [
+      "Bobbin lace",
+      "Needle lace"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "레이스 직물",
+      "망사 장식"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Linen bobbin lace",
+        "title": "Abstrakte landschaft (Abstract Landscape)",
+        "url": "https://www.moma.org/collection/works/2778",
+        "id": "2778"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lace",
+        "title": "Lace Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/13557",
+        "id": "13557"
+      }
+    ]
+  },
+  {
+    "id": 1469,
+    "term": "Bobbin lace",
+    "ko": "보빈 레이스",
+    "category": "기법",
+    "definition": "여러 보빈에 감긴 실을 교차하고 꼬아 개방적 문양을 만드는 수공 레이스 제작법. 바늘로 만드는 니들 레이스와 다르다.",
+    "example": "Linen bobbin lace",
+    "related": [
+      "Lace",
+      "Needle lace"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "필로 레이스",
+      "pillow lace"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Linen bobbin lace",
+        "title": "Abstrakte landschaft (Abstract Landscape)",
+        "url": "https://www.moma.org/collection/works/2778",
+        "id": "2778"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bobbin lace",
+        "title": "Flounce",
+        "url": "https://www.metmuseum.org/art/collection/search/191121",
+        "id": "191121"
+      }
+    ]
+  },
+  {
+    "id": 1470,
+    "term": "Needle lace",
+    "ko": "니들 레이스",
+    "category": "기법",
+    "definition": "바늘과 실로 연결된 스티치 등을 형성해 문양을 만드는 레이스 기법. 보빈 레이스와 제작 구조가 다르다.",
+    "example": "Needle lace",
+    "related": [
+      "Lace",
+      "Bobbin lace"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "바늘 레이스",
+      "needlepoint lace"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Needle lace",
+        "title": "Flounce",
+        "url": "https://www.metmuseum.org/art/collection/search/222737",
+        "id": "222737"
+      }
+    ]
+  },
+  {
+    "id": 1471,
+    "term": "Crochet",
+    "ko": "코바늘뜨기",
+    "category": "기법",
+    "definition": "코바늘로 실의 고리를 만들어 연결하는 제작 기법. 대바늘뜨기 및 직조와 다른 구조를 갖는다.",
+    "example": "Crochet",
+    "related": [
+      "Knitting",
+      "Lace"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "크로셰",
+      "코바늘",
+      "크로쉐",
+      "crocheted"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Crochet",
+        "title": "Collar",
+        "url": "https://www.metmuseum.org/art/collection/search/212544",
+        "id": "212544"
+      }
+    ]
+  },
+  {
+    "id": 1472,
+    "term": "Knitting",
+    "ko": "편물·뜨개",
+    "category": "기법",
+    "definition": "실의 고리를 서로 연결해 천을 만드는 편직 구조. 날실과 씨실을 교차하는 직조와 구분한다.",
+    "example": "Knitted polyester with phenolic resin",
+    "related": [
+      "Crochet",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "니팅",
+      "편직",
+      "뜨개질",
+      "knitted"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Knitted polyester with phenolic resin",
+        "title": "Spacenet E12",
+        "url": "https://www.moma.org/collection/works/84096",
+        "id": "84096"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Knitted lace",
+        "title": "Edging",
+        "url": "https://www.metmuseum.org/art/collection/search/213337",
+        "id": "213337"
+      }
+    ]
+  },
+  {
+    "id": 1473,
+    "term": "Drawnwork",
+    "ko": "드론워크",
+    "category": "기법",
+    "definition": "바탕 직물의 실 일부를 뽑고 남은 실을 묶거나 장식하여 구멍과 문양을 형성하는 자수 기법.",
+    "example": "Drawnwork",
+    "related": [
+      "Embroidery",
+      "Cutwork"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "발사자수",
+      "실 빼기 자수",
+      "drawn thread work"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Drawnwork",
+        "title": "Border",
+        "url": "https://www.metmuseum.org/art/collection/search/212267",
+        "id": "212267"
+      }
+    ]
+  },
+  {
+    "id": 1474,
+    "term": "Cutwork",
+    "ko": "컷워크 자수",
+    "category": "기법",
+    "definition": "직물의 일부를 잘라 내고 가장자리 등을 자수로 보강·장식하여 투공 문양을 만드는 기법. 드론워크와 제작 구조를 구별한다.",
+    "example": "Cutwork",
+    "related": [
+      "Embroidery",
+      "Drawnwork"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "오림 자수",
+      "오려내기 자수"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cutwork",
+        "title": "Square",
+        "url": "https://www.metmuseum.org/art/collection/search/212292",
+        "id": "212292"
+      }
+    ]
+  },
+  {
+    "id": 1475,
+    "term": "Beadwork",
+    "ko": "비즈워크",
+    "category": "기법",
+    "definition": "구슬을 꿰거나 붙이고 자수하는 등으로 장식하는 공예 방식. 구슬의 재질과 고정 구조를 함께 기록한다.",
+    "example": "Beadwork on hide",
+    "related": [
+      "Embroidery",
+      "Glass beads"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구슬 장식",
+      "비즈 공예",
+      "구슬 자수"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Beadwork on hide",
+        "title": "Life after death",
+        "url": "https://www.metmuseum.org/art/collection/search/860994",
+        "id": "860994"
+      }
+    ]
+  },
+  {
+    "id": 1476,
+    "term": "Glass beads",
+    "ko": "유리 구슬",
+    "category": "재료",
+    "definition": "유리로 만든 작은 구슬형 장식 재료. 직물 자수, 의례 물품, 장신구 및 조형에 활용된다.",
+    "example": "Silk and glass beads",
+    "related": [
+      "Glass",
+      "Beadwork"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유리 비즈",
+      "글라스 비즈"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk and glass beads",
+        "title": "Delphos Tea Gown with Belt",
+        "url": "https://www.moma.org/collection/works/2629",
+        "id": "2629"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Glass beads",
+        "title": "Bag",
+        "url": "https://www.metmuseum.org/art/collection/search/221535",
+        "id": "221535"
+      }
+    ]
+  },
+  {
+    "id": 1477,
+    "term": "Sequins",
+    "ko": "스팽글",
+    "category": "재료",
+    "definition": "반짝이는 얇은 장식 조각으로 직물이나 다른 바탕에 부착한다. 금속, 플라스틱 등 실제 성분을 확인한다.",
+    "example": "Oil on canvas with sequins",
+    "related": [
+      "Beadwork",
+      "Metallic paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시퀸",
+      "스팽글 장식",
+      "paillettes"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Oil on canvas with sequins",
+        "title": "Dynamic Hieroglyphic of the Bal Tabarin",
+        "url": "https://www.moma.org/collection/works/79419",
+        "id": "79419"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Silk, sequins",
+        "title": "Handkerchief",
+        "url": "https://www.metmuseum.org/art/collection/search/169003",
+        "id": "169003"
+      }
+    ]
+  },
+  {
+    "id": 1478,
+    "term": "Basketry",
+    "ko": "바구니 편조",
+    "category": "기법",
+    "definition": "식물 줄기·섬유 등을 엮거나 감아 입체 용기와 형태를 만드는 공예의 범주. 편조 구조와 재료를 구별한다.",
+    "example": "Basketry",
+    "related": [
+      "Rattan",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "편조공예",
+      "바스켓리",
+      "바구니 짜기"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Basketry",
+        "title": "Basket, divided to hold three bottles",
+        "url": "https://www.metmuseum.org/art/collection/search/551146",
+        "id": "551146"
+      }
+    ]
+  },
+  {
+    "id": 1479,
+    "term": "Plaiting",
+    "ko": "엮기·평편조",
+    "category": "기법",
+    "definition": "여러 가닥의 재료를 서로 교차하여 넓은 면 또는 띠를 만드는 방식. 사용 가닥과 입체적 구조에 따라 다른 편조 명칭이 적용된다.",
+    "example": "Steel, cork, leather, and plaited flag halyard",
+    "related": [
+      "Basketry",
+      "Braiding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "플레이팅",
+      "편조",
+      "plaited"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Steel, cork, leather, and plaited flag halyard",
+        "title": "Halyard armchair",
+        "url": "https://www.moma.org/collection/works/188038",
+        "id": "188038"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Teak, plaited matting, mixed metals",
+        "title": "Screen",
+        "url": "https://www.metmuseum.org/art/collection/search/14380",
+        "id": "14380"
+      }
+    ]
+  },
+  {
+    "id": 1480,
+    "term": "Braiding",
+    "ko": "땋기",
+    "category": "기법",
+    "definition": "여러 가닥의 실이나 끈을 교차시키며 띠 또는 줄을 만드는 제작 방식. 실 자체의 꼬임 또는 직조와 구분한다.",
+    "example": "Cotton, cellophane, and braided horsehair",
+    "related": [
+      "Plaiting",
+      "Thread"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브레이딩",
+      "꼬아 엮기",
+      "braided"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cotton, cellophane, and braided horsehair",
+        "title": "Free-Hanging Room Divider",
+        "url": "https://www.moma.org/collection/works/3492",
+        "id": "3492"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wool; braided (?)",
+        "title": "Cap or Bag",
+        "url": "https://www.metmuseum.org/art/collection/search/443589",
+        "id": "443589"
+      }
+    ]
+  },
+  {
+    "id": 1481,
+    "term": "Macramé",
+    "ko": "마크라메",
+    "category": "기법",
+    "definition": "실이나 끈을 다양한 매듭으로 연결하여 장식과 구조를 만드는 공예 방식. 직조와 달리 날실·씨실의 규칙적 교차가 중심이 아니다.",
+    "example": "Macramé with hand-dyed sisal and jute yarn",
+    "related": [
+      "Thread",
+      "Knotted pile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마크라메 매듭",
+      "매듭공예"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Macramé with hand-dyed sisal and jute yarn",
+        "title": "Águila Beige (Brown Eagle)",
+        "url": "https://www.moma.org/collection/works/284526",
+        "id": "284526"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Macrame",
+        "title": "Border",
+        "url": "https://www.metmuseum.org/art/collection/search/212822",
+        "id": "212822"
+      }
+    ]
+  },
+  {
+    "id": 1482,
+    "term": "Ikat",
+    "ko": "이캇",
+    "category": "기법",
+    "definition": "직조하기 전에 실의 일부를 묶거나 가려 염색한 뒤 배열해 문양을 만드는 직물 제작 전통. 완성 직물에 방염하는 바틱과 구별한다.",
+    "example": "Silk ikat",
+    "related": [
+      "Resist dyeing",
+      "Weaving"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "이카트",
+      "이카트 염색",
+      "선염 방염"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Silk ikat",
+        "title": "幾何模様秩父銘仙着物|Chichibu Meisen Kimono with Multicolor Checks",
+        "url": "https://www.metmuseum.org/art/collection/search/648218",
+        "id": "648218"
+      }
+    ]
+  },
+  {
+    "id": 1483,
+    "term": "Tie-dye",
+    "ko": "홀치기 염색",
+    "category": "기법",
+    "definition": "직물 일부를 묶거나 접고 압착하여 염료가 침투하지 않는 영역을 만드는 방염 기법 계열. 시보리는 다양한 일본 방염 전통을 포함한다.",
+    "example": "Polyester, Shibori dyed and heat set",
+    "related": [
+      "Resist dyeing",
+      "Batik"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "타이다이",
+      "묶음 방염",
+      "시보리",
+      "tie dyed"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polyester, Shibori dyed and heat set",
+        "title": "Epidermis (Ocean)",
+        "url": "https://www.moma.org/collection/works/84101",
+        "id": "84101"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plain-weave silk with tie-dying (shibori)",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/906168",
+        "id": "906168"
+      }
+    ]
+  },
+  {
+    "id": 1484,
+    "term": "Mordant dyeing",
+    "ko": "매염 염색",
+    "category": "기법",
+    "definition": "염료와 섬유가 결합하는 데 매염제가 관여하는 염색 과정. 염료 종류와 처리에 따라 발색과 보존성이 달라진다.",
+    "example": "Cotton (painted mordant, dyed)",
+    "related": [
+      "Dyeing",
+      "Natural dye"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매염제 염색",
+      "매염 처리",
+      "mordant dyed"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cotton (painted mordant, dyed)",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/76091",
+        "id": "76091"
+      }
+    ]
+  },
+  {
+    "id": 1485,
+    "term": "Block printing on textile",
+    "ko": "직물 목판 날염",
+    "category": "기법",
+    "definition": "새긴 블록 등을 이용해 섬유 표면에 반복 문양을 인쇄하는 날염법. 종이에 찍는 목판화와 제작 대상과 기능이 다를 수 있다.",
+    "example": "Block-printed cotton",
+    "related": [
+      "Textile printing",
+      "Woodcut"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "블록 프린트 직물",
+      "블록 날염",
+      "block-printed textile"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Block-printed cotton",
+        "title": "Fragment",
+        "url": "https://www.metmuseum.org/art/collection/search/13736",
+        "id": "13736"
+      }
+    ]
+  },
+  {
+    "id": 1486,
+    "term": "Roller printing",
+    "ko": "롤러 날염",
+    "category": "기법",
+    "definition": "원통형 인쇄 도구 등을 이용해 직물에 연속적으로 반복 문양을 인쇄하는 방식. 블록 날염과 생산 구조가 다르다.",
+    "example": "Roller-printed rayon",
+    "related": [
+      "Textile printing",
+      "Block printing on textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "롤 프린팅",
+      "기계 롤 날염",
+      "machine roll-printed"
+    ],
+    "topic": "섬유·직물·편조",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Roller-printed rayon",
+        "title": "Untitled (Mobiles)",
+        "url": "https://www.moma.org/collection/works/196744",
+        "id": "196744"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton, roller-printed",
+        "title": "Printed piece",
+        "url": "https://www.metmuseum.org/art/collection/search/12685",
+        "id": "12685"
+      }
+    ]
+  },
+  {
+    "id": 1487,
+    "term": "Super 8 film",
+    "ko": "슈퍼 8 필름",
+    "category": "매체",
+    "definition": "8mm 계열 소형 영화 필름 규격. 일반 8mm 필름과 퍼포레이션 및 화면 크기가 다르며 영상 전사본과 원매체를 구별한다.",
+    "example": "Super 8 film transferred to video (color, silent)",
+    "related": [
+      "8mm film",
+      "16mm film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "슈퍼8",
+      "슈퍼 8mm 필름",
+      "Super 8mm"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Super 8 film transferred to video (color, silent)",
+        "title": "Seedbed",
+        "url": "https://www.moma.org/collection/works/109933",
+        "id": "109933"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, transferred from 16mm and Super 8 film, black-and-white, sound, 17 min.",
+        "title": "Pendulum",
+        "url": "https://www.metmuseum.org/art/collection/search/299426",
+        "id": "299426"
+      }
+    ]
+  },
+  {
+    "id": 1488,
+    "term": "8mm film",
+    "ko": "8mm 필름",
+    "category": "매체",
+    "definition": "폭 8mm 계열의 소형 영화 필름. 일반 8mm와 슈퍼 8은 규격이 달라 원본 유형을 확인한다.",
+    "example": "8mm film (color, sound)",
+    "related": [
+      "Super 8 film",
+      "Film"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "8밀리미터 필름"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "8mm film (color, sound)",
+        "title": "EASTER MORNING",
+        "url": "https://www.moma.org/collection/works/200074",
+        "id": "200074"
+      }
+    ]
+  },
+  {
+    "id": 1489,
+    "term": "Film transfer to video",
+    "ko": "필름의 비디오 전사",
+    "category": "기법",
+    "definition": "영화 필름에 기록된 이미지를 비디오 또는 디지털 영상으로 옮기는 절차 및 상태. 원래 필름 규격과 전사본의 해상도·음향을 구분한다.",
+    "example": "16mm film transferred to video",
+    "related": [
+      "Digitization",
+      "Film",
+      "Video Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "필름 비디오 변환",
+      "텔레시네",
+      "film transferred to video"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "16mm film transferred to video",
+        "title": "The Fiberglass Chairs: Something of How They Get the Way They Are",
+        "url": "https://www.moma.org/collection/works/218761",
+        "id": "218761"
+      }
+    ]
+  },
+  {
+    "id": 1490,
+    "term": "Standard-definition video",
+    "ko": "표준화질 영상",
+    "category": "매체",
+    "definition": "고화질 영상 이전의 표준화질 계열 영상 명칭. 구체적 픽셀 수, 화면비, 주사 방식은 작품별 기록을 확인한다.",
+    "example": "Standard-definition video (color, sound)",
+    "related": [
+      "Resolution",
+      "High-definition video"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "SD 비디오",
+      "SD 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Standard-definition video (color, sound)",
+        "title": "HIDEO, It's Me Mama",
+        "url": "https://www.moma.org/collection/works/88839",
+        "id": "88839"
+      }
+    ]
+  },
+  {
+    "id": 1491,
+    "term": "High-definition video",
+    "ko": "고화질 영상",
+    "category": "매체",
+    "definition": "표준화질보다 높은 해상도 계열의 영상 매체. HD라는 이름만으로 정확한 해상도·프레임 레이트를 단정하지 않는다.",
+    "example": "High-definition video (color, sound)",
+    "related": [
+      "Resolution",
+      "Standard-definition video"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "HD 비디오",
+      "HD 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "High-definition video (color, sound)",
+        "title": "Quarta-Feira de Cinzas/Epilogue (Ash Wednesday)",
+        "url": "https://www.moma.org/collection/works/110910",
+        "id": "110910"
+      }
+    ]
+  },
+  {
+    "id": 1492,
+    "term": "4K video",
+    "ko": "4K 영상",
+    "category": "매체",
+    "definition": "약 4천 픽셀의 수평 해상도 계열 영상. UHD와 DCI 4K 등 구체적인 규격 및 상영본의 조성은 확인한다.",
+    "example": "4K video (color, sound)",
+    "related": [
+      "High-definition video",
+      "Resolution"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "4K 비디오",
+      "UHD 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "4K video (color, sound)",
+        "title": "Langit Lupa",
+        "url": "https://www.moma.org/collection/works/474114",
+        "id": "474114"
+      }
+    ]
+  },
+  {
+    "id": 1493,
+    "term": "Two-channel video",
+    "ko": "2채널 영상",
+    "category": "매체",
+    "definition": "두 개의 영상 채널로 구성되는 매체 형식. 두 채널의 내용, 동기화, 동시·교차 재생 및 물리적 화면 수를 구별한다.",
+    "example": "Two-channel video (color, sound)",
+    "related": [
+      "Multi-channel / Multichannel Video",
+      "Video synchronization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "2채널 비디오",
+      "이채널 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Two-channel video (color, sound)",
+        "title": "Ever Is Over All",
+        "url": "https://www.moma.org/collection/works/81191",
+        "id": "81191"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Multimedia installation, including two-channel video, color, sound, 1 min., 30 sec.; video projectors; wood; stainless steel; acrylic; inkjet prints, ceramic, tape, and paper",
+        "title": "Slice",
+        "url": "https://www.metmuseum.org/art/collection/search/911446",
+        "id": "911446"
+      }
+    ]
+  },
+  {
+    "id": 1494,
+    "term": "Three-channel video",
+    "ko": "3채널 영상",
+    "category": "매체",
+    "definition": "세 개의 영상 채널을 사용하는 형식. 화면 수, 프로젝터 수 및 각 채널의 상영 조건이 일치하는지 확인한다.",
+    "example": "Three-channel video (color, sound)",
+    "related": [
+      "Multi-channel / Multichannel Video",
+      "Video synchronization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "3채널 비디오",
+      "삼채널 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Three-channel video (color, sound)",
+        "title": "Eating",
+        "url": "https://www.moma.org/collection/works/88843",
+        "id": "88843"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Three-channel video, color, sound, 14:17 minutes",
+        "title": "Point of Sale",
+        "url": "https://www.metmuseum.org/art/collection/search/818055",
+        "id": "818055"
+      }
+    ]
+  },
+  {
+    "id": 1495,
+    "term": "Four-channel video",
+    "ko": "4채널 영상",
+    "category": "매체",
+    "definition": "네 개의 영상 채널을 사용하는 작품 형식. 영상 파일·화면·소리의 채널을 별도로 구분해 기록한다.",
+    "example": "Four-channel video (color, sound)",
+    "related": [
+      "Multi-channel / Multichannel Video",
+      "Video synchronization"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "4채널 비디오",
+      "사채널 영상"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Four-channel video (color, sound)",
+        "title": "Crossfire",
+        "url": "https://www.moma.org/collection/works/111014",
+        "id": "111014"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Four-channel video installation, color, sound, 2 min.",
+        "title": "Material Inconstancy, Istanbul",
+        "url": "https://www.metmuseum.org/art/collection/search/846892",
+        "id": "846892"
+      }
+    ]
+  },
+  {
+    "id": 1496,
+    "term": "LaserDisc",
+    "ko": "레이저디스크",
+    "category": "매체",
+    "definition": "광디스크에 영상·음향 신호를 기록한 역사적 매체. DVD 및 파일 기반 상영본과 재생 규격과 장치가 다르다.",
+    "example": "Plastic, satin fabric, silkscreened laser disc in silkscreened onionskin sleeve",
+    "related": [
+      "Playback device",
+      "Time-based Media"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "LD"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Plastic, satin fabric, silkscreened laser disc in silkscreened onionskin sleeve",
+        "title": "Cremaster 4",
+        "url": "https://www.moma.org/collection/works/81799",
+        "id": "81799"
+      }
+    ]
+  },
+  {
+    "id": 1497,
+    "term": "VHS",
+    "ko": "VHS 비디오테이프",
+    "category": "매체",
+    "definition": "가정용 아날로그 비디오카세트 규격. 영상의 원본과 전사본, 재생 장치 요구사항을 구분하여 기록한다.",
+    "example": "VHS tape",
+    "related": [
+      "Video Art",
+      "Magnetic tape"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "VHS 테이프",
+      "비디오 카세트"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "VHS tape",
+        "title": "X Video NR",
+        "url": "https://www.moma.org/collection/works/427696",
+        "id": "427696"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, transferred from VHS tape, color, silent, 40 min.",
+        "title": "Closed Circuit",
+        "url": "https://www.metmuseum.org/art/collection/search/284983",
+        "id": "284983"
+      }
+    ]
+  },
+  {
+    "id": 1498,
+    "term": "U-matic",
+    "ko": "유매틱 비디오테이프",
+    "category": "매체",
+    "definition": "아날로그 비디오 카세트 규격 중 하나. 역사적 영상미술 및 방송 제작에 사용되며 재생 장치와 전사 정보가 중요하다.",
+    "example": "Single-channel digital video, transferred from U-Matic tape, color, sound, 29 min",
+    "related": [
+      "VHS",
+      "Magnetic tape"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "유매틱",
+      "U매틱"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, transferred from U-Matic tape, color, sound, 29 min",
+        "title": "Museum Highlights: A Gallery Talk",
+        "url": "https://www.metmuseum.org/art/collection/search/645005",
+        "id": "645005"
+      }
+    ]
+  },
+  {
+    "id": 1499,
+    "term": "Betacam",
+    "ko": "베타캠",
+    "category": "매체",
+    "definition": "비디오카세트 규격군의 명칭. 아날로그 Betacam 및 SP와 Digital Betacam은 기록 방식이 달라 구체적 포맷을 구별한다.",
+    "example": "Single-channel digital video, transferred from Betacam SP, color, sound, 27 min.",
+    "related": [
+      "Video Art",
+      "Magnetic tape"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "베타캠 테이프",
+      "Betacam SP",
+      "Digital Betacam"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital video, transferred from Betacam SP, color, sound, 27 min.",
+        "title": "Inaugural Speech",
+        "url": "https://www.metmuseum.org/art/collection/search/645008",
+        "id": "645008"
+      }
+    ]
+  },
+  {
+    "id": 1500,
+    "term": "Magnetic tape",
+    "ko": "자기 테이프",
+    "category": "매체",
+    "definition": "자성층을 포함한 테이프에 음향이나 영상 등 신호를 기록하는 매체. 오디오 테이프와 비디오 규격 등을 따로 식별한다.",
+    "example": "Periodical of plastic bag containing fifteen printed sheets, two silver gelatin prints (one with letterpress, one with stencil), one piece of magnetic tape, and one package of spices",
+    "related": [
+      "Tape recording",
+      "VHS"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마그네틱 테이프",
+      "자기기록 테이프",
+      "magnetic recording tape"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Periodical of plastic bag containing fifteen printed sheets, two silver gelatin prints (one with letterpress, one with stencil), one piece of magnetic tape, and one package of spices",
+        "title": "Fourre-Tout, No. 3",
+        "url": "https://www.moma.org/collection/works/132186",
+        "id": "132186"
+      }
+    ]
+  },
+  {
+    "id": 1501,
+    "term": "Tape recording",
+    "ko": "테이프 녹음",
+    "category": "매체",
+    "definition": "테이프 매체에 녹음된 음향 또는 기록물을 가리키는 표기. 테이프 규격과 트랙·재생속도 등의 조건을 별도로 기록한다.",
+    "example": "Multiple of audio tape and box",
+    "related": [
+      "Magnetic tape",
+      "Sound Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "테이프 레코딩",
+      "자기 테이프 기록"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Multiple of audio tape and box",
+        "title": "Drift Study 4:37:405:09:50 5 VIII 68 from S.M.S. No. 4",
+        "url": "https://www.moma.org/collection/works/69516",
+        "id": "69516"
+      }
+    ]
+  },
+  {
+    "id": 1502,
+    "term": "Vinyl record",
+    "ko": "바이닐 레코드",
+    "category": "매체",
+    "definition": "홈에 소리 신호가 부호화된 원반형 음반. 원반 크기, 회전 속도 및 수록 형태는 별도 기술한다.",
+    "example": "Altered vinyl record",
+    "related": [
+      "Sound Art",
+      "Vinyl"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "음반",
+      "LP",
+      "비닐 레코드",
+      "vinyl disc"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Altered vinyl record",
+        "title": "Destroyed Music",
+        "url": "https://www.moma.org/collection/works/179878",
+        "id": "179878"
+      }
+    ]
+  },
+  {
+    "id": 1503,
+    "term": "Compact disc",
+    "ko": "컴팩트 디스크",
+    "category": "매체",
+    "definition": "광학적으로 디지털 정보를 기록하는 원반 매체. 오디오 CD와 데이터 CD 등 형식을 구분하며 원본과 재생 사본을 구별한다.",
+    "example": "CD-ROM",
+    "related": [
+      "Playback copy",
+      "Time-based Media"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "CD",
+      "콤팩트디스크",
+      "오디오 CD"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "CD-ROM",
+        "title": "Residence: color",
+        "url": "https://www.moma.org/collection/works/183989",
+        "id": "183989"
+      }
+    ]
+  },
+  {
+    "id": 1504,
+    "term": "DVD",
+    "ko": "DVD",
+    "category": "매체",
+    "definition": "영상이나 데이터를 저장하는 광디스크 규격 계열. 영상 마스터인지 전시 재생 사본인지 및 디스크 포맷을 확인한다.",
+    "example": "DVD",
+    "related": [
+      "Compact disc",
+      "Media master"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디브이디",
+      "digital versatile disc"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "DVD",
+        "title": "A Body of Work",
+        "url": "https://www.moma.org/collection/works/183927",
+        "id": "183927"
+      }
+    ]
+  },
+  {
+    "id": 1505,
+    "term": "Video game software",
+    "ko": "비디오 게임 소프트웨어",
+    "category": "매체",
+    "definition": "코드와 이미지·음향·입력 장치 등으로 상호작용하는 게임 기반 매체. 버전·운영 환경·실행 파일 등의 구성 정보가 중요하다.",
+    "example": "Video game software",
+    "related": [
+      "Software-based art",
+      "Interactive Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "게임 소프트웨어",
+      "비디오게임",
+      "interactive game"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Video game software",
+        "title": "Tetris",
+        "url": "https://www.moma.org/collection/works/152403",
+        "id": "152403"
+      }
+    ]
+  },
+  {
+    "id": 1506,
+    "term": "Non-fungible token",
+    "ko": "대체불가능 토큰",
+    "category": "매체",
+    "definition": "블록체인상에서 개별적으로 식별되는 토큰의 명칭. 디지털 이미지·코드나 실물 자체와 토큰의 연결 및 권리 관계를 구별한다.",
+    "example": "Onchain non-fungible token (JavaScript generative code on Ethereum)",
+    "related": [
+      "Digital Art",
+      "Generative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "NFT",
+      "논펀저블 토큰"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Onchain non-fungible token (JavaScript generative code on Ethereum)",
+        "title": "Half Half Half #0",
+        "url": "https://www.moma.org/collection/works/505109",
+        "id": "505109"
+      }
+    ]
+  },
+  {
+    "id": 1507,
+    "term": "On-chain art",
+    "ko": "온체인 아트",
+    "category": "매체",
+    "definition": "작품의 데이터나 생성 코드가 블록체인 자체에 기록되거나 그 상태와 직접 관계하는 예술의 유형. 외부 파일 링크만 있는 토큰과 구별한다.",
+    "example": "Onchain non-fungible token (JavaScript generative code on Ethereum)",
+    "related": [
+      "Non-fungible token",
+      "Generative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "온체인 미술",
+      "온체인 작품"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Onchain non-fungible token (JavaScript generative code on Ethereum)",
+        "title": "Half Half Half #0",
+        "url": "https://www.moma.org/collection/works/505109",
+        "id": "505109"
+      }
+    ]
+  },
+  {
+    "id": 1508,
+    "term": "Live simulation",
+    "ko": "실시간 시뮬레이션",
+    "category": "매체",
+    "definition": "프로그램이 실행되는 동안 상태나 이미지가 변화하는 시뮬레이션 기반 작품의 표기. 사전 렌더링 영상과 달리 실행 환경에 의해 경험이 달라질 수 있다.",
+    "example": "Live simulation and story (color, sound)",
+    "related": [
+      "Software-based art",
+      "Generative art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "라이브 시뮬레이션",
+      "실시간 생성 시뮬레이션"
+    ],
+    "topic": "영상·매체·녹음",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Live simulation and story (color, sound)",
+        "title": "Emissary in the Squat of Gods",
+        "url": "https://www.moma.org/collection/works/202995",
+        "id": "202995"
+      }
+    ]
+  },
+  {
+    "id": 1509,
+    "term": "Paint",
+    "ko": "물감·도료",
+    "category": "재료",
+    "definition": "안료와 결합재 등을 배합하여 지지체를 채색하거나 표면을 보호하는 물질의 총칭. 결합재·도료 제품·적용 기법이 명시된 경우 구체적인 용어로 기술한다.",
+    "example": "Painted wood",
+    "related": [
+      "Pigment",
+      "Binder",
+      "Synthetic polymer paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "페인트",
+      "채색재"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted wood",
+        "title": "House",
+        "url": "https://www.moma.org/collection/works/1019",
+        "id": "1019"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Paint",
+        "title": "Eins langt og augað eygir (As far as the eye can see)",
+        "url": "https://www.metmuseum.org/art/collection/search/744934",
+        "id": "744934"
+      }
+    ]
+  },
+  {
+    "id": 1510,
+    "term": "Manuscript",
+    "ko": "필사본",
+    "category": "조형",
+    "definition": "손으로 작성한 책 또는 낱장 문헌. 종이·양피지·패엽 등 지지체, 문자 재료 및 장식의 제작 방식은 별도 기술한다.",
+    "example": "Book with ink manuscript text",
+    "related": [
+      "Illuminated manuscript",
+      "Parchment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "수사본",
+      "필사 문서",
+      "manuscript leaf"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Book with ink manuscript text",
+        "title": "Zheleznyi frant (The Iron Dandy)",
+        "url": "https://www.moma.org/collection/works/11399",
+        "id": "11399"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Manuscript",
+        "title": "Manuscript Pattern Book",
+        "url": "https://www.metmuseum.org/art/collection/search/351439",
+        "id": "351439"
+      }
+    ]
+  },
+  {
+    "id": 1511,
+    "term": "Mica",
+    "ko": "운모",
+    "category": "재료",
+    "definition": "얇은 판상으로 쪼개지는 규산염 광물군. 광택 효과를 내거나 투명한 박편 형태로 조형·장식에 사용될 수 있다.",
+    "example": "Photolithograph with acrylic and mica additions",
+    "related": [
+      "Mineral pigments",
+      "Metallic paint"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "마이카",
+      "운모 가루"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photolithograph with acrylic and mica additions",
+        "title": "Winterreise-Wasserfluth (for Parkett no. 20)",
+        "url": "https://www.moma.org/collection/works/62052",
+        "id": "62052"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Mica schist",
+        "title": "Scarab Inscribed with a Geometric Pattern",
+        "url": "https://www.metmuseum.org/art/collection/search/551416",
+        "id": "551416"
+      }
+    ]
+  },
+  {
+    "id": 1512,
+    "term": "Lead white",
+    "ko": "연백",
+    "category": "재료",
+    "definition": "납 탄산염 계열의 역사적 백색 안료. 다른 백색 안료와 조성 및 보존 특성이 다르며 취급 시 안전 기준을 확인한다.",
+    "example": "Collage of tempera (white lead), cut and pasted papers (water soluble coating on brown paper), pencil",
+    "related": [
+      "Pigment",
+      "Zinc white"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "연백 안료",
+      "납백",
+      "플레이크 화이트"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Collage of tempera (white lead), cut and pasted papers (water soluble coating on brown paper), pencil",
+        "title": "The Sculptor's Stand",
+        "url": "https://www.moma.org/collection/works/35570",
+        "id": "35570"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Charcoal and lead white",
+        "title": "The Hamlet of Optevoz",
+        "url": "https://www.metmuseum.org/art/collection/search/333778",
+        "id": "333778"
+      }
+    ]
+  },
+  {
+    "id": 1513,
+    "term": "Zinc white",
+    "ko": "아연백",
+    "category": "재료",
+    "definition": "산화아연을 이용한 백색 안료. 연백과 티타늄 백색 안료와는 성분 및 도막 물성이 다르다.",
+    "example": "Woodblock (fruit wood) with traces of zinc white and ink See Notes regarding wood identification.",
+    "related": [
+      "Pigment",
+      "Lead white"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "징크 화이트",
+      "아연 흰색 안료"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Woodblock (fruit wood) with traces of zinc white and ink See Notes regarding wood identification.",
+        "title": "Fragrance (Noa Noa), from Fragrance (Noa Noa), title block",
+        "url": "https://www.metmuseum.org/art/collection/search/337889",
+        "id": "337889"
+      }
+    ]
+  },
+  {
+    "id": 1514,
+    "term": "Graphite rubbing",
+    "ko": "흑연 프로타주",
+    "category": "기법",
+    "definition": "요철이 있는 표면에 종이 등을 놓고 흑연으로 문질러 질감이나 윤곽을 옮기는 방식. 먹을 이용하는 전통 탁본과 재료가 다르다.",
+    "example": "Graphite rubbing on paper",
+    "related": [
+      "Frottage",
+      "Graphite",
+      "Rubbing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "흑연 문지르기",
+      "흑연 탁본",
+      "graphite frottage"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Graphite rubbing on paper",
+        "title": "Reclining",
+        "url": "https://www.moma.org/collection/works/188875",
+        "id": "188875"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Graphite rubbing",
+        "title": "Hinge",
+        "url": "https://www.metmuseum.org/art/collection/search/386693",
+        "id": "386693"
+      }
+    ]
+  },
+  {
+    "id": 1515,
+    "term": "Pencil underdrawing",
+    "ko": "연필 밑그림",
+    "category": "기법",
+    "definition": "최종 채색 또는 다른 펜 선 아래에 남은 연필·흑연 밑그림을 나타내는 표기. 밑그림과 덧그린 재료의 층위를 구분한다.",
+    "example": "Pen and black ink over graphite on illustration board",
+    "related": [
+      "Underpainting",
+      "Pencil",
+      "Graphite"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "펜슬 언더드로잉",
+      "흑연 밑그림",
+      "graphite underdrawing"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Pen and black ink over graphite on illustration board",
+        "title": "IIT Alumni Memorial Hall (Navy Building), Chicago, IL, (Vertical sections through wall at entrance and horizontal section through outside wall)",
+        "url": "https://www.moma.org/collection/works/751",
+        "id": "751"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gouache over graphite",
+        "title": "Costume Design for \"Yana\", Théâtre du Châtelet",
+        "url": "https://www.metmuseum.org/art/collection/search/343035",
+        "id": "343035"
+      }
+    ]
+  },
+  {
+    "id": 1516,
+    "term": "Velour paper",
+    "ko": "벨루어지",
+    "category": "재료",
+    "definition": "섬유질의 벨벳 같은 표면감을 가진 종이 지지체. 파스텔 등의 드로잉에서 사용될 수 있으며 표면 구조를 확인한다.",
+    "example": "Ink on velour paper",
+    "related": [
+      "Paper",
+      "Pastel"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "벨로어 종이",
+      "벨벳 질감 종이"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Ink on velour paper",
+        "title": "Achrome from the illustrated book La lune en rodage I",
+        "url": "https://www.moma.org/collection/works/64878",
+        "id": "64878"
+      }
+    ]
+  },
+  {
+    "id": 1517,
+    "term": "Watermark",
+    "ko": "워터마크·투각무늬",
+    "category": "작품기술",
+    "definition": "종이를 제작할 때 밀도 차이 등을 통해 투과광에서 드러나는 표식. 디지털 이미지 워터마크와 다르며 제지 시기·제조사 연구에 활용할 수 있다.",
+    "example": "Screenprint on watermarked paper",
+    "related": [
+      "Laid paper",
+      "Wove paper"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "종이 워터마크",
+      "종이 물무늬",
+      "수인",
+      "watermarked paper"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint on watermarked paper",
+        "title": "Monoprint 1",
+        "url": "https://www.moma.org/collection/works/128680",
+        "id": "128680"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Watermark",
+        "title": "Madonna of the Chair, after Raphael",
+        "url": "https://www.metmuseum.org/art/collection/search/765728",
+        "id": "765728"
+      }
+    ]
+  },
+  {
+    "id": 1518,
+    "term": "Plaster cast",
+    "ko": "석고 주조물",
+    "category": "기법",
+    "definition": "주형에 석고를 채워 굳혀 얻은 조형물. 원형, 중간 주형, 최종 작품 및 복제품인지 구분해 기록한다.",
+    "example": "Multiple of cast plaster",
+    "related": [
+      "Plaster",
+      "Casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "석고 캐스트",
+      "석고 뜨기",
+      "plaster casting"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Multiple of cast plaster",
+        "title": "Wedding Souvenir",
+        "url": "https://www.moma.org/collection/works/77004",
+        "id": "77004"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Plaster cast",
+        "title": "Hand with base",
+        "url": "https://www.metmuseum.org/art/collection/search/204712",
+        "id": "204712"
+      }
+    ]
+  },
+  {
+    "id": 1519,
+    "term": "Gilt wood",
+    "ko": "금칠 목재",
+    "category": "재료",
+    "definition": "목재 표면에 금을 입힌 조형·액자·가구 등에 사용되는 표기. 금박·금분·모조 금색 도료 등의 실제 처리 방식은 확인한다.",
+    "example": "Gilded wood",
+    "related": [
+      "Wood",
+      "Gilding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금박 목조",
+      "길트 우드",
+      "gilded wood"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gilded wood",
+        "title": "Picture Frame",
+        "url": "https://www.moma.org/collection/works/3280",
+        "id": "3280"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gilt wood",
+        "title": "목조 보살 좌상  조선|木造菩薩坐像  朝鮮|Seated bodhisattva (left attendant of a triad)",
+        "url": "https://www.metmuseum.org/art/collection/search/72485",
+        "id": "72485"
+      }
+    ]
+  },
+  {
+    "id": 1520,
+    "term": "Chlorobromide print",
+    "ko": "클로로브로마이드 인화",
+    "category": "기법",
+    "definition": "염화은과 브롬화은 등 할로겐화은의 혼합 성분을 사용한 사진 인화지 계열의 표기. 색조와 현상 방식은 제품·공정별로 확인한다.",
+    "example": "Gelatin silver print (chlorobromide)",
+    "related": [
+      "Silver halide",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "염화·브롬화은 인화",
+      "chlorobromide paper"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Gelatin silver print (chlorobromide)",
+        "title": "October Morning in the Berkshires",
+        "url": "https://www.moma.org/collection/works/44032",
+        "id": "44032"
+      }
+    ]
+  },
+  {
+    "id": 1521,
+    "term": "Mordant",
+    "ko": "매염제",
+    "category": "재료",
+    "definition": "염색 과정에서 염료와 섬유의 결합 및 발색에 관여하는 물질. 염료와 매염제의 조성 및 처리 방식은 개별 기록을 확인한다.",
+    "example": "Cotton (painted mordant, dyed)",
+    "related": [
+      "Mordant dyeing",
+      "Dye"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "매염 재료",
+      "모던트"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Cotton (painted mordant, dyed)",
+        "title": "",
+        "url": "https://www.metmuseum.org/art/collection/search/76091",
+        "id": "76091"
+      }
+    ]
+  },
+  {
+    "id": 1522,
+    "term": "Soldering",
+    "ko": "연납땜",
+    "category": "기법",
+    "definition": "접합 대상보다 낮은 온도에서 녹는 금속 재료를 이용하여 접합하는 방식의 명칭. 금속 바탕 자체를 녹여 연결하는 용접과 구분한다.",
+    "example": "Engraving, deep intaglio cuts, and soldered additions",
+    "related": [
+      "Welding",
+      "Brazing"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "솔더링",
+      "납땜",
+      "soldered"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Engraving, deep intaglio cuts, and soldered additions",
+        "title": "Untitled",
+        "url": "https://www.metmuseum.org/art/collection/search/427081",
+        "id": "427081"
+      }
+    ]
+  },
+  {
+    "id": 1523,
+    "term": "Brazing",
+    "ko": "경납땜",
+    "category": "기법",
+    "definition": "비교적 높은 융점의 용가 금속을 이용해 접합하는 금속 공예 및 제작 방식. 일반 연납땜, 용접과 접합 원리 및 온도 범위가 다르다.",
+    "example": "Brazed and welded bronze",
+    "related": [
+      "Soldering",
+      "Welding"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "브레이징",
+      "경납 접합",
+      "brazed"
+    ],
+    "topic": "추가 재료·제작 표기",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Brazed and welded bronze",
+        "title": "Mutation",
+        "url": "https://www.moma.org/collection/works/80810",
+        "id": "80810"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Iron brazed with bronze and brass",
+        "title": "Firebird",
+        "url": "https://www.metmuseum.org/art/collection/search/482489",
+        "id": "482489"
+      }
+    ]
+  },
+  {
+    "id": 1524,
+    "term": "Modeling paste",
+    "ko": "모델링 페이스트",
+    "category": "재료",
+    "definition": "두껍게 바르거나 형태감을 주기 위한 페이스트형 회화 매체. 아크릴 결합재와 충전재 등을 포함하는 상용 제품이 있으며 석고와는 실제 조성을 구분한다.",
+    "example": "Synthetic polymer paint and modeling paste on linen",
+    "related": [
+      "Acrylic Paint",
+      "Impasto"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "모델링 반죽",
+      "modelling paste"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Synthetic polymer paint and modeling paste on linen",
+        "title": "Tress",
+        "url": "https://www.moma.org/collection/works/79703",
+        "id": "79703"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Acrylic and modeling paste on canvas",
+        "title": "Archetypal Painting for A.G.",
+        "url": "https://www.metmuseum.org/art/collection/search/485191",
+        "id": "485191"
+      }
+    ]
+  },
+  {
+    "id": 1525,
+    "term": "Acrylic gel medium",
+    "ko": "아크릴 젤 미디엄",
+    "category": "재료",
+    "definition": "아크릴 수지를 기반으로 점도와 투명도 등을 조절하기 위해 사용하는 젤 형태 매체. 물감과 혼합하거나 표면 질감·부착층으로 사용한다.",
+    "example": "Enamel and acrylic gel medium on two sheets of waxed paper",
+    "related": [
+      "Acrylic Resin",
+      "Medium"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "아크릴 겔",
+      "젤 미디엄",
+      "acrylic gel"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Enamel and acrylic gel medium on two sheets of waxed paper",
+        "title": "Untitled Diptych (I Am Never Awake. September 24–26) (Nunca estoy despierto. 24–26 de sept)",
+        "url": "https://www.moma.org/collection/works/222070",
+        "id": "222070"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Acrylic, acrylic gel and found objects on cotton canvas with marouflage",
+        "title": "Looking West Again",
+        "url": "https://www.metmuseum.org/art/collection/search/871987",
+        "id": "871987"
+      }
+    ]
+  },
+  {
+    "id": 1526,
+    "term": "Rubber cement",
+    "ko": "러버 시멘트",
+    "category": "재료",
+    "definition": "고무계 성분을 용제 등에 분산한 접착제의 명칭. 건축용 시멘트와 다르며 노화 시 접착층의 특성을 확인한다.",
+    "example": "Dye, rubber cement, acrylic gel, oil paint, and pencil on paper mounted on canvas",
+    "related": [
+      "Adhesive",
+      "Rubber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "고무 접착제",
+      "고무풀"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Dye, rubber cement, acrylic gel, oil paint, and pencil on paper mounted on canvas",
+        "title": "They Could Still Serve",
+        "url": "https://www.moma.org/collection/works/80578",
+        "id": "80578"
+      }
+    ]
+  },
+  {
+    "id": 1527,
+    "term": "Injection molding",
+    "ko": "사출 성형",
+    "category": "기법",
+    "definition": "유동화된 고분자 재료 등을 금형에 주입하여 정해진 형태로 성형하는 제조 방식. 일반 주조 및 압축 성형과 성형 조건이 다르다.",
+    "example": "Injection-molded polypropylene",
+    "related": [
+      "Molding",
+      "Plastic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "인젝션 몰딩",
+      "injection molded"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Injection-molded polypropylene",
+        "title": "Bubu 1er",
+        "url": "https://www.moma.org/collection/works/1721",
+        "id": "1721"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Injection-molded polycarbonate components, polycarbonate refractors, LEDs, and LED Boards",
+        "title": "Starbrick",
+        "url": "https://www.metmuseum.org/art/collection/search/497696",
+        "id": "497696"
+      }
+    ]
+  },
+  {
+    "id": 1528,
+    "term": "Vacuum forming",
+    "ko": "진공 성형",
+    "category": "기법",
+    "definition": "가열하여 유연해진 플라스틱 판 등을 압력 차이를 이용해 형틀에 밀착시켜 형태를 만드는 공정. 사출 성형과 사용 바탕 및 구조가 다르다.",
+    "example": "Vacuum-formed plastic",
+    "related": [
+      "Molding",
+      "Plastic"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "배큠 포밍",
+      "vacuum formed"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Vacuum-formed plastic",
+        "title": "Model from Ten from Leo Castelli",
+        "url": "https://www.moma.org/collection/works/78142",
+        "id": "78142"
+      }
+    ]
+  },
+  {
+    "id": 1529,
+    "term": "Extrusion",
+    "ko": "압출 성형",
+    "category": "기법",
+    "definition": "재료를 일정 단면의 다이로 밀어내 길게 연속된 형태를 얻는 제작 방식. 금속 및 고분자, 점토 등에 활용된다.",
+    "example": "Extruded PVC",
+    "related": [
+      "Molding",
+      "Aluminum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "압출",
+      "익스트루전",
+      "extruded"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Extruded PVC",
+        "title": "Hospital Diagnostic Light",
+        "url": "https://www.moma.org/collection/works/4590",
+        "id": "4590"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Wood, pigmented shellac, and extruded aluminum",
+        "title": "Table",
+        "url": "https://www.metmuseum.org/art/collection/search/484790",
+        "id": "484790"
+      }
+    ]
+  },
+  {
+    "id": 1530,
+    "term": "Die casting",
+    "ko": "다이캐스팅",
+    "category": "기법",
+    "definition": "금속 등을 재사용 가능한 금형에서 성형하는 주조 방식의 명칭. 일반적으로 압력을 이용하는 방식이 있으며 주물의 세부 공정은 확인한다.",
+    "example": "Die-cast aluminum casing",
+    "related": [
+      "Casting",
+      "Aluminum"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금형 주조",
+      "다이 캐스트",
+      "die-cast"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Die-cast aluminum casing",
+        "title": "Programma 101 Electronic Desktop Computer",
+        "url": "https://www.moma.org/collection/works/3607",
+        "id": "3607"
+      }
+    ]
+  },
+  {
+    "id": 1531,
+    "term": "Lathe turning",
+    "ko": "선반 가공",
+    "category": "기법",
+    "definition": "재료를 회전시키면서 도구로 깎아 대칭적인 형태 등을 만드는 방식. 목공예·금속 및 다른 재료의 조형에서 사용된다.",
+    "example": "Hand-turned wood with melamine finish",
+    "related": [
+      "Carving",
+      "Wood"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "선삭",
+      "회전 가공",
+      "turning",
+      "lathe-turned"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Hand-turned wood with melamine finish",
+        "title": "Carving Platter",
+        "url": "https://www.moma.org/collection/works/3917",
+        "id": "3917"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Leather (cuir bouilli) over turned-wood core",
+        "title": "Box",
+        "url": "https://www.metmuseum.org/art/collection/search/195675",
+        "id": "195675"
+      }
+    ]
+  },
+  {
+    "id": 1532,
+    "term": "Sandblasting",
+    "ko": "샌드블라스팅",
+    "category": "기법",
+    "definition": "입자를 표면에 분사하여 표면 질감이나 무광 효과, 문양 등을 만드는 처리. 분사 재료와 압력, 바탕재는 작품마다 다를 수 있다.",
+    "example": "Cast and sandblasted glass",
+    "related": [
+      "Polishing",
+      "Coating"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "샌드 블라스트",
+      "분사 연마",
+      "sandblasted"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cast and sandblasted glass",
+        "title": "Black Newborn",
+        "url": "https://www.moma.org/collection/works/89955",
+        "id": "89955"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Sandblasted oak",
+        "title": "Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/489787",
+        "id": "489787"
+      }
+    ]
+  },
+  {
+    "id": 1533,
+    "term": "Electroforming",
+    "ko": "전주·전기주조",
+    "category": "기법",
+    "definition": "전기화학적 금속 석출로 주형 표면에 비교적 두꺼운 층을 성장시켜 형태를 만드는 방식. 일반 도금은 표면 코팅이 주목적이라는 점에서 구분한다.",
+    "example": "Electroformed copper",
+    "related": [
+      "Plating",
+      "Electrotype"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전기 성형",
+      "일렉트로포밍",
+      "electroformed"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Electroformed copper",
+        "title": "Madame Jeanne-Mathilde Claude",
+        "url": "https://www.metmuseum.org/art/collection/search/209325",
+        "id": "209325"
+      }
+    ]
+  },
+  {
+    "id": 1534,
+    "term": "Electrotype",
+    "ko": "일렉트로타이프",
+    "category": "기법",
+    "definition": "전기주조로 제작한 금속 복제물 또는 인쇄용 복제판을 가리키는 역사적 용어. 원본 조각과 동일 주조본으로 단정하지 않는다.",
+    "example": "Painted stainless steel, painted bronze, and painted copper electrotype filled with resin and fiberglass",
+    "related": [
+      "Electroforming",
+      "Casting"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "전주 복제물",
+      "전기주조 복제",
+      "electrotyping"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Painted stainless steel, painted bronze, and painted copper electrotype filled with resin and fiberglass",
+        "title": "Group of Figures",
+        "url": "https://www.moma.org/collection/works/130959",
+        "id": "130959"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Electrotype",
+        "title": "Reproduction of the Seal of Graf zu Catzenelnbogen, L. 12th –14th century",
+        "url": "https://www.metmuseum.org/art/collection/search/32914",
+        "id": "32914"
+      }
+    ]
+  },
+  {
+    "id": 1535,
+    "term": "Gold foil",
+    "ko": "금속 금박·금박지",
+    "category": "재료",
+    "definition": "금을 얇은 금속박 형태로 가공한 재료의 표기. 제품의 금 함유 여부와 두께 및 gold leaf와의 구분은 원기록과 실제 재료를 확인한다.",
+    "example": "Screenprint, gold foil, and lithograph",
+    "related": [
+      "Gold leaf",
+      "Metal foil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "금박 포일",
+      "골드 포일"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Screenprint, gold foil, and lithograph",
+        "title": "untitled 2022 (selfrotorelief no. 1)",
+        "url": "https://www.moma.org/collection/works/446361",
+        "id": "446361"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Gold foil",
+        "title": "Stands, spool-shaped, pair",
+        "url": "https://www.metmuseum.org/art/collection/search/256146",
+        "id": "256146"
+      }
+    ]
+  },
+  {
+    "id": 1536,
+    "term": "Metal foil",
+    "ko": "금속박",
+    "category": "재료",
+    "definition": "금속을 얇은 시트 형태로 가공한 재료. 은박·알루미늄박·금박 등 금속 성분과 표면 처리를 구분한다.",
+    "example": "Cotton and metal foil",
+    "related": [
+      "Metal sheet",
+      "Aluminum foil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "메탈 포일",
+      "금속 호일"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Cotton and metal foil",
+        "title": "Drapery Material",
+        "url": "https://www.moma.org/collection/works/3628",
+        "id": "3628"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton, metal foil",
+        "title": "Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/480829",
+        "id": "480829"
+      }
+    ]
+  },
+  {
+    "id": 1537,
+    "term": "Aluminum foil",
+    "ko": "알루미늄박",
+    "category": "재료",
+    "definition": "알루미늄을 얇은 박 형태로 압연한 재료. 회화·콜라주·복합 재료의 반사성 표면으로 쓰인다.",
+    "example": "Drypoint on aluminum foil",
+    "related": [
+      "Aluminum",
+      "Metal foil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "알루미늄 호일",
+      "알루미늄 포일",
+      "aluminium foil"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Drypoint on aluminum foil",
+        "title": "Soft Plate",
+        "url": "https://www.moma.org/collection/works/88870",
+        "id": "88870"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Lithograph on aluminum foil collé",
+        "title": "We Will No Longer Be Seen and Not Heard",
+        "url": "https://www.metmuseum.org/art/collection/search/395279",
+        "id": "395279"
+      }
+    ]
+  },
+  {
+    "id": 1538,
+    "term": "Copper foil",
+    "ko": "동박",
+    "category": "재료",
+    "definition": "구리를 얇은 박으로 가공한 재료. 회화 표면과 유리 공예, 금속 장식, 전기적 구성에 사용될 수 있다.",
+    "example": "Copper foil on wood",
+    "related": [
+      "Copper",
+      "Metal foil"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "구리박",
+      "구리 포일",
+      "커퍼 포일"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Copper foil on wood",
+        "title": "Pluriobject",
+        "url": "https://www.moma.org/collection/works/205938",
+        "id": "205938"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Enamel on copper, foil",
+        "title": "Bowl honoring Gaston Tissandier",
+        "url": "https://www.metmuseum.org/art/collection/search/895135",
+        "id": "895135"
+      }
+    ]
+  },
+  {
+    "id": 1539,
+    "term": "Polychromy",
+    "ko": "다채색",
+    "category": "기법",
+    "definition": "조각·건축 등의 표면에 여러 색을 적용한 표현과 장식 방식. 바탕 재료와 실제 색재 및 채색층의 상태를 함께 기술한다.",
+    "example": "Polychromed wood",
+    "related": [
+      "Color painting",
+      "Pigment"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "폴리크로미",
+      "다색 채색",
+      "polychromed",
+      "다채색 조각"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Polychromed wood",
+        "title": "Ramdam",
+        "url": "https://www.moma.org/collection/works/81827",
+        "id": "81827"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Polychrome",
+        "title": "Pottery Whistle and Rattle",
+        "url": "https://www.metmuseum.org/art/collection/search/502721",
+        "id": "502721"
+      }
+    ]
+  },
+  {
+    "id": 1540,
+    "term": "Photographic collage",
+    "ko": "사진 콜라주",
+    "category": "기법",
+    "definition": "사진 또는 사진 복제본을 조합해 구성한 이미지. 물리적 오려 붙이기와 디지털 조합을 구분해 기술할 수 있다.",
+    "example": "Photo collage on paper",
+    "related": [
+      "Collage",
+      "Photomontage"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포토 콜라주",
+      "사진 조합"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Photo collage on paper",
+        "title": "Tower Stripped Bare by Time Even Project, New York, NY,",
+        "url": "https://www.moma.org/collection/works/125760",
+        "id": "125760"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Digital photo collage, lambda print",
+        "title": "Multitude 10",
+        "url": "https://www.metmuseum.org/art/collection/search/458037",
+        "id": "458037"
+      }
+    ]
+  },
+  {
+    "id": 1541,
+    "term": "Photographic transfer",
+    "ko": "사진 이미지 전사",
+    "category": "기법",
+    "definition": "사진에서 유래한 이미지를 다른 바탕재나 인쇄판에 전사하는 제작 방식의 통칭. 용제·감광 제판 등 구체적 공정은 확인한다.",
+    "example": "Acrylic, dye, paper, thread, tempera, photographic transfer, glitter, and powder on canvas",
+    "related": [
+      "Solvent transfer",
+      "Photomechanical print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "포토 트랜스퍼",
+      "사진 전사",
+      "photo transfer"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Acrylic, dye, paper, thread, tempera, photographic transfer, glitter, and powder on canvas",
+        "title": "Memory: Past",
+        "url": "https://www.moma.org/collection/works/184593",
+        "id": "184593"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Photo transfer, aquatint",
+        "title": "Toledo",
+        "url": "https://www.metmuseum.org/art/collection/search/890307",
+        "id": "890307"
+      }
+    ]
+  },
+  {
+    "id": 1542,
+    "term": "Digital photograph",
+    "ko": "디지털 사진",
+    "category": "매체",
+    "definition": "디지털 데이터를 기반으로 제작·저장된 사진 이미지. 출력물인지 파일이나 화면 제시 작품인지, 인화 방식은 무엇인지 구분한다.",
+    "example": "Digital photograph",
+    "related": [
+      "Photography",
+      "Digital Print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디지털 포토",
+      "디지털 촬영 사진"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Digital photograph",
+        "title": "Block 23, New Belgrade, Serbia (View of buildings 1 to 4, 2016)",
+        "url": "https://www.moma.org/collection/works/273888",
+        "id": "273888"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Single-channel digital photograph display, color, silent, 24 hr.",
+        "title": "Eastpoint (September 15, 2004)",
+        "url": "https://www.metmuseum.org/art/collection/search/287304",
+        "id": "287304"
+      }
+    ]
+  },
+  {
+    "id": 1543,
+    "term": "Color photograph",
+    "ko": "컬러 사진",
+    "category": "매체",
+    "definition": "색채 정보를 표현한 사진의 일반 표기. 크로모제닉 인화, 즉석사진, 디지털 출력 등 구체적 공정을 명칭만으로 단정하지 않는다.",
+    "example": "Color photograph",
+    "related": [
+      "Photography",
+      "Chromogenic print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "색채 사진",
+      "칼라 사진",
+      "colour photograph"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Color photograph",
+        "title": "Generator Project, White Oak, Florida, Full-Scale On-Site Mock-up (with Figure)",
+        "url": "https://www.moma.org/collection/works/872",
+        "id": "872"
+      },
+      {
+        "museum": "The Met",
+        "medium": "11 black and white and color photographs dry mounted on five museum boards",
+        "title": "Whirlpool - Eye of the Storm",
+        "url": "https://www.metmuseum.org/art/collection/search/486096",
+        "id": "486096"
+      }
+    ]
+  },
+  {
+    "id": 1544,
+    "term": "Black-and-white photograph",
+    "ko": "흑백 사진",
+    "category": "매체",
+    "definition": "주로 회색 계조를 사용한 사진의 일반 표기. 젤라틴 실버, 백금, 카본 인화 등 서로 다른 공정이 가능하다.",
+    "example": "Black and white photograph",
+    "related": [
+      "Photography",
+      "Gelatin silver print"
+    ],
+    "antonyms": [],
+    "aliases": [],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Black and white photograph",
+        "title": "Untitled",
+        "url": "https://www.moma.org/collection/works/134863",
+        "id": "134863"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Black and white photograph",
+        "title": "Portrait Medallion of Herbert Crowley by John Frederick Mowbray-Clarke, 1908",
+        "url": "https://www.metmuseum.org/art/collection/search/700332",
+        "id": "700332"
+      }
+    ]
+  },
+  {
+    "id": 1545,
+    "term": "Color instant print",
+    "ko": "컬러 즉석 인화",
+    "category": "기법",
+    "definition": "촬영 후 비교적 바로 출력 또는 인화되는 컬러 사진의 표기. 상용 시스템별 공정 차이가 있어 브랜드만으로 판단하지 않는다.",
+    "example": "Color instant print",
+    "related": [
+      "Instant photography",
+      "Diffusion transfer print"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "컬러 인스턴트 프린트",
+      "컬러 폴라로이드"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Color instant print",
+        "title": "Photo-Transformation",
+        "url": "https://www.moma.org/collection/works/45409",
+        "id": "45409"
+      }
+    ]
+  },
+  {
+    "id": 1546,
+    "term": "Digital drawing",
+    "ko": "디지털 드로잉",
+    "category": "매체",
+    "definition": "컴퓨터 소프트웨어나 디지털 입력 장치로 제작한 드로잉. 원본 디지털 파일, 출력본 및 전시 형태를 구분한다.",
+    "example": "Digital drawing",
+    "related": [
+      "Drawing",
+      "Digital Art"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "디지털 소묘",
+      "디지털 그림"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Digital drawing",
+        "title": "Angdong Hospital, Baojing, Hunan Province, China",
+        "url": "https://www.moma.org/collection/works/416127",
+        "id": "416127"
+      }
+    ]
+  },
+  {
+    "id": 1547,
+    "term": "Carbon fiber",
+    "ko": "탄소섬유",
+    "category": "재료",
+    "definition": "탄소를 주성분으로 하는 가늘고 강한 섬유. 수지와 결합한 복합재의 보강재 또는 조형 재료로 쓰인다.",
+    "example": "Carbon fiber",
+    "related": [
+      "FRP",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "카본 파이버",
+      "카본 섬유",
+      "carbon fibre"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Carbon fiber",
+        "title": "Triaxial Fabric",
+        "url": "https://www.moma.org/collection/works/2030",
+        "id": "2030"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Carbon fiber, styrene/acrylic polymer",
+        "title": "\"Carbon 40\" Bowl",
+        "url": "https://www.metmuseum.org/art/collection/search/491850",
+        "id": "491850"
+      }
+    ]
+  },
+  {
+    "id": 1548,
+    "term": "Kevlar",
+    "ko": "케블라",
+    "category": "재료",
+    "definition": "고강도 파라아라미드 계열 섬유의 상용 브랜드명. 복합재와 직물 등의 재료이며 아라미드 섬유 전체와 동의어는 아니다.",
+    "example": "Kevlar and polyester resin",
+    "related": [
+      "Synthetic fiber",
+      "Fiber"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "케블러",
+      "아라미드 섬유",
+      "Kevlar fiber"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Kevlar and polyester resin",
+        "title": "Bullet-Resistant Mask",
+        "url": "https://www.moma.org/collection/works/2185",
+        "id": "2185"
+      }
+    ]
+  },
+  {
+    "id": 1549,
+    "term": "Jute",
+    "ko": "황마",
+    "category": "재료",
+    "definition": "황마류 식물의 줄기에서 얻는 섬유. 마대, 밧줄, 직물 및 설치 재료 등으로 사용된다.",
+    "example": "Jute",
+    "related": [
+      "Burlap",
+      "Hemp cloth"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "주트",
+      "황마 섬유",
+      "주트사"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Jute",
+        "title": "Decorated Panel",
+        "url": "https://www.moma.org/collection/works/1696",
+        "id": "1696"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Jute",
+        "title": "Piece",
+        "url": "https://www.metmuseum.org/art/collection/search/220134",
+        "id": "220134"
+      }
+    ]
+  },
+  {
+    "id": 1550,
+    "term": "Sisal",
+    "ko": "사이잘",
+    "category": "재료",
+    "definition": "용설란류 식물의 잎 등에서 얻는 거친 섬유. 밧줄과 편조, 섬유미술 등에 활용된다.",
+    "example": "Sisal",
+    "related": [
+      "Fiber",
+      "Jute"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "시살",
+      "사이잘 삼",
+      "사이잘 섬유"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Sisal",
+        "title": "Yellow Abakan",
+        "url": "https://www.moma.org/collection/works/3650",
+        "id": "3650"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Cotton, sisal",
+        "title": "Espadrilles",
+        "url": "https://www.metmuseum.org/art/collection/search/169376",
+        "id": "169376"
+      }
+    ]
+  },
+  {
+    "id": 1551,
+    "term": "Tulle",
+    "ko": "튤",
+    "category": "재료",
+    "definition": "가볍고 성긴 망 구조의 직물. 비단, 면 또는 합성섬유 등 여러 재료로 제작된다.",
+    "example": "Wire, plexiglass, cloth, plastic, tinfoil, monofilament, candy wrappers, plastic tubing, plastic straws, plastic netting, push pins and tulle",
+    "related": [
+      "Lace",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "튤 망사",
+      "튤 직물"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Wire, plexiglass, cloth, plastic, tinfoil, monofilament, candy wrappers, plastic tubing, plastic straws, plastic netting, push pins and tulle",
+        "title": "Not-a-Superhero Small Sign",
+        "url": "https://www.moma.org/collection/works/81836",
+        "id": "81836"
+      },
+      {
+        "museum": "The Met",
+        "medium": "tulle",
+        "title": "Hat",
+        "url": "https://www.metmuseum.org/art/collection/search/80110",
+        "id": "80110"
+      }
+    ]
+  },
+  {
+    "id": 1552,
+    "term": "Shantung",
+    "ko": "샨퉁",
+    "category": "재료",
+    "definition": "실의 굵기 변화에서 비롯된 특유의 결이 나타나는 직물 계열. 비단과 다른 섬유를 사용한 제품이 있다.",
+    "example": "Silk with appliqué of silk satin, shantung, and velvet, lined",
+    "related": [
+      "Silk",
+      "Plain weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "산퉁",
+      "샨퉁 비단",
+      "shantung silk"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Silk with appliqué of silk satin, shantung, and velvet, lined",
+        "title": "Chasuble",
+        "url": "https://www.moma.org/collection/works/79020",
+        "id": "79020"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Shantung silk weave",
+        "title": "\"Mosaic\" Textile sample",
+        "url": "https://www.metmuseum.org/art/collection/search/484883",
+        "id": "484883"
+      }
+    ]
+  },
+  {
+    "id": 1553,
+    "term": "Denim",
+    "ko": "데님",
+    "category": "재료",
+    "definition": "일반적으로 면 등을 사용하여 능직으로 짠 견고한 직물. 색, 혼방 및 가공 처리는 제품별로 다르다.",
+    "example": "Denim, cotton and polyester",
+    "related": [
+      "Cotton",
+      "Twill weave"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "데님 원단",
+      "청 데님",
+      "청지"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "The Met",
+        "medium": "Denim, cotton and polyester",
+        "title": "Foundation",
+        "url": "https://www.metmuseum.org/art/collection/search/750783",
+        "id": "750783"
+      }
+    ]
+  },
+  {
+    "id": 1554,
+    "term": "Suede",
+    "ko": "스웨이드",
+    "category": "재료",
+    "definition": "가죽 표면을 부드럽게 기모 처리한 재료의 명칭. 합성 스웨이드와 실제 동물 가죽을 확인하여 구분한다.",
+    "example": "Book, offset printed with velour on abrasive fabric and suede",
+    "related": [
+      "Leather",
+      "Textile"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "스웨이드 가죽",
+      "세무"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Book, offset printed with velour on abrasive fabric and suede",
+        "title": "Africa Revisited",
+        "url": "https://www.moma.org/collection/works/110947",
+        "id": "110947"
+      },
+      {
+        "museum": "The Met",
+        "medium": "suede",
+        "title": "Dress",
+        "url": "https://www.metmuseum.org/art/collection/search/78948",
+        "id": "78948"
+      }
+    ]
+  },
+  {
+    "id": 1555,
+    "term": "Natural rubber",
+    "ko": "천연고무",
+    "category": "재료",
+    "definition": "고무나무 등의 라텍스에서 얻는 천연 고무 재료. 합성 고무나 고무계 합성수지와 구분한다.",
+    "example": "Natural rubber",
+    "related": [
+      "Rubber",
+      "Latex"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "천연 러버",
+      "내추럴 러버"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "Natural rubber",
+        "title": "Static Dissipative Finger Cots",
+        "url": "https://www.moma.org/collection/works/94367",
+        "id": "94367"
+      },
+      {
+        "museum": "The Met",
+        "medium": "Bone, black wax (or natural rubber)",
+        "title": "Wat-Sa-Pua",
+        "url": "https://www.metmuseum.org/art/collection/search/501332",
+        "id": "501332"
+      }
+    ]
+  },
+  {
+    "id": 1556,
+    "term": "Polymethyl methacrylate",
+    "ko": "폴리메틸메타크릴레이트",
+    "category": "재료",
+    "definition": "대표적인 투명 아크릴 열가소성 수지. 판재·성형품 등 형태를 확인하며 상품명 플렉시글라스 등과 구별한다.",
+    "example": "PMMA plastic",
+    "related": [
+      "Acrylic Resin",
+      "Acrylic sheet",
+      "Plexiglas"
+    ],
+    "antonyms": [],
+    "aliases": [
+      "PMMA"
+    ],
+    "topic": "현대 제작·추가 매체",
+    "source": "공개 소장품 데이터의 Medium 실제 표기 참고 · 뜻풀이는 독자 편집. 개별 작품의 재료는 원기록과 제작 근거를 확인하세요.",
+    "collectionExamples": [
+      {
+        "museum": "MoMA",
+        "medium": "PMMA plastic",
+        "title": "LCP Chaise Longue",
+        "url": "https://www.moma.org/collection/works/86483",
+        "id": "86483"
+      },
+      {
+        "museum": "The Met",
+        "medium": "plastic (polymethyl methacrylate)",
+        "title": "Sunglasses",
+        "url": "https://www.metmuseum.org/art/collection/search/80647",
+        "id": "80647"
+      }
+    ]
   }
 ];
