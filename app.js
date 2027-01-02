@@ -1,7 +1,7 @@
 (()=>{
 "use strict";
 const terms=window.ART_TERMS||[];
-const cats=["전체","재료","기법","매체","조형","미술사","에디션","작품기술"];
+const cats=["전체","재료","기법","매체","미술사","작품"];
 const $=id=>document.getElementById(id);
 const redirects={45:309,71:249,129:253,194:269,283:29,396:266,398:269,405:309,406:99,137:136,310:48};
 const storageKey="art-glossary-saved-v2",lastFirstKey="art-glossary-last-first-v1",pageSize=50;
@@ -272,10 +272,10 @@ async function verifyOffline(reg){
       const channel=new MessageChannel();
       const timeout=setTimeout(()=>{channel.port1.close();resolve(null)},2200);
       channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();resolve(e.data)};
-      worker.postMessage({type:"CHECK_OFFLINE",version:"8.0"},[channel.port2]);
+      worker.postMessage({type:"CHECK_OFFLINE",version:"8.1"},[channel.port2]);
     });
     if(check!==offlineCheck)return;
-    offlineReady=!!(reply?.version==="8.0"&&reply.ready===true);
+    offlineReady=!!(reply?.version==="8.1"&&reply.ready===true);
   }catch{if(check!==offlineCheck)return;offlineReady=false}
   updateOfflineStatus();
 }
