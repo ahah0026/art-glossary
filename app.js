@@ -57,15 +57,38 @@ function updateCats(){
 const searchIndex=new Map(terms.map(t=>[t.id,{
   primary:[t.term,t.ko].map(norm),
   aliases:(t.aliases||[]).map(norm).filter(Boolean),
+  tags:[...(t.tags||[]),...(t.tags?.length?[t.tags.join(" "),[...t.tags].reverse().join(" ")]:[])].map(norm),
+  museums:(t.collectionExamples||[]).map(e=>e.museum),
   body:[t.definition,t.practice,t.example,...(t.related||[]),...(t.collectionExamples||[]).map(e=>e.medium)].map(norm)
 }]));
+// Secondary tags do not introduce new top-level categories.
+const knownTags=new Set(terms.flatMap(t=>(t.tags||[]).map(norm)));
+const museumNames={
+  "MoMA":["moma","모마","Museum of Modern Art","뉴욕현대미술관"],
+  "The Met":["the met","met","메트","메트로폴리탄","메트로폴리탄 미술관","Metropolitan Museum of Art"],
+  "Getty":["getty","게티","게티 미술관","J Paul Getty Museum"],
+  "Tate":["tate","테이트","테이트 미술관","테이트 모던","tate modern"],
+  "Cleveland Museum of Art":["cleveland museum of art","cleveland","cma","클리블랜드","클리블랜드 미술관"],
+  "National Gallery of Art":["national gallery of art","nga","미국 국립미술관","워싱턴 국립미술관"],
+  "Art Institute of Chicago":["art institute of chicago","chicago","aic","시카고","시카고 미술관"]
+};
+const museumLookup=new Map(Object.entries(museumNames).flatMap(([key,labels])=>labels.map(label=>[norm(label),key])));
 function filtered(){
   const q=norm($("search").value);
   let list=(q||sort?terms:shuffledTerms).filter(t=>(category==="전체"||t.category===category)&&(!savedOnly||saved.has(t.id)));
   if(q){
     list=list.map(t=>{
       const ix=searchIndex.get(t.id),names=[...ix.primary,...ix.aliases];
-      const score=ix.primary.includes(q)?0:ix.aliases.includes(q)?1:names.some(n=>n.startsWith(q))?2:names.some(n=>n.includes(q))?3:ix.body.some(n=>n.includes(q))?4:99;
+      const museum=museumLookup.get(q);
+      const exactName=ix.primary.includes(q)||ix.aliases.includes(q);
+      const exactTag=ix.tags.includes(q);
+      // Exact institution or subject-tag searches are intentional filters. Preserve any exact term-name match.
+      if(museum&&!ix.museums.includes(museum)&&!exactName)return {t,score:99};
+      if(knownTags.has(q)&&!exactTag&&!exactName)return {t,score:99};
+      const score=ix.primary.includes(q)?0:ix.aliases.includes(q)?1:
+        exactTag||museum&&ix.museums.includes(museum)?2:
+        names.some(n=>n.startsWith(q))?3:names.some(n=>n.includes(q))?4:
+        ix.tags.some(n=>n.includes(q))?5:ix.body.some(n=>n.includes(q))?6:99;
       return {t,score};
     }).filter(x=>x.score<99).sort((a,b)=>a.score-b.score).map(x=>x.t);
   }
@@ -106,11 +129,21 @@ function showList({restore=false,notify=false,reset=false}={}){
   }
 }
 function validExamples(t){
-  return (t.collectionExamples||[]).filter(e=>e.medium&&/^https:\/\/(?:(?:www\.moma\.org\/collection\/works|www\.metmuseum\.org\/art\/collection\/search)\/\d+|www\.getty\.edu\/art\/collection\/object\/[A-Za-z0-9]+)$/.test(e.url));
+  return (t.collectionExamples||[]).filter(e=>e.medium&&/^https:\/\/(?:(?:www\.moma\.org\/collection\/works|www\.metmuseum\.org\/art\/collection\/search|www\.artic\.edu\/artworks)\/\d+|www\.getty\.edu\/art\/collection\/object\/[A-Za-z0-9]+|www\.tate\.org\.uk\/art\/artworks\/[A-Za-z0-9%_-]+|www\.clevelandart\.org\/art\/[A-Za-z0-9.:-]+|www\.nga\.gov\/collection\/art-object-page\.\d+\.html)$/.test(e.url));
 }
 function collectionExamples(examples){
   if(!examples.length)return "";
   return `<h3><span lang="en">COLLECTION</span> · 실제 소장품 표기</h3><ul class="collection-examples" role="list">${examples.map(e=>`<li class="collection-example"><span class="collection-museum" lang="en">${esc(e.museum)}</span><p class="collection-medium" lang="en">${esc(e.medium)}</p><a class="collection-link" href="${esc(e.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(e.museum)} 작품 정보 보기 (새 탭)">작품 정보 보기 <span aria-hidden="true">↗</span></a></li>`).join("")}</ul>`;
+}
+function detailTags(t){
+  const primary=`<span class="tag">${esc(t.category)}</span>`;
+  if(!t.tags?.length)return primary;
+  return `<div class="tag-row">${primary}<div class="subject-tags" role="group" aria-label="보조 주제 태그">${t.tags.map(tag=>`<button type="button" class="subject-tag" data-subject="${esc(tag)}" aria-label="${esc(tag)} 관련 용어 검색"><span>${esc(tag)}</span></button>`).join("")}</div></div>`;
+}
+function referenceLinks(t){
+  const refs=(t.references||[]).filter(r=>r.title&&/^https:\/\/(?:www\.canada\.ca|www\.nga\.gov|www\.getty\.edu|cameo\.mfa\.org|www\.mfa\.org|www\.icom-cc\.org|mattersinmediaart\.org|www\.ndsa\.org)\/[A-Za-z0-9_./-]+$/.test(r.url));
+  if(!refs.length)return "";
+  return `<h3>관련 공개 참고자료</h3><ul class="source-links" role="list">${refs.map(r=>`<li><a class="collection-link" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(r.title)} 열기 (새 탭)">${esc(r.title)} <span aria-hidden="true">↗</span></a></li>`).join("")}</ul>`;
 }
 const byTerm=new Map(terms.map(t=>[t.term,t]));
 function relatedButtons(t){
@@ -136,11 +169,12 @@ function openDetail(id,origin){
   $("detail").hidden=false;
   $("detail").innerHTML=`<button type="button" class="back" id="back"><span aria-hidden="true">← </span>목록으로</button>
     <h2 id="detailTitle" tabindex="-1"><span lang="en">${esc(t.term)}</span><span class="ko">${esc(t.ko)}</span></h2>
-    <span class="tag">${esc(t.category)}</span>
+    ${detailTags(t)}
     <h3><span lang="en">DEFINITION</span> · 뜻풀이</h3><p>${esc(t.definition)}</p>
     ${hasExample?"":`<h3><span lang="en">EXAMPLE</span> · 예문</h3><p class="example">${esc(t.example)}</p>`}
     ${collectionExamples(examples)}
     ${relatedButtons(t)}
+    ${referenceLinks(t)}
     ${t.practice?`<h3>작품 기록 참고</h3><p class="practice">${esc(t.practice)}</p>`:""}
     ${(t.topic||t.practice)&&t.source?`<p class="term-source">${esc(t.source)}</p>`:""}
     <div class="actions"><button type="button" class="primary" id="saveTerm" aria-label="즐겨찾기" aria-pressed="false"><span aria-hidden="true" id="saveTermState">☆</span> <span aria-hidden="true" id="saveTermLabel">즐겨찾기</span></button><button type="button" id="copyTerm">내용 복사</button></div>
@@ -169,6 +203,10 @@ function openDetail(id,origin){
       $("search").value=q;category="전체";savedOnly=false;updateCats();
       showList({reset:true,notify:true});focus($("listTitle"));
     }
+  });
+  $("detail").querySelectorAll("[data-subject]").forEach(b=>b.onclick=()=>{
+    $("search").value=b.dataset.subject;category="전체";savedOnly=false;updateCats();
+    showList({reset:true,notify:true});focus($("listTitle"));
   });
   // Detail changes are conveyed by moving focus to the newly visible heading.
   $("detail").scrollIntoView({block:"start",behavior:"auto"});
@@ -234,10 +272,10 @@ async function verifyOffline(reg){
       const channel=new MessageChannel();
       const timeout=setTimeout(()=>{channel.port1.close();resolve(null)},2200);
       channel.port1.onmessage=e=>{clearTimeout(timeout);channel.port1.close();resolve(e.data)};
-      worker.postMessage({type:"CHECK_OFFLINE",version:"7.2"},[channel.port2]);
+      worker.postMessage({type:"CHECK_OFFLINE",version:"8.0"},[channel.port2]);
     });
     if(check!==offlineCheck)return;
-    offlineReady=!!(reply?.version==="7.2"&&reply.ready===true);
+    offlineReady=!!(reply?.version==="8.0"&&reply.ready===true);
   }catch{if(check!==offlineCheck)return;offlineReady=false}
   updateOfflineStatus();
 }

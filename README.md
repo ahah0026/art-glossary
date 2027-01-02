@@ -1,7 +1,47 @@
-# ART GLOSSARY 7.2 — 기존 디자인 복원 및 랜덤 탐색
+# ART GLOSSARY 8.0 — 보존 보조 태그 및 7개 미술관 소장품 사례
 
 ## 설치 / 갱신
-압축을 푼 최상위 파일 11개를 기존 GitHub Pages 저장소 **ahah0026/art-glossary** 최상위(main 브랜치)에 덮어 업로드합니다. ZIP 자체가 아니라 압축을 푼 파일을 업로드하세요. 기존 홈 화면 아이콘은 새로 만들 필요가 없습니다. Pages 배포 후 Safari에서 페이지를 새로고침하면 하단 VERSION 7.2 및 초기 전체 **1,675 TERMS**를 확인할 수 있습니다.
+압축을 푼 최상위 파일 11개를 기존 GitHub Pages 저장소 **ahah0026/art-glossary** 최상위(main 브랜치)에 덮어 업로드합니다. ZIP 자체가 아니라 압축을 푼 파일을 업로드하세요. 기존 홈 화면 아이콘을 다시 설치할 필요는 없습니다. Pages 배포 후 Safari에서 새로고침하면 하단 VERSION 8.0 및 초기 전체 **1,937 TERMS**를 확인할 수 있습니다.
+
+## 8.0 업데이트
+- 기존 1,675개 용어의 ID와 저장 키 및 실제 소장품 사례 1,634개 유지. 신규 262개(보존 관련 210개, 소장품 재료·기법·매체·에디션 관련 52개)로 총 1,937개.
+- 기존 대분류 7개(재료·기법·매체·조형·미술사·에디션·작품기술)는 유지. 보존 관련 274개 용어에는 보조 태그를 부여하고 상세 화면의 태그를 누르면 해당 태그 검색으로 이동. 기존 일부 용어의 분류를 의미에 맞게 조정(예: 상태조사서·균열망·예방보존은 작품기술, 보존처리는 기법). 기존 ID와 즐겨찾기 유지.
+- 보조 태그: 보존, 상태조사, 보존재료, 열화 원리, 구조·지지, 보존윤리, 보존처리, 조사·분석, 예방보존, 보존기록, 미디어 보존. 태그와 미술관 이름의 정확 일치는 관련 용어 검색으로 동작하며 일반 표제어·별칭 검색을 보존.
+- 실제 소장품 표기: 기존 MoMA·The Met·Getty에 Tate·Cleveland Museum of Art·National Gallery of Art·Art Institute of Chicago 추가. 실제 사례 1,941개 추가하여 995개 용어에서 총 3,575개 링크를 제공. 사례가 없는 보존 개념에는 일반적인 활용 예·관련 공개 참고자료를 별도로 표시하며 실제 작품 기록으로 가장하지 않는다.
+- 7.2 디자인, 폰트, 아이콘, 랜덤순, 50개씩 페이지 이동, 가나다순·ABC순, 즐겨찾기 및 오프라인 기능 유지. 홈페이지 대분류 탭 및 레이아웃 변경 없음.
+- 검색 예시: 보존, 상태조사, 예방보존, 미디어 보존, 파랄로이드 B-72, 식초 증후군, 박락, 취화, 가소제 이행, XRF, 보존용 마스터, 무결성 검사, 테이트, 시카고 미술관, 클리블랜드 미술관, 미국 국립미술관, 흑연, 젤라틴 실버 프린트, 검 템페라, 스텀핑, 체르칼 뷔텐지.
+- 소장품 사례는 영어 원문의 공백과 줄바꿈만 정리한 공식 데이터 필드의 표기를 사용. 발췌한 재료·기법 표기의 등장 여부에 따른 연결로, 재료 판별이나 공식 번역을 보증하지 않는다. 현재 소장품 웹페이지 표기는 원문 데이터 갱신에 따라 달라질 수 있다. 보존 설명은 전문가의 실제 처리 지침이 아니다.
+
+- 검증: 8,526개 표제어·별칭 질의 및 7개 대분류 검색, 3,575개 소장품 주소 형식과 신규 1,941개 사례의 공개 원본 레코드 대조, 보조 태그와 기관명 검색을 확인했다. Chromium에서 전체 39페이지/1,937개 중복 없는 탐색, 즐겨찾기·기존 7.2 캐시 교체, 오프라인 재실행, 화면 확대, 목록·보존 상세·7기관 표시 상세 axe-core 자동 검사 규칙 위반 0건을 확인했다. 실제 iOS Safari/VoiceOver 수동 감사나 모두의 실시간 외부 링크 검증은 아니다.
+
+## 8.0 분석한 공개 소장품 데이터
+작업일 2027-01-02에 아래 공식 자료 파일의 전체 행을 읽고 재료·기법 필드를 집계했다. 미국 국립미술관은 수집된 비가상 작품, 시카고는 제적 표시가 없는 작품 중 표기가 있는 행을 대상으로 했다. 중복 문자열은 기관별로 합쳐 대표 작품을 선별했다. 각 행은 데이터 기록 수이며 고유 사전 개념 수가 아니다.
+
+| 기관 | 읽은 전체 기록 | 연결 가능한 재료 표기 기록 | 고유 표기 | 신규 사례 |
+|---|---:|---:|---:|---:|
+| Tate | 69,201 | 62,817 | 3,399 | 240 |
+| Cleveland Museum of Art | 68,834 | 68,802 | 10,983 | 572 |
+| National Gallery of Art | 146,644 | 145,073 | 23,752 | 444 |
+| Art Institute of Chicago | 140,380 | 132,604 | 38,741 | 685 |
+| 합계 | 425,059 | 409,296 | 76,875 | 1,941 |
+
+출처 및 추출 범위:
+- [Tate Collection 공식 저장소](https://github.com/tategallery/collection) / [artwork_data.csv](https://github.com/tategallery/collection/blob/master/artwork_data.csv)의 medium, id, url. CC0. 2014년 10월 이후 갱신되지 않은 역사적 공개 스냅샷.
+- [Cleveland Museum of Art 공식 Open Access](https://www.clevelandart.org/open-access-api) / [GitHub 데이터](https://github.com/ClevelandMuseumArt/openaccess)의 data.csv, technique, id, url. CC0.
+- [National Gallery of Art Open Data](https://github.com/NationalGalleryOfArt/opendata) / [objects.csv](https://github.com/NationalGalleryOfArt/opendata/blob/main/data/objects.csv)의 medium, objectid. CC0. 구 작품 상세 주소 양식(art-object-page.번호.html)을 사용하며 현 주소로의 표본 리디렉션을 확인했다.
+- [Art Institute of Chicago API 데이터 저장소](https://github.com/art-institute-of-chicago/api-data)에서 안내하는 [공식 Hugging Face 데이터 내보내기](https://huggingface.co/datasets/art-institute-of-chicago/api-data)의 artworks.parquet, medium_display, id. 작품 링크는 작품 ID 기반. 이 작업 환경에서 시카고 사이트의 직접 요청은 403을 반환하여 해당 상세 링크의 개별 실시간 열람은 확인하지 못했다.
+- 복합 재료 표기에서 동의어 또는 독립 재료·기법 이름이 일치하는 경우를 우선 선택했으며, 불명확한 표기와 확인된 부정확 후보를 제외했다. 모든 개별 페이지의 실시간 링크 검증 및 모든 용어-작품의 전문가 감수를 의미하지는 않는다. V&A·하버드 등은 이번 배포분의 실제 소장품 기관에 포함되지 않는다.
+- 이 배포에는 원본 데이터 파일, 인물 정보의 별도 사전, 작품 이미지 및 보존자료 원문 전문을 포함하지 않았다.
+
+## 8.0 보존 용어 연구 자료
+- [CCI: Condition Reporting – Paintings. Part III: Glossary](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/condition-reporting-paintings-glossary.html), [Part II: Examination Techniques and a Checklist](https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/condition-reporting-paintings-examination-techniques.html), [Preventive conservation guidelines for collections](https://www.canada.ca/en/conservation-institute/services/preventive-conservation/guidelines-collections.html).
+- [National Gallery of Art Technical Glossary](https://www.nga.gov/research/publications/technical-glossary).
+- [Getty Conservation Institute modern and contemporary art](https://www.getty.edu/conservation-institute/collections/modern-and-contemporary-art/), [Technical Studies](https://www.getty.edu/conservation-institute/science/technical-studies/), [Modern Paints](https://www.getty.edu/projects/modern-paints/).
+- [ICOM-CC Terminology for Conservation (2008)](https://www.icom-cc.org/en/terminology-for-conservation).
+- [CAMEO](https://cameo.mfa.org/), [MFA Boston Scientific Research Laboratory](https://www.mfa.org/collections/conservation/division_scientificresearchlab).
+- Tate·MoMA·SFMOMA·New Art Trust 공동 프로젝트 [Matters in Media Art](https://mattersinmediaart.org/about.html): [수집](https://mattersinmediaart.org/acquiring-time-based-media-art.html), [기록](https://mattersinmediaart.org/assessing-time-based-media-art.html), [대여](https://mattersinmediaart.org/lending-time-based-media.html). 검색에 공개된 자료를 활용했으며 전체 사이트 일괄 다운로드는 하지 않았다. [NDSA Levels of Digital Preservation](https://www.ndsa.org/publications/levels-of-digital-preservation/).
+- 공개 자료에 있는 개념과 일반 전문 지식을 바탕으로 독자적인 한국어 설명을 작성했으며, 특정 기관의 공식 정의나 공식 번역이 아니다. 상세에 표시하는 관련 공개 참고자료는 개념 또는 분야에 관한 추가 읽을거리다.
+
 
 ## 7.2 업데이트
 - 7.0의 편집형 디자인을 복원했다. 여백, 얇은 구분선, 세리프 제목, 원형 별 버튼, 가로 분류 탭과 간결한 정렬·랜덤 버튼을 유지한다. 7.1의 화면을 크게 차지하던 글자 크기 선택 UI는 제거하고 시스템/브라우저의 확대를 허용한다.

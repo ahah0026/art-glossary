@@ -375,3 +375,14 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 */
+
+
+/* Small, keyboard-operable subject tags appear only on term detail. */
+.tag-row{display:flex;align-items:center;flex-wrap:wrap;gap:.375rem;margin:.5rem 0 .3125rem}
+.tag-row .tag{margin:0}
+.subject-tags{display:flex;align-items:center;flex-wrap:wrap;gap:.375rem;min-width:0}
+.subject-tag{border:0;background:transparent;min-height:44px;padding:.375rem 0;max-width:100%;font-size:.6875rem;color:#265e5b}
+.subject-tag span{border:1px solid #a6b8af;border-radius:.875rem;padding:.3125rem .5625rem;display:block;background:#e9efeb;overflow-wrap:anywhere;text-align:left}
+.subject-tag:active span{background:#dce7df}
+.source-links{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;align-items:flex-start}
+.source-links .collection-link{gap:.25rem;max-width:100%;overflow-wrap:anywhere}
